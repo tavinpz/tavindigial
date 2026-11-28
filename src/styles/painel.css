@@ -1844,3 +1844,13 @@ a.crm-btn { text-decoration: none; display: inline-flex; align-items: center; }
 .cg-top a { color: inherit; text-decoration: none; display: flex; flex-direction: column; max-width: 320px; white-space: normal; }
 .cg-top a:hover { text-decoration: underline; }
 .cg-top small { margin-left: 0 !important; }
+
+.cg-filtro { border: 1px solid var(--linha); border-radius: 10px; padding: 6px 10px; font: inherit; font-size: 13px; background: var(--branco); }
+.cg-feed { list-style: none; margin: 0; padding: 0; }
+.cg-feed li { display: grid; grid-template-columns: auto 1fr; gap: 10px; padding: 9px 0; border-bottom: 1px solid var(--linha); align-items: start; }
+.cg-feed li:last-child { border-bottom: 0; }
+.cg-feed strong { display: block; font-size: 14px; font-weight: 600; overflow-wrap: anywhere; }
+.cg-feed strong a { color: inherit; }
+.cg-feed small { display: block; color: var(--cinza); font-size: 12px; margin-top: 2px; }
+.cg-feed li.erro strong { color: var(--erro); }
+.cg-feed li.estouro { background: #F3FBEA; border-radius: 10px; padding-left: 8px; }

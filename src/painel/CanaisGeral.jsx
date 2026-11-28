@@ -5,6 +5,7 @@ import { usePainel } from './Painel'
 // Visão geral dos canais: tarefas do dia, situação de cada canal e radar, sem abrir um por um.
 const num = (n) => (n == null ? '—' : n >= 1e6 ? `${(n / 1e6).toFixed(1).replace('.', ',')} mi` : n >= 1e3 ? `${(n / 1e3).toFixed(1).replace('.', ',')} mil` : String(n))
 const dataHora = (d) => (d ? new Date(d).toLocaleString('pt-BR', { day: '2-digit', month: '2-digit', hour: '2-digit', minute: '2-digit', timeZone: 'America/Sao_Paulo' }) : '—')
+const ICO_ATV = { 'produção': '🎬', 'decisão': '🧭', 'análise': '🔎', capa: '🖼️', 'publicação': '📤', erro: '⚠️', estouro: '🚀', tarefa: '✅', agenda: '🗓️' }
 const TIPO = { produzir: ['🎬', 'Produzir'], capa: ['🖼️', 'Trocar capa/título'], publicar: ['📤', 'Publicar à mão'] }
 
 function filaEstado(c) {
@@ -20,6 +21,8 @@ export default function CanaisGeral() {
   const [d, setD] = useState(null)
   const [erro, setErro] = useState('')
   const [verFeitas, setVerFeitas] = useState(false)
+  const [filtroAtv, setFiltroAtv] = useState('')
+  const [maisAtv, setMaisAtv] = useState(false)
 
   const carregar = useCallback(() => {
     supabase.rpc('painel_canais_geral').then(({ data, error }) => {
@@ -86,6 +89,38 @@ export default function CanaisGeral() {
             </li>
           ))}
         </ul>
+      </section>
+
+
+      <section className="p-cartao cg-bloco">
+        <div className="cg-titulo">
+          <h2>O que está acontecendo</h2>
+          <select className="cg-filtro" value={filtroAtv} onChange={(e) => setFiltroAtv(e.target.value)}>
+            <option value="">Todos os canais</option>
+            <option value="-">Geral</option>
+            {canais.map((c) => <option key={c.id} value={c.id}>{c.nome}</option>)}
+          </select>
+        </div>
+        {(() => {
+          const atv = (d.atividade || []).filter((a) => !filtroAtv || (filtroAtv === '-' ? !a.canal : a.canal === filtroAtv))
+          if (!atv.length) return <p className="p-vazio">Nada registrado ainda.</p>
+          return (
+            <>
+              <ul className="cg-feed">
+                {atv.slice(0, maisAtv ? 60 : 12).map((a) => (
+                  <li key={a.id} className={a.tipo === 'erro' ? 'erro' : a.tipo === 'estouro' ? 'estouro' : ''}>
+                    <span className="cg-ico" aria-hidden="true">{ICO_ATV[a.tipo] || '•'}</span>
+                    <div>
+                      <strong>{a.link ? <a href={a.link} target="_blank" rel="noreferrer">{a.texto}</a> : a.texto}</strong>
+                      <small>{dataHora(a.em)} · {a.canal_nome || 'Geral'} · {a.origem === 'chat' ? 'chat do Claude' : a.origem === 'painel' ? 'você no painel' : 'automático'}</small>
+                    </div>
+                  </li>
+                ))}
+              </ul>
+              {atv.length > 12 && <button type="button" className="p-btn cg-ir" onClick={() => setMaisAtv(!maisAtv)}>{maisAtv ? 'Mostrar menos' : `Ver mais (${atv.length})`}</button>}
+            </>
+          )
+        })()}
       </section>
 
       {d.estouros?.length > 0 && (
