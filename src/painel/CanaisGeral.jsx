@@ -58,6 +58,22 @@ function Spark({ serie, cor }) {
   )
 }
 
+function Chips({ ts, marcar }) {
+  if (!ts.length) return null
+  return (
+    <div className="cc-chips" onClick={(e) => e.stopPropagation()}>
+      {ts.map((t) => {
+        const tp = TAREFA[t.tipo] || TAREFA.produzir
+        return (
+          <button key={t.chave} type="button" className={`cc-chip ${tp.cor} ${t.feito ? 'feito' : ''}`} title={`${t.detalhe} · clique para marcar como feita`} onClick={() => marcar(t)}>
+            <Ico d={t.feito ? P.check : tp.ico} />{t.texto.split(' — ')[0].replace('Trocar capa/título', 'Trocar capa')}
+          </button>
+        )
+      })}
+    </div>
+  )
+}
+
 // saúde do canal: o que olhar primeiro
 function saude(c, tarefas) {
   const dias = c.fila_ate ? (new Date(c.fila_ate) - Date.now()) / 86400000 : -1
@@ -99,7 +115,10 @@ export default function CanaisGeral() {
   const [verFeitas, setVerFeitas] = useState(false)
   const [filtroAtv, setFiltroAtv] = useState('')
   const [maisAtv, setMaisAtv] = useState(false)
-  const [abertos, setAbertos] = useState({})
+  const [busca, setBusca] = useState('')
+  const [ordem, setOrdem] = useState('acao')
+  const [modo, setModo] = useState(() => { try { return localStorage.getItem('cc-modo') || 'cards' } catch { return 'cards' } })
+  const trocarModo = (m) => { setModo(m); try { localStorage.setItem('cc-modo', m) } catch { /* sem storage */ } }
 
   const carregar = useCallback(() => {
     supabase.rpc('painel_canais_geral').then(({ data, error }) => {
@@ -129,14 +148,19 @@ export default function CanaisGeral() {
   const total24 = canais.reduce((s, c) => s + (c.g24 || 0), 0)
   const alerta = canais.filter((c) => c.s.ordem < 2).length
   const agendados = canais.reduce((s, c) => s + (c.fila || 0), 0)
+  const ORD = {
+    acao: (a, b) => a.s.ordem - b.s.ordem || b.g24 - a.g24,
+    views: (a, b) => b.g24 - a.g24,
+    total: (a, b) => b.total - a.total,
+    fila: (a, b) => (a.fila || 0) - (b.fila || 0),
+    nome: (a, b) => a.nome.localeCompare(b.nome),
+  }
+  const q = busca.trim().toLowerCase()
   const visiveis = canais
     .filter((c) => filtro === 'todos' || (filtro === 'acao' ? c.s.ordem < 2 : filtro === 'shorts' ? c.tipo !== 'longo' : c.tipo === 'longo'))
-    .sort((a, b) => (filtro === 'acao' ? a.s.ordem - b.s.ordem : 0) || b.g24 - a.g24)
-  const lista = verFeitas ? tarefas : pendentes
-  const grupos = canais
-    .map((c) => ({ c, ts: lista.filter((t) => t.canal === c.id), ds: dicas(c) }))
-    .filter((g) => g.ts.length || g.ds.length)
-    .sort((a, b) => a.c.s.ordem - b.c.s.ordem || b.ts.length - a.ts.length)
+    .filter((c) => !q || c.nome.toLowerCase().includes(q))
+    .sort(ORD[ordem])
+  const tarefasDe = (id) => (verFeitas ? tarefas : pendentes).filter((t) => t.canal === id)
   const atv = (d.atividade || []).filter((a) => !filtroAtv || (filtroAtv === '-' ? !a.canal : a.canal === filtroAtv))
   const radar = parseRadar(d.radar)
 
@@ -164,97 +188,83 @@ export default function CanaisGeral() {
         </div>
       )}
 
-      <section className="cc-painel">
-        <div className="cc-sec-cab">
-          <h2><Ico d={P.check} /> Plano do dia por canal</h2>
-          <button type="button" className="cc-link" onClick={() => setVerFeitas(!verFeitas)}>{verFeitas ? 'esconder feitas' : 'ver feitas'}</button>
-        </div>
-        {grupos.length === 0 && <p className="p-vazio">Nada pendente. 🎉</p>}
-        <div className="cc-grupos">
-          {grupos.map(({ c, ts, ds }) => {
-            const aberto = abertos[c.id] ?? c.s.ordem < 2
-            const feitas = ts.filter((t) => t.feito).length
-            return (
-              <div key={c.id} className={`cc-grupo ${aberto ? 'on' : ''}`} style={{ '--c': c.s.cor }}>
-                <button type="button" className="cc-grupo-cab" onClick={() => setAbertos((x) => ({ ...x, [c.id]: !aberto }))}>
-                  <Logo c={c} />
-                  <span className="cc-grupo-nome"><strong>{c.nome}</strong><small>{c.tipo === 'longo' ? 'Longo' : 'Shorts'} · fila {c.fila ? `${c.fila} até ${diaMes(c.fila_ate)}` : 'vazia'} · {c.g24 > 0 ? '+' : ''}{num(c.g24)} em 24 h</small></span>
-                  <span className={`cc-status ${c.s.cls}`}><i />{c.s.txt}</span>
-                  <span className="cc-grupo-n">{ts.length - feitas ? `${ts.length - feitas} tarefa${ts.length - feitas > 1 ? "s" : ""}` : "ok ✓"}</span>
-                  <Ico d={aberto ? 'm6 15 6-6 6 6' : 'm6 9 6 6 6-6'} cls="cc-seta" />
-                </button>
-                {aberto && (
-                  <div className="cc-grupo-corpo">
-                    <ul className="cc-tarefas">
-                      {ts.map((t) => {
-                        const tp = TAREFA[t.tipo] || TAREFA.produzir
-                        return (
-                          <li key={t.chave} className={t.feito ? 'feito' : ''}>
-                            <input type="checkbox" checked={!!t.feito} onChange={() => marcar(t)} aria-label="Marcar como feita" />
-                            <span className={`cc-tipo ${tp.cor}`}><Ico d={tp.ico} /></span>
-                            <div><strong>{t.texto.split(' — ')[0]}</strong><small>{t.detalhe}</small></div>
-                          </li>
-                        )
-                      })}
-                    </ul>
-                    {ds.length > 0 && (
-                      <div className="cc-ideias">
-                        {ds.map((x, i) => <p key={i}><Ico d={P.luz} />{x}</p>)}
-                      </div>
-                    )}
-                    <button type="button" className="cc-link" onClick={() => irPara(`canal:${c.id}`)}>Abrir {c.nome} →</button>
-                  </div>
-                )}
-              </div>
-            )
-          })}
-        </div>
-      </section>
-
       <div className="cc-grade">
         <div className="cc-col">
           <section>
-            <div className="cc-sec-cab">
-              <h2><Ico d={P.barras} /> Canais</h2>
+            <div className="cc-barra">
               <div className="cc-filtros">
-                {[['todos', 'Todos'], ['acao', `Pedem ação (${alerta})`], ['shorts', 'Shorts'], ['longos', 'Longos']].map(([k, n]) => (
+                {[['todos', `Todos (${canais.length})`], ['acao', `Pedem ação (${alerta})`], ['shorts', 'Shorts'], ['longos', 'Longos']].map(([k, n]) => (
                   <button key={k} type="button" className={filtro === k ? 'on' : ''} onClick={() => setFiltro(k)}>{n}</button>
                 ))}
               </div>
+              <div className="cc-barra-dir">
+                <input className="cc-busca" type="search" placeholder="Buscar canal" value={busca} onChange={(e) => setBusca(e.target.value)} />
+                <select className="cc-select" value={ordem} onChange={(e) => setOrdem(e.target.value)} aria-label="Ordenar">
+                  <option value="acao">Urgência</option><option value="views">Views 24 h</option><option value="total">Views total</option><option value="fila">Menor fila</option><option value="nome">Nome</option>
+                </select>
+                <div className="cc-modo">
+                  <button type="button" className={modo === 'cards' ? 'on' : ''} onClick={() => trocarModo('cards')} title="Cards"><Ico d="M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z" /></button>
+                  <button type="button" className={modo === 'lista' ? 'on' : ''} onClick={() => trocarModo('lista')} title="Lista compacta"><Ico d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01" /></button>
+                </div>
+                <button type="button" className="cc-link" onClick={() => setVerFeitas(!verFeitas)}>{verFeitas ? 'esconder feitas' : 'ver feitas'}</button>
+              </div>
             </div>
-            <div className="cc-cards">
-              {visiveis.map((c) => {
-                const prox = pendentes.find((t) => t.canal === c.id)
-                return (
-                  <article key={c.id} className="cc-card" style={{ '--c': c.s.cor }} onClick={() => irPara(`canal:${c.id}`)}>
-                    <div className="cc-card-topo">
+
+            {visiveis.length === 0 && <p className="p-vazio">Nenhum canal nesse filtro.</p>}
+
+            {modo === 'lista' ? (
+              <div className="cc-lista">
+                {visiveis.map((c) => {
+                  const ds = dicas(c)
+                  return (
+                    <div key={c.id} className="cc-linha" style={{ '--c': c.s.cor }} onClick={() => irPara(`canal:${c.id}`)}>
                       <Logo c={c} />
-                      <div className="cc-card-nome"><strong>{c.nome}</strong><small>{c.tipo === 'longo' ? 'Vídeo longo' : 'Shorts'} · {c.postados} postados</small></div>
-                      <span className={`cc-status ${c.s.cls}`}><i />{c.s.txt}</span>
-                    </div>
-                    <div className="cc-num">
-                      <div><strong className={c.g24 > 0 ? 'sobe' : ''}>{c.g24 > 0 ? '+' : ''}{num(c.g24)}</strong><small>views em 24 h</small></div>
+                      <div className="cc-linha-nome"><strong>{c.nome}</strong><small><i className="cc-dot" />{c.s.txt} · {c.tipo === 'longo' ? 'Longo' : 'Shorts'}</small></div>
+                      <div className="cc-linha-num"><b className={c.g24 > 0 ? 'sobe' : ''}>{c.g24 > 0 ? '+' : ''}{num(c.g24)}</b><small>24 h</small></div>
+                      <div className="cc-linha-num"><b>{num(c.total)}</b><small>total</small></div>
+                      <div className="cc-linha-num"><b>{c.fila ? `${c.fila} · ${diaMes(c.fila_ate)}` : 'vazia'}</b><small>fila</small></div>
                       <Spark serie={c.serie} cor={c.s.cor} />
+                      <div className="cc-linha-acoes">
+                        <Chips ts={tarefasDe(c.id)} marcar={marcar} />
+                        {ds[0] && <span className="cc-luz" title={ds.join('\n')}><Ico d={P.luz} /></span>}
+                      </div>
                     </div>
-                    <div className="cc-mini">
-                      <div><small><Ico d={P.olho} />Total</small><b>{num(c.total)}</b></div>
-                      <div><small><Ico d={P.fila} />Fila</small><b>{c.fila ? `${c.fila} · ${diaMes(c.fila_ate)}` : 'vazia'}</b></div>
-                      <div><small><Ico d={P.relogio} />Último</small><b>{atras(c.ultimo_post)}</b></div>
-                    </div>
-                    {prox && (
-                      <div className={`cc-acao ${TAREFA[prox.tipo]?.cor || 't-roxo'}`}><Ico d={TAREFA[prox.tipo]?.ico || P.check} />{prox.texto.split(' — ')[0]}</div>
-                    )}
-                    {dicas(c)[0] && <p className="cc-dica"><Ico d={P.luz} />{dicas(c)[0]}</p>}
-                    {c.top_titulo && (
-                      <a className="cc-top" href={c.top_link || '#'} target="_blank" rel="noreferrer" onClick={(e) => e.stopPropagation()}>
-                        {c.top_capa ? <img src={c.top_capa} alt="" /> : null}
-                        <span>{c.top_titulo}</span><em>{num(c.top_views)}</em>
-                      </a>
-                    )}
-                  </article>
-                )
-              })}
-            </div>
+                  )
+                })}
+              </div>
+            ) : (
+              <div className="cc-cards">
+                {visiveis.map((c) => {
+                  const ds = dicas(c)
+                  return (
+                    <article key={c.id} className="cc-card" style={{ '--c': c.s.cor }} onClick={() => irPara(`canal:${c.id}`)}>
+                      <div className="cc-card-topo">
+                        <Logo c={c} />
+                        <div className="cc-card-nome"><strong>{c.nome}</strong><small>{c.tipo === 'longo' ? 'Longo' : 'Shorts'} · {c.postados} postados</small></div>
+                        <span className={`cc-status ${c.s.cls}`}><i />{c.s.txt}</span>
+                      </div>
+                      <div className="cc-num">
+                        <div><strong className={c.g24 > 0 ? 'sobe' : ''}>{c.g24 > 0 ? '+' : ''}{num(c.g24)}</strong><small>views em 24 h</small></div>
+                        <Spark serie={c.serie} cor={c.s.cor} />
+                      </div>
+                      <div className="cc-mini">
+                        <div><small><Ico d={P.olho} />Total</small><b>{num(c.total)}</b></div>
+                        <div><small><Ico d={P.fila} />Fila</small><b>{c.fila ? `${c.fila} · ${diaMes(c.fila_ate)}` : 'vazia'}</b></div>
+                        <div><small><Ico d={P.relogio} />Último</small><b>{atras(c.ultimo_post)}</b></div>
+                      </div>
+                      <Chips ts={tarefasDe(c.id)} marcar={marcar} />
+                      {ds[0] && <p className="cc-dica" title={ds.join('\n')}><Ico d={P.luz} />{ds[0]}</p>}
+                      {c.top_titulo && (
+                        <a className="cc-top" href={c.top_link || '#'} target="_blank" rel="noreferrer" onClick={(e) => e.stopPropagation()}>
+                          {c.top_capa ? <img src={c.top_capa} alt="" /> : null}
+                          <span>{c.top_titulo}</span><em>{num(c.top_views)}</em>
+                        </a>
+                      )}
+                    </article>
+                  )
+                })}
+              </div>
+            )}
           </section>
         </div>
 
