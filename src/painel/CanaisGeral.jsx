@@ -58,6 +58,31 @@ function Spark({ serie, cor }) {
   )
 }
 
+// texto pronto para colar num chat do Claude: ele faz a tarefa e marca como feita no painel
+function promptClaude(c, ts) {
+  const linhas = ts.filter((t) => !t.feito).map((t) => `- ${t.texto.split(' — ')[0]} · ${t.detalhe}`).join('\n')
+  const tipos = [...new Set(ts.filter((t) => !t.feito).map((t) => t.tipo))]
+  return `Tarefa do painel (Central dos canais) — ${c.nome} (canal \`${c.id}\`):
+${linhas}
+
+Antes: leia as últimas atividades (select em, canal, tipo, texto from ecoom_atividade order by em desc limit 30;), o doc 74 (como subir no painel) e os docs do canal.
+Faça a tarefa completa. Quando terminar e conferir que está no painel, marque como feita:
+${tipos.map((t) => `select * from ecoom_concluir('${c.id}', '${t}', '<o que foi feito, 1 frase>');`).join('\n')}`
+}
+
+function PedirClaude({ c, ts, avisar }) {
+  if (!ts.some((t) => !t.feito)) return null
+  async function copiar(e) {
+    e.stopPropagation()
+    try { await navigator.clipboard.writeText(promptClaude(c, ts)); avisar('Copiado. Cole num chat do Claude ✓') } catch { avisar('Não consegui copiar') }
+  }
+  return (
+    <button type="button" className="cc-pedir" onClick={copiar} title="Copia o pedido pronto para colar num chat do Claude">
+      <Ico d="M8 4h10a2 2 0 0 1 2 2v12M16 8H6a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V10a2 2 0 0 0-2-2z" />Pedir ao Claude
+    </button>
+  )
+}
+
 function Chips({ ts, marcar }) {
   if (!ts.length) return null
   return (
@@ -251,7 +276,7 @@ export default function CanaisGeral() {
                       <div className="cc-linha-num"><b>{c.fila ? `${c.fila} · ${diaMes(c.fila_ate)}` : 'vazia'}</b><small>fila</small></div>
                       <Spark serie={c.serie} cor={c.s.cor} />
                       <div className="cc-linha-acoes">
-                        <Chips ts={tarefasDe(c.id)} marcar={marcar} />
+                        <div className="cc-card-acoes"><Chips ts={tarefasDe(c.id)} marcar={marcar} /><PedirClaude c={c} ts={tarefasDe(c.id)} avisar={avisar} /></div>
                         {ds[0] && <span className="cc-luz" title={ds.join('\n')}><Ico d={P.luz} /></span>}
                       </div>
                     </div>
@@ -278,7 +303,7 @@ export default function CanaisGeral() {
                         <div><small><Ico d={P.fila} />Fila</small><b>{c.fila ? `${c.fila} · ${diaMes(c.fila_ate)}` : 'vazia'}</b></div>
                         <div><small><Ico d={P.relogio} />Último</small><b>{atras(c.ultimo_post)}</b></div>
                       </div>
-                      <Chips ts={tarefasDe(c.id)} marcar={marcar} />
+                      <div className="cc-card-acoes"><Chips ts={tarefasDe(c.id)} marcar={marcar} /><PedirClaude c={c} ts={tarefasDe(c.id)} avisar={avisar} /></div>
                       {ds[0] && <p className="cc-dica" title={ds.join('\n')}><Ico d={P.luz} />{ds[0]}</p>}
                       {c.top_titulo && (
                         <a className="cc-top" href={c.top_link || '#'} target="_blank" rel="noreferrer" onClick={(e) => e.stopPropagation()}>
