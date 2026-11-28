@@ -1,25 +1,105 @@
-import { useCallback, useEffect, useState } from 'react'
+import { useCallback, useEffect, useMemo, useState } from 'react'
 import { supabase } from '../lib/supabase'
 import { usePainel } from './Painel'
 
-// Visão geral dos canais: tarefas do dia, situação de cada canal e radar, sem abrir um por um.
+// Central dos canais: como cada canal está, o que fazer hoje e o que está acontecendo, sem abrir um por um.
 const num = (n) => (n == null ? '—' : n >= 1e6 ? `${(n / 1e6).toFixed(1).replace('.', ',')} mi` : n >= 1e3 ? `${(n / 1e3).toFixed(1).replace('.', ',')} mil` : String(n))
-const dataHora = (d) => (d ? new Date(d).toLocaleString('pt-BR', { day: '2-digit', month: '2-digit', hour: '2-digit', minute: '2-digit', timeZone: 'America/Sao_Paulo' }) : '—')
-const TIPO = { produzir: ['🎬', 'Produzir'], capa: ['🖼️', 'Trocar capa/título'], publicar: ['📤', 'Publicar à mão'] }
+const fmt = (d, o) => (d ? new Date(d).toLocaleString('pt-BR', { timeZone: 'America/Sao_Paulo', ...o }) : '—')
+const dataHora = (d) => fmt(d, { day: '2-digit', month: '2-digit', hour: '2-digit', minute: '2-digit' })
+const diaMes = (d) => fmt(d, { day: '2-digit', month: '2-digit' })
+function atras(d) {
+  if (!d) return '—'
+  const m = Math.round((Date.now() - new Date(d)) / 60000)
+  if (m < 60) return `há ${Math.max(1, m)} min`
+  if (m < 1440) return `há ${Math.round(m / 60)} h`
+  return `há ${Math.round(m / 1440)} d`
+}
 
-function filaEstado(c) {
-  if (!c.fila) return ['vazia', 'g-ruim']
-  const dias = (new Date(c.fila_ate) - Date.now()) / 86400000
-  if (dias < 2) return [`${c.fila} · acaba ${dataHora(c.fila_ate).slice(0, 5)}`, 'g-ruim']
-  if (dias < 4) return [`${c.fila} · até ${dataHora(c.fila_ate).slice(0, 5)}`, 'g-meio']
-  return [`${c.fila} · até ${dataHora(c.fila_ate).slice(0, 5)}`, 'g-bom']
+const P = {
+  olho: 'M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12zM12 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6z',
+  check: 'M9 11l3 3L22 4M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11',
+  alerta: 'M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0zM12 9v4M12 17h.01',
+  fila: 'M3 4h18v4H3zM3 10h18v4H3zM3 16h18v4H3z',
+  filme: 'M4 4h16v16H4zM4 9h16M9 4l2 5M15 4l2 5',
+  imagem: 'M4 4h16v16H4zM8.5 10a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3zM20 15l-5-5L5 20',
+  enviar: 'M12 16V4M7 9l5-5 5 5M4 20h16',
+  relogio: 'M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18zM12 7v5l3 2',
+  barras: 'M4 20V10M10 20V4M16 20v-7M22 20H2',
+  radar: 'M12 12m-9 0a9 9 0 1 0 18 0 9 9 0 1 0-18 0M12 12m-5 0a5 5 0 1 0 10 0 5 5 0 1 0-10 0M12 12l6-6',
+  raio: 'M13 2 3 14h9l-1 8 10-12h-9z',
+  atual: 'M21 12a9 9 0 1 1-3-6.7L21 8M21 3v5h-5',
+  luz: 'M9 18h6M10 22h4M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z',
+  foguete: 'M4.5 16.5c-1.5 1.3-2 5-2 5s3.7-.5 5-2c.7-.8.7-2.1-.1-2.9a2.2 2.2 0 0 0-2.9-.1zM12 15l-3-3a22 22 0 0 1 2-3.9A12.9 12.9 0 0 1 22 2c0 2.7-.8 7.5-6 11a22.4 22.4 0 0 1-4 2z',
+}
+const Ico = ({ d, cls = '' }) => <svg viewBox="0 0 24 24" className={`cc-ico ${cls}`} aria-hidden="true"><path d={d} /></svg>
+
+const TAREFA = {
+  produzir: { ico: P.filme, cor: 't-roxo' },
+  capa: { ico: P.imagem, cor: 't-amarelo' },
+  publicar: { ico: P.enviar, cor: 't-azul' },
+}
+const ATV = { 'produção': P.filme, 'decisão': P.check, 'análise': P.barras, capa: P.imagem, 'publicação': P.enviar, erro: P.alerta, estouro: P.foguete, tarefa: P.check, agenda: P.relogio }
+
+function Logo({ c }) {
+  if (c?.logo) return <img className="cc-logo" src={c.logo} alt="" />
+  return <span className="cc-logo" style={{ background: c?.cor || '#B9AFC2' }}>{(c?.nome || 'E').slice(0, 1)}</span>
+}
+
+function Spark({ serie, cor }) {
+  const v = (serie || []).map((x) => Math.max(0, x.v || 0))
+  if (v.length < 2) return <svg className="cc-spark" viewBox="0 0 110 34" />
+  const max = Math.max(...v, 1)
+  const pts = v.map((y, i) => `${(i / (v.length - 1)) * 106 + 2},${32 - (y / max) * 28}`).join(' ')
+  return (
+    <svg className="cc-spark" viewBox="0 0 110 34" aria-hidden="true">
+      <polyline points={`2,32 ${pts} 108,32`} fill={cor} opacity=".12" stroke="none" />
+      <polyline points={pts} fill="none" stroke={cor} strokeWidth="2" strokeLinejoin="round" strokeLinecap="round" />
+    </svg>
+  )
+}
+
+// saúde do canal: o que olhar primeiro
+function saude(c, tarefas) {
+  const dias = c.fila_ate ? (new Date(c.fila_ate) - Date.now()) / 86400000 : -1
+  const capa = tarefas.some((t) => t.canal === c.id && t.tipo === 'capa' && !t.feito)
+  if (!c.fila && c.postados === 0) return { txt: 'Não começou', cls: 't-vermelho', cor: '#B42318', ordem: 0 }
+  if (!c.fila) return { txt: 'Fila vazia', cls: 't-vermelho', cor: '#B42318', ordem: 0 }
+  if (dias < 2 || capa) return { txt: capa ? 'Capa fraca' : 'Fila acabando', cls: 't-amarelo', cor: '#D99A00', ordem: 1 }
+  if (c.g24 > 0) return { txt: 'Crescendo', cls: 't-verde', cor: '#18794E', ordem: 2 }
+  return { txt: 'Parado', cls: 't-amarelo', cor: '#D99A00', ordem: 1 }
+}
+
+// ideias de melhoria a partir dos números do canal
+function dicas(c) {
+  const out = []
+  const media = c.postados ? c.total / c.postados : 0
+  if (c.top_views && media && c.top_views >= 2 * media) out.push(`"${c.top_titulo}" fez ${Math.round(c.top_views / media)}x a média do canal: repetir o molde (assunto, gancho e capa).`)
+  if (c.postados > 0 && c.g24 === 0) out.push('Sem views em 24 h: conferir no Studio se o YouTube ainda está mostrando (impressões).')
+  if (c.ultimo_post && c.fila > 0 && (Date.now() - new Date(c.ultimo_post)) / 86400000 > 3) out.push('Tem fila mas o último post foi há mais de 3 dias: conferir se o agendamento está saindo.')
+  if (c.tipo === 'longo' && c.postados > 0 && c.postados < 3) out.push('Ainda são poucos vídeos: validar com 3 a 5 antes de mudar o formato.')
+  if (c.tipo !== 'longo' && c.postados >= 10 && media && media < 300) out.push('Média abaixo de 300 por vídeo: o começo está perdendo gente. Rosto grande no 1º quadro e título igual à 1ª frase.')
+  if (!c.postados && c.fila) out.push('Fila pronta e nenhum post ainda: publicar o primeiro.')
+  return out.slice(0, 2)
+}
+
+function parseRadar(txt) {
+  if (!txt) return []
+  return txt.split('\n• ').slice(1).map((b) => {
+    const [l1 = '', l2 = '', l3 = ''] = b.split('\n').map((s) => s.trim())
+    const m = l2.match(/^(.*) — ([\d.,]+ ?(?:mi|mil)?)$/)
+    return { canal: l1, titulo: m ? m[1] : l2, views: m ? m[2] : '', url: l3 ? `https://${l3}` : null }
+  })
 }
 
 export default function CanaisGeral() {
   const { irPara, avisar, versao } = usePainel()
   const [d, setD] = useState(null)
   const [erro, setErro] = useState('')
+  const [filtro, setFiltro] = useState('todos')
   const [verFeitas, setVerFeitas] = useState(false)
+  const [filtroAtv, setFiltroAtv] = useState('')
+  const [maisAtv, setMaisAtv] = useState(false)
+  const [abertos, setAbertos] = useState({})
 
   const carregar = useCallback(() => {
     supabase.rpc('painel_canais_geral').then(({ data, error }) => {
@@ -38,104 +118,186 @@ export default function CanaisGeral() {
     if (error) { avisar('Não salvou, tente de novo'); carregar() } else if (feito) avisar('Tarefa feita ✓')
   }
 
-  if (erro) return <p className="p-erro">Não carregou a visão geral: {erro}</p>
-  if (!d) return <p className="p-vazio">Carregando visão geral…</p>
+  const tarefas = useMemo(() => d?.tarefas || [], [d])
+  const canais = useMemo(() => (d?.canais || []).map((c) => ({ ...c, s: saude(c, tarefas) })), [d, tarefas])
+  const porId = useMemo(() => Object.fromEntries(canais.map((c) => [c.id, c])), [canais])
 
-  const canais = d.canais || []
-  const tarefas = d.tarefas || []
+  if (erro) return <p className="p-erro">Não carregou a central: {erro}</p>
+  if (!d) return <p className="p-vazio">Carregando a central dos canais…</p>
+
   const pendentes = tarefas.filter((t) => !t.feito)
-  const lista = verFeitas ? tarefas : pendentes
   const total24 = canais.reduce((s, c) => s + (c.g24 || 0), 0)
-  const semFila = canais.filter((c) => filaEstado(c)[1] === 'g-ruim').length
+  const alerta = canais.filter((c) => c.s.ordem < 2).length
   const agendados = canais.reduce((s, c) => s + (c.fila || 0), 0)
-  const nomeCanal = Object.fromEntries(canais.map((c) => [c.id, c]))
+  const visiveis = canais
+    .filter((c) => filtro === 'todos' || (filtro === 'acao' ? c.s.ordem < 2 : filtro === 'shorts' ? c.tipo !== 'longo' : c.tipo === 'longo'))
+    .sort((a, b) => (filtro === 'acao' ? a.s.ordem - b.s.ordem : 0) || b.g24 - a.g24)
+  const lista = verFeitas ? tarefas : pendentes
+  const grupos = canais
+    .map((c) => ({ c, ts: lista.filter((t) => t.canal === c.id), ds: dicas(c) }))
+    .filter((g) => g.ts.length || g.ds.length)
+    .sort((a, b) => a.c.s.ordem - b.c.s.ordem || b.ts.length - a.ts.length)
+  const atv = (d.atividade || []).filter((a) => !filtroAtv || (filtroAtv === '-' ? !a.canal : a.canal === filtroAtv))
+  const radar = parseRadar(d.radar)
 
   return (
-    <div className="cg">
-      <div className="p-cab">
+    <div className="cc">
+      <div className="cc-cab">
         <div>
-          <h1>Visão geral dos canais</h1>
-          <p className="cg-sub">Atualizado {dataHora(d.gerado_em)} · as mesmas tarefas chegam no WhatsApp às 8h57</p>
+          <h1>Central dos canais</h1>
+          <p>Atualizado {dataHora(d.gerado_em)} · as tarefas também chegam no WhatsApp às 8h57</p>
         </div>
         <button type="button" className="p-btn" onClick={carregar}>Atualizar</button>
       </div>
 
-      <div className="p-kpis cg-kpis">
-        <div className="p-kpi"><strong>+{num(total24)}</strong><small>views em 24 h</small><em>YouTube, todos os canais</em></div>
-        <div className="p-kpi"><strong>{pendentes.length}</strong><small>tarefas pendentes</small><em>{tarefas.length - pendentes.length} feitas hoje</em></div>
-        <div className="p-kpi"><strong>{semFila}</strong><small>canais sem fila</small><em>vazios ou acabando em 2 dias</em></div>
-        <div className="p-kpi"><strong>{agendados}</strong><small>vídeos agendados</small><em>somando todos os canais</em></div>
+      <div className="cc-kpis">
+        <div className="cc-kpi"><span className="t-verde"><Ico d={P.olho} /></span><div><strong>+{num(total24)}</strong><small>views nas últimas 24 h</small></div></div>
+        <div className="cc-kpi"><span className="t-roxo"><Ico d={P.check} /></span><div><strong>{pendentes.length}</strong><small>tarefas pendentes · {tarefas.length - pendentes.length} feitas</small></div></div>
+        <div className="cc-kpi"><span className={alerta ? 't-vermelho' : 't-verde'}><Ico d={P.alerta} /></span><div><strong>{alerta}</strong><small>canais pedindo ação</small></div></div>
+        <div className="cc-kpi"><span className="t-azul"><Ico d={P.fila} /></span><div><strong>{agendados}</strong><small>vídeos agendados na fila</small></div></div>
       </div>
 
-      <section className="p-cartao cg-bloco">
-        <div className="cg-titulo">
-          <h2>Tarefas do dia</h2>
-          <label className="cg-check-mini"><input type="checkbox" checked={verFeitas} onChange={(e) => setVerFeitas(e.target.checked)} /> mostrar feitas</label>
-        </div>
-        {lista.length === 0 && <p className="p-vazio">Nada pendente. 🎉</p>}
-        <ul className="cg-tarefas">
-          {lista.map((t) => (
-            <li key={t.chave} className={t.feito ? 'feito' : ''}>
-              <input type="checkbox" checked={!!t.feito} onChange={() => marcar(t)} aria-label="Marcar como feita" />
-              <span className="cg-ico" aria-hidden="true">{TIPO[t.tipo]?.[0]}</span>
-              <div>
-                <strong>{t.texto}</strong>
-                <small>{t.detalhe}</small>
-              </div>
-              {nomeCanal[t.canal] && <button type="button" className="p-btn cg-ir" onClick={() => irPara(`canal:${t.canal}`)}>Abrir canal</button>}
-            </li>
-          ))}
-        </ul>
-      </section>
-
       {d.estouros?.length > 0 && (
-        <section className="p-cartao cg-bloco cg-estouro">
-          <h2>🚀 Estourando</h2>
-          {d.estouros.map((e, i) => <pre key={i}>{e.texto}<small> · {dataHora(e.em)}</small></pre>)}
-        </section>
+        <div className="cc-painel cc-estouro">
+          <div className="cc-sec-cab" style={{ marginBottom: 0 }}><h2><Ico d={P.foguete} /> Estourando agora</h2></div>
+          {d.estouros.map((e, i) => <p key={i}>{e.texto}</p>)}
+        </div>
       )}
 
-      <section className="cg-bloco">
-        <h2 className="cg-h2">Canais</h2>
-        <div className="p-tabela-wrap">
-          <table className="p-tabela cg-tabela">
-            <thead>
-              <tr><th>Canal</th><th>Views 24 h</th><th>Views total</th><th>Fila</th><th>Último post</th><th>Melhor dos últimos 7 dias</th></tr>
-            </thead>
-            <tbody>
-              {canais.map((c) => {
-                const [txt, cls] = filaEstado(c)
+      <section className="cc-painel">
+        <div className="cc-sec-cab">
+          <h2><Ico d={P.check} /> Plano do dia por canal</h2>
+          <button type="button" className="cc-link" onClick={() => setVerFeitas(!verFeitas)}>{verFeitas ? 'esconder feitas' : 'ver feitas'}</button>
+        </div>
+        {grupos.length === 0 && <p className="p-vazio">Nada pendente. 🎉</p>}
+        <div className="cc-grupos">
+          {grupos.map(({ c, ts, ds }) => {
+            const aberto = abertos[c.id] ?? c.s.ordem < 2
+            const feitas = ts.filter((t) => t.feito).length
+            return (
+              <div key={c.id} className={`cc-grupo ${aberto ? 'on' : ''}`} style={{ '--c': c.s.cor }}>
+                <button type="button" className="cc-grupo-cab" onClick={() => setAbertos((x) => ({ ...x, [c.id]: !aberto }))}>
+                  <Logo c={c} />
+                  <span className="cc-grupo-nome"><strong>{c.nome}</strong><small>{c.tipo === 'longo' ? 'Longo' : 'Shorts'} · fila {c.fila ? `${c.fila} até ${diaMes(c.fila_ate)}` : 'vazia'} · {c.g24 > 0 ? '+' : ''}{num(c.g24)} em 24 h</small></span>
+                  <span className={`cc-status ${c.s.cls}`}><i />{c.s.txt}</span>
+                  <span className="cc-grupo-n">{ts.length - feitas ? `${ts.length - feitas} tarefa${ts.length - feitas > 1 ? "s" : ""}` : "ok ✓"}</span>
+                  <Ico d={aberto ? 'm6 15 6-6 6 6' : 'm6 9 6 6 6-6'} cls="cc-seta" />
+                </button>
+                {aberto && (
+                  <div className="cc-grupo-corpo">
+                    <ul className="cc-tarefas">
+                      {ts.map((t) => {
+                        const tp = TAREFA[t.tipo] || TAREFA.produzir
+                        return (
+                          <li key={t.chave} className={t.feito ? 'feito' : ''}>
+                            <input type="checkbox" checked={!!t.feito} onChange={() => marcar(t)} aria-label="Marcar como feita" />
+                            <span className={`cc-tipo ${tp.cor}`}><Ico d={tp.ico} /></span>
+                            <div><strong>{t.texto.split(' — ')[0]}</strong><small>{t.detalhe}</small></div>
+                          </li>
+                        )
+                      })}
+                    </ul>
+                    {ds.length > 0 && (
+                      <div className="cc-ideias">
+                        {ds.map((x, i) => <p key={i}><Ico d={P.luz} />{x}</p>)}
+                      </div>
+                    )}
+                    <button type="button" className="cc-link" onClick={() => irPara(`canal:${c.id}`)}>Abrir {c.nome} →</button>
+                  </div>
+                )}
+              </div>
+            )
+          })}
+        </div>
+      </section>
+
+      <div className="cc-grade">
+        <div className="cc-col">
+          <section>
+            <div className="cc-sec-cab">
+              <h2><Ico d={P.barras} /> Canais</h2>
+              <div className="cc-filtros">
+                {[['todos', 'Todos'], ['acao', `Pedem ação (${alerta})`], ['shorts', 'Shorts'], ['longos', 'Longos']].map(([k, n]) => (
+                  <button key={k} type="button" className={filtro === k ? 'on' : ''} onClick={() => setFiltro(k)}>{n}</button>
+                ))}
+              </div>
+            </div>
+            <div className="cc-cards">
+              {visiveis.map((c) => {
+                const prox = pendentes.find((t) => t.canal === c.id)
                 return (
-                  <tr key={c.id} onClick={() => irPara(`canal:${c.id}`)}>
-                    <td>
-                      <span className="cg-canal">
-                        {c.logo ? <img src={c.logo} alt="" /> : <i style={{ background: c.cor || '#ccc' }} />}
-                        <span>{c.nome}<small>{c.tipo === 'longo' ? 'Longo' : 'Shorts'}</small></span>
-                      </span>
-                    </td>
-                    <td className={c.g24 > 0 ? 'cg-sobe' : ''}>{c.g24 > 0 ? `+${num(c.g24)}` : '0'}</td>
-                    <td>{num(c.total)}</td>
-                    <td><span className={`cg-fila ${cls}`}>{txt}</span></td>
-                    <td>{dataHora(c.ultimo_post)}</td>
-                    <td className="cg-top">
-                      {c.top_titulo
-                        ? <a href={c.top_link || '#'} target="_blank" rel="noreferrer" onClick={(e) => e.stopPropagation()}>{c.top_titulo}<small>{num(c.top_views)} views</small></a>
-                        : <small>—</small>}
-                    </td>
-                  </tr>
+                  <article key={c.id} className="cc-card" style={{ '--c': c.s.cor }} onClick={() => irPara(`canal:${c.id}`)}>
+                    <div className="cc-card-topo">
+                      <Logo c={c} />
+                      <div className="cc-card-nome"><strong>{c.nome}</strong><small>{c.tipo === 'longo' ? 'Vídeo longo' : 'Shorts'} · {c.postados} postados</small></div>
+                      <span className={`cc-status ${c.s.cls}`}><i />{c.s.txt}</span>
+                    </div>
+                    <div className="cc-num">
+                      <div><strong className={c.g24 > 0 ? 'sobe' : ''}>{c.g24 > 0 ? '+' : ''}{num(c.g24)}</strong><small>views em 24 h</small></div>
+                      <Spark serie={c.serie} cor={c.s.cor} />
+                    </div>
+                    <div className="cc-mini">
+                      <div><small><Ico d={P.olho} />Total</small><b>{num(c.total)}</b></div>
+                      <div><small><Ico d={P.fila} />Fila</small><b>{c.fila ? `${c.fila} · ${diaMes(c.fila_ate)}` : 'vazia'}</b></div>
+                      <div><small><Ico d={P.relogio} />Último</small><b>{atras(c.ultimo_post)}</b></div>
+                    </div>
+                    {prox && (
+                      <div className={`cc-acao ${TAREFA[prox.tipo]?.cor || 't-roxo'}`}><Ico d={TAREFA[prox.tipo]?.ico || P.check} />{prox.texto.split(' — ')[0]}</div>
+                    )}
+                    {dicas(c)[0] && <p className="cc-dica"><Ico d={P.luz} />{dicas(c)[0]}</p>}
+                    {c.top_titulo && (
+                      <a className="cc-top" href={c.top_link || '#'} target="_blank" rel="noreferrer" onClick={(e) => e.stopPropagation()}>
+                        {c.top_capa ? <img src={c.top_capa} alt="" /> : null}
+                        <span>{c.top_titulo}</span><em>{num(c.top_views)}</em>
+                      </a>
+                    )}
+                  </article>
                 )
               })}
-            </tbody>
-          </table>
+            </div>
+          </section>
         </div>
-      </section>
 
-      {d.radar && (
-        <section className="p-cartao cg-bloco">
-          <h2>🛰️ Radar: canais novos explodindo (24 h)</h2>
-          <pre className="cg-radar">{d.radar.replace(/^.*\n\n/, '')}</pre>
-        </section>
-      )}
+        <aside className="cc-col">
+          <section className="cc-painel">
+            <div className="cc-sec-cab">
+              <h2><Ico d={P.raio} /> Acontecendo</h2>
+              <select className="cc-select" value={filtroAtv} onChange={(e) => setFiltroAtv(e.target.value)}>
+                <option value="">Todos</option>
+                <option value="-">Geral</option>
+                {canais.map((c) => <option key={c.id} value={c.id}>{c.nome}</option>)}
+              </select>
+            </div>
+            {atv.length === 0 && <p className="p-vazio">Nada registrado ainda.</p>}
+            <ul className="cc-feed">
+              {atv.slice(0, maisAtv ? 60 : 10).map((a) => (
+                <li key={a.id} className={a.tipo === 'erro' ? 'erro' : a.tipo === 'estouro' ? 'estouro' : ''}>
+                  {a.canal ? <Logo c={porId[a.canal] || { nome: a.canal_nome, logo: a.canal_logo }} /> : <span className="cc-logo t-roxo"><Ico d={ATV[a.tipo] || P.check} /></span>}
+                  <div>
+                    <p>{a.link ? <a href={a.link} target="_blank" rel="noreferrer">{a.texto}</a> : a.texto}</p>
+                    <small>{atras(a.em)} · {a.canal_nome || 'Geral'} · {a.origem === 'chat' ? 'chat do Claude' : a.origem === 'painel' ? 'você' : 'automático'}</small>
+                  </div>
+                </li>
+              ))}
+            </ul>
+            {atv.length > 10 && <button type="button" className="cc-link" onClick={() => setMaisAtv(!maisAtv)}>{maisAtv ? 'mostrar menos' : `ver tudo (${atv.length})`}</button>}
+          </section>
+
+          {radar.length > 0 && (
+            <section className="cc-painel">
+              <div className="cc-sec-cab"><h2><Ico d={P.radar} /> Radar · canais novos explodindo</h2></div>
+              <ul className="cc-radar">
+                {radar.map((r, i) => (
+                  <li key={i}>
+                    {r.url ? <a href={r.url} target="_blank" rel="noreferrer">{r.titulo}</a> : r.titulo}
+                    <small>{r.canal} · {r.views}</small>
+                  </li>
+                ))}
+              </ul>
+            </section>
+          )}
+        </aside>
+      </div>
     </div>
   )
 }
