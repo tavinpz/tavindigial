@@ -157,12 +157,14 @@ export default function CanaisGeral() {
     fila: (a, b) => (a.fila || 0) - (b.fila || 0),
     nome: (a, b) => a.nome.localeCompare(b.nome),
   }
+  const noAr = (c) => (c.postados > 0 || c.total > 0 || c.ultimo_post ? 1 : 0)
   const q = busca.trim().toLowerCase()
   const visiveis = canais
     .filter((c) => filtro === 'todos' || (filtro === 'acao' ? c.s.ordem < 2 : c.s.txt === filtro))
     .filter((c) => formato === 'todos' || (formato === 'shorts' ? c.tipo !== 'longo' : c.tipo === 'longo'))
     .filter((c) => !q || c.nome.toLowerCase().includes(q))
-    .sort(ORD[ordem])
+    // canais com vídeo no ar sempre em cima; os que ainda não começaram vão para o fim
+    .sort((a, b) => (noAr(b) - noAr(a)) || ORD[ordem](a, b))
   const tarefasDe = (id) => (verFeitas ? tarefas : pendentes).filter((t) => t.canal === id)
   const TIPOS_ATV = {
     tudo: () => true,
