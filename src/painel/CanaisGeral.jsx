@@ -114,7 +114,9 @@ export default function CanaisGeral() {
   const [filtro, setFiltro] = useState('todos')
   const [verFeitas, setVerFeitas] = useState(false)
   const [filtroAtv, setFiltroAtv] = useState('')
-  const [maisAtv, setMaisAtv] = useState(false)
+  const [tipoAtv, setTipoAtv] = useState('tudo')
+  const [abaLado, setAbaLado] = useState('feed')
+  const [formato, setFormato] = useState('todos')
   const [busca, setBusca] = useState('')
   const [ordem, setOrdem] = useState('acao')
   const [modo, setModo] = useState(() => { try { return localStorage.getItem('cc-modo') || 'cards' } catch { return 'cards' } })
@@ -157,11 +159,25 @@ export default function CanaisGeral() {
   }
   const q = busca.trim().toLowerCase()
   const visiveis = canais
-    .filter((c) => filtro === 'todos' || (filtro === 'acao' ? c.s.ordem < 2 : filtro === 'shorts' ? c.tipo !== 'longo' : c.tipo === 'longo'))
+    .filter((c) => filtro === 'todos' || (filtro === 'acao' ? c.s.ordem < 2 : c.s.txt === filtro))
+    .filter((c) => formato === 'todos' || (formato === 'shorts' ? c.tipo !== 'longo' : c.tipo === 'longo'))
     .filter((c) => !q || c.nome.toLowerCase().includes(q))
     .sort(ORD[ordem])
   const tarefasDe = (id) => (verFeitas ? tarefas : pendentes).filter((t) => t.canal === id)
-  const atv = (d.atividade || []).filter((a) => !filtroAtv || (filtroAtv === '-' ? !a.canal : a.canal === filtroAtv))
+  const TIPOS_ATV = {
+    tudo: () => true,
+    chat: (a) => a.origem === 'chat',
+    'publicação': (a) => a.tipo === 'publicação' || a.tipo === 'agenda',
+    'produção': (a) => a.tipo === 'produção',
+    alerta: (a) => a.tipo === 'erro' || a.tipo === 'estouro',
+    'você': (a) => a.origem === 'painel',
+  }
+  const atvBase = (d.atividade || []).filter((a) => !filtroAtv || (filtroAtv === '-' ? !a.canal : a.canal === filtroAtv))
+  const atv = atvBase.filter(TIPOS_ATV[tipoAtv])
+  const contAtv = Object.fromEntries(Object.entries(TIPOS_ATV).map(([k, f]) => [k, atvBase.filter(f).length]))
+  const diaDe = (x) => { const k = fmt(x, { year: 'numeric', month: '2-digit', day: '2-digit' }); const h = fmt(new Date(), { year: 'numeric', month: '2-digit', day: '2-digit' }); const o = fmt(new Date(Date.now() - 864e5), { year: 'numeric', month: '2-digit', day: '2-digit' }); return k === h ? 'Hoje' : k === o ? 'Ontem' : diaMes(x) }
+  const STATUS = ['Fila vazia', 'Fila acabando', 'Capa fraca', 'Não começou', 'Parado', 'Crescendo']
+  const contStatus = Object.fromEntries(STATUS.map((t) => [t, canais.filter((c) => c.s.txt === t).length]))
   const radar = parseRadar(d.radar)
 
   return (
@@ -193,11 +209,17 @@ export default function CanaisGeral() {
           <section>
             <div className="cc-barra">
               <div className="cc-filtros">
-                {[['todos', `Todos (${canais.length})`], ['acao', `Pedem ação (${alerta})`], ['shorts', 'Shorts'], ['longos', 'Longos']].map(([k, n]) => (
-                  <button key={k} type="button" className={filtro === k ? 'on' : ''} onClick={() => setFiltro(k)}>{n}</button>
-                ))}
+                <button type="button" className={filtro === 'todos' ? 'on' : ''} onClick={() => setFiltro('todos')}>Todos <b>{canais.length}</b></button>
+                <button type="button" className={filtro === 'acao' ? 'on' : ''} onClick={() => setFiltro('acao')}>Pedem ação <b>{alerta}</b></button>
+                {STATUS.filter((t) => contStatus[t]).map((t) => {
+                  const c0 = canais.find((c) => c.s.txt === t)
+                  return <button key={t} type="button" className={filtro === t ? 'on' : ''} onClick={() => setFiltro(filtro === t ? 'todos' : t)}><i className="cc-dot" style={{ '--c': c0?.s.cor }} />{t} <b>{contStatus[t]}</b></button>
+                })}
               </div>
               <div className="cc-barra-dir">
+                <div className="cc-seg">
+                  {[['todos', 'Todos'], ['shorts', 'Shorts'], ['longos', 'Longos']].map(([k, n]) => <button key={k} type="button" className={formato === k ? 'on' : ''} onClick={() => setFormato(k)}>{n}</button>)}
+                </div>
                 <input className="cc-busca" type="search" placeholder="Buscar canal" value={busca} onChange={(e) => setBusca(e.target.value)} />
                 <select className="cc-select" value={ordem} onChange={(e) => setOrdem(e.target.value)} aria-label="Ordenar">
                   <option value="acao">Urgência</option><option value="views">Views 24 h</option><option value="total">Views total</option><option value="fila">Menor fila</option><option value="nome">Nome</option>
@@ -210,7 +232,7 @@ export default function CanaisGeral() {
               </div>
             </div>
 
-            {visiveis.length === 0 && <p className="p-vazio">Nenhum canal nesse filtro.</p>}
+            {visiveis.length === 0 && <p className="p-vazio">Nenhum canal nesse filtro. <button type="button" className="cc-link" onClick={() => { setFiltro('todos'); setFormato('todos'); setBusca('') }}>limpar filtros</button></p>}
 
             {modo === 'lista' ? (
               <div className="cc-lista">
@@ -268,35 +290,47 @@ export default function CanaisGeral() {
           </section>
         </div>
 
-        <aside className="cc-col">
-          <section className="cc-painel">
-            <div className="cc-sec-cab">
-              <h2><Ico d={P.raio} /> Acontecendo</h2>
-              <select className="cc-select" value={filtroAtv} onChange={(e) => setFiltroAtv(e.target.value)}>
-                <option value="">Todos</option>
-                <option value="-">Geral</option>
-                {canais.map((c) => <option key={c.id} value={c.id}>{c.nome}</option>)}
-              </select>
+        <aside className="cc-lado">
+          <div className="cc-painel cc-lado-box">
+            <div className="cc-abas">
+              <button type="button" className={abaLado === 'feed' ? 'on' : ''} onClick={() => setAbaLado('feed')}><Ico d={P.raio} /> Acontecendo <b>{atvBase.length}</b></button>
+              <button type="button" className={abaLado === 'radar' ? 'on' : ''} onClick={() => setAbaLado('radar')}><Ico d={P.radar} /> Radar <b>{radar.length}</b></button>
             </div>
-            {atv.length === 0 && <p className="p-vazio">Nada registrado ainda.</p>}
-            <ul className="cc-feed">
-              {atv.slice(0, maisAtv ? 60 : 10).map((a) => (
-                <li key={a.id} className={a.tipo === 'erro' ? 'erro' : a.tipo === 'estouro' ? 'estouro' : ''}>
-                  {a.canal ? <Logo c={porId[a.canal] || { nome: a.canal_nome, logo: a.canal_logo }} /> : <span className="cc-logo t-roxo"><Ico d={ATV[a.tipo] || P.check} /></span>}
-                  <div>
-                    <p>{a.link ? <a href={a.link} target="_blank" rel="noreferrer">{a.texto}</a> : a.texto}</p>
-                    <small>{atras(a.em)} · {a.canal_nome || 'Geral'} · {a.origem === 'chat' ? 'chat do Claude' : a.origem === 'painel' ? 'você' : 'automático'}</small>
+            {abaLado === 'feed' ? (
+              <>
+                <div className="cc-feed-filtros">
+                  <div className="cc-filtros cc-filtros--mini">
+                    {[['tudo', 'Tudo'], ['chat', 'Chats'], ['publicação', 'Publicações'], ['produção', 'Produção'], ['alerta', 'Erros e estouros'], ['você', 'Você']].map(([k, n]) => (
+                      <button key={k} type="button" className={tipoAtv === k ? 'on' : ''} onClick={() => setTipoAtv(k)} disabled={k !== 'tudo' && !contAtv[k]}>{n} <b>{contAtv[k]}</b></button>
+                    ))}
                   </div>
-                </li>
-              ))}
-            </ul>
-            {atv.length > 10 && <button type="button" className="cc-link" onClick={() => setMaisAtv(!maisAtv)}>{maisAtv ? 'mostrar menos' : `ver tudo (${atv.length})`}</button>}
-          </section>
-
-          {radar.length > 0 && (
-            <section className="cc-painel">
-              <div className="cc-sec-cab"><h2><Ico d={P.radar} /> Radar · canais novos explodindo</h2></div>
+                  <select className="cc-select" value={filtroAtv} onChange={(e) => setFiltroAtv(e.target.value)} aria-label="Canal">
+                    <option value="">Todos os canais</option>
+                    <option value="-">Geral</option>
+                    {canais.map((c) => <option key={c.id} value={c.id}>{c.nome}</option>)}
+                  </select>
+                </div>
+                {atv.length === 0 && <p className="p-vazio">Nada nesse filtro.</p>}
+                <ul className="cc-feed">
+                  {atv.map((a, i) => {
+                    const dia = diaDe(a.em)
+                    const novoDia = i === 0 || diaDe(atv[i - 1].em) !== dia
+                    return (
+                      <li key={a.id} className={`${a.tipo === 'erro' ? 'erro' : a.tipo === 'estouro' ? 'estouro' : ''}`}>
+                        {novoDia && <span className="cc-dia">{dia}</span>}
+                        {a.canal ? <Logo c={porId[a.canal] || { nome: a.canal_nome, logo: a.canal_logo }} /> : <span className="cc-logo t-roxo"><Ico d={ATV[a.tipo] || P.check} /></span>}
+                        <div>
+                          <p>{a.link ? <a href={a.link} target="_blank" rel="noreferrer">{a.texto}</a> : a.texto}</p>
+                          <small><span className={`cc-origem o-${a.origem}`}>{a.origem === 'chat' ? 'chat' : a.origem === 'painel' ? 'você' : 'auto'}</span>{fmt(a.em, { hour: '2-digit', minute: '2-digit' })} · {a.canal_nome || 'Geral'}</small>
+                        </div>
+                      </li>
+                    )
+                  })}
+                </ul>
+              </>
+            ) : (
               <ul className="cc-radar">
+                {radar.length === 0 && <p className="p-vazio">Nenhum canal novo explodindo nas últimas 24 h.</p>}
                 {radar.map((r, i) => (
                   <li key={i}>
                     {r.url ? <a href={r.url} target="_blank" rel="noreferrer">{r.titulo}</a> : r.titulo}
@@ -304,8 +338,8 @@ export default function CanaisGeral() {
                   </li>
                 ))}
               </ul>
-            </section>
-          )}
+            )}
+          </div>
         </aside>
       </div>
     </div>

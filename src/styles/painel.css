@@ -1827,7 +1827,8 @@ a.crm-btn { text-decoration: none; display: inline-flex; align-items: center; }
 .t-amarelo { background: #FFF4DB; color: #8A5A00; } .t-vermelho { background: #FDECEA; color: var(--erro); } .t-azul { background: #E8EEFF; color: #3046C5; }
 
 .cc-grade { display: grid; gap: 18px; grid-template-columns: 1fr; align-items: start; }
-@media (min-width: 1200px) { .cc-grade { grid-template-columns: minmax(0, 1fr) 380px; } }
+@media (min-width: 1200px) { .cc-grade { grid-template-columns: minmax(0, 1fr) 420px; } }
+@media (min-width: 1600px) { .cc-grade { grid-template-columns: minmax(0, 1fr) 480px; } }
 .cc-col { display: flex; flex-direction: column; gap: 18px; min-width: 0; }
 .cc-sec-cab { display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; margin-bottom: 10px; }
 .cc-sec-cab h2 { font-family: var(--f-display); font-weight: 800; font-size: 18px; margin: 0; display: flex; align-items: center; gap: 8px; }
@@ -1892,7 +1893,7 @@ a.crm-btn { text-decoration: none; display: inline-flex; align-items: center; }
 .cc-radar small { display: block; color: var(--cinza); font-size: 12px; }
 .cc-estouro { background: #F3FBEA; border-color: #CDEBB5; }
 .cc-estouro p { margin: 6px 0 0; font-size: 13px; white-space: pre-wrap; }
-@media (max-width: 1199px) { .cc-grade > aside { order: -1; } }
+
 @media (max-width: 600px) {
   .cc-kpi { padding: 12px; gap: 10px; }
   .cc-kpi > span { width: 34px; height: 34px; border-radius: 10px; }
@@ -1960,8 +1961,34 @@ a.crm-btn { text-decoration: none; display: inline-flex; align-items: center; }
   .cc-linha-acoes { grid-column: 1 / -1; justify-content: flex-start; }
   .cc-barra input.cc-busca { width: 130px; }
 }
-.cc-feed { max-height: 460px; overflow-y: auto; }
-.cc-radar { max-height: 320px; overflow-y: auto; }
 
 .cc-linha-num small, .cc-linha-nome small { margin: 0; line-height: 1.2; }
 .cc-linha-num b { line-height: 1.2; }
+
+.cc-lado { min-width: 0; }
+@media (min-width: 1200px) { .cc-lado { position: sticky; top: 12px; align-self: start; } }
+.cc-lado-box { display: flex; flex-direction: column; gap: 10px; padding: 12px 14px; }
+@media (min-width: 1200px) { .cc-lado-box { height: calc(100vh - 24px); } }
+@media (max-width: 1199px) { .cc-lado-box { max-height: 70vh; } }
+.cc-abas { display: grid; grid-template-columns: 1fr 1fr; background: #F3F0F6; border-radius: 12px; padding: 3px; gap: 3px; }
+.cc-abas button { border: 0; background: none; border-radius: 9px; padding: 8px; font: inherit; font-size: 13.5px; font-weight: 700; display: flex; align-items: center; justify-content: center; gap: 6px; cursor: pointer; color: var(--cinza); }
+.cc-abas button .cc-ico { width: 16px; height: 16px; }
+.cc-abas button.on { background: var(--branco); color: var(--grafite); box-shadow: 0 1px 3px rgba(0,0,0,.08); }
+.cc-abas b, .cc-filtros b { font-size: 11px; background: rgba(0,0,0,.07); border-radius: 999px; padding: 1px 6px; font-weight: 800; }
+.cc-filtros button.on b { background: rgba(255,255,255,.2); }
+.cc-filtros button { display: inline-flex; align-items: center; gap: 6px; }
+.cc-filtros .cc-dot { background: var(--c); }
+.cc-filtros button:disabled { opacity: .4; cursor: default; }
+.cc-filtros--mini button { padding: 4px 9px; font-size: 12px; }
+.cc-feed-filtros { display: flex; flex-direction: column; gap: 8px; }
+.cc-feed-filtros select.cc-select { width: 100%; max-width: none; height: 32px; }
+.cc-feed, .cc-lado .cc-radar { flex: 1; min-height: 0; overflow-y: auto; margin: 0 -4px; padding: 0 4px; }
+.cc-feed li { position: relative; }
+.cc-dia { grid-column: 1 / -1; font-size: 11px; font-weight: 800; text-transform: uppercase; letter-spacing: .06em; color: var(--cinza); padding: 4px 0 2px; }
+.cc-origem { font-size: 10px; font-weight: 800; text-transform: uppercase; border-radius: 4px; padding: 1px 5px; margin-right: 6px; background: #F1EDF4; color: var(--cinza); }
+.cc-origem.o-chat { background: #F4E6FD; color: var(--tinta); }
+.cc-origem.o-painel { background: #E7F7EE; color: var(--ok); }
+.cc-seg { display: inline-flex; border: 1px solid var(--linha); border-radius: 10px; overflow: hidden; background: var(--branco); }
+.cc-seg button { border: 0; background: none; height: 30px; padding: 0 10px; font: inherit; font-size: 12.5px; font-weight: 600; cursor: pointer; color: var(--cinza); }
+.cc-seg button.on { background: var(--grafite); color: #fff; }
+@media (max-width: 1400px) { .cc-linha { grid-template-columns: 34px minmax(130px, 1.3fr) 64px 64px 90px minmax(150px, 2fr); } .cc-linha .cc-spark { display: none; } }
