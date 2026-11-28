@@ -76,26 +76,15 @@ function Chips({ ts, marcar }) {
 
 // saúde do canal: o que olhar primeiro
 function saude(c, tarefas) {
-  const dias = c.fila_ate ? (new Date(c.fila_ate) - Date.now()) / 86400000 : -1
   const capa = tarefas.some((t) => t.canal === c.id && t.tipo === 'capa' && !t.feito)
-  if (!c.fila && c.postados === 0) return { txt: 'Não começou', cls: 't-vermelho', cor: '#B42318', ordem: 0 }
+  const noAr = c.postados > 0 || c.total > 0 || c.ultimo_post
+  // mesma regra do aviso: Shorts avisa com 3 ou menos na fila, longos com 2 ou menos
+  const acabando = c.fila > 0 && c.fila <= (c.fila_limite ?? 2) && c.fila < (c.fila_alvo ?? 3)
+  if (!c.fila && !noAr) return { txt: 'Não começou', cls: 't-vermelho', cor: '#B42318', ordem: 0 }
   if (!c.fila) return { txt: 'Fila vazia', cls: 't-vermelho', cor: '#B42318', ordem: 0 }
-  if (dias < 2 || capa) return { txt: capa ? 'Capa fraca' : 'Fila acabando', cls: 't-amarelo', cor: '#D99A00', ordem: 1 }
+  if (acabando || capa) return { txt: capa ? 'Capa fraca' : 'Fila acabando', cls: 't-amarelo', cor: '#D99A00', ordem: 1 }
   if (c.g24 > 0) return { txt: 'Crescendo', cls: 't-verde', cor: '#18794E', ordem: 2 }
   return { txt: 'Parado', cls: 't-amarelo', cor: '#D99A00', ordem: 1 }
-}
-
-// ideias de melhoria a partir dos números do canal
-function dicas(c) {
-  const out = []
-  const media = c.postados ? c.total / c.postados : 0
-  if (c.top_views && media && c.top_views >= 2 * media) out.push(`"${c.top_titulo}" fez ${Math.round(c.top_views / media)}x a média do canal: repetir o molde (assunto, gancho e capa).`)
-  if (c.postados > 0 && c.g24 === 0) out.push('Sem views em 24 h: conferir no Studio se o YouTube ainda está mostrando (impressões).')
-  if (c.ultimo_post && c.fila > 0 && (Date.now() - new Date(c.ultimo_post)) / 86400000 > 3) out.push('Tem fila mas o último post foi há mais de 3 dias: conferir se o agendamento está saindo.')
-  if (c.tipo === 'longo' && c.postados > 0 && c.postados < 3) out.push('Ainda são poucos vídeos: validar com 3 a 5 antes de mudar o formato.')
-  if (c.tipo !== 'longo' && c.postados >= 10 && media && media < 300) out.push('Média abaixo de 300 por vídeo: o começo está perdendo gente. Rosto grande no 1º quadro e título igual à 1ª frase.')
-  if (!c.postados && c.fila) out.push('Fila pronta e nenhum post ainda: publicar o primeiro.')
-  return out.slice(0, 2)
 }
 
 function parseRadar(txt) {
