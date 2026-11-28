@@ -199,7 +199,7 @@ export default function MenuLateral({ topo, grupos, aba, ir, aoVivo, recolhido, 
               </div>
               {(ab || recolhido)
                 ? (g.canais
-                  ? <Canais itens={g.itens} aba={aba} ir={ir} recolhido={recolhido} organizar={organizar} views={views} />
+                  ? <>{g.geral && <div className="m-lista"><Item id={g.geral[0]} nome={g.geral[1]} ico={g.geral[3]} aba={aba} ir={ir} recolhido={recolhido} /></div>}<Canais itens={g.itens} aba={aba} ir={ir} recolhido={recolhido} organizar={organizar} views={views} /></>
                   : <div className="m-lista">{g.itens.map(([id, nome, , ico, canal]) => <Item key={id} id={id} nome={nome} ico={ico} canal={canal} aba={aba} ir={ir} recolhido={recolhido} />)}</div>)
                 : temAtivo && (() => { const x = g.itens.find(([id]) => id === aba); return <div className="m-lista"><Item id={x[0]} nome={x[1]} ico={x[3]} canal={x[4]} aba={aba} ir={ir} recolhido={recolhido} /></div> })()}
             </section>
