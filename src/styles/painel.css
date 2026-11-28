@@ -1835,19 +1835,19 @@ a.crm-btn { text-decoration: none; display: inline-flex; align-items: center; }
 .cc-filtros button { border: 1px solid var(--linha); background: var(--branco); border-radius: 999px; padding: 5px 12px; font: inherit; font-size: 12.5px; font-weight: 600; cursor: pointer; color: var(--grafite); }
 .cc-filtros button.on { background: var(--grafite); border-color: var(--grafite); color: #fff; }
 
-.cc-cards { display: grid; gap: 12px; grid-template-columns: repeat(auto-fill, minmax(270px, 1fr)); }
-.cc-card { background: var(--branco); border: 1px solid var(--linha); border-radius: 16px; padding: 14px; display: flex; flex-direction: column; gap: 12px; cursor: pointer; transition: box-shadow .15s, border-color .15s; position: relative; overflow: hidden; }
+.cc-cards { display: grid; gap: 10px; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); }
+.cc-card { background: var(--branco); border: 1px solid var(--linha); border-radius: 14px; padding: 12px; display: flex; flex-direction: column; gap: 9px; cursor: pointer; transition: box-shadow .15s, border-color .15s; position: relative; overflow: hidden; }
 .cc-card:hover { box-shadow: 0 12px 26px -18px rgba(29, 22, 34, .45); border-color: #D9C6E8; }
 .cc-card::before { content: ''; position: absolute; inset: 0 0 auto 0; height: 3px; background: var(--c, var(--linha)); }
 .cc-card-topo { display: flex; align-items: center; gap: 10px; }
-.cc-logo { width: 40px; height: 40px; border-radius: 50%; object-fit: cover; flex: none; background: #F1EDF4; display: grid; place-items: center; font-weight: 800; color: #fff; }
+.cc-logo { width: 34px; height: 34px; border-radius: 50%; object-fit: cover; flex: none; background: #F1EDF4; display: grid; place-items: center; font-weight: 800; color: #fff; }
 .cc-card-nome { min-width: 0; flex: 1; }
 .cc-card-nome strong { display: block; font-size: 15px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .cc-card-nome small { display: block; color: var(--cinza); font-size: 12px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .cc-status { font-size: 11.5px; font-weight: 700; padding: 3px 9px; border-radius: 999px; white-space: nowrap; display: inline-flex; align-items: center; gap: 5px; }
 .cc-status i { width: 7px; height: 7px; border-radius: 50%; background: currentColor; display: inline-block; }
 .cc-num { display: flex; justify-content: space-between; align-items: flex-end; gap: 8px; }
-.cc-num strong { font-family: var(--f-display); font-size: 26px; font-weight: 800; letter-spacing: -0.02em; line-height: 1; }
+.cc-num strong { font-family: var(--f-display); font-size: 22px; font-weight: 800; letter-spacing: -0.02em; line-height: 1; }
 .cc-num strong.sobe { color: var(--ok); }
 .cc-num small { display: block; color: var(--cinza); font-size: 12px; margin-top: 3px; }
 .cc-spark { width: 110px; height: 34px; }
@@ -1924,3 +1924,44 @@ a.crm-btn { text-decoration: none; display: inline-flex; align-items: center; }
   .cc-grupo-cab .cc-status, .cc-grupo-cab .cc-seta { display: none; }
   .cc-grupo-corpo { padding-left: 12px; }
 }
+
+.cc-barra { display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; margin-bottom: 10px; }
+.cc-barra-dir { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+.cc-barra input.cc-busca { flex: none; margin: 0; min-height: 0; box-sizing: border-box; border: 1px solid var(--linha); border-radius: 10px; padding: 0 10px; height: 32px; font: inherit; font-size: 13px; width: 160px; background: var(--branco); }
+.cc-barra select.cc-select { border: 1px solid var(--linha); border-radius: 10px; padding: 0 8px; height: 32px; font-family: inherit; font-size: 13px; background: var(--branco); width: auto; }
+.cc-modo { display: inline-flex; border: 1px solid var(--linha); border-radius: 10px; overflow: hidden; background: var(--branco); }
+.cc-modo button { border: 0; background: none; width: 34px; height: 30px; display: grid; place-items: center; cursor: pointer; color: var(--cinza); }
+.cc-modo button .cc-ico { width: 16px; height: 16px; }
+.cc-modo button.on { background: var(--grafite); color: #fff; }
+.cc-chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.cc-chip { border: 0; border-radius: 999px; padding: 5px 10px; font: inherit; font-size: 12px; font-weight: 700; display: inline-flex; align-items: center; gap: 5px; cursor: pointer; white-space: nowrap; }
+.cc-chip .cc-ico { width: 13px; height: 13px; }
+.cc-chip:hover { filter: brightness(.96); }
+.cc-chip.feito { background: #EEF0F2; color: var(--cinza); text-decoration: line-through; }
+.cc-lista { background: var(--branco); border: 1px solid var(--linha); border-radius: 14px; overflow: hidden; }
+.cc-linha { display: grid; grid-template-columns: 34px minmax(140px, 1.3fr) 70px 70px 96px 90px minmax(160px, 2fr); gap: 12px; align-items: center; padding: 8px 12px; border-bottom: 1px solid var(--linha); border-left: 3px solid var(--c); cursor: pointer; }
+.cc-linha:last-child { border-bottom: 0; }
+.cc-linha:hover { background: #FAF8FC; }
+.cc-linha-nome { min-width: 0; }
+.cc-linha-nome strong { display: block; font-size: 13.5px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.cc-linha-nome small { display: flex; align-items: center; gap: 5px; color: var(--cinza); font-size: 11.5px; white-space: nowrap; }
+.cc-dot { width: 7px; height: 7px; border-radius: 50%; background: var(--c); display: inline-block; flex: none; }
+.cc-linha-num b { display: block; font-size: 13.5px; white-space: nowrap; }
+.cc-linha-num b.sobe { color: var(--ok); }
+.cc-linha-num small { color: var(--cinza); font-size: 11px; }
+.cc-linha .cc-spark { width: 90px; height: 26px; }
+.cc-linha-acoes { display: flex; align-items: center; gap: 6px; justify-content: flex-end; min-width: 0; }
+.cc-linha-acoes .cc-chips { justify-content: flex-end; }
+.cc-luz { width: 26px; height: 26px; border-radius: 50%; background: #FFF8E1; color: #B07D00; display: grid; place-items: center; flex: none; cursor: help; }
+.cc-luz .cc-ico { width: 14px; height: 14px; }
+@media (max-width: 900px) {
+  .cc-linha { grid-template-columns: 34px 1fr auto; row-gap: 6px; }
+  .cc-linha > .cc-linha-num:nth-of-type(n+2), .cc-linha .cc-spark { display: none; }
+  .cc-linha-acoes { grid-column: 1 / -1; justify-content: flex-start; }
+  .cc-barra input.cc-busca { width: 130px; }
+}
+.cc-feed { max-height: 460px; overflow-y: auto; }
+.cc-radar { max-height: 320px; overflow-y: auto; }
+
+.cc-linha-num small, .cc-linha-nome small { margin: 0; line-height: 1.2; }
+.cc-linha-num b { line-height: 1.2; }
