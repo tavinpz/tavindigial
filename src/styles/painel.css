@@ -1992,3 +1992,8 @@ a.crm-btn { text-decoration: none; display: inline-flex; align-items: center; }
 .cc-seg button { border: 0; background: none; height: 30px; padding: 0 10px; font: inherit; font-size: 12.5px; font-weight: 600; cursor: pointer; color: var(--cinza); }
 .cc-seg button.on { background: var(--grafite); color: #fff; }
 @media (max-width: 1400px) { .cc-linha { grid-template-columns: 34px minmax(130px, 1.3fr) 64px 64px 90px minmax(150px, 2fr); } .cc-linha .cc-spark { display: none; } }
+
+.cc-card-acoes { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+.cc-pedir { border: 1px dashed #C9B3DA; background: var(--branco); color: var(--tinta); border-radius: 999px; padding: 4px 10px; font: inherit; font-size: 12px; font-weight: 700; display: inline-flex; align-items: center; gap: 5px; cursor: pointer; white-space: nowrap; }
+.cc-pedir:hover { background: #F8F1FD; }
+.cc-pedir .cc-ico { width: 13px; height: 13px; }
