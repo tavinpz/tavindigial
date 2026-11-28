@@ -87,6 +87,19 @@ function saude(c, tarefas) {
   return { txt: 'Parado', cls: 't-amarelo', cor: '#D99A00', ordem: 1 }
 }
 
+// ideias de melhoria a partir dos números do canal
+function dicas(c) {
+  const out = []
+  const media = c.postados ? c.total / c.postados : 0
+  if (c.top_views && media && c.top_views >= 2 * media) out.push(`"${c.top_titulo}" fez ${Math.round(c.top_views / media)}x a média do canal: repetir o molde (assunto, gancho e capa).`)
+  if (c.postados > 0 && c.g24 === 0) out.push('Sem views em 24 h: conferir no Studio se o YouTube ainda está mostrando (impressões).')
+  if (c.ultimo_post && c.fila > 0 && (Date.now() - new Date(c.ultimo_post)) / 86400000 > 3) out.push('Tem fila mas o último post foi há mais de 3 dias: conferir se o agendamento está saindo.')
+  if (c.tipo === 'longo' && c.postados > 0 && c.postados < 3) out.push('Ainda são poucos vídeos: validar com 3 a 5 antes de mudar o formato.')
+  if (c.tipo !== 'longo' && c.postados >= 10 && media && media < 300) out.push('Média abaixo de 300 por vídeo: o começo está perdendo gente. Rosto grande no 1º quadro e título igual à 1ª frase.')
+  if (!c.postados && c.fila) out.push('Fila pronta e nenhum post ainda: publicar o primeiro.')
+  return out.slice(0, 2)
+}
+
 function parseRadar(txt) {
   if (!txt) return []
   return txt.split('\n• ').slice(1).map((b) => {
