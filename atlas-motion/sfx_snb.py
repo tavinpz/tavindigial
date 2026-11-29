@@ -70,6 +70,12 @@ for bi, b in enumerate(T['blocos']):
         if s.get('anel') and not ant.get('anel'):
             for ts in np.arange(t0 + 10 / 30, prox, 1.0): poe(tick(1500, 0.05), ts, 0.3)
             poe(blip(990, 0.3), prox - 0.05, 0.25)
+        # #07: arte desenhada — whoosh na troca, tremor = impacto, r_sup3 = estalo do tendão
+        ka = lambda e: [x.get('s') or (x.get('seq') or [''])[-1] for x in e.get('arte') or []]
+        if ka(s) != ka(ant) and s.get('arte'): poe(whoosh(0.3), t0 - 0.08, 0.22)
+        if 'r_wsup3' in ka(s) and 'r_wsup3' not in ka(ant):
+            n = int(0.09 * SR); cr = rng.standard_normal(n) * np.exp(-np.arange(n) / SR * 60); poe(cr, t0, 0.9); poe(hit(70, 0.5), t0, 0.6)
+        if any(x.get('treme') for x in s.get('arte') or []) and not any(x.get('treme') for x in ant.get('arte') or []): poe(hit(45, 0.9), t0 + 0.05, 0.5)
         if (s.get('mao') and not ant.get('mao')) or [x['p'] for x in s.get('figs') or []] != [x['p'] for x in ant.get('figs') or []]: poe(whoosh(0.28), t0 - 0.08, 0.2)
         if s.get('brilho') and s.get('brilho') != ant.get('brilho'): poe(blip(330, 0.5), t0, 0.22)
         if any(x.get('treme') for x in s.get('figs') or []) and not any(x.get('treme') for x in ant.get('figs') or []): poe(hit(40, 1.0), t0 + 0.05, 0.7)

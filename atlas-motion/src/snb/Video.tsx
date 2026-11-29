@@ -80,6 +80,24 @@ const Icone: React.FC<{ g: number; ini: number; tipo: string }> = ({ g, ini, tip
   return <svg viewBox={`0 0 ${W} ${H}`} width={W} height={H} style={{ position: 'absolute', left: 0, top: (1 - o) * 26, opacity: o }}>{d}</svg>;
 };
 
+
+// Arte desenhada (#07+): recortes do Gemini em public/<dir>/. v.arte = lista de {s, x, base|y, h, seq?, fps?, loop?, flip?, treme?, pulso?:[px,py,r], cor?}
+// seq = quadros-chave alternados (animação limitada); pulso = brilho vermelho pulsando num ponto (0-1 da imagem).
+const ARTE_DIR = (globalThis as any).__ARTE_DIR || 'snb/v07/a';
+const Arte: React.FC<{ g: number; ini: number; a: V; dir: string }> = ({ g, ini, a, dir }) => {
+  const { o, s } = a.ja ? { o: 1, s: 1 } : entra(g, ini);
+  const seq: string[] = a.seq || [a.s], fps = a.fps || 8, k = Math.floor(Math.max(0, g - ini) / (30 / fps));
+  const nome = seq[a.loop ? k % seq.length : Math.min(k, seq.length - 1)];
+  const h = a.h || 860, larg = h * (a.ar || 0.62);
+  const resp = 1 + 0.006 * Math.sin(g / 14);
+  const tr = a.treme ? Math.sin(g * 2.3) * 4 : 0;
+  const top = (a.y !== undefined ? a.y - h / 2 : (a.base ?? 1040) - h) + (1 - Math.min(1, s)) * 30;
+  return <div style={{ position: 'absolute', left: a.x - larg / 2 + tr, top, height: h, width: larg, opacity: o * (a.op ?? 1), transform: `scale(${resp * (0.96 + 0.04 * Math.min(1, s))}) ${a.flip ? 'scaleX(-1)' : ''}`, transformOrigin: '50% 100%', display: 'flex', justifyContent: 'center', ...(a.fade ? { WebkitMaskImage: 'linear-gradient(to right, transparent 0%, #000 18%, #000 80%, transparent 100%)', maskImage: 'linear-gradient(to right, transparent 0%, #000 18%, #000 80%, transparent 100%)' } : {}) }}>
+    <Img src={staticFile(`${dir}/${nome}.png`)} style={{ height: h, width: 'auto', maxWidth: 'none' }} />
+    {a.pulso && <div style={{ position: 'absolute', left: `${a.pulso[0] * 100}%`, top: `${a.pulso[1] * 100}%`, width: a.pulso[2] * 2, height: a.pulso[2] * 2, marginLeft: -a.pulso[2], marginTop: -a.pulso[2], borderRadius: '50%', background: `radial-gradient(circle, ${a.cor || K.verm} 0%, rgba(227,49,29,0) 70%)`, mixBlendMode: 'screen', opacity: 0.35 + 0.35 * Math.sin(g / 5) }} />}
+  </div>;
+};
+
 const Cena: React.FC<{ g: number; D: number; b: Bloco; ini: number }> = ({ g, D, b, ini }) => {
   const ts = b.falas.map((x) => Math.round(x.t * 30) - ini);
   const est = React.useMemo(() => { const a: V[] = []; let s: V = {}; for (const f of b.falas) { s = { ...s, ...(f.v || {}) }; for (const k of Object.keys(s)) if (s[k] === null) delete s[k]; a.push(s); } return a; }, [b]);
@@ -88,7 +106,8 @@ const Cena: React.FC<{ g: number; D: number; b: Bloco; ini: number }> = ({ g, D,
   // quadro em que o valor atual da chave apareceu (para animar só o que é novo)
   const desde = (ch: string, sub?: (x: any) => any) => { const pega = (e: V) => J(sub ? sub(e[ch]) : e[ch]); let j = i; while (j > 0 && pega(est[j - 1]) === pega(v)) j--; return Math.max(0, ts[j]); };
   const figs: V[] = v.figs || [];
-  const lado = figs.length > 0 || v.mao || v.icone; const centro = v.c || !lado;
+  const artes: V[] = v.arte || [];
+  const lado = figs.length > 0 || v.mao || v.icone || artes.length > 0; const centro = v.c || !lado;
   const fw = v.face ? (v.face.w || 760) : 0;
   const tx = v.face ? (v.face.lado === 'e' ? fw + 120 : 110) : centro ? 960 : (figs.length > 1 ? 1180 : COL), anc = v.face ? 'start' : centro ? 'middle' : 'start', larg = v.face ? W - fw - 260 : centro ? 1560 : W - tx - 120;
   const punch = 1 + 0.012 * L(g, [ts[i], ts[i] + 9], [1, 0]);
@@ -134,7 +153,7 @@ const Cena: React.FC<{ g: number; D: number; b: Bloco; ini: number }> = ({ g, D,
       let j = i; while (j > 0 && est[j - 1].cart && est[j - 1].cart.it[n] && est[j - 1].cart.it[n][2] === c[2]) j--;
       let j1 = i; while (j1 > 0 && est[j1 - 1].cart && est[j1 - 1].cart.it[n] && est[j1 - 1].cart.it[n][1] === c[1]) j1--;
       const r = entra(g, Math.max(0, ts[j])), r1 = entra(g, Math.max(0, ts[j1]));
-      const bom = /SAME|JUST|SIMILAR|NO DROP|MORE|LOWER|ALL 3|STRONGER|4X|PEAK AT 35/.test(c[2]) && !/DROPPED|NO STRONGER/.test(c[2]);
+      const bom = c[3] ? c[3] === 'bom' : /SAME|JUST|SIMILAR|NO DROP|MORE|LOWER|ALL 3|STRONGER|4X|PEAK AT 35/.test(c[2]) && !/DROPPED|NO STRONGER/.test(c[2]);
       el.push(<g key={'c' + n} opacity={o} transform={`translate(0,${(1 - Math.min(1, s)) * 40})`}>
         <rect x={x} y={y} width={690} height={500} fill={K.painel} stroke="#2c2c31" strokeWidth={3} />
         <rect x={x} y={y} width={690} height={10} fill={n ? K.verm : K.cinza} />
@@ -188,8 +207,8 @@ const Cena: React.FC<{ g: number; D: number; b: Bloco; ini: number }> = ({ g, D,
   const zz = (e: V) => (e.bigy && !e.face ? Math.min(e.zoom || 1, 1.04) : e.zoom || 1), z0 = zz(ant), z1 = zz(v), f0 = ant.foco || [960, 540], f1 = v.foco || [960, 540];
   const zc = z0 + (z1 - z0) * kz, fx = f0[0] + (f1[0] - f0[0]) * kz, fy = f0[1] + (f1[1] - f0[1]) * kz;
   // movimento contínuo (#06+, só quando a fala usa as chaves novas): câmera nunca parada e um "reenquadre" no meio das falas longas
-  const novo = v.tl !== undefined, di = (i + 1 < ts.length ? ts[i + 1] : D) - ts[i], u = g - ts[i];
-  const drift = novo ? 1 + 0.045 * Math.min(1, u / Math.max(30, di)) : 1;
+  const novo = true, di = (i + 1 < ts.length ? ts[i + 1] : D) - ts[i], u = g - ts[i];
+  const drift = novo ? 1 + 0.06 * Math.min(1, u / Math.max(30, di)) : 1;
   const pan = novo ? (i % 2 ? 1 : -1) * 28 * Math.min(1, u / Math.max(30, di)) : 0;
   const snap = novo && di > 105 ? 0.07 * L(g, [ts[i] + Math.round(di * 0.5), ts[i] + Math.round(di * 0.5) + 6], [0, 1]) : 0;
   const imp = (b.falas[i].v || {}).imp ? g - ts[i] : 1e9, sh = imp >= 0 && imp < 8 ? (imp % 2 ? 1 : -1) * 9 * (1 - imp / 8) : 0;
@@ -202,6 +221,7 @@ const Cena: React.FC<{ g: number; D: number; b: Bloco; ini: number }> = ({ g, D,
       {v.mao && <div style={{ position: 'absolute', left: 90 - (1 - em.o) * 40, top: 170 + Math.sin(g / 15) * 4, width: 800, opacity: em.o }}>
         <Img src={staticFile('snb/poses/mao_close.png')} style={{ width: 800, transform: `rotate(${Math.sin(g / 21) * 0.8}deg)` }} />
       </div>}
+      {artes.map((a, n) => <Arte key={'ar' + n + (a.s || a.seq?.[0])} g={g} ini={desde('arte', (x) => x && x[n] && (x[n].s || x[n].seq))} a={a} dir={(b as any).dir || ARTE_DIR} />)}
       {v.icone && <Icone g={g} ini={desde('icone')} tipo={v.icone} />}
       {figs.map((f, n) => <Pose key={f.p + f.x} g={g} ini={desde('figs', (x) => x && x[n] && [x[n].p, x[n].x])} f={f} brilho={n === 0 ? v.brilho : undefined} enc={v.bigy && !v.face ? 1 : 0} />)}
       <svg viewBox={`0 0 ${W} ${H}`} width={W} height={H} style={{ position: 'absolute', left: 0, top: 0 }}>

@@ -234,6 +234,32 @@ const Calend: React.FC<{ g: number; t0: number; o: V }> = ({ g, t0, o }) => {
   </g>;
 };
 
+
+// #07: curva do carbono-14 na atmosfera (bomb pulse) com testes nucleares marcados e o "selo" do tendão aos 17.
+const Curva14C: React.FC<{ g: number; t0: number; o: V }> = ({ g, t0, o }) => {
+  const x0 = 260, x1 = 1660, yb = 860, yt = 300, anos = [1940, 2020], X = (a: number) => x0 + ((a - anos[0]) / (anos[1] - anos[0])) * (x1 - x0);
+  const v = (a: number) => a < 1955 ? 0 : a <= 1963 ? (a - 1955) / 8 : Math.exp(-(a - 1963) / 16);
+  const Y = (a: number) => yb - v(a) * (yb - yt);
+  const p = L(g, [t0 + 6, t0 + 70], [anos[0], anos[1]], (t) => t);
+  let d = ''; for (let a = anos[0]; a <= p; a += 0.5) d += `${d ? 'L' : 'M'} ${X(a)},${Y(a)} `;
+  const bombas = [1955, 1957, 1959, 1961, 1962, 1963];
+  return <g opacity={L(g, [t0, t0 + 8], [0, 1])}>
+    <line x1={x0} y1={yb} x2={x1} y2={yb} stroke="#3a3a40" strokeWidth={4} />
+    {[1950, 1963, 1980, 2000].map((a) => <text key={a} x={X(a)} y={yb + 56} textAnchor="middle" fontFamily={SANS} fontWeight={800} fontSize={34} fill={a === 1963 ? K.verm : K.cinza}>{a}</text>)}
+    <text x={x0} y={yt - 60} fontFamily={SANS} fontWeight={800} fontSize={34} fill={K.cinza} letterSpacing={3}>CARBON-14 IN THE AIR</text>
+    <path d={d} fill="none" stroke={K.verm} strokeWidth={10} strokeLinejoin="round" strokeLinecap="round" />
+    {bombas.map((a, i) => { const tb = t0 + 6 + ((a - anos[0]) / (anos[1] - anos[0])) * 64; const k = L(g, [tb, tb + 10], [0, 1]); if (k <= 0) return null;
+      return <g key={a} transform={`translate(${X(a)},${yb - 8}) scale(${0.6 + 0.4 * k})`} opacity={k * (1 - 0.6 * L(g, [tb + 10, tb + 40], [0, 1]))}>
+        <path d="M -10,0 L -8,-60 L 8,-60 L 10,0 Z" fill={K.osso} /><ellipse cx={0} cy={-80} rx={46} ry={28} fill={K.osso} /><ellipse cx={0} cy={-80} rx={60} ry={36} fill="none" stroke={K.verm} strokeWidth={4} opacity={0.7} />
+      </g>; })}
+    {o.selo && (() => { const k = pop(g, t0 + 74); return <g transform={`translate(${X(o.selo)},${Y(o.selo)}) scale(${k})`}>
+      <circle r={26} fill={K.osso} stroke={K.verm} strokeWidth={8} />
+      <rect x={30} y={-120} width={420} height={96} fill={K.painel} stroke={K.verm} strokeWidth={4} />
+      <text x={240} y={-56} textAnchor="middle" fontFamily={TIT} fontSize={54} fill={K.osso} letterSpacing={2}>{o.rot || 'YOUR TENDON CORE'}</text>
+    </g>; })()}
+  </g>;
+};
+
 export const Objetos: React.FC<{ g: number; lista: V[]; desde: (n: number) => number; antes: (n: number) => V | undefined }> = ({ g, lista, desde, antes }) => <>
   {lista.map((o, n) => {
     const t0 = desde(n), k = o.t + n;
@@ -251,6 +277,7 @@ export const Objetos: React.FC<{ g: number; lista: V[]; desde: (n: number) => nu
       case 'enquete': return <Enquete key={k} g={g} t0={t0} o={o} />;
       case 'inscrever': return <Inscrever key={k} g={g} t0={t0} o={o} />;
       case 'calend': return <Calend key={k} g={g} t0={t0} o={o} />;
+      case 'curva14c': return <Curva14C key={k} g={g} t0={t0} o={o} />;
       default: return null;
     }
   })}

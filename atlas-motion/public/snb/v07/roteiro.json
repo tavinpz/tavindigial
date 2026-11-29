@@ -1,0 +1,4248 @@
+[
+ {
+  "cena": "gancho",
+  "et": null,
+  "fonte": null,
+  "falas": [
+   {
+    "txt": "His chest muscle was built last year.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": null,
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": null,
+     "obj": null,
+     "face": null,
+     "zoom": 1.04,
+     "foco": [
+      960,
+      420
+     ],
+     "arte": [
+      {
+       "seq": [
+        "r_wsup1",
+        "r_wsup2"
+       ],
+       "fps": 1.2,
+       "x": 960,
+       "h": 1080,
+       "base": 1080,
+       "ja": 1
+      }
+     ]
+    }
+   },
+   {
+    "txt": "But if his tendons are like the ones scientists dated with nuclear bombs,",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": null,
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": null,
+     "obj": null,
+     "face": null,
+     "zoom": 1.12,
+     "foco": [
+      900,
+      380
+     ],
+     "arte": [
+      {
+       "s": "r_wsup2",
+       "x": 960,
+       "h": 1080,
+       "base": 1080,
+       "ja": 1,
+       "treme": 1
+      }
+     ]
+    }
+   },
+   {
+    "txt": "their core was built when he was seventeen.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "TENDON: AGE 17",
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": 1,
+     "c": 1,
+     "obj": null,
+     "face": null,
+     "zoom": 1.18,
+     "foco": [
+      960,
+      420
+     ],
+     "arte": [
+      {
+       "s": "r_wsup3",
+       "x": 960,
+       "h": 1080,
+       "base": 1080,
+       "ja": 1,
+       "pulso": [
+        0.41,
+        0.56,
+        200
+       ]
+      }
+     ],
+     "imp": 1
+    }
+   },
+   {
+    "txt": "And it never got the memo.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "MUSCLE: 1 YEAR OLD",
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": 1,
+     "c": 1,
+     "obj": null,
+     "face": null,
+     "zoom": 1.06,
+     "foco": null,
+     "arte": [
+      {
+       "s": "r_choque",
+       "x": 960,
+       "h": 600,
+       "base": 820
+      }
+     ]
+    }
+   },
+   {
+    "txt": "Scientists proved this with radiation from nuclear bombs.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": null,
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": null,
+     "obj": [
+      {
+       "t": "curva14c"
+      }
+     ],
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": null
+    }
+   },
+   {
+    "txt": "And it explains why the biggest guys in your gym are the ones walking around with torn tendons.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "THE BIG GUYS",
+     "sub": "are the ones TEARING",
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": null,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": [
+      {
+       "s": "r_tipoia",
+       "x": 520,
+       "h": 900,
+       "base": 1040,
+       "fade": 1
+      }
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "cena": "promessa",
+  "et": null,
+  "fonte": null,
+  "falas": [
+   {
+    "txt": "In the next ten minutes, I'll show you the study that used Cold War bomb tests to date human tendons,",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "BOMBS",
+     "sub": "dated your TENDONS",
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": 1,
+     "c": 1,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": [
+      {
+       "s": "r_cruz",
+       "x": 1420,
+       "h": 760,
+       "base": 1040
+      },
+      {
+       "s": "h_cruz",
+       "x": 480,
+       "h": 900,
+       "base": 1040
+      }
+     ]
+    }
+   },
+   {
+    "txt": "the numbers on who actually tears them,",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "WHO TEARS",
+     "sub": "the real NUMBERS",
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": null,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": [
+      {
+       "s": "r_dor",
+       "x": 520,
+       "h": 760,
+       "base": 1040
+      }
+     ]
+    }
+   },
+   {
+    "txt": "and the slow, boring way to make your tendons catch up with your muscles.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "THE BORING FIX",
+     "sub": "that ACTUALLY works",
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": null,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": [
+      {
+       "s": "h_parede",
+       "x": 520,
+       "h": 860,
+       "base": 1040,
+       "pulso": [
+        0.55,
+        0.62,
+        140
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "txt": "Every study is on screen and in the description.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": null,
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": null,
+     "obj": [
+      {
+       "t": "cartao",
+       "tit": "6 STUDIES",
+       "l": [
+        "FASEB J 2013 \u00b7 Am J Sports Med 2015",
+        "Br J Sports Med 2015 \u00b7 and 3 more"
+       ]
+      }
+     ],
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": null
+    }
+   },
+   {
+    "txt": "If you have ever felt strong in the gym but your elbows or knees did not agree, this one is about you.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "THIS IS YOU",
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": 1,
+     "c": 1,
+     "obj": null,
+     "face": null,
+     "zoom": 1.08,
+     "foco": [
+      960,
+      400
+     ],
+     "arte": [
+      {
+       "s": "h_aponta",
+       "x": 960,
+       "h": 960,
+       "base": 1040
+      }
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "cena": "estalo",
+  "et": null,
+  "fonte": "Stefanou et al., 2023 \u00b7 BMC Musculoskeletal Disorders",
+  "falas": [
+   {
+    "txt": "Here is where it usually happens.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "THE BENCH",
+     "sub": "bottom of the REP",
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": null,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": [
+      {
+       "s": "r_supino",
+       "x": 560,
+       "h": 640,
+       "base": 900
+      }
+     ]
+    }
+   },
+   {
+    "txt": "The bottom of a heavy bench press.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": null,
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": 1,
+     "c": 1,
+     "obj": null,
+     "face": null,
+     "zoom": 1.05,
+     "foco": [
+      560,
+      500
+     ],
+     "arte": [
+      {
+       "s": "r_wsup2",
+       "x": 960,
+       "h": 1000,
+       "base": 1040
+      }
+     ]
+    }
+   },
+   {
+    "txt": "The bar is lowest, the chest is stretched, and the muscle is pushing back while it is still being pulled apart.",
+    "p": 0.2,
+    "v": {
+     "icone": null,
+     "big": "STRETCHED",
+     "sub": "and PUSHING at once",
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": 1,
+     "c": 1,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": [
+      {
+       "s": "r_wsup2",
+       "x": 960,
+       "h": 1000,
+       "base": 1040,
+       "treme": 1,
+       "pulso": [
+        0.48,
+        0.42,
+        120
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "txt": "Doctors in Greece published six of these cases in 2023. Six bodybuilders.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": null,
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": null,
+     "obj": [
+      {
+       "t": "cartao",
+       "tit": "STEFANOU ET AL. \u00b7 2023",
+       "l": [
+        "6 bodybuilders \u00b7 torn chest tendon",
+        "all 6: right where it meets the arm bone"
+       ]
+      }
+     ],
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": null
+    }
+   },
+   {
+    "txt": "All six tore the tendon right where it attaches to the arm bone.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "6 OUT OF 6",
+     "sub": "the TENDON, not the muscle",
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": 1,
+     "c": 1,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": [
+      {
+       "s": "r_wsup3",
+       "x": 960,
+       "h": 1000,
+       "base": 1040,
+       "pulso": [
+        0.41,
+        0.56,
+        170
+       ]
+      }
+     ],
+     "imp": 1
+    }
+   },
+   {
+    "txt": "And they note this injury is becoming more common, mostly because more people are lifting heavy.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "MORE COMMON",
+     "sub": "more people lifting HEAVY",
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": 1,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": null
+    }
+   },
+   {
+    "txt": "Every one of them needed surgery. Anchors screwed into the bone to hold the tendon back in place.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "SURGERY",
+     "sub": "anchors in the BONE",
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": null,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": [
+      {
+       "s": "r_tipoia",
+       "x": 520,
+       "h": 900,
+       "base": 1040,
+       "fade": 1
+      }
+     ]
+    }
+   },
+   {
+    "txt": "On average, it took them more than five months to get back to full training.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": null,
+     "sub": null,
+     "num": {
+      "ate": 5,
+      "suf": "+",
+      "rot": "months to get back to full training"
+     },
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": null,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": null
+    }
+   },
+   {
+    "txt": "Five months. For one rep.",
+    "p": 0.3,
+    "v": {
+     "icone": null,
+     "big": "FOR ONE REP",
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": 1,
+     "c": 1,
+     "obj": null,
+     "face": null,
+     "zoom": 1.1,
+     "foco": null,
+     "arte": [
+      {
+       "s": "r_choque",
+       "x": 960,
+       "h": 600,
+       "base": 820
+      }
+     ]
+    }
+   },
+   {
+    "txt": "And here is the strange part.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "THE STRANGE PART",
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": null,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": [
+      {
+       "s": "h_frente",
+       "x": 520,
+       "h": 900,
+       "base": 1040
+      }
+     ]
+    }
+   },
+   {
+    "txt": "These were not weak men. Their muscles were huge. Their muscles did not fail.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "MUSCLE: FINE",
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": null,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": [
+      {
+       "s": "r_flex",
+       "x": 520,
+       "h": 780,
+       "base": 1040
+      }
+     ]
+    }
+   },
+   {
+    "txt": "The muscle was strong enough to lift the bar.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "STRONG ENOUGH",
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": 1,
+     "c": 1,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": [
+      {
+       "s": "r_wsup1",
+       "x": 960,
+       "h": 1000,
+       "base": 1040
+      }
+     ]
+    }
+   },
+   {
+    "txt": "The thing that broke was the cable connecting that muscle to the bone.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "THE CABLE BROKE",
+     "sub": "muscle \u2192 TENDON \u2192 bone",
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": null,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": [
+      {
+       "s": "r_corrente",
+       "x": 520,
+       "h": 960,
+       "base": 1040,
+       "fade": 1,
+       "pulso": [
+        0.2,
+        0.86,
+        120
+       ]
+      }
+     ],
+     "imp": 1
+    }
+   },
+   {
+    "txt": "So why the tendon? Why not the muscle?",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "WHY THE TENDON?",
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": 1,
+     "c": 1,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": [
+      {
+       "s": "h_sentado",
+       "x": 960,
+       "h": 700,
+       "base": 1000
+      }
+     ]
+    }
+   },
+   {
+    "txt": "Because the muscle and the tendon are not the same age.",
+    "p": 0.3,
+    "v": {
+     "icone": null,
+     "big": "NOT THE SAME AGE",
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": 1,
+     "obj": null,
+     "face": null,
+     "zoom": 1.06,
+     "foco": null,
+     "arte": null
+    }
+   }
+  ]
+ },
+ {
+  "cena": "bombas",
+  "et": null,
+  "fonte": "Heinemeier et al., 2013 \u00b7 FASEB Journal",
+  "falas": [
+   {
+    "txt": "Between 1955 and 1963, countries tested nuclear bombs above ground.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": null,
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": null,
+     "obj": [
+      {
+       "t": "curva14c"
+      }
+     ],
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": null
+    }
+   },
+   {
+    "txt": "Those tests nearly doubled the amount of a rare kind of carbon, carbon fourteen, in the air.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": null,
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": null,
+     "obj": [
+      {
+       "t": "curva14c"
+      }
+     ],
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": null
+    }
+   },
+   {
+    "txt": "Plants absorbed it. Animals ate the plants. People ate both.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": null,
+     "sub": null,
+     "num": null,
+     "lista": {
+      "it": [
+       "PLANTS absorb it",
+       "ANIMALS eat plants",
+       "YOU eat both"
+      ],
+      "auto": 1,
+      "ok": 1
+     },
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": null,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": null
+    }
+   },
+   {
+    "txt": "So every tissue your body built in those years got a little time stamp.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "A TIME STAMP",
+     "sub": "in every TISSUE",
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": null,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": [
+      {
+       "s": "h_frente",
+       "x": 520,
+       "h": 920,
+       "base": 1040,
+       "pulso": [
+        0.5,
+        0.5,
+        220
+       ],
+       "cor": "#E3311D"
+      }
+     ]
+    }
+   },
+   {
+    "txt": "In 2013, a team in Denmark used that time stamp on human Achilles tendons.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": null,
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": null,
+     "obj": [
+      {
+       "t": "cartao",
+       "tit": "HEINEMEIER ET AL. \u00b7 2013",
+       "l": [
+        "28 Achilles tendon samples",
+        "dated with nuclear bomb carbon-14"
+       ]
+      }
+     ],
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": null
+    }
+   },
+   {
+    "txt": "They expected to find tissue that had been replaced over the years.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "EXPECTED:",
+     "sub": "tissue REPLACED over the years",
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": null,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": [
+      {
+       "s": "h_pontas",
+       "x": 520,
+       "h": 940,
+       "base": 1040,
+       "pulso": [
+        0.5,
+        0.86,
+        120
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "txt": "They found the opposite.",
+    "p": 0.2,
+    "v": {
+     "icone": null,
+     "big": "THE OPPOSITE",
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": 1,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": null,
+     "imp": 1
+    }
+   },
+   {
+    "txt": "The core of the tendon carried the carbon level from when the person was young.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": null,
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": null,
+     "obj": [
+      {
+       "t": "curva14c",
+       "selo": 1968,
+       "rot": "TENDON CORE"
+      }
+     ],
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": null
+    }
+   },
+   {
+    "txt": "Roughly the first seventeen years of life.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": null,
+     "sub": null,
+     "num": {
+      "ate": 17,
+      "suf": "",
+      "rot": "years old \u00b7 when the core was built"
+     },
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": null,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": null
+    }
+   },
+   {
+    "txt": "In other words, the core of your Achilles tendon is basically the same tissue you had as a teenager.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "SAME TISSUE",
+     "sub": "since you were A TEEN",
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": 1,
+     "c": 1,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": [
+      {
+       "s": "h_teen",
+       "x": 560,
+       "h": 900,
+       "base": 1040,
+       "pulso": [
+        0.5,
+        0.86,
+        110
+       ]
+      },
+      {
+       "s": "h_frente",
+       "x": 1420,
+       "h": 900,
+       "base": 1040
+      }
+     ]
+    }
+   },
+   {
+    "txt": "Muscle was different. Muscle samples showed continuous renewal.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "MUSCLE",
+     "sub": "RENEWED all the time",
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": null,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": [
+      {
+       "s": "r_flex2",
+       "x": 520,
+       "h": 820,
+       "base": 1040
+      }
+     ]
+    }
+   },
+   {
+    "txt": "Your muscle keeps rebuilding itself. The tendon core does not.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": null,
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": {
+      "it": [
+       [
+        "MUSCLE",
+        "rebuilds constantly",
+        "RENEWED",
+        "bom"
+       ],
+       [
+        "TENDON CORE",
+        "built by ~17",
+        "NOT RENEWED",
+        "mau"
+       ]
+      ]
+     },
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": null,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": null
+    }
+   },
+   {
+    "txt": "Think about what that means.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "THINK ABOUT IT",
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": 1,
+     "c": 1,
+     "obj": null,
+     "face": null,
+     "zoom": 1.06,
+     "foco": null,
+     "arte": [
+      {
+       "s": "h_sentado",
+       "x": 960,
+       "h": 700,
+       "base": 1000
+      }
+     ]
+    }
+   },
+   {
+    "txt": "Your tendon core is laid down while you are growing taller.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "BUILT WHILE",
+     "sub": "you GROW TALLER",
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": null,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": [
+      {
+       "s": "h_teen",
+       "x": 520,
+       "h": 880,
+       "base": 1040
+      }
+     ]
+    }
+   },
+   {
+    "txt": "Once you stop growing, it is basically finished.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "THEN: FINISHED",
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": null,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": [
+      {
+       "s": "h_frente",
+       "x": 520,
+       "h": 920,
+       "base": 1040
+      }
+     ]
+    }
+   },
+   {
+    "txt": "Everything you add later, all the muscle, all the strength, has to pull on a cable you built as a kid.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "A CABLE",
+     "sub": "you built AS A KID",
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": null,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": [
+      {
+       "s": "r_corrente",
+       "x": 520,
+       "h": 960,
+       "base": 1040,
+       "fade": 1,
+       "pulso": [
+        0.2,
+        0.86,
+        120
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "txt": "That is also why the researchers think tendon injuries heal so slowly.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "HEALS SLOWLY",
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": null,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": [
+      {
+       "s": "r_tipoia",
+       "x": 520,
+       "h": 900,
+       "base": 1040,
+       "fade": 1
+      }
+     ]
+    }
+   },
+   {
+    "txt": "There is almost no renewal going on in there to begin with.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "ALMOST NO RENEWAL",
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": 1,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": null
+    }
+   },
+   {
+    "txt": "So picture the guy in the gym with two years of serious muscle growth.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "2 YEARS",
+     "sub": "of serious MUSCLE",
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": null,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": [
+      {
+       "s": "r_espelho",
+       "x": 520,
+       "h": 960,
+       "base": 1040,
+       "fade": 1
+      }
+     ]
+    }
+   },
+   {
+    "txt": "Thirty years old. Bigger than he has ever been.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "30 \u00b7 BIGGEST EVER",
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": 1,
+     "c": 1,
+     "obj": null,
+     "face": null,
+     "zoom": 1.06,
+     "foco": null,
+     "arte": [
+      {
+       "s": "r_flex",
+       "x": 960,
+       "h": 760,
+       "base": 1000
+      }
+     ]
+    }
+   },
+   {
+    "txt": "Pulling with that body on tendons whose core he built in high school.",
+    "p": 0.3,
+    "v": {
+     "icone": null,
+     "big": "HIGH SCHOOL",
+     "sub": "TENDONS",
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": null,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": [
+      {
+       "s": "r_corrente",
+       "x": 520,
+       "h": 960,
+       "base": 1040,
+       "fade": 1,
+       "pulso": [
+        0.2,
+        0.86,
+        140
+       ],
+       "treme": 1
+      }
+     ],
+     "imp": 1
+    }
+   }
+  ]
+ },
+ {
+  "cena": "velocidade",
+  "et": null,
+  "fonte": "Mersmann et al., 2017 \u00b7 Frontiers in Physiology",
+  "falas": [
+   {
+    "txt": "That would be fine if muscles and tendons grew at the same speed.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "SAME SPEED?",
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": 1,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": null
+    }
+   },
+   {
+    "txt": "They don't.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "THEY DON'T",
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": 1,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": null,
+     "imp": 1
+    }
+   },
+   {
+    "txt": "When you start lifting, your strength jumps in weeks.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": null,
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": {
+      "it": [
+       [
+        "STRENGTH",
+        "when you start lifting",
+        "WEEKS",
+        "bom"
+       ],
+       [
+        "TENDON",
+        "adapts too, but slower",
+        "MONTHS",
+        "mau"
+       ]
+      ]
+     },
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": null,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": null
+    }
+   },
+   {
+    "txt": "Part of that is your nervous system, part is muscle growth.",
+    "p": 0,
+    "v": {}
+   },
+   {
+    "txt": "Tendons can get stronger too, but their adaptation is much slower.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "TENDONS",
+     "sub": "adapt MUCH SLOWER",
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": null,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": [
+      {
+       "s": "h_pontas",
+       "x": 520,
+       "h": 940,
+       "base": 1040,
+       "pulso": [
+        0.5,
+        0.86,
+        120
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "txt": "Researchers call it an imbalance.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": null,
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": null,
+     "obj": [
+      {
+       "t": "cartao",
+       "tit": "MERSMANN ET AL. \u00b7 2017",
+       "l": [
+        "muscle and tendon adapt on different time scales",
+        "the gap = higher tendon strain"
+       ]
+      }
+     ],
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": null
+    }
+   },
+   {
+    "txt": "For a while, your muscle can pull harder than your tendon is ready for.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "MUSCLE > TENDON",
+     "sub": "for a WHILE",
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": null,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": [
+      {
+       "s": "r_corrente",
+       "x": 520,
+       "h": 960,
+       "base": 1040,
+       "fade": 1,
+       "pulso": [
+        0.2,
+        0.86,
+        120
+       ],
+       "treme": 1
+      }
+     ]
+    }
+   },
+   {
+    "txt": "The same review looked at teenage athletes.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "TEEN ATHLETES",
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": null,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": [
+      {
+       "s": "h_teen",
+       "x": 520,
+       "h": 880,
+       "base": 1040
+      }
+     ]
+    }
+   },
+   {
+    "txt": "During growth spurts, their muscles get stronger fast and their tendons fall behind.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "GROWTH SPURT",
+     "sub": "tendons FALL BEHIND",
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": null,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": [
+      {
+       "s": "h_teen",
+       "x": 520,
+       "h": 880,
+       "base": 1040,
+       "pulso": [
+        0.5,
+        0.75,
+        140
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "txt": "And that is exactly when tendon pain shows up most in youth sports.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "THAT IS WHEN",
+     "sub": "tendon PAIN shows up",
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": 1,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": null
+    }
+   },
+   {
+    "txt": "Most adults never notice the gap. They get a sore elbow, a cranky knee, and they keep training.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": null,
+     "sub": null,
+     "num": null,
+     "lista": {
+      "it": [
+       "sore ELBOW",
+       "cranky KNEE",
+       "keep TRAINING"
+      ],
+      "auto": 1,
+      "lado": 1,
+      "x": 1
+     },
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": null,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": [
+      {
+       "s": "r_dor",
+       "x": 520,
+       "h": 760,
+       "base": 1040
+      }
+     ]
+    }
+   },
+   {
+    "txt": "But now imagine you speed up only one side of that race.",
+    "p": 0.3,
+    "v": {
+     "icone": null,
+     "big": "SPEED UP",
+     "sub": "only ONE SIDE",
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": null,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": [
+      {
+       "s": "r_espelho",
+       "x": 520,
+       "h": 960,
+       "base": 1040,
+       "fade": 1
+      }
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "cena": "atalho",
+  "et": null,
+  "fonte": "Kanayama et al., 2015 \u00b7 American Journal of Sports Medicine",
+  "falas": [
+   {
+    "txt": "That is exactly what steroids do.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "STEROIDS",
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": null,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": [
+      {
+       "seq": [
+        "r_lado",
+        "r_flex2",
+        "r_flex"
+       ],
+       "fps": 3,
+       "x": 520,
+       "h": 820,
+       "base": 1020
+      }
+     ]
+    }
+   },
+   {
+    "txt": "They make muscle grow far faster than normal.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "FASTER MUSCLE",
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": null,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": [
+      {
+       "s": "r_flex",
+       "x": 520,
+       "h": 820,
+       "base": 1040
+      }
+     ]
+    }
+   },
+   {
+    "txt": "And researchers wanted to know what happens to the tendons attached to it.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "AND THE TENDONS?",
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": 1,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": null
+    }
+   },
+   {
+    "txt": "They interviewed 142 experienced bodybuilders.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": null,
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": null,
+     "obj": [
+      {
+       "t": "cartao",
+       "tit": "KANAYAMA ET AL. \u00b7 2015",
+       "l": [
+        "142 experienced male bodybuilders \u00b7 age 35-55",
+        "88 used steroids 2+ years \u00b7 54 never did"
+       ]
+      }
+     ],
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": null
+    }
+   },
+   {
+    "txt": "88 had used steroids for at least two years. 54 never had.",
+    "p": 0,
+    "v": {}
+   },
+   {
+    "txt": "Among the users, 22 percent had ruptured at least one tendon in their life.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": null,
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": {
+      "it": [
+       [
+        "STEROID USERS",
+        22,
+        "verm"
+       ]
+      ],
+      "un": "%"
+     },
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": null,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": null
+    }
+   },
+   {
+    "txt": "Among the non users, 6 percent.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": null,
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": {
+      "it": [
+       [
+        "STEROID USERS",
+        22,
+        "verm"
+       ],
+       [
+        "NATURAL",
+        6,
+        "cinza"
+       ]
+      ],
+      "un": "%"
+     },
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": null,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": null
+    }
+   },
+   {
+    "txt": "After the researchers adjusted for time, the risk of a first rupture was about nine times higher.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": null,
+     "sub": null,
+     "num": {
+      "ate": 9,
+      "suf": "x",
+      "rot": "risk of a first tendon rupture"
+     },
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": null,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": null,
+     "imp": 1
+    }
+   },
+   {
+    "txt": "Some men had torn more than one.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "MORE THAN ONE",
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": null,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": [
+      {
+       "s": "r_tipoia",
+       "x": 520,
+       "h": 900,
+       "base": 1040,
+       "fade": 1
+      }
+     ]
+    }
+   },
+   {
+    "txt": "The muscle got a shortcut.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "MUSCLE:",
+     "sub": "a SHORTCUT",
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": null,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": [
+      {
+       "s": "r_flex",
+       "x": 520,
+       "h": 820,
+       "base": 1040
+      }
+     ]
+    }
+   },
+   {
+    "txt": "The tendon did not.",
+    "p": 0.3,
+    "v": {
+     "icone": null,
+     "big": "TENDON:",
+     "sub": "NO shortcut",
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": null,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": [
+      {
+       "s": "r_corrente",
+       "x": 520,
+       "h": 960,
+       "base": 1040,
+       "fade": 1,
+       "pulso": [
+        0.2,
+        0.86,
+        140
+       ]
+      }
+     ],
+     "imp": 1
+    }
+   },
+   {
+    "txt": "Now, before you relax because you have never touched steroids.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "NATURAL?",
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": 1,
+     "c": 1,
+     "obj": null,
+     "face": null,
+     "zoom": 1.08,
+     "foco": [
+      960,
+      380
+     ],
+     "arte": [
+      {
+       "s": "h_aponta",
+       "x": 960,
+       "h": 960,
+       "base": 1040
+      }
+     ]
+    }
+   },
+   {
+    "txt": "Go back to those six torn chests from Greece.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "THE 6 FROM GREECE",
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": 1,
+     "c": 1,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": [
+      {
+       "s": "r_wsup3",
+       "x": 960,
+       "h": 1000,
+       "base": 1040,
+       "pulso": [
+        0.41,
+        0.56,
+        140
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "txt": "At least two of those men had never used them.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "2 OF 6",
+     "sub": "NEVER used steroids",
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": 1,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": null
+    }
+   },
+   {
+    "txt": "And in the American study, six percent of the natural bodybuilders still tore a tendon at some point.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": null,
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": {
+      "it": [
+       [
+        "STEROID USERS",
+        22,
+        "verm"
+       ],
+       [
+        "NATURAL",
+        6,
+        "cinza"
+       ]
+      ],
+      "un": "%",
+      "nota": "STILL 6%"
+     },
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": null,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": null
+    }
+   },
+   {
+    "txt": "Steroids make the gap bigger. They do not create it.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "BIGGER GAP",
+     "sub": "not a NEW one",
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": 1,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": null
+    }
+   },
+   {
+    "txt": "Anyone who adds muscle faster than their tendons can follow is playing the same game, just with better odds.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "SAME GAME",
+     "sub": "better ODDS",
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": null,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": [
+      {
+       "s": "r_espelho",
+       "x": 520,
+       "h": 960,
+       "base": 1040,
+       "fade": 1
+      }
+     ]
+    }
+   },
+   {
+    "txt": "The fastest way to lose that game is to train only for the mirror.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "ONLY FOR",
+     "sub": "the MIRROR",
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": null,
+     "obj": null,
+     "face": null,
+     "zoom": 1.06,
+     "foco": null,
+     "arte": [
+      {
+       "s": "r_espelho",
+       "x": 520,
+       "h": 960,
+       "base": 1040,
+       "fade": 1
+      }
+     ]
+    }
+   },
+   {
+    "txt": "Big pump, fast reps, chasing the next plate every week.",
+    "p": 0.3,
+    "v": {
+     "icone": null,
+     "big": null,
+     "sub": null,
+     "num": null,
+     "lista": {
+      "it": [
+       "big PUMP",
+       "fast REPS",
+       "next PLATE every week"
+      ],
+      "auto": 1,
+      "x": 1
+     },
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": null,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": null
+    }
+   }
+  ]
+ },
+ {
+  "cena": "canal",
+  "et": null,
+  "fonte": null,
+  "falas": [
+   {
+    "txt": "This whole channel is about strength that does not show up in the mirror.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "STRONG NOT BIG",
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": null,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": [
+      {
+       "s": "h_cruz",
+       "x": 520,
+       "h": 920,
+       "base": 1040
+      }
+     ]
+    }
+   },
+   {
+    "txt": "Grip. Tendons. The stuff that keeps old farmers strong at seventy.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": null,
+     "sub": null,
+     "num": null,
+     "lista": {
+      "it": [
+       "GRIP",
+       "TENDONS",
+       "farmer STRENGTH at 70"
+      ],
+      "auto": 1,
+      "ok": 1
+     },
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": null,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": null
+    }
+   },
+   {
+    "txt": "If that is the kind of strong you want, subscribing is how you get the next one.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": null,
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": null,
+     "obj": [
+      {
+       "t": "inscrever"
+      }
+     ],
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": null
+    }
+   },
+   {
+    "txt": "So if the core of your tendon is frozen at seventeen\u2026",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "FROZEN AT 17?",
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": 1,
+     "c": 1,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": [
+      {
+       "s": "h_sentado",
+       "x": 960,
+       "h": 700,
+       "base": 1000
+      }
+     ]
+    }
+   },
+   {
+    "txt": "is there anything you can actually do?",
+    "p": 0,
+    "v": {}
+   },
+   {
+    "txt": "Or are you just stuck with what you built as a kid?",
+    "p": 0.4,
+    "v": {
+     "icone": null,
+     "big": "STUCK?",
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": 1,
+     "c": 1,
+     "obj": null,
+     "face": null,
+     "zoom": 1.06,
+     "foco": null,
+     "arte": [
+      {
+       "s": "h_teen",
+       "x": 960,
+       "h": 880,
+       "base": 1020
+      }
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "cena": "virada",
+  "et": null,
+  "fonte": "Bohm, Mersmann & Arampatzis, 2015 \u00b7 Sports Medicine Open",
+  "falas": [
+   {
+    "txt": "Here is the part most people miss.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "THE PART",
+     "sub": "most people MISS",
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": null,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": [
+      {
+       "s": "h_frente",
+       "x": 520,
+       "h": 920,
+       "base": 1040,
+       "pulso": [
+        0.5,
+        0.86,
+        120
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "txt": "The core does not get replaced. But the tendon is not dead.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "NOT DEAD",
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": 1,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": null,
+     "imp": 1
+    }
+   },
+   {
+    "txt": "A big review pulled together 27 studies on healthy adults.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": null,
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": null,
+     "obj": [
+      {
+       "t": "cartao",
+       "tit": "BOHM ET AL. \u00b7 2015",
+       "l": [
+        "27 studies \u00b7 37 programs \u00b7 264 adults",
+        "tendon stiffness up with training"
+       ]
+      }
+     ],
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": null
+    }
+   },
+   {
+    "txt": "Tendons did get stiffer and stronger with training.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "STIFFER",
+     "sub": "and STRONGER",
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": null,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": [
+      {
+       "s": "h_pontas",
+       "x": 520,
+       "h": 940,
+       "base": 1040,
+       "pulso": [
+        0.5,
+        0.86,
+        130
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "txt": "The material itself changed, not just the size.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "THE MATERIAL",
+     "sub": "changed, not just SIZE",
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": 1,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": null
+    }
+   },
+   {
+    "txt": "Stiffer sounds bad, but for a tendon it is good.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "STIFF = GOOD",
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": 1,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": null
+    }
+   },
+   {
+    "txt": "A stiffer tendon stretches less under the same load.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": null,
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": {
+      "it": [
+       [
+        "SOFT TENDON",
+        "same load",
+        "STRETCHES MORE",
+        "mau"
+       ],
+       [
+        "STIFF TENDON",
+        "same load",
+        "STRETCHES LESS",
+        "bom"
+       ]
+      ]
+     },
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": null,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": null
+    }
+   },
+   {
+    "txt": "Less stretch means it is further away from the point where it fails.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "FURTHER FROM",
+     "sub": "the BREAKING point",
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": 1,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": null
+    }
+   },
+   {
+    "txt": "So even if the core is old, the tendon can still be upgraded.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "UPGRADE",
+     "sub": "even with an OLD core",
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": null,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": [
+      {
+       "s": "h_cruz",
+       "x": 520,
+       "h": 920,
+       "base": 1040,
+       "pulso": [
+        0.5,
+        0.86,
+        120
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "txt": "But one factor mattered more than everything else.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "ONE FACTOR",
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": 1,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": null
+    }
+   },
+   {
+    "txt": "How hard the tendon was loaded.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "HOW HARD",
+     "sub": "the tendon is LOADED",
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": 1,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": null,
+     "imp": 1
+    }
+   },
+   {
+    "txt": "Light, fast reps barely moved the needle.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "LIGHT + FAST",
+     "sub": "barely MOVED IT",
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": 1,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": null
+    }
+   },
+   {
+    "txt": "High loads, held long enough, did.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "HEAVY + HELD",
+     "sub": "THIS works",
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": null,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": [
+      {
+       "s": "h_barra",
+       "x": 520,
+       "h": 960,
+       "base": 1040
+      }
+     ]
+    }
+   },
+   {
+    "txt": "And it took time. The authors recommend more than twelve weeks.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": null,
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": null,
+     "obj": [
+      {
+       "t": "calend",
+       "x": 1350,
+       "rot": [
+        "WEEK 1",
+        "WEEK 12"
+       ]
+      }
+     ],
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": [
+      {
+       "s": "h_parede",
+       "x": 520,
+       "h": 860,
+       "base": 1040
+      }
+     ]
+    }
+   },
+   {
+    "txt": "That is the opposite of what the mirror rewards.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "THE MIRROR",
+     "sub": "rewards the OPPOSITE",
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": null,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": [
+      {
+       "s": "r_espelho",
+       "x": 520,
+       "h": 960,
+       "base": 1040,
+       "fade": 1
+      }
+     ]
+    }
+   },
+   {
+    "txt": "The mirror rewards pump. Tendons reward patience.",
+    "p": 0.4,
+    "v": {
+     "icone": null,
+     "big": null,
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": {
+      "it": [
+       [
+        "MIRROR",
+        "fast reps \u00b7 pump",
+        "PUMP",
+        "mau"
+       ],
+       [
+        "TENDONS",
+        "heavy \u00b7 slow \u00b7 months",
+        "PATIENCE",
+        "bom"
+       ]
+      ]
+     },
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": null,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": null
+    }
+   }
+  ]
+ },
+ {
+  "cena": "fazer",
+  "et": null,
+  "fonte": "Rio et al., 2015 \u00b7 British Journal of Sports Medicine",
+  "falas": [
+   {
+    "txt": "So what does that look like in real life?",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "IN REAL LIFE",
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": 1,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": null
+    }
+   },
+   {
+    "txt": "One. Heavy holds.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "1 \u00b7 HEAVY HOLDS",
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": null,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": [
+      {
+       "s": "h_barra",
+       "x": 520,
+       "h": 960,
+       "base": 1040
+      }
+     ]
+    }
+   },
+   {
+    "txt": "Instead of only bouncing reps, add slow reps and holds where the tendon stays under heavy tension for a few seconds.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "SLOW",
+     "sub": "and HOLD",
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": null,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": [
+      {
+       "s": "h_supino",
+       "x": 560,
+       "h": 640,
+       "base": 900,
+       "pulso": [
+        0.42,
+        0.35,
+        150
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "txt": "In a 2015 study on athletes with knee tendon pain, holding a heavy contraction for 45 seconds, five times,",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": null,
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": null,
+     "obj": [
+      {
+       "t": "cartao",
+       "tit": "RIO ET AL. \u00b7 2015",
+       "l": [
+        "6 athletes with knee tendon pain",
+        "5 holds \u00d7 45 seconds"
+       ]
+      }
+     ],
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": null
+    }
+   },
+   {
+    "txt": "cut their pain from about seven out of ten to almost zero, and the relief lasted at least 45 minutes.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": null,
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": {
+      "it": [
+       [
+        "PAIN BEFORE",
+        7,
+        "verm"
+       ],
+       [
+        "PAIN AFTER",
+        0.2,
+        "verde"
+       ]
+      ],
+      "un": "/10"
+     },
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": null,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": null
+    }
+   },
+   {
+    "txt": "That was a small study and it measured pain, not tendon growth. But it shows how tendons respond to holds.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "SMALL STUDY",
+     "sub": "PAIN, not growth",
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": 1,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": null
+    }
+   },
+   {
+    "txt": "Wall sits for your knees.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "WALL SIT",
+     "sub": "KNEES",
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": null,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": [
+      {
+       "s": "h_parede",
+       "x": 520,
+       "h": 860,
+       "base": 1040,
+       "pulso": [
+        0.55,
+        0.62,
+        140
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "txt": "Dead hangs for your elbows and grip.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "DEAD HANG",
+     "sub": "ELBOWS + GRIP",
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": null,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": [
+      {
+       "s": "h_barra",
+       "x": 520,
+       "h": 960,
+       "base": 1040
+      }
+     ]
+    }
+   },
+   {
+    "txt": "Calf raises held at the top for your Achilles.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "CALF HOLD",
+     "sub": "ACHILLES",
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": null,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": [
+      {
+       "s": "h_pontas",
+       "x": 520,
+       "h": 940,
+       "base": 1040,
+       "pulso": [
+        0.5,
+        0.86,
+        120
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "txt": "Hard enough that the last ten seconds are a real fight.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "LAST 10 SECONDS",
+     "sub": "a real FIGHT",
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": null,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": [
+      {
+       "s": "h_parede",
+       "x": 520,
+       "h": 860,
+       "base": 1040,
+       "treme": 1
+      }
+     ]
+    }
+   },
+   {
+    "txt": "Two. Add weight slower than your muscles want to.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "2 \u00b7 ADD WEIGHT SLOWER",
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": 1,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": null
+    }
+   },
+   {
+    "txt": "Your muscles feel ready before your tendons are.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "MUSCLE: READY",
+     "sub": "TENDON: not yet",
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": null,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": [
+      {
+       "s": "r_flex2",
+       "x": 520,
+       "h": 820,
+       "base": 1040
+      }
+     ]
+    }
+   },
+   {
+    "txt": "Three. Give it months, not weeks.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": null,
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": null,
+     "obj": [
+      {
+       "t": "calend",
+       "x": 1350,
+       "rot": [
+        "WEEK 1",
+        "MONTH 3"
+       ]
+      }
+     ],
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": [
+      {
+       "s": "h_cruz",
+       "x": 520,
+       "h": 920,
+       "base": 1040
+      }
+     ]
+    }
+   },
+   {
+    "txt": "Twelve weeks is the minimum the research points to.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": null,
+     "sub": null,
+     "num": {
+      "ate": 12,
+      "suf": "+",
+      "rot": "weeks \u00b7 the minimum the research points to"
+     },
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": null,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": null
+    }
+   },
+   {
+    "txt": "Four. Pain that comes back in the same spot is a signal, not a challenge.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "4 \u00b7 PAIN = SIGNAL",
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": null,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": [
+      {
+       "s": "r_dor",
+       "x": 520,
+       "h": 760,
+       "base": 1040
+      }
+     ]
+    }
+   },
+   {
+    "txt": "If a tendon hurts for weeks, talk to a physio or a doctor before you push through it.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "TALK TO A PHYSIO",
+     "sub": "before you PUSH THROUGH",
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": 1,
+     "bigy": null,
+     "c": 1,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": null
+    }
+   }
+  ]
+ },
+ {
+  "cena": "teste",
+  "et": null,
+  "fonte": null,
+  "falas": [
+   {
+    "txt": "Want to know where your tendons are right now?",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "YOUR TENDONS?",
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": 1,
+     "c": 1,
+     "obj": null,
+     "face": null,
+     "zoom": 1.06,
+     "foco": [
+      960,
+      400
+     ],
+     "arte": [
+      {
+       "s": "h_aponta",
+       "x": 960,
+       "h": 960,
+       "base": 1040
+      }
+     ]
+    }
+   },
+   {
+    "txt": "Try a wall sit. Back flat on the wall, knees at ninety degrees.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "WALL SIT",
+     "sub": "back flat \u00b7 KNEES AT 90",
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": null,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": [
+      {
+       "s": "h_parede",
+       "x": 520,
+       "h": 860,
+       "base": 1040,
+       "pulso": [
+        0.55,
+        0.62,
+        140
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "txt": "Hold it as long as you can.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": null,
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": {
+      "seg": 60,
+      "txt": "HOLD \u00b7 time it"
+     },
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": null,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": [
+      {
+       "s": "h_parede",
+       "x": 520,
+       "h": 860,
+       "base": 1040
+      }
+     ]
+    }
+   },
+   {
+    "txt": "Comment your age and your time.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": null,
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": {
+      "seg": 60,
+      "txt": "comment AGE + TIME"
+     },
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": null,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": [
+      {
+       "s": "h_parede",
+       "x": 520,
+       "h": 860,
+       "base": 1040
+      }
+     ]
+    }
+   },
+   {
+    "txt": "I'll read them, and I'll use them for a future video.",
+    "p": 0.3,
+    "v": {}
+   }
+  ]
+ },
+ {
+  "cena": "final",
+  "et": null,
+  "fonte": null,
+  "falas": [
+   {
+    "txt": "Same muscle. Same tendons he had at seventeen.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "SLOW \u00b7 CONTROLLED",
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": 1,
+     "c": 1,
+     "obj": null,
+     "face": null,
+     "zoom": 1.05,
+     "foco": null,
+     "arte": [
+      {
+       "s": "h_supino",
+       "x": 960,
+       "h": 760,
+       "base": 960,
+       "pulso": [
+        0.42,
+        0.35,
+        150
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "txt": "The difference is he trained like he knew it.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": null,
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": null,
+     "obj": null,
+     "face": null,
+     "zoom": 1.08,
+     "foco": null,
+     "arte": [
+      {
+       "s": "h_rosto",
+       "x": 960,
+       "h": 760,
+       "base": 1000
+      }
+     ]
+    }
+   },
+   {
+    "txt": "Muscles are what you show.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "MUSCLES:",
+     "sub": "what you SHOW",
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": null,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": [
+      {
+       "s": "r_espelho",
+       "x": 520,
+       "h": 960,
+       "base": 1040,
+       "fade": 1
+      }
+     ]
+    }
+   },
+   {
+    "txt": "Tendons are what you keep.",
+    "p": 0.5,
+    "v": {
+     "icone": null,
+     "big": "TENDONS:",
+     "sub": "what you KEEP",
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": null,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": [
+      {
+       "s": "h_cruz",
+       "x": 520,
+       "h": 920,
+       "base": 1040,
+       "pulso": [
+        0.5,
+        0.86,
+        120
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "txt": "And if you want to see who has the strongest tendons without ever stepping in a gym, watch this one next.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "NEXT",
+     "sub": "FARMERS who never lifted",
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": 1,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": null
+    }
+   }
+  ]
+ }
+]
