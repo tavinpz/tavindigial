@@ -5,7 +5,50 @@
   "fonte": null,
   "falas": [
    {
-    "txt": "His chest muscle was built last year.",
+    "txt": "His muscles are brand new. His tendons were built in high school.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "MUSCLE: NEW \u00b7 TENDON: 17",
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": 1,
+     "c": 1,
+     "obj": null,
+     "face": null,
+     "zoom": 1.06,
+     "foco": [
+      700,
+      420
+     ],
+     "arte": [
+      {
+       "s": "c_snap",
+       "x": 960,
+       "h": 1080,
+       "base": 1080,
+       "ja": 1,
+       "pulso": [
+        0.36,
+        0.42,
+        190
+       ]
+      }
+     ],
+     "imp": 1
+    }
+   },
+   {
+    "txt": "And when one pulls harder than the other can hold, this happens.",
     "p": 0,
     "v": {
      "icone": null,
@@ -25,9 +68,9 @@
      "c": null,
      "obj": null,
      "face": null,
-     "zoom": 1.04,
+     "zoom": 1.1,
      "foco": [
-      960,
+      760,
       420
      ],
      "arte": [
@@ -36,44 +79,7 @@
         "r_wsup1",
         "r_wsup2"
        ],
-       "fps": 1.2,
-       "x": 960,
-       "h": 1080,
-       "base": 1080,
-       "ja": 1
-      }
-     ]
-    }
-   },
-   {
-    "txt": "But if his tendons are like the ones scientists dated with nuclear bombs,",
-    "p": 0,
-    "v": {
-     "icone": null,
-     "big": null,
-     "sub": null,
-     "num": null,
-     "lista": null,
-     "cart": null,
-     "rank": null,
-     "barras": null,
-     "anel": null,
-     "brilho": null,
-     "figs": null,
-     "mao": null,
-     "aviso": null,
-     "bigy": null,
-     "c": null,
-     "obj": null,
-     "face": null,
-     "zoom": 1.12,
-     "foco": [
-      900,
-      380
-     ],
-     "arte": [
-      {
-       "s": "r_wsup2",
+       "fps": 1.4,
        "x": 960,
        "h": 1080,
        "base": 1080,
@@ -84,11 +90,96 @@
     }
    },
    {
-    "txt": "their core was built when he was seventeen.",
+    "txt": "Snap.",
+    "p": 0.2,
+    "v": {
+     "icone": null,
+     "big": null,
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": null,
+     "obj": null,
+     "face": null,
+     "zoom": 1.22,
+     "foco": [
+      800,
+      460
+     ],
+     "arte": [
+      {
+       "s": "r_wsup3",
+       "x": 960,
+       "h": 1080,
+       "base": 1080,
+       "ja": 1,
+       "pulso": [
+        0.41,
+        0.56,
+        220
+       ]
+      }
+     ],
+     "imp": 1
+    }
+   },
+   {
+    "txt": "Scientists proved the core of your Achilles tendon is the same one you had at seventeen.",
     "p": 0,
     "v": {
      "icone": null,
-     "big": "TENDON: AGE 17",
+     "big": "SAME TENDON SINCE 17",
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": 1,
+     "c": 1,
+     "obj": null,
+     "face": null,
+     "zoom": 1.04,
+     "foco": [
+      960,
+      540
+     ],
+     "arte": [
+      {
+       "s": "c_nuke",
+       "x": 960,
+       "h": 1080,
+       "base": 1080,
+       "ja": 1,
+       "pulso": [
+        0.33,
+        0.45,
+        220
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "txt": "Using radiation from nuclear bomb tests.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "NUCLEAR BOMBS",
      "sub": null,
      "num": null,
      "lista": null,
@@ -106,20 +197,20 @@
      "face": null,
      "zoom": 1.18,
      "foco": [
-      960,
+      620,
       420
      ],
      "arte": [
       {
-       "s": "r_wsup3",
+       "s": "c_nuke",
        "x": 960,
        "h": 1080,
        "base": 1080,
        "ja": 1,
        "pulso": [
-        0.41,
-        0.56,
-        200
+        0.33,
+        0.45,
+        260
        ]
       }
      ],
@@ -127,75 +218,12 @@
     }
    },
    {
-    "txt": "And it never got the memo.",
+    "txt": "That's why the biggest guys in your gym are the ones walking around in slings.",
     "p": 0,
     "v": {
      "icone": null,
-     "big": "MUSCLE: 1 YEAR OLD",
-     "sub": null,
-     "num": null,
-     "lista": null,
-     "cart": null,
-     "rank": null,
-     "barras": null,
-     "anel": null,
-     "brilho": null,
-     "figs": null,
-     "mao": null,
-     "aviso": null,
-     "bigy": 1,
-     "c": 1,
-     "obj": null,
-     "face": null,
-     "zoom": 1.06,
-     "foco": null,
-     "arte": [
-      {
-       "s": "r_choque",
-       "x": 960,
-       "h": 600,
-       "base": 820
-      }
-     ]
-    }
-   },
-   {
-    "txt": "Scientists proved this with radiation from nuclear bombs.",
-    "p": 0,
-    "v": {
-     "icone": null,
-     "big": null,
-     "sub": null,
-     "num": null,
-     "lista": null,
-     "cart": null,
-     "rank": null,
-     "barras": null,
-     "anel": null,
-     "brilho": null,
-     "figs": null,
-     "mao": null,
-     "aviso": null,
-     "bigy": null,
-     "c": null,
-     "obj": [
-      {
-       "t": "curva14c"
-      }
-     ],
-     "face": null,
-     "zoom": null,
-     "foco": null,
-     "arte": null
-    }
-   },
-   {
-    "txt": "And it explains why the biggest guys in your gym are the ones walking around with torn tendons.",
-    "p": 0,
-    "v": {
-     "icone": null,
-     "big": "THE BIG GUYS",
-     "sub": "are the ones TEARING",
+     "big": "THE BIGGEST GUYS",
+     "sub": "are the ones in SLINGS",
      "num": null,
      "lista": null,
      "cart": null,
@@ -222,165 +250,13 @@
       }
      ]
     }
-   }
-  ]
- },
- {
-  "cena": "promessa",
-  "et": null,
-  "fonte": null,
-  "falas": [
-   {
-    "txt": "In the next ten minutes, I'll show you the study that used Cold War bomb tests to date human tendons,",
-    "p": 0,
-    "v": {
-     "icone": null,
-     "big": "BOMBS",
-     "sub": "dated your TENDONS",
-     "num": null,
-     "lista": null,
-     "cart": null,
-     "rank": null,
-     "barras": null,
-     "anel": null,
-     "brilho": null,
-     "figs": null,
-     "mao": null,
-     "aviso": null,
-     "bigy": 1,
-     "c": 1,
-     "obj": null,
-     "face": null,
-     "zoom": null,
-     "foco": null,
-     "arte": [
-      {
-       "s": "r_cruz",
-       "x": 1420,
-       "h": 760,
-       "base": 1040
-      },
-      {
-       "s": "h_cruz",
-       "x": 480,
-       "h": 900,
-       "base": 1040
-      }
-     ]
-    }
    },
    {
-    "txt": "the numbers on who actually tears them,",
+    "txt": "Stay to the end for the one kind of training that makes tendons catch up, and a test that shows if yours already have.",
     "p": 0,
     "v": {
      "icone": null,
-     "big": "WHO TEARS",
-     "sub": "the real NUMBERS",
-     "num": null,
-     "lista": null,
-     "cart": null,
-     "rank": null,
-     "barras": null,
-     "anel": null,
-     "brilho": null,
-     "figs": null,
-     "mao": null,
-     "aviso": null,
-     "bigy": null,
-     "c": null,
-     "obj": null,
-     "face": null,
-     "zoom": null,
-     "foco": null,
-     "arte": [
-      {
-       "s": "r_dor",
-       "x": 520,
-       "h": 760,
-       "base": 1040
-      }
-     ]
-    }
-   },
-   {
-    "txt": "and the slow, boring way to make your tendons catch up with your muscles.",
-    "p": 0,
-    "v": {
-     "icone": null,
-     "big": "THE BORING FIX",
-     "sub": "that ACTUALLY works",
-     "num": null,
-     "lista": null,
-     "cart": null,
-     "rank": null,
-     "barras": null,
-     "anel": null,
-     "brilho": null,
-     "figs": null,
-     "mao": null,
-     "aviso": null,
-     "bigy": null,
-     "c": null,
-     "obj": null,
-     "face": null,
-     "zoom": null,
-     "foco": null,
-     "arte": [
-      {
-       "s": "h_parede",
-       "x": 520,
-       "h": 860,
-       "base": 1040,
-       "pulso": [
-        0.55,
-        0.62,
-        140
-       ]
-      }
-     ]
-    }
-   },
-   {
-    "txt": "Every study is on screen and in the description.",
-    "p": 0,
-    "v": {
-     "icone": null,
-     "big": null,
-     "sub": null,
-     "num": null,
-     "lista": null,
-     "cart": null,
-     "rank": null,
-     "barras": null,
-     "anel": null,
-     "brilho": null,
-     "figs": null,
-     "mao": null,
-     "aviso": null,
-     "bigy": null,
-     "c": null,
-     "obj": [
-      {
-       "t": "cartao",
-       "tit": "6 STUDIES",
-       "l": [
-        "FASEB J 2013 \u00b7 Am J Sports Med 2015",
-        "Br J Sports Med 2015 \u00b7 and 3 more"
-       ]
-      }
-     ],
-     "face": null,
-     "zoom": null,
-     "foco": null,
-     "arte": null
-    }
-   },
-   {
-    "txt": "If you have ever felt strong in the gym but your elbows or knees did not agree, this one is about you.",
-    "p": 0,
-    "v": {
-     "icone": null,
-     "big": "THIS IS YOU",
+     "big": "THE FIX + THE TEST",
      "sub": null,
      "num": null,
      "lista": null,
@@ -396,17 +272,20 @@
      "c": 1,
      "obj": null,
      "face": null,
-     "zoom": 1.08,
-     "foco": [
-      960,
-      400
-     ],
+     "zoom": 1.06,
+     "foco": null,
      "arte": [
       {
-       "s": "h_aponta",
+       "s": "c_braco",
        "x": 960,
-       "h": 960,
-       "base": 1040
+       "h": 1080,
+       "base": 1080,
+       "ja": 1,
+       "pulso": [
+        0.48,
+        0.55,
+        160
+       ]
       }
      ]
     }

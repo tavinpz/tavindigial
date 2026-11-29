@@ -11,23 +11,17 @@ SUP = ['r_wsup1', 'r_wsup2', 'r_wsup3']
 R = []
 def B(cena, falas, fonte=None): R.append({'cena': cena, 'et': None, 'fonte': fonte, 'falas': falas})
 
-# ---------------- 0:00 gancho: paga o título no 1º segundo ----------------
+# ---------------- 0:00 gancho v2 (29/11, pedido do Tavin: "o início tem que prender muito"): ----------------
+# 1º quadro = a capa (estalo), a bomba nuclear da capa aparece aos ~5 s, nada de "nos próximos 10 minutos".
+FULL = lambda s, **o: dict(s=s, x=960, h=1080, base=1080, **o)
 B('gancho', falas=[
- F("His chest muscle was built last year.", **N(arte=[dict(seq=SUP[:2], fps=1.2, x=960, h=1080, base=1080, ja=1)], zoom=1.04, foco=[960, 420])),
- F("But if his tendons are like the ones scientists dated with nuclear bombs,", **N(arte=[dict(s='r_wsup2', x=960, h=1080, base=1080, ja=1, treme=1)], zoom=1.12, foco=[900, 380])),
- F("their core was built when he was seventeen.", **N(arte=[dict(s='r_wsup3', x=960, h=1080, base=1080, ja=1, pulso=[0.41, 0.56, 200])], imp=1, zoom=1.18, foco=[960, 420], big='TENDON: AGE 17', bigy=1, c=1)),
- F("And it never got the memo.", **N(arte=[A('r_choque', 960, 600, 820)], zoom=1.06, big='MUSCLE: 1 YEAR OLD', bigy=1, c=1)),
- F("Scientists proved this with radiation from nuclear bombs.", **N(obj=[dict(t='curva14c')])),
- F("And it explains why the biggest guys in your gym are the ones walking around with torn tendons.", **N(arte=[A('r_tipoia', 520, 900, fade=1)], big='THE BIG GUYS', sub='are the ones TEARING')),
-])
-
-# ---------------- 0:20 os 4 Ps ----------------
-B('promessa', falas=[
- F("In the next ten minutes, I'll show you the study that used Cold War bomb tests to date human tendons,", **N(arte=[A('r_cruz', 1420, 760), A('h_cruz', 480, 900)], big='BOMBS', sub='dated your TENDONS', bigy=1, c=1)),
- F("the numbers on who actually tears them,", **N(arte=[A('r_dor', 520, 760)], big='WHO TEARS', sub='the real NUMBERS')),
- F("and the slow, boring way to make your tendons catch up with your muscles.", **N(arte=[A('h_parede', 520, 860, pulso=[0.55, 0.62, 140])], big='THE BORING FIX', sub='that ACTUALLY works')),
- F("Every study is on screen and in the description.", **N(obj=[dict(t='cartao', tit='6 STUDIES', l=['FASEB J 2013 · Am J Sports Med 2015', 'Br J Sports Med 2015 · and 3 more'])])),
- F("If you have ever felt strong in the gym but your elbows or knees did not agree, this one is about you.", **N(arte=[A('h_aponta', 960, 960)], zoom=1.08, foco=[960, 400], big='THIS IS YOU', bigy=1, c=1)),
+ F("His muscles are brand new. His tendons were built in high school.", **N(arte=[FULL('c_snap', ja=1, pulso=[0.36, 0.42, 190])], imp=1, zoom=1.06, foco=[700, 420], big='MUSCLE: NEW · TENDON: 17', bigy=1, c=1)),
+ F("And when one pulls harder than the other can hold, this happens.", **N(arte=[dict(seq=SUP[:2], fps=1.4, x=960, h=1080, base=1080, ja=1, treme=1)], zoom=1.1, foco=[760, 420])),
+ F("Snap.", p=0.2, **N(arte=[FULL('r_wsup3', ja=1, pulso=[0.41, 0.56, 220])], imp=1, zoom=1.22, foco=[800, 460])),
+ F("Scientists proved the core of your Achilles tendon is the same one you had at seventeen.", **N(arte=[FULL('c_nuke', ja=1, pulso=[0.33, 0.45, 220])], zoom=1.04, foco=[960, 540], big='SAME TENDON SINCE 17', bigy=1, c=1)),
+ F("Using radiation from nuclear bomb tests.", **N(arte=[FULL('c_nuke', ja=1, pulso=[0.33, 0.45, 260])], imp=1, zoom=1.18, foco=[620, 420], big='NUCLEAR BOMBS', bigy=1, c=1)),
+ F("That's why the biggest guys in your gym are the ones walking around in slings.", **N(arte=[A('r_tipoia', 520, 900, fade=1)], big='THE BIGGEST GUYS', sub='are the ones in SLINGS')),
+ F("Stay to the end for the one kind of training that makes tendons catch up, and a test that shows if yours already have.", **N(arte=[FULL('c_braco', ja=1, pulso=[0.48, 0.55, 160])], zoom=1.06, big='THE FIX + THE TEST', bigy=1, c=1)),
 ])
 
 # ---------------- 0:45 bloco 1: o estalo ----------------

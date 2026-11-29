@@ -1,17 +1,61 @@
 {
- "total": 475.211,
+ "total": 461.171,
  "blocos": [
   {
    "cena": "gancho",
    "et": null,
    "fonte": null,
-   "ini": 0.6,
-   "fim": 21.408,
+   "ini": 0.15,
+   "fim": 29.557,
    "falas": [
     {
-     "t": 0.6,
-     "d": 1.872,
-     "txt": "His chest muscle was built last year.",
+     "t": 0.15,
+     "d": 3.568,
+     "txt": "His muscles are brand new. His tendons were built in high school.",
+     "v": {
+      "icone": null,
+      "big": "MUSCLE: NEW · TENDON: 17",
+      "sub": null,
+      "num": null,
+      "lista": null,
+      "cart": null,
+      "rank": null,
+      "barras": null,
+      "anel": null,
+      "brilho": null,
+      "figs": null,
+      "mao": null,
+      "aviso": null,
+      "bigy": 1,
+      "c": 1,
+      "obj": null,
+      "face": null,
+      "zoom": 1.06,
+      "foco": [
+       700,
+       420
+      ],
+      "arte": [
+       {
+        "s": "c_snap",
+        "x": 960,
+        "h": 1080,
+        "base": 1080,
+        "ja": 1,
+        "pulso": [
+         0.36,
+         0.42,
+         190
+        ]
+       }
+      ],
+      "imp": 1
+     }
+    },
+    {
+     "t": 4.138,
+     "d": 3.153,
+     "txt": "And when one pulls harder than the other can hold, this happens.",
      "v": {
       "icone": null,
       "big": null,
@@ -30,9 +74,9 @@
       "c": null,
       "obj": null,
       "face": null,
-      "zoom": 1.04,
+      "zoom": 1.1,
       "foco": [
-       960,
+       760,
        420
       ],
       "arte": [
@@ -41,45 +85,7 @@
          "r_wsup1",
          "r_wsup2"
         ],
-        "fps": 1.2,
-        "x": 960,
-        "h": 1080,
-        "base": 1080,
-        "ja": 1
-       }
-      ]
-     }
-    },
-    {
-     "t": 2.892,
-     "d": 4.019,
-     "txt": "But if his tendons are like the ones scientists dated with nuclear bombs,",
-     "v": {
-      "icone": null,
-      "big": null,
-      "sub": null,
-      "num": null,
-      "lista": null,
-      "cart": null,
-      "rank": null,
-      "barras": null,
-      "anel": null,
-      "brilho": null,
-      "figs": null,
-      "mao": null,
-      "aviso": null,
-      "bigy": null,
-      "c": null,
-      "obj": null,
-      "face": null,
-      "zoom": 1.12,
-      "foco": [
-       900,
-       380
-      ],
-      "arte": [
-       {
-        "s": "r_wsup2",
+        "fps": 1.4,
         "x": 960,
         "h": 1080,
         "base": 1080,
@@ -90,12 +96,99 @@
      }
     },
     {
-     "t": 7.161,
-     "d": 1.996,
-     "txt": "their core was built when he was seventeen.",
+     "t": 7.711,
+     "d": 0.578,
+     "txt": "Snap.",
      "v": {
       "icone": null,
-      "big": "TENDON: AGE 17",
+      "big": null,
+      "sub": null,
+      "num": null,
+      "lista": null,
+      "cart": null,
+      "rank": null,
+      "barras": null,
+      "anel": null,
+      "brilho": null,
+      "figs": null,
+      "mao": null,
+      "aviso": null,
+      "bigy": null,
+      "c": null,
+      "obj": null,
+      "face": null,
+      "zoom": 1.22,
+      "foco": [
+       800,
+       460
+      ],
+      "arte": [
+       {
+        "s": "r_wsup3",
+        "x": 960,
+        "h": 1080,
+        "base": 1080,
+        "ja": 1,
+        "pulso": [
+         0.41,
+         0.56,
+         220
+        ]
+       }
+      ],
+      "imp": 1
+     }
+    },
+    {
+     "t": 8.91,
+     "d": 5.275,
+     "txt": "Scientists proved the core of your Achilles tendon is the same one you had at seventeen.",
+     "v": {
+      "icone": null,
+      "big": "SAME TENDON SINCE 17",
+      "sub": null,
+      "num": null,
+      "lista": null,
+      "cart": null,
+      "rank": null,
+      "barras": null,
+      "anel": null,
+      "brilho": null,
+      "figs": null,
+      "mao": null,
+      "aviso": null,
+      "bigy": 1,
+      "c": 1,
+      "obj": null,
+      "face": null,
+      "zoom": 1.04,
+      "foco": [
+       960,
+       540
+      ],
+      "arte": [
+       {
+        "s": "c_nuke",
+        "x": 960,
+        "h": 1080,
+        "base": 1080,
+        "ja": 1,
+        "pulso": [
+         0.33,
+         0.45,
+         220
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "t": 14.605,
+     "d": 2.441,
+     "txt": "Using radiation from nuclear bomb tests.",
+     "v": {
+      "icone": null,
+      "big": "NUCLEAR BOMBS",
       "sub": null,
       "num": null,
       "lista": null,
@@ -113,20 +206,20 @@
       "face": null,
       "zoom": 1.18,
       "foco": [
-       960,
+       620,
        420
       ],
       "arte": [
        {
-        "s": "r_wsup3",
+        "s": "c_nuke",
         "x": 960,
         "h": 1080,
         "base": 1080,
         "ja": 1,
         "pulso": [
-         0.41,
-         0.56,
-         200
+         0.33,
+         0.45,
+         260
         ]
        }
       ],
@@ -134,78 +227,13 @@
      }
     },
     {
-     "t": 9.577,
-     "d": 1.267,
-     "txt": "And it never got the memo.",
+     "t": 17.466,
+     "d": 4.223,
+     "txt": "That's why the biggest guys in your gym are the ones walking around in slings.",
      "v": {
       "icone": null,
-      "big": "MUSCLE: 1 YEAR OLD",
-      "sub": null,
-      "num": null,
-      "lista": null,
-      "cart": null,
-      "rank": null,
-      "barras": null,
-      "anel": null,
-      "brilho": null,
-      "figs": null,
-      "mao": null,
-      "aviso": null,
-      "bigy": 1,
-      "c": 1,
-      "obj": null,
-      "face": null,
-      "zoom": 1.06,
-      "foco": null,
-      "arte": [
-       {
-        "s": "r_choque",
-        "x": 960,
-        "h": 600,
-        "base": 820
-       }
-      ]
-     }
-    },
-    {
-     "t": 11.264,
-     "d": 3.31,
-     "txt": "Scientists proved this with radiation from nuclear bombs.",
-     "v": {
-      "icone": null,
-      "big": null,
-      "sub": null,
-      "num": null,
-      "lista": null,
-      "cart": null,
-      "rank": null,
-      "barras": null,
-      "anel": null,
-      "brilho": null,
-      "figs": null,
-      "mao": null,
-      "aviso": null,
-      "bigy": null,
-      "c": null,
-      "obj": [
-       {
-        "t": "curva14c"
-       }
-      ],
-      "face": null,
-      "zoom": null,
-      "foco": null,
-      "arte": null
-     }
-    },
-    {
-     "t": 14.994,
-     "d": 5.494,
-     "txt": "And it explains why the biggest guys in your gym are the ones walking around with torn tendons.",
-     "v": {
-      "icone": null,
-      "big": "THE BIG GUYS",
-      "sub": "are the ones TEARING",
+      "big": "THE BIGGEST GUYS",
+      "sub": "are the ones in SLINGS",
       "num": null,
       "lista": null,
       "cart": null,
@@ -232,172 +260,14 @@
        }
       ]
      }
-    }
-   ]
-  },
-  {
-   "cena": "promessa",
-   "et": null,
-   "fonte": null,
-   "ini": 21.408,
-   "fim": 43.596,
-   "falas": [
-    {
-     "t": 21.408,
-     "d": 5.725,
-     "txt": "In the next ten minutes, I'll show you the study that used Cold War bomb tests to date human tendons,",
-     "v": {
-      "icone": null,
-      "big": "BOMBS",
-      "sub": "dated your TENDONS",
-      "num": null,
-      "lista": null,
-      "cart": null,
-      "rank": null,
-      "barras": null,
-      "anel": null,
-      "brilho": null,
-      "figs": null,
-      "mao": null,
-      "aviso": null,
-      "bigy": 1,
-      "c": 1,
-      "obj": null,
-      "face": null,
-      "zoom": null,
-      "foco": null,
-      "arte": [
-       {
-        "s": "r_cruz",
-        "x": 1420,
-        "h": 760,
-        "base": 1040
-       },
-       {
-        "s": "h_cruz",
-        "x": 480,
-        "h": 900,
-        "base": 1040
-       }
-      ]
-     }
     },
     {
-     "t": 27.383,
-     "d": 1.848,
-     "txt": "the numbers on who actually tears them,",
+     "t": 22.11,
+     "d": 6.527,
+     "txt": "Stay to the end for the one kind of training that makes tendons catch up, and a test that shows if yours already have.",
      "v": {
       "icone": null,
-      "big": "WHO TEARS",
-      "sub": "the real NUMBERS",
-      "num": null,
-      "lista": null,
-      "cart": null,
-      "rank": null,
-      "barras": null,
-      "anel": null,
-      "brilho": null,
-      "figs": null,
-      "mao": null,
-      "aviso": null,
-      "bigy": null,
-      "c": null,
-      "obj": null,
-      "face": null,
-      "zoom": null,
-      "foco": null,
-      "arte": [
-       {
-        "s": "r_dor",
-        "x": 520,
-        "h": 760,
-        "base": 1040
-       }
-      ]
-     }
-    },
-    {
-     "t": 29.48,
-     "d": 3.767,
-     "txt": "and the slow, boring way to make your tendons catch up with your muscles.",
-     "v": {
-      "icone": null,
-      "big": "THE BORING FIX",
-      "sub": "that ACTUALLY works",
-      "num": null,
-      "lista": null,
-      "cart": null,
-      "rank": null,
-      "barras": null,
-      "anel": null,
-      "brilho": null,
-      "figs": null,
-      "mao": null,
-      "aviso": null,
-      "bigy": null,
-      "c": null,
-      "obj": null,
-      "face": null,
-      "zoom": null,
-      "foco": null,
-      "arte": [
-       {
-        "s": "h_parede",
-        "x": 520,
-        "h": 860,
-        "base": 1040,
-        "pulso": [
-         0.55,
-         0.62,
-         140
-        ]
-       }
-      ]
-     }
-    },
-    {
-     "t": 33.667,
-     "d": 2.565,
-     "txt": "Every study is on screen and in the description.",
-     "v": {
-      "icone": null,
-      "big": null,
-      "sub": null,
-      "num": null,
-      "lista": null,
-      "cart": null,
-      "rank": null,
-      "barras": null,
-      "anel": null,
-      "brilho": null,
-      "figs": null,
-      "mao": null,
-      "aviso": null,
-      "bigy": null,
-      "c": null,
-      "obj": [
-       {
-        "t": "cartao",
-        "tit": "6 STUDIES",
-        "l": [
-         "FASEB J 2013 · Am J Sports Med 2015",
-         "Br J Sports Med 2015 · and 3 more"
-        ]
-       }
-      ],
-      "face": null,
-      "zoom": null,
-      "foco": null,
-      "arte": null
-     }
-    },
-    {
-     "t": 36.652,
-     "d": 6.024,
-     "txt": "If you have ever felt strong in the gym but your elbows or knees did not agree, this one is about you.",
-     "v": {
-      "icone": null,
-      "big": "THIS IS YOU",
+      "big": "THE FIX + THE TEST",
       "sub": null,
       "num": null,
       "lista": null,
@@ -413,17 +283,20 @@
       "c": 1,
       "obj": null,
       "face": null,
-      "zoom": 1.08,
-      "foco": [
-       960,
-       400
-      ],
+      "zoom": 1.06,
+      "foco": null,
       "arte": [
        {
-        "s": "h_aponta",
+        "s": "c_braco",
         "x": 960,
-        "h": 960,
-        "base": 1040
+        "h": 1080,
+        "base": 1080,
+        "ja": 1,
+        "pulso": [
+         0.48,
+         0.55,
+         160
+        ]
        }
       ]
      }
@@ -434,11 +307,11 @@
    "cena": "estalo",
    "et": null,
    "fonte": "Stefanou et al., 2023 · BMC Musculoskeletal Disorders",
-   "ini": 43.596,
-   "fim": 102.937,
+   "ini": 29.557,
+   "fim": 88.897,
    "falas": [
     {
-     "t": 43.596,
+     "t": 29.557,
      "d": 1.594,
      "txt": "Here is where it usually happens.",
      "v": {
@@ -472,7 +345,7 @@
      }
     },
     {
-     "t": 45.611,
+     "t": 31.571,
      "d": 1.749,
      "txt": "The bottom of a heavy bench press.",
      "v": {
@@ -509,7 +382,7 @@
      }
     },
     {
-     "t": 47.78,
+     "t": 33.74,
      "d": 5.923,
      "txt": "The bar is lowest, the chest is stretched, and the muscle is pushing back while it is still being pulled apart.",
      "v": {
@@ -549,7 +422,7 @@
      }
     },
     {
-     "t": 54.323,
+     "t": 40.284,
      "d": 5.926,
      "txt": "Doctors in Greece published six of these cases in 2023. Six bodybuilders.",
      "v": {
@@ -585,7 +458,7 @@
      }
     },
     {
-     "t": 60.669,
+     "t": 46.629,
      "d": 3.673,
      "txt": "All six tore the tendon right where it attaches to the arm bone.",
      "v": {
@@ -625,7 +498,7 @@
      }
     },
     {
-     "t": 64.762,
+     "t": 50.722,
      "d": 5.499,
      "txt": "And they note this injury is becoming more common, mostly because more people are lifting heavy.",
      "v": {
@@ -652,7 +525,7 @@
      }
     },
     {
-     "t": 70.681,
+     "t": 56.641,
      "d": 5.579,
      "txt": "Every one of them needed surgery. Anchors screwed into the bone to hold the tendon back in place.",
      "v": {
@@ -687,7 +560,7 @@
      }
     },
     {
-     "t": 76.68,
+     "t": 62.64,
      "d": 4.073,
      "txt": "On average, it took them more than five months to get back to full training.",
      "v": {
@@ -718,7 +591,7 @@
      }
     },
     {
-     "t": 81.173,
+     "t": 67.133,
      "d": 1.484,
      "txt": "Five months. For one rep.",
      "v": {
@@ -752,7 +625,7 @@
      }
     },
     {
-     "t": 83.377,
+     "t": 69.338,
      "d": 1.467,
      "txt": "And here is the strange part.",
      "v": {
@@ -786,7 +659,7 @@
      }
     },
     {
-     "t": 85.265,
+     "t": 71.225,
      "d": 4.263,
      "txt": "These were not weak men. Their muscles were huge. Their muscles did not fail.",
      "v": {
@@ -820,7 +693,7 @@
      }
     },
     {
-     "t": 89.948,
+     "t": 75.908,
      "d": 2.095,
      "txt": "The muscle was strong enough to lift the bar.",
      "v": {
@@ -854,7 +727,7 @@
      }
     },
     {
-     "t": 92.463,
+     "t": 78.423,
      "d": 3.571,
      "txt": "The thing that broke was the cable connecting that muscle to the bone.",
      "v": {
@@ -895,7 +768,7 @@
      }
     },
     {
-     "t": 96.454,
+     "t": 82.414,
      "d": 1.894,
      "txt": "So why the tendon? Why not the muscle?",
      "v": {
@@ -929,7 +802,7 @@
      }
     },
     {
-     "t": 98.768,
+     "t": 84.728,
      "d": 2.948,
      "txt": "Because the muscle and the tendon are not the same age.",
      "v": {
@@ -961,11 +834,11 @@
    "cena": "bombas",
    "et": null,
    "fonte": "Heinemeier et al., 2013 · FASEB Journal",
-   "ini": 102.937,
-   "fim": 191.839,
+   "ini": 88.897,
+   "fim": 177.799,
    "falas": [
     {
-     "t": 102.937,
+     "t": 88.897,
      "d": 6.607,
      "txt": "Between 1955 and 1963, countries tested nuclear bombs above ground.",
      "v": {
@@ -996,7 +869,7 @@
      }
     },
     {
-     "t": 109.963,
+     "t": 95.924,
      "d": 5.542,
      "txt": "Those tests nearly doubled the amount of a rare kind of carbon, carbon fourteen, in the air.",
      "v": {
@@ -1027,7 +900,7 @@
      }
     },
     {
-     "t": 115.926,
+     "t": 101.886,
      "d": 3.436,
      "txt": "Plants absorbed it. Animals ate the plants. People ate both.",
      "v": {
@@ -1062,7 +935,7 @@
      }
     },
     {
-     "t": 119.782,
+     "t": 105.742,
      "d": 3.889,
      "txt": "So every tissue your body built in those years got a little time stamp.",
      "v": {
@@ -1102,7 +975,7 @@
      }
     },
     {
-     "t": 124.091,
+     "t": 110.051,
      "d": 5.683,
      "txt": "In 2013, a team in Denmark used that time stamp on human Achilles tendons.",
      "v": {
@@ -1138,7 +1011,7 @@
      }
     },
     {
-     "t": 130.194,
+     "t": 116.154,
      "d": 3.669,
      "txt": "They expected to find tissue that had been replaced over the years.",
      "v": {
@@ -1177,7 +1050,7 @@
      }
     },
     {
-     "t": 134.282,
+     "t": 120.243,
      "d": 1.116,
      "txt": "They found the opposite.",
      "v": {
@@ -1205,7 +1078,7 @@
      }
     },
     {
-     "t": 136.018,
+     "t": 121.978,
      "d": 3.983,
      "txt": "The core of the tendon carried the carbon level from when the person was young.",
      "v": {
@@ -1238,7 +1111,7 @@
      }
     },
     {
-     "t": 140.421,
+     "t": 126.381,
      "d": 2.122,
      "txt": "Roughly the first seventeen years of life.",
      "v": {
@@ -1269,7 +1142,7 @@
      }
     },
     {
-     "t": 142.963,
+     "t": 128.923,
      "d": 5.766,
      "txt": "In other words, the core of your Achilles tendon is basically the same tissue you had as a teenager.",
      "v": {
@@ -1314,7 +1187,7 @@
      }
     },
     {
-     "t": 149.149,
+     "t": 135.11,
      "d": 3.702,
      "txt": "Muscle was different. Muscle samples showed continuous renewal.",
      "v": {
@@ -1348,7 +1221,7 @@
      }
     },
     {
-     "t": 153.272,
+     "t": 139.232,
      "d": 3.496,
      "txt": "Your muscle keeps rebuilding itself. The tendon core does not.",
      "v": {
@@ -1390,7 +1263,7 @@
      }
     },
     {
-     "t": 157.188,
+     "t": 143.148,
      "d": 1.17,
      "txt": "Think about what that means.",
      "v": {
@@ -1424,7 +1297,7 @@
      }
     },
     {
-     "t": 158.778,
+     "t": 144.739,
      "d": 3.184,
      "txt": "Your tendon core is laid down while you are growing taller.",
      "v": {
@@ -1458,7 +1331,7 @@
      }
     },
     {
-     "t": 162.382,
+     "t": 148.342,
      "d": 2.53,
      "txt": "Once you stop growing, it is basically finished.",
      "v": {
@@ -1492,7 +1365,7 @@
      }
     },
     {
-     "t": 165.332,
+     "t": 151.293,
      "d": 5.823,
      "txt": "Everything you add later, all the muscle, all the strength, has to pull on a cable you built as a kid.",
      "v": {
@@ -1532,7 +1405,7 @@
      }
     },
     {
-     "t": 171.576,
+     "t": 157.536,
      "d": 4.207,
      "txt": "That is also why the researchers think tendon injuries heal so slowly.",
      "v": {
@@ -1567,7 +1440,7 @@
      }
     },
     {
-     "t": 176.202,
+     "t": 162.162,
      "d": 3.267,
      "txt": "There is almost no renewal going on in there to begin with.",
      "v": {
@@ -1594,7 +1467,7 @@
      }
     },
     {
-     "t": 179.889,
+     "t": 165.849,
      "d": 3.897,
      "txt": "So picture the guy in the gym with two years of serious muscle growth.",
      "v": {
@@ -1629,7 +1502,7 @@
      }
     },
     {
-     "t": 184.207,
+     "t": 170.167,
      "d": 2.293,
      "txt": "Thirty years old. Bigger than he has ever been.",
      "v": {
@@ -1663,7 +1536,7 @@
      }
     },
     {
-     "t": 186.92,
+     "t": 172.88,
      "d": 3.699,
      "txt": "Pulling with that body on tendons whose core he built in high school.",
      "v": {
@@ -1710,11 +1583,11 @@
    "cena": "velocidade",
    "et": null,
    "fonte": "Mersmann et al., 2017 · Frontiers in Physiology",
-   "ini": 191.839,
-   "fim": 235.943,
+   "ini": 177.799,
+   "fim": 221.903,
    "falas": [
     {
-     "t": 191.839,
+     "t": 177.799,
      "d": 3.352,
      "txt": "That would be fine if muscles and tendons grew at the same speed.",
      "v": {
@@ -1741,7 +1614,7 @@
      }
     },
     {
-     "t": 195.611,
+     "t": 181.571,
      "d": 0.708,
      "txt": "They don't.",
      "v": {
@@ -1769,7 +1642,7 @@
      }
     },
     {
-     "t": 196.739,
+     "t": 182.699,
      "d": 2.689,
      "txt": "When you start lifting, your strength jumps in weeks.",
      "v": {
@@ -1811,13 +1684,13 @@
      }
     },
     {
-     "t": 199.848,
+     "t": 185.808,
      "d": 3.237,
      "txt": "Part of that is your nervous system, part is muscle growth.",
      "v": {}
     },
     {
-     "t": 203.505,
+     "t": 189.465,
      "d": 3.713,
      "txt": "Tendons can get stronger too, but their adaptation is much slower.",
      "v": {
@@ -1856,7 +1729,7 @@
      }
     },
     {
-     "t": 207.638,
+     "t": 193.598,
      "d": 1.571,
      "txt": "Researchers call it an imbalance.",
      "v": {
@@ -1892,7 +1765,7 @@
      }
     },
     {
-     "t": 209.629,
+     "t": 195.589,
      "d": 3.769,
      "txt": "For a while, your muscle can pull harder than your tendon is ready for.",
      "v": {
@@ -1933,7 +1806,7 @@
      }
     },
     {
-     "t": 213.818,
+     "t": 199.778,
      "d": 2.204,
      "txt": "The same review looked at teenage athletes.",
      "v": {
@@ -1967,7 +1840,7 @@
      }
     },
     {
-     "t": 216.442,
+     "t": 202.402,
      "d": 4.684,
      "txt": "During growth spurts, their muscles get stronger fast and their tendons fall behind.",
      "v": {
@@ -2006,7 +1879,7 @@
      }
     },
     {
-     "t": 221.546,
+     "t": 207.507,
      "d": 3.878,
      "txt": "And that is exactly when tendon pain shows up most in youth sports.",
      "v": {
@@ -2033,7 +1906,7 @@
      }
     },
     {
-     "t": 225.845,
+     "t": 211.805,
      "d": 5.325,
      "txt": "Most adults never notice the gap. They get a sore elbow, a cranky knee, and they keep training.",
      "v": {
@@ -2076,7 +1949,7 @@
      }
     },
     {
-     "t": 231.59,
+     "t": 217.55,
      "d": 3.133,
      "txt": "But now imagine you speed up only one side of that race.",
      "v": {
@@ -2116,11 +1989,11 @@
    "cena": "atalho",
    "et": null,
    "fonte": "Kanayama et al., 2015 · American Journal of Sports Medicine",
-   "ini": 235.943,
-   "fim": 305.846,
+   "ini": 221.903,
+   "fim": 291.806,
    "falas": [
     {
-     "t": 235.943,
+     "t": 221.903,
      "d": 1.841,
      "txt": "That is exactly what steroids do.",
      "v": {
@@ -2159,7 +2032,7 @@
      }
     },
     {
-     "t": 238.204,
+     "t": 224.164,
      "d": 2.308,
      "txt": "They make muscle grow far faster than normal.",
      "v": {
@@ -2193,7 +2066,7 @@
      }
     },
     {
-     "t": 240.932,
+     "t": 226.892,
      "d": 3.535,
      "txt": "And researchers wanted to know what happens to the tendons attached to it.",
      "v": {
@@ -2220,7 +2093,7 @@
      }
     },
     {
-     "t": 244.887,
+     "t": 230.847,
      "d": 3.413,
      "txt": "They interviewed 142 experienced bodybuilders.",
      "v": {
@@ -2256,13 +2129,13 @@
      }
     },
     {
-     "t": 248.72,
+     "t": 234.68,
      "d": 4.317,
      "txt": "88 had used steroids for at least two years. 54 never had.",
      "v": {}
     },
     {
-     "t": 253.457,
+     "t": 239.418,
      "d": 4.633,
      "txt": "Among the users, 22 percent had ruptured at least one tendon in their life.",
      "v": {
@@ -2298,7 +2171,7 @@
      }
     },
     {
-     "t": 258.51,
+     "t": 244.47,
      "d": 1.868,
      "txt": "Among the non users, 6 percent.",
      "v": {
@@ -2339,7 +2212,7 @@
      }
     },
     {
-     "t": 260.798,
+     "t": 246.758,
      "d": 5.824,
      "txt": "After the researchers adjusted for time, the risk of a first rupture was about nine times higher.",
      "v": {
@@ -2371,7 +2244,7 @@
      }
     },
     {
-     "t": 267.042,
+     "t": 253.003,
      "d": 1.489,
      "txt": "Some men had torn more than one.",
      "v": {
@@ -2406,7 +2279,7 @@
      }
     },
     {
-     "t": 268.952,
+     "t": 254.912,
      "d": 1.33,
      "txt": "The muscle got a shortcut.",
      "v": {
@@ -2440,7 +2313,7 @@
      }
     },
     {
-     "t": 270.701,
+     "t": 256.662,
      "d": 1.071,
      "txt": "The tendon did not.",
      "v": {
@@ -2481,7 +2354,7 @@
      }
     },
     {
-     "t": 272.493,
+     "t": 258.453,
      "d": 3.131,
      "txt": "Now, before you relax because you have never touched steroids.",
      "v": {
@@ -2518,7 +2391,7 @@
      }
     },
     {
-     "t": 276.044,
+     "t": 262.004,
      "d": 2.453,
      "txt": "Go back to those six torn chests from Greece.",
      "v": {
@@ -2557,7 +2430,7 @@
      }
     },
     {
-     "t": 278.918,
+     "t": 264.878,
      "d": 2.157,
      "txt": "At least two of those men had never used them.",
      "v": {
@@ -2584,7 +2457,7 @@
      }
     },
     {
-     "t": 281.495,
+     "t": 267.455,
      "d": 5.786,
      "txt": "And in the American study, six percent of the natural bodybuilders still tore a tendon at some point.",
      "v": {
@@ -2626,7 +2499,7 @@
      }
     },
     {
-     "t": 287.701,
+     "t": 273.661,
      "d": 2.676,
      "txt": "Steroids make the gap bigger. They do not create it.",
      "v": {
@@ -2653,7 +2526,7 @@
      }
     },
     {
-     "t": 290.797,
+     "t": 276.757,
      "d": 6.313,
      "txt": "Anyone who adds muscle faster than their tendons can follow is playing the same game, just with better odds.",
      "v": {
@@ -2688,7 +2561,7 @@
      }
     },
     {
-     "t": 297.53,
+     "t": 283.49,
      "d": 3.594,
      "txt": "The fastest way to lose that game is to train only for the mirror.",
      "v": {
@@ -2723,7 +2596,7 @@
      }
     },
     {
-     "t": 301.544,
+     "t": 287.505,
      "d": 3.082,
      "txt": "Big pump, fast reps, chasing the next plate every week.",
      "v": {
@@ -2763,11 +2636,11 @@
    "cena": "canal",
    "et": null,
    "fonte": null,
-   "ini": 305.846,
-   "fim": 327.427,
+   "ini": 291.806,
+   "fim": 313.388,
    "falas": [
     {
-     "t": 305.846,
+     "t": 291.806,
      "d": 3.471,
      "txt": "This whole channel is about strength that does not show up in the mirror.",
      "v": {
@@ -2801,7 +2674,7 @@
      }
     },
     {
-     "t": 309.737,
+     "t": 295.698,
      "d": 3.706,
      "txt": "Grip. Tendons. The stuff that keeps old farmers strong at seventy.",
      "v": {
@@ -2836,7 +2709,7 @@
      }
     },
     {
-     "t": 313.863,
+     "t": 299.824,
      "d": 4.198,
      "txt": "If that is the kind of strong you want, subscribing is how you get the next one.",
      "v": {
@@ -2867,7 +2740,7 @@
      }
     },
     {
-     "t": 318.481,
+     "t": 304.441,
      "d": 2.855,
      "txt": "So if the core of your tendon is frozen at seventeen…",
      "v": {
@@ -2901,13 +2774,13 @@
      }
     },
     {
-     "t": 321.586,
+     "t": 307.546,
      "d": 1.827,
      "txt": "is there anything you can actually do?",
      "v": {}
     },
     {
-     "t": 323.833,
+     "t": 309.793,
      "d": 2.275,
      "txt": "Or are you just stuck with what you built as a kid?",
      "v": {
@@ -2946,11 +2819,11 @@
    "cena": "virada",
    "et": null,
    "fonte": "Bohm, Mersmann & Arampatzis, 2015 · Sports Medicine Open",
-   "ini": 327.427,
-   "fim": 376.858,
+   "ini": 313.388,
+   "fim": 362.818,
    "falas": [
     {
-     "t": 327.427,
+     "t": 313.388,
      "d": 1.722,
      "txt": "Here is the part most people miss.",
      "v": {
@@ -2989,7 +2862,7 @@
      }
     },
     {
-     "t": 329.57,
+     "t": 315.53,
      "d": 3.291,
      "txt": "The core does not get replaced. But the tendon is not dead.",
      "v": {
@@ -3017,7 +2890,7 @@
      }
     },
     {
-     "t": 333.281,
+     "t": 319.241,
      "d": 3.721,
      "txt": "A big review pulled together 27 studies on healthy adults.",
      "v": {
@@ -3053,7 +2926,7 @@
      }
     },
     {
-     "t": 337.422,
+     "t": 323.383,
      "d": 2.561,
      "txt": "Tendons did get stiffer and stronger with training.",
      "v": {
@@ -3092,7 +2965,7 @@
      }
     },
     {
-     "t": 340.403,
+     "t": 326.363,
      "d": 2.656,
      "txt": "The material itself changed, not just the size.",
      "v": {
@@ -3119,7 +2992,7 @@
      }
     },
     {
-     "t": 343.479,
+     "t": 329.44,
      "d": 2.46,
      "txt": "Stiffer sounds bad, but for a tendon it is good.",
      "v": {
@@ -3146,7 +3019,7 @@
      }
     },
     {
-     "t": 346.359,
+     "t": 332.32,
      "d": 2.672,
      "txt": "A stiffer tendon stretches less under the same load.",
      "v": {
@@ -3188,7 +3061,7 @@
      }
     },
     {
-     "t": 349.452,
+     "t": 335.412,
      "d": 3.317,
      "txt": "Less stretch means it is further away from the point where it fails.",
      "v": {
@@ -3215,7 +3088,7 @@
      }
     },
     {
-     "t": 353.188,
+     "t": 339.149,
      "d": 3.586,
      "txt": "So even if the core is old, the tendon can still be upgraded.",
      "v": {
@@ -3254,7 +3127,7 @@
      }
     },
     {
-     "t": 357.194,
+     "t": 343.154,
      "d": 2.338,
      "txt": "But one factor mattered more than everything else.",
      "v": {
@@ -3281,7 +3154,7 @@
      }
     },
     {
-     "t": 359.952,
+     "t": 345.912,
      "d": 1.52,
      "txt": "How hard the tendon was loaded.",
      "v": {
@@ -3309,7 +3182,7 @@
      }
     },
     {
-     "t": 361.893,
+     "t": 347.853,
      "d": 1.963,
      "txt": "Light, fast reps barely moved the needle.",
      "v": {
@@ -3336,7 +3209,7 @@
      }
     },
     {
-     "t": 364.275,
+     "t": 350.235,
      "d": 1.599,
      "txt": "High loads, held long enough, did.",
      "v": {
@@ -3370,7 +3243,7 @@
      }
     },
     {
-     "t": 366.294,
+     "t": 352.254,
      "d": 3.213,
      "txt": "And it took time. The authors recommend more than twelve weeks.",
      "v": {
@@ -3413,7 +3286,7 @@
      }
     },
     {
-     "t": 369.927,
+     "t": 355.888,
      "d": 2.308,
      "txt": "That is the opposite of what the mirror rewards.",
      "v": {
@@ -3448,7 +3321,7 @@
      }
     },
     {
-     "t": 372.655,
+     "t": 358.615,
      "d": 2.882,
      "txt": "The mirror rewards pump. Tendons reward patience.",
      "v": {
@@ -3495,11 +3368,11 @@
    "cena": "fazer",
    "et": null,
    "fonte": "Rio et al., 2015 · British Journal of Sports Medicine",
-   "ini": 376.858,
-   "fim": 441.246,
+   "ini": 362.818,
+   "fim": 427.206,
    "falas": [
     {
-     "t": 376.858,
+     "t": 362.818,
      "d": 1.94,
      "txt": "So what does that look like in real life?",
      "v": {
@@ -3526,7 +3399,7 @@
      }
     },
     {
-     "t": 379.218,
+     "t": 365.178,
      "d": 1.058,
      "txt": "One. Heavy holds.",
      "v": {
@@ -3560,7 +3433,7 @@
      }
     },
     {
-     "t": 380.695,
+     "t": 366.656,
      "d": 6.907,
      "txt": "Instead of only bouncing reps, add slow reps and holds where the tendon stays under heavy tension for a few seconds.",
      "v": {
@@ -3599,7 +3472,7 @@
      }
     },
     {
-     "t": 388.023,
+     "t": 373.983,
      "d": 8.254,
      "txt": "In a 2015 study on athletes with knee tendon pain, holding a heavy contraction for 45 seconds, five times,",
      "v": {
@@ -3635,7 +3508,7 @@
      }
     },
     {
-     "t": 396.526,
+     "t": 382.486,
      "d": 6.639,
      "txt": "cut their pain from about seven out of ten to almost zero, and the relief lasted at least 45 minutes.",
      "v": {
@@ -3676,7 +3549,7 @@
      }
     },
     {
-     "t": 403.585,
+     "t": 389.545,
      "d": 6.462,
      "txt": "That was a small study and it measured pain, not tendon growth. But it shows how tendons respond to holds.",
      "v": {
@@ -3703,7 +3576,7 @@
      }
     },
     {
-     "t": 410.467,
+     "t": 396.427,
      "d": 1.248,
      "txt": "Wall sits for your knees.",
      "v": {
@@ -3742,7 +3615,7 @@
      }
     },
     {
-     "t": 412.135,
+     "t": 398.095,
      "d": 1.788,
      "txt": "Dead hangs for your elbows and grip.",
      "v": {
@@ -3776,7 +3649,7 @@
      }
     },
     {
-     "t": 414.343,
+     "t": 400.303,
      "d": 2.4,
      "txt": "Calf raises held at the top for your Achilles.",
      "v": {
@@ -3815,7 +3688,7 @@
      }
     },
     {
-     "t": 417.163,
+     "t": 403.124,
      "d": 2.911,
      "txt": "Hard enough that the last ten seconds are a real fight.",
      "v": {
@@ -3850,7 +3723,7 @@
      }
     },
     {
-     "t": 420.494,
+     "t": 406.455,
      "d": 2.194,
      "txt": "Two. Add weight slower than your muscles want to.",
      "v": {
@@ -3877,7 +3750,7 @@
      }
     },
     {
-     "t": 423.109,
+     "t": 409.069,
      "d": 2.37,
      "txt": "Your muscles feel ready before your tendons are.",
      "v": {
@@ -3911,7 +3784,7 @@
      }
     },
     {
-     "t": 425.899,
+     "t": 411.859,
      "d": 1.487,
      "txt": "Three. Give it months, not weeks.",
      "v": {
@@ -3954,7 +3827,7 @@
      }
     },
     {
-     "t": 427.806,
+     "t": 413.766,
      "d": 2.722,
      "txt": "Twelve weeks is the minimum the research points to.",
      "v": {
@@ -3985,7 +3858,7 @@
      }
     },
     {
-     "t": 430.948,
+     "t": 416.908,
      "d": 4.148,
      "txt": "Four. Pain that comes back in the same spot is a signal, not a challenge.",
      "v": {
@@ -4019,7 +3892,7 @@
      }
     },
     {
-     "t": 435.516,
+     "t": 421.477,
      "d": 4.81,
      "txt": "If a tendon hurts for weeks, talk to a physio or a doctor before you push through it.",
      "v": {
@@ -4051,11 +3924,11 @@
    "cena": "teste",
    "et": null,
    "fonte": null,
-   "ini": 441.246,
-   "fim": 455.148,
+   "ini": 427.206,
+   "fim": 441.108,
    "falas": [
     {
-     "t": 441.246,
+     "t": 427.206,
      "d": 2.06,
      "txt": "Want to know where your tendons are right now?",
      "v": {
@@ -4092,7 +3965,7 @@
      }
     },
     {
-     "t": 443.726,
+     "t": 429.686,
      "d": 3.387,
      "txt": "Try a wall sit. Back flat on the wall, knees at ninety degrees.",
      "v": {
@@ -4131,7 +4004,7 @@
      }
     },
     {
-     "t": 447.533,
+     "t": 433.493,
      "d": 1.344,
      "txt": "Hold it as long as you can.",
      "v": {
@@ -4168,7 +4041,7 @@
      }
     },
     {
-     "t": 449.296,
+     "t": 435.257,
      "d": 1.452,
      "txt": "Comment your age and your time.",
      "v": {
@@ -4205,7 +4078,7 @@
      }
     },
     {
-     "t": 451.168,
+     "t": 437.128,
      "d": 2.76,
      "txt": "I'll read them, and I'll use them for a future video.",
      "v": {}
@@ -4216,11 +4089,11 @@
    "cena": "final",
    "et": null,
    "fonte": null,
-   "ini": 455.148,
-   "fim": 471.211,
+   "ini": 441.108,
+   "fim": 457.171,
    "falas": [
     {
-     "t": 455.148,
+     "t": 441.108,
      "d": 2.64,
      "txt": "Same muscle. Same tendons he had at seventeen.",
      "v": {
@@ -4259,7 +4132,7 @@
      }
     },
     {
-     "t": 458.208,
+     "t": 444.168,
      "d": 1.892,
      "txt": "The difference is he trained like he knew it.",
      "v": {
@@ -4293,7 +4166,7 @@
      }
     },
     {
-     "t": 460.52,
+     "t": 446.48,
      "d": 1.163,
      "txt": "Muscles are what you show.",
      "v": {
@@ -4328,7 +4201,7 @@
      }
     },
     {
-     "t": 462.103,
+     "t": 448.063,
      "d": 1.22,
      "txt": "Tendons are what you keep.",
      "v": {
@@ -4367,7 +4240,7 @@
      }
     },
     {
-     "t": 464.243,
+     "t": 450.203,
      "d": 6.048,
      "txt": "And if you want to see who has the strongest tendons without ever stepping in a gym, watch this one next.",
      "v": {
