@@ -2,6 +2,7 @@ name: subir-videos
 on:
   push:
     branches: [envio-videos]
+    paths-ignore: ['migrar/**', '.github/workflows/migrar-storage.yml']
 jobs:
   subir:
     runs-on: ubuntu-latest
@@ -17,6 +18,12 @@ jobs:
             rel=${f#envio/}
             case "$rel" in */*) caminho="$rel";; *) caminho="thata/$rel";; esac
             nome=$(basename "$f")
+            # Vídeos ficam no próprio GitHub (custo zero): o painel usa
+            # https://raw.githubusercontent.com/tavinpz/tavindigial/envio-videos/<f>
+            # Só Pawslated e LOADBEARING continuam indo para o Storage (Instagram automático).
+            case "$nome" in *.mp4|part_[0-9]*)
+              case "$caminho" in pawslated/*|loadbearing/*) ;; *) echo "github $f"; continue;; esac;;
+            esac
             sha=$(sha256sum "$f" | cut -d' ' -f1)
             resp=$(curl -sS -X POST "https://vvlzverpxojrecxysmhm.supabase.co/functions/v1/receber-video" -H "content-type: application/json" -d "{\"caminho\":\"$caminho\",\"sha256\":\"$sha\"}")
             url=$(echo "$resp" | jq -r '.url // empty')

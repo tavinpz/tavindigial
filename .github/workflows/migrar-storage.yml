@@ -1,0 +1,57 @@
+name: migrar-storage
+# Copia os vídeos do Supabase Storage (bucket público "videos") para este ramo,
+# em envio/<caminho>, para o painel passar a usar o link do GitHub (custo zero).
+# Dispara quando migrar/lista.txt muda. Não apaga nada do Supabase: isso é feito
+# depois, só para os arquivos que aparecerem em migrar/feitos.txt.
+on:
+  push:
+    branches: [envio-videos]
+    paths: [migrar/lista.txt]
+permissions:
+  contents: write
+concurrency: migrar-storage
+jobs:
+  migrar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: envio-videos
+          filter: blob:none
+          sparse-checkout: migrar
+      - name: Baixar do Storage e gravar no ramo
+        run: |
+          git config user.name "ecoom-bot"
+          git config user.email "ecoom-bot@users.noreply.github.com"
+          base="https://vvlzverpxojrecxysmhm.supabase.co/storage/v1/object/public/videos"
+          touch migrar/feitos.txt
+          n=0; tam=0; falhas=0
+          while IFS= read -r p; do
+            [ -z "$p" ] && continue
+            grep -qxF "$p" migrar/feitos.txt && continue
+            dest="envio/$p"
+            mkdir -p "$(dirname "$dest")"
+            if curl -sS --fail --retry 4 --retry-all-errors --retry-delay 5 -o "$dest" "$base/$p"; then
+              sz=$(stat -c %s "$dest")
+              if [ "$sz" -gt 95000000 ]; then echo "GRANDE DEMAIS (>95MB) $p"; rm -f "$dest"; falhas=$((falhas+1)); continue; fi
+              git add --sparse -f "$dest"
+              echo "$p" >> migrar/feitos.txt
+              n=$((n+1)); tam=$((tam+sz))
+              echo "ok $p ($sz)"
+            else
+              echo "FALHOU $p"; falhas=$((falhas+1))
+            fi
+            if [ "$tam" -gt 700000000 ]; then
+              git add --sparse migrar/feitos.txt
+              git commit -q -m "migrar: lote de $n arquivos do Storage"
+              git push -q origin HEAD:envio-videos
+              rm -rf envio; n=0; tam=0
+            fi
+          done < migrar/lista.txt
+          git add --sparse migrar/feitos.txt
+          if ! git diff --cached --quiet; then
+            git commit -q -m "migrar: último lote do Storage"
+            git push -q origin HEAD:envio-videos
+          fi
+          echo "falhas: $falhas"
+          [ "$falhas" -eq 0 ]
