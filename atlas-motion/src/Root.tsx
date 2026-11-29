@@ -32,6 +32,11 @@ import temposCW01 from '../public/b52/tempos.json';
 import { Crosswind02 } from './sr71/Crosswind02';
 import { Thumb02 } from './sr71/Thumbs02';
 import { Crosswind03 } from './a380/Crosswind03';
+import { Crosswind04 } from './u2/Crosswind04';
+import { U2Teste3D } from './u2/Teste3D';
+import { Crosswind04_3D, CW04_FRAMES } from './u2/Video3D';
+import { CapaU2 } from './u2/Capas04';
+import temposCW04 from '../public/u2/tempos.json';
 import { Thumb03 } from './a380/Thumbs03';
 import { CWThumbV3 } from './b52/ThumbsV3';
 import temposCW03 from '../public/a380/tempos.json';
@@ -62,6 +67,10 @@ export const Root: React.FC = () => (
     <Composition id="SNBFicha" component={SNBFicha} width={1920} height={1080} fps={30} durationInFrames={1} />
       <Composition id="SNBTeste" component={SNBTeste as any} width={1920} height={1080} fps={30} durationInFrames={Math.ceil(temposSNB.total * 30)} defaultProps={{ tempos: temposSNB as any }} />
       <Composition id="CWThumb" component={Thumb as any} durationInFrames={1} fps={30} width={1280} height={720} defaultProps={{ v: 'a' }} />
+    <Composition id="CW04Capa" component={CapaU2 as any} durationInFrames={1} fps={30} width={1280} height={720} defaultProps={{ v: 'a' }} />
+    <Composition id="CW04Video" component={Crosswind04_3D as any} durationInFrames={CW04_FRAMES} fps={30} width={1920} height={1080} defaultProps={{}} />
+    <Composition id="U2Teste3D" component={U2Teste3D} durationInFrames={180} fps={30} width={1920} height={1080} />
+    <Composition id="Crosswind04" component={Crosswind04 as any} durationInFrames={Math.ceil(temposCW04.total * 30)} fps={30} width={1920} height={1080} defaultProps={{ tempos: temposCW04 }} />
     <Composition id="Crosswind03" component={Crosswind03 as any} durationInFrames={Math.ceil(temposCW03.total * 30)} fps={30} width={1920} height={1080} defaultProps={{ tempos: temposCW03 }} />
     <Composition id="CWThumbV3" component={CWThumbV3 as any} durationInFrames={1} fps={30} width={1280} height={720} defaultProps={{ v: '1a' }} />
     <Composition id="CWThumb03" component={Thumb03 as any} durationInFrames={1} fps={30} width={1280} height={720} defaultProps={{ v: 'a' }} />

@@ -1,0 +1,475 @@
+{
+ "total": 458.062,
+ "blocos": [
+  {
+   "cena": "pista",
+   "ini": 0.6,
+   "fim": 35.736,
+   "falas": [
+    {
+     "t": 0.6,
+     "d": 4.913,
+     "txt": "This is a U two spy plane, coming home after ten hours at the edge of space."
+    },
+    {
+     "t": 5.933,
+     "d": 3.729,
+     "txt": "And right behind it, flat out down the runway... is a sports car."
+    },
+    {
+     "t": 10.082,
+     "d": 4.624,
+     "txt": "A Chevy Camaro, doing well over a hundred miles an hour, chasing a jet."
+    },
+    {
+     "t": 15.126,
+     "d": 6.388,
+     "txt": "And the man driving it is on the radio with the pilot. Two feet. One foot. Left rudder. Inches."
+    },
+    {
+     "t": 21.934,
+     "d": 7.879,
+     "txt": "This happens on every single U two landing. Nobody is showing off. Without that car, landing this airplane is a gamble."
+    },
+    {
+     "t": 30.233,
+     "d": 4.183,
+     "txt": "And the reason is hiding in the one place this airplane was built to live."
+    }
+   ]
+  },
+  {
+   "cena": "titulo",
+   "ini": 35.736,
+   "fim": 42.709,
+   "falas": [
+    {
+     "t": 35.736,
+     "d": 6.204,
+     "txt": "So let's follow it back up there. Because everything strange about the landing starts at seventy thousand feet."
+    }
+   ]
+  },
+  {
+   "cena": "altitude",
+   "ini": 42.709,
+   "fim": 70.978,
+   "falas": [
+    {
+     "t": 42.709,
+     "d": 4.591,
+     "txt": "Seventy thousand feet is more than twice as high as an airliner cruises."
+    },
+    {
+     "t": 47.721,
+     "d": 3.916,
+     "txt": "The sky up there is almost black. You can see the curve of the Earth."
+    },
+    {
+     "t": 52.057,
+     "d": 5.492,
+     "txt": "And the air is so thin that if the cockpit lost pressure, the pilot's blood would start to boil."
+    },
+    {
+     "t": 57.969,
+     "d": 8.119,
+     "txt": "So U two pilots fly in a full pressure suit, the same idea as an astronaut's, breathing pure oxygen for the whole mission."
+    },
+    {
+     "t": 66.508,
+     "d": 3.7,
+     "txt": "Remember that helmet. It's going to matter a lot on the way down."
+    }
+   ]
+  },
+  {
+   "cena": "asa",
+   "ini": 70.978,
+   "fim": 105.093,
+   "falas": [
+    {
+     "t": 70.978,
+     "d": 6.987,
+     "txt": "Now, to fly that high in the nineteen fifties, Lockheed's Kelly Johnson basically built a jet powered glider."
+    },
+    {
+     "t": 78.385,
+     "d": 6.905,
+     "txt": "The wings are enormous. Over a hundred feet from tip to tip. Longer than the whole airplane, almost twice over."
+    },
+    {
+     "t": 85.71,
+     "d": 6.891,
+     "txt": "Long, thin wings make a huge amount of lift for very little drag. That's what lets it climb into air this thin."
+    },
+    {
+     "t": 93.022,
+     "d": 3.287,
+     "txt": "And to save weight, Johnson cut almost everything else."
+    },
+    {
+     "t": 96.729,
+     "d": 7.594,
+     "txt": "His first design didn't even have landing gear. It was supposed to take off from a wheeled cart, and land on a skid on its belly."
+    }
+   ]
+  },
+  {
+   "cena": "canto",
+   "ini": 105.093,
+   "fim": 156.413,
+   "falas": [
+    {
+     "t": 105.093,
+     "d": 6.01,
+     "txt": "But up at seventy thousand feet, that glider is living in a trap. Pilots call it the coffin corner."
+    },
+    {
+     "t": 111.522,
+     "d": 6.835,
+     "txt": "Here's how it works. As you climb, the air gets thinner, so you need more and more speed just to keep from stalling."
+    },
+    {
+     "t": 118.778,
+     "d": 9.186,
+     "txt": "At the same time, the air gets colder, so the speed of sound gets lower. And if the air over the wing goes supersonic, it starts to shake and buffet."
+    },
+    {
+     "t": 128.384,
+     "d": 5.482,
+     "txt": "So the slowest you can fly keeps going up... and the fastest you can fly keeps coming down."
+    },
+    {
+     "t": 134.286,
+     "d": 6.351,
+     "txt": "In the U two, those two walls can end up only a few knots apart. Some accounts say five or six."
+    },
+    {
+     "t": 141.056,
+     "d": 7.092,
+     "txt": "Too slow, it stalls. Too fast, it shakes itself apart. And the pilot has to hold it in that gap for hours."
+    },
+    {
+     "t": 148.568,
+     "d": 7.074,
+     "txt": "That's the price of altitude. And the wing that makes it possible is exactly the wing that makes landing so hard."
+    }
+   ]
+  },
+  {
+   "cena": "bicicleta",
+   "ini": 156.413,
+   "fim": 195.221,
+   "falas": [
+    {
+     "t": 156.413,
+     "d": 5.503,
+     "txt": "Johnson's cart and skid idea didn't last. But the replacement was barely more than that."
+    },
+    {
+     "t": 162.336,
+     "d": 6.842,
+     "txt": "Instead of normal landing gear, the U two has two wheels, one behind the other, down the middle of the fuselage."
+    },
+    {
+     "t": 169.598,
+     "d": 4.892,
+     "txt": "It's a bicycle. A jet the size of a fighter, balanced on two wheels in a line."
+    },
+    {
+     "t": 174.909,
+     "d": 7.083,
+     "txt": "Then how does it not fall over when it's parked? Small wheels on long legs, under each wing. They're called pogos."
+    },
+    {
+     "t": 182.412,
+     "d": 7.446,
+     "txt": "And here's the catch. On takeoff, the pogos fall off. They just drop onto the runway, and a truck goes out to pick them up."
+    },
+    {
+     "t": 190.279,
+     "d": 4.172,
+     "txt": "So when the U two comes back down, there is nothing under the wings at all."
+    }
+   ]
+  },
+  {
+   "cena": "flutua",
+   "ini": 195.221,
+   "fim": 226.51,
+   "falas": [
+    {
+     "t": 195.221,
+     "d": 3.059,
+     "txt": "Now bring a hundred foot glider wing down to the ground."
+    },
+    {
+     "t": 198.699,
+     "d": 8.163,
+     "txt": "When a wing gets close to the runway, something strange happens. The air gets squeezed between the wing and the ground, and the lift goes up."
+    },
+    {
+     "t": 207.282,
+     "d": 5.663,
+     "txt": "It's called ground effect. Every airplane feels it. But on a wing this long, it's enormous."
+    },
+    {
+     "t": 213.365,
+     "d": 5.931,
+     "txt": "The U two doesn't want to stop flying. It floats. And it can float right off the end of the runway."
+    },
+    {
+     "t": 219.716,
+     "d": 6.023,
+     "txt": "So the pilot can't just fly it onto the ground like an airliner. He has to wait for the wing to give up."
+    }
+   ]
+  },
+  {
+   "cena": "cego",
+   "ini": 226.51,
+   "fim": 255.305,
+   "falas": [
+    {
+     "t": 226.51,
+     "d": 2.005,
+     "txt": "And this is where that helmet comes back."
+    },
+    {
+     "t": 228.935,
+     "d": 6.769,
+     "txt": "The pilot is sitting in a pressure suit, with a big helmet, after ten hours in the air. He can barely turn his head."
+    },
+    {
+     "t": 236.124,
+     "d": 5.192,
+     "txt": "In front of him is a long nose. Below him, he can't see the runway close in at all."
+    },
+    {
+     "t": 241.735,
+     "d": 5.319,
+     "txt": "The Air Force puts it simply. You can't see very well, and you need a wingman to help you land."
+    },
+    {
+     "t": 247.474,
+     "d": 7.061,
+     "txt": "But in the last few feet, no airplane can help. A chase plane would be in the way. So the wingman... is on the ground."
+    }
+   ]
+  },
+  {
+   "cena": "dois",
+   "ini": 255.305,
+   "fim": 292.745,
+   "falas": [
+    {
+     "t": 255.305,
+     "d": 2.465,
+     "txt": "Here's what the pilot is actually trying to do."
+    },
+    {
+     "t": 258.19,
+     "d": 8.809,
+     "txt": "Get down below ten feet. Then hold it at about two feet. Engine at idle. And wait for the airplane to run out of energy and stall."
+    },
+    {
+     "t": 267.419,
+     "d": 5.169,
+     "txt": "If it stalls at two feet, the bicycle wheels touch down gently, main wheel first."
+    },
+    {
+     "t": 273.008,
+     "d": 6.782,
+     "txt": "If it stalls at three or four feet, it drops hard. Pilots say that's enough to break the sensors on board."
+    },
+    {
+     "t": 280.21,
+     "d": 7.144,
+     "txt": "And if he puts it down too early, while it still wants to fly, it bounces back into the air. Or runs off the runway."
+    },
+    {
+     "t": 287.774,
+     "d": 4.201,
+     "txt": "So the whole landing comes down to one number. And the pilot can't see it."
+    }
+   ]
+  },
+  {
+   "cena": "carro",
+   "ini": 292.745,
+   "fim": 332.048,
+   "falas": [
+    {
+     "t": 292.745,
+     "d": 1.344,
+     "txt": "That's what the car is for."
+    },
+    {
+     "t": 294.51,
+     "d": 8.359,
+     "txt": "The Air Force calls it the mobile. And the driver isn't a mechanic or a driver. It has to be another qualified U two pilot."
+    },
+    {
+     "t": 303.289,
+     "d": 6.832,
+     "txt": "He waits at the end of the runway. When the jet passes over him, he floors it and tucks in right behind the tail."
+    },
+    {
+     "t": 310.541,
+     "d": 8.096,
+     "txt": "Over the years, they've used Camaros, Pontiacs, Mustangs, even Subarus. Anything fast enough to keep up with a landing jet."
+    },
+    {
+     "t": 319.056,
+     "d": 5.021,
+     "txt": "Because the U two touches down at around a hundred miles an hour. Sometimes more."
+    },
+    {
+     "t": 324.497,
+     "d": 6.781,
+     "txt": "And if you've stayed this long, you're exactly who this channel is made for. Hit subscribe, so the next one finds you."
+    }
+   ]
+  },
+  {
+   "cena": "chamada",
+   "ini": 332.048,
+   "fim": 355.632,
+   "falas": [
+    {
+     "t": 332.048,
+     "d": 4.459,
+     "txt": "Now listen to the calls. Two feet. One and a half. One. Left rudder. Inches."
+    },
+    {
+     "t": 336.928,
+     "d": 5.171,
+     "txt": "From the car, he can see exactly how high the wheels are, and whether the wings are level."
+    },
+    {
+     "t": 342.518,
+     "d": 6.108,
+     "txt": "He's the pilot's eyes. One pilot is flying the airplane. The other one is flying it from the car."
+    },
+    {
+     "t": 349.046,
+     "d": 5.816,
+     "txt": "And when the airplane finally stalls and settles on its wheels, the hardest part still isn't over."
+    }
+   ]
+  },
+  {
+   "cena": "tombo",
+   "ini": 355.632,
+   "fim": 384.434,
+   "falas": [
+    {
+     "t": 355.632,
+     "d": 2.425,
+     "txt": "Because now it's a bicycle that's slowing down."
+    },
+    {
+     "t": 358.477,
+     "d": 5.793,
+     "txt": "The pilot keeps the wings level for as long as he can, with the controls, while the speed bleeds away."
+    },
+    {
+     "t": 364.69,
+     "d": 4.586,
+     "txt": "Then, at walking speed, one wing slowly tips over... and touches the runway."
+    },
+    {
+     "t": 369.696,
+     "d": 4.959,
+     "txt": "That's on purpose. The wingtips have titanium skid plates, made for exactly this."
+    },
+    {
+     "t": 375.074,
+     "d": 8.59,
+     "txt": "The airplane stops, leaning on one wing. The ground crew runs out, pushes the pogos back in, and the mobile guides it back to the hangar."
+    }
+   ]
+  },
+  {
+   "cena": "porque",
+   "ini": 384.434,
+   "fim": 413.208,
+   "falas": [
+    {
+     "t": 384.434,
+     "d": 2.433,
+     "txt": "So why not just give it normal landing gear?"
+    },
+    {
+     "t": 387.287,
+     "d": 4.763,
+     "txt": "Because every pound you add costs altitude. And altitude is the whole point."
+    },
+    {
+     "t": 392.47,
+     "d": 6.641,
+     "txt": "In the nineteen fifties, flying higher than anything that could shoot at you was the only defense the U two had."
+    },
+    {
+     "t": 399.531,
+     "d": 5.809,
+     "txt": "Landing gear, a stronger structure, an easier wing. Each one would have pulled it down into reach."
+    },
+    {
+     "t": 405.76,
+     "d": 6.678,
+     "txt": "So Lockheed made a trade. An airplane that's brilliant at seventy thousand feet... and dangerous at two."
+    }
+   ]
+  },
+  {
+   "cena": "resultado",
+   "ini": 413.208,
+   "fim": 432.645,
+   "falas": [
+    {
+     "t": 413.208,
+     "d": 1.74,
+     "txt": "And the car turned out to be the fix."
+    },
+    {
+     "t": 415.368,
+     "d": 5.215,
+     "txt": "Once the chase cars became standard, serious landing accidents nearly disappeared."
+    },
+    {
+     "t": 421.003,
+     "d": 5.78,
+     "txt": "The U two first flew in nineteen fifty five. It was supposed to be obsolete in a few years."
+    },
+    {
+     "t": 427.204,
+     "d": 4.671,
+     "txt": "Seventy years later, it's still flying. And every flight still ends the same way."
+    }
+   ]
+  },
+  {
+   "cena": "final",
+   "ini": 432.645,
+   "fim": 454.062,
+   "falas": [
+    {
+     "t": 432.645,
+     "d": 5.256,
+     "txt": "So when you see a sports car chasing a spy plane down the runway, nobody is racing."
+    },
+    {
+     "t": 438.321,
+     "d": 5.601,
+     "txt": "It's a second pilot, on the ground, counting down the last two feet for someone who can't see them."
+    },
+    {
+     "t": 444.341,
+     "d": 8.951,
+     "txt": "Next time, another Lockheed spy plane. The fastest jet ever built, which couldn't start its own engines. It needed two car engines to do it."
+    }
+   ]
+  }
+ ]
+}
