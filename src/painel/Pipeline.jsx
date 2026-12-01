@@ -7,6 +7,9 @@ import Metricas from './Metricas'
 import { CalendarioConteudo } from './Calendario'
 import { CANAIS } from './canais'
 import Cortes from './Cortes'
+import Ideias from './Ideias'
+// Canais com a aba Ideias (pipeline de pautas: em alta + validadas)
+const COM_IDEIAS = ['gusttacosta']
 const PerfilCanal = lazy(() => import('./YouTubeLongo').then((m) => ({ default: m.PerfilCanal })))
 
 // Pipeline padrão de todos os canais: Prontos → Programados → Postados.
@@ -644,6 +647,11 @@ export default function Pipeline({ canal, fases = FASES_PADRAO, itens, mover, pr
         </div>
       )}
       <div className="pl-vistas" role="tablist" aria-label="Ver como">
+        {COM_IDEIAS.includes(canal.id) && (
+          <button type="button" role="tab" aria-selected={vista === 'ideias'} className={vista === 'ideias' ? 'on' : ''} onClick={() => setVista('ideias')}>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z" /></svg>Ideias
+          </button>
+        )}
         <button type="button" role="tab" aria-selected={vista === 'quadro'} className={vista === 'quadro' ? 'on' : ''} onClick={() => setVista('quadro')}>
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h5v16H4zM10 4h5v10h-5zM16 4h4v13h-4z" /></svg>Quadro
         </button>
@@ -660,7 +668,7 @@ export default function Pipeline({ canal, fases = FASES_PADRAO, itens, mover, pr
         )}
       </div>
 
-      {vista === 'cortes' ? <Cortes canal={canal} /> : vista === 'metricas' ? <Metricas canal={canal} embutido /> : vista === 'calendario' ? <CalendarioConteudo canal={canal} itens={itens} programar={programar} /> : <>
+      {vista === 'ideias' && COM_IDEIAS.includes(canal.id) ? <Ideias canal={canal} /> : vista === 'cortes' ? <Cortes canal={canal} /> : vista === 'metricas' ? <Metricas canal={canal} embutido /> : vista === 'calendario' ? <CalendarioConteudo canal={canal} itens={itens} programar={programar} /> : <>
       <div className="pl-abas" role="tablist" aria-label="Colunas">
         {visiveis.map((f) => (
           <button key={f.k} type="button" role="tab" aria-selected={abaAtual === f.k} className={abaAtual === f.k ? 'on' : ''} onClick={() => setAba(f.k)}>{f.nome} <small>{col[f.k].length}</small></button>
