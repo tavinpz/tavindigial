@@ -1,0 +1,112 @@
+{
+ "id": "wr12",
+ "tipo": "which",
+ "num": 12,
+ "sits": [
+  {
+   "cena": "bump",
+   "tema": "Oops, a bump!",
+   "a": "Run away!",
+   "b": "Say sorry!",
+   "right": "B",
+   "ans": "B! Say sorry!",
+   "yay": "So kind!",
+   "ra": "Bye bye!",
+   "rb": "I'm sorry!",
+   "fxA": [
+    [
+     0.25,
+     "thud",
+     0.8
+    ],
+    [
+     0.6,
+     "no",
+     0.4
+    ]
+   ],
+   "fxB": [
+    [
+     0.25,
+     "thud",
+     0.8
+    ],
+    [
+     0.85,
+     "tada",
+     0.5
+    ]
+   ]
+  },
+  {
+   "cena": "returntoy",
+   "tema": "Kiwi's toy car!",
+   "a": "Give it back!",
+   "b": "Hide it!",
+   "right": "A",
+   "ans": "A! Give it back!",
+   "yay": "Good friend!",
+   "ra": "Here you go!",
+   "rb": "Shh!",
+   "fxA": [
+    [
+     0.3,
+     "wheels",
+     0.6
+    ],
+    [
+     0.7,
+     "tada",
+     0.5
+    ]
+   ],
+   "fxB": [
+    [
+     0.3,
+     "whoosh",
+     0.5
+    ],
+    [
+     0.6,
+     "no",
+     0.4
+    ]
+   ]
+  },
+  {
+   "cena": "helpfriend",
+   "tema": "Kiwi fell down!",
+   "a": "Laugh at him!",
+   "b": "Help him up!",
+   "right": "B",
+   "ans": "B! Help him up!",
+   "yay": "Super friend!",
+   "ra": "Ha ha ha!",
+   "rb": "Are you okay?",
+   "fxA": [
+    [
+     0.1,
+     "thud",
+     0.8
+    ],
+    [
+     0.4,
+     "no",
+     0.4
+    ]
+   ],
+   "fxB": [
+    [
+     0.1,
+     "thud",
+     0.8
+    ],
+    [
+     0.8,
+     "sparkle",
+     0.6
+    ]
+   ]
+  }
+ ]
+}

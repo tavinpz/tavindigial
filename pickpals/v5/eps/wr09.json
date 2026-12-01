@@ -1,0 +1,112 @@
+{
+ "id": "wr09",
+ "tipo": "which",
+ "num": 9,
+ "sits": [
+  {
+   "cena": "raincoat",
+   "tema": "Rainy day!",
+   "a": "Raincoat on!",
+   "b": "Go out like that!",
+   "right": "A",
+   "ans": "A! Raincoat on!",
+   "yay": "Splish splash!",
+   "ra": "Zip, zip!",
+   "rb": "Achoo!",
+   "fxA": [
+    [
+     0.2,
+     "rub",
+     0.5
+    ],
+    [
+     0.85,
+     "splash",
+     0.7
+    ]
+   ],
+   "fxB": [
+    [
+     0.5,
+     "splash",
+     0.6
+    ],
+    [
+     0.75,
+     "no",
+     0.4
+    ]
+   ]
+  },
+  {
+   "cena": "umbrella",
+   "tema": "Back inside!",
+   "a": "Drip everywhere!",
+   "b": "Close it up!",
+   "right": "B",
+   "ans": "B! Close it up!",
+   "yay": "Nice and dry!",
+   "ra": "Drip, drip!",
+   "rb": "Snap!",
+   "fxA": [
+    [
+     0.3,
+     "drip",
+     0.6
+    ],
+    [
+     0.7,
+     "no",
+     0.4
+    ]
+   ],
+   "fxB": [
+    [
+     0.2,
+     "clack",
+     0.7
+    ],
+    [
+     0.6,
+     "sparkle",
+     0.6
+    ]
+   ]
+  },
+  {
+   "cena": "wetboots",
+   "tema": "Muddy boots!",
+   "a": "Boots off!",
+   "b": "Stomp inside!",
+   "right": "A",
+   "ans": "A! Boots off!",
+   "yay": "Clean floor!",
+   "ra": "Off they go!",
+   "rb": "Stomp, stomp!",
+   "fxA": [
+    [
+     0.2,
+     "pop",
+     0.5
+    ],
+    [
+     0.45,
+     "pop",
+     0.5
+    ]
+   ],
+   "fxB": [
+    [
+     0.2,
+     "squish",
+     0.6
+    ],
+    [
+     0.5,
+     "squish",
+     0.6
+    ]
+   ]
+  }
+ ]
+}

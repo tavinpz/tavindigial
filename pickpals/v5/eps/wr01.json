@@ -1,0 +1,107 @@
+{
+ "id": "wr01",
+ "tipo": "which",
+ "num": 1,
+ "sits": [
+  {
+   "cena": "teeth",
+   "tema": "Toothpaste time!",
+   "a": "A tiny pea!",
+   "b": "Squeeze it all!",
+   "right": "A",
+   "ans": "A! Just a pea!",
+   "yay": "Sparkly teeth!",
+   "fxA": [
+    [
+     0.6,
+     "squish",
+     0.6
+    ],
+    [
+     1.2,
+     "sparkle",
+     0.7
+    ]
+   ],
+   "fxB": [
+    [
+     0.5,
+     "squish",
+     1.0
+    ],
+    [
+     0.8,
+     "foam",
+     1.0
+    ]
+   ],
+   "ra": "Perfect!",
+   "rb": "Whoa, too much!"
+  },
+  {
+   "cena": "towel",
+   "tema": "Bath is done!",
+   "a": "Drip, drip, go!",
+   "b": "Dry with a towel!",
+   "right": "B",
+   "ans": "B! Towel first!",
+   "yay": "So fluffy!",
+   "fxA": [
+    [
+     0.5,
+     "drip",
+     0.8
+    ],
+    [
+     1.1,
+     "splash",
+     0.7
+    ]
+   ],
+   "fxB": [
+    [
+     0.5,
+     "rub",
+     0.9
+    ],
+    [
+     1.2,
+     "sparkle",
+     0.6
+    ]
+   ],
+   "ra": "Oops, a puddle!",
+   "rb": "So cozy!"
+  },
+  {
+   "cena": "bed",
+   "tema": "Bedtime!",
+   "a": "Pajamas and a book!",
+   "b": "Jump, jump, jump!",
+   "right": "A",
+   "ans": "A! Calm and cozy!",
+   "yay": "Night night!",
+   "fxA": [
+    [
+     0.8,
+     "yawn",
+     0.8
+    ],
+    [
+     1.5,
+     "snore",
+     0.6
+    ]
+   ],
+   "fxB": [
+    [
+     0.4,
+     "boingx3",
+     0.9
+    ]
+   ],
+   "ra": "Yawn... sleepy!",
+   "rb": "Boing, boing!"
+  }
+ ]
+}

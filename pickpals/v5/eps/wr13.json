@@ -1,0 +1,107 @@
+{
+ "id": "wr13",
+ "tipo": "which",
+ "num": 13,
+ "sits": [
+  {
+   "cena": "makebed",
+   "tema": "Good morning!",
+   "a": "Make your bed!",
+   "b": "Leave the mess!",
+   "right": "A",
+   "ans": "A! Make your bed!",
+   "yay": "So neat!",
+   "ra": "Fluff, fluff!",
+   "rb": "Bye, bed!",
+   "fxA": [
+    [
+     0.3,
+     "rub",
+     0.6
+    ],
+    [
+     0.7,
+     "sparkle",
+     0.6
+    ]
+   ],
+   "fxB": [
+    [
+     0.4,
+     "whoosh",
+     0.4
+    ],
+    [
+     0.6,
+     "no",
+     0.4
+    ]
+   ]
+  },
+  {
+   "cena": "pajamas",
+   "tema": "Pajamas off!",
+   "a": "Throw them!",
+   "b": "Fold them!",
+   "right": "B",
+   "ans": "B! Fold them!",
+   "yay": "Tidy bunny!",
+   "ra": "Flop!",
+   "rb": "Fold, fold!",
+   "fxA": [
+    [
+     0.3,
+     "whoosh",
+     0.7
+    ],
+    [
+     0.6,
+     "no",
+     0.4
+    ]
+   ],
+   "fxB": [
+    [
+     0.3,
+     "rub",
+     0.5
+    ],
+    [
+     0.7,
+     "clack",
+     0.6
+    ]
+   ]
+  },
+  {
+   "cena": "goodmorning",
+   "tema": "Breakfast!",
+   "a": "Say good morning!",
+   "b": "Grumpy face!",
+   "right": "A",
+   "ans": "A! Good morning!",
+   "yay": "Big smile!",
+   "ra": "Morning, Kiwi!",
+   "rb": "Hmpf!",
+   "fxA": [
+    [
+     0.2,
+     "pop",
+     0.5
+    ],
+    [
+     0.5,
+     "tada",
+     0.5
+    ]
+   ],
+   "fxB": [
+    [
+     0.3,
+     "no",
+     0.4
+    ]
+   ]
+  }
+ ]
+}

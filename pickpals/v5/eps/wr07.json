@@ -1,0 +1,112 @@
+{
+ "id": "wr07",
+ "tipo": "which",
+ "num": 7,
+ "sits": [
+  {
+   "cena": "backpack",
+   "tema": "School tomorrow!",
+   "a": "Pack it tonight!",
+   "b": "Wait for the morning!",
+   "right": "A",
+   "ans": "A! Pack it tonight!",
+   "yay": "All ready!",
+   "ra": "In it goes!",
+   "rb": "Where is it?!",
+   "fxA": [
+    [
+     0.3,
+     "whoosh",
+     0.5
+    ],
+    [
+     0.8,
+     "sparkle",
+     0.6
+    ]
+   ],
+   "fxB": [
+    [
+     0.3,
+     "boing",
+     0.6
+    ],
+    [
+     0.7,
+     "no",
+     0.4
+    ]
+   ]
+  },
+  {
+   "cena": "raisehand",
+   "tema": "In class!",
+   "a": "Shout it out!",
+   "b": "Raise your hand!",
+   "right": "B",
+   "ans": "B! Hand up!",
+   "yay": "Smart cookie!",
+   "ra": "Me! Me! Me!",
+   "rb": "Four!",
+   "fxA": [
+    [
+     0.2,
+     "boing",
+     0.6
+    ],
+    [
+     0.6,
+     "no",
+     0.4
+    ]
+   ],
+   "fxB": [
+    [
+     0.2,
+     "pop",
+     0.6
+    ],
+    [
+     0.6,
+     "ding",
+     0.6
+    ]
+   ]
+  },
+  {
+   "cena": "crayons",
+   "tema": "Art time!",
+   "a": "Put them back!",
+   "b": "Leave them out!",
+   "right": "A",
+   "ans": "A! Put them back!",
+   "yay": "Tidy artist!",
+   "ra": "One, two, three!",
+   "rb": "Oopsie!",
+   "fxA": [
+    [
+     0.2,
+     "clack",
+     0.6
+    ],
+    [
+     0.8,
+     "sparkle",
+     0.6
+    ]
+   ],
+   "fxB": [
+    [
+     0.3,
+     "roll",
+     0.7
+    ],
+    [
+     0.6,
+     "no",
+     0.4
+    ]
+   ]
+  }
+ ]
+}

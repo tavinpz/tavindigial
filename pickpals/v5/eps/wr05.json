@@ -1,0 +1,112 @@
+{
+ "id": "wr05",
+ "tipo": "which",
+ "num": 5,
+ "sits": [
+  {
+   "cena": "share",
+   "tema": "Play time!",
+   "a": "Share the ball!",
+   "b": "Grab it back!",
+   "right": "A",
+   "ans": "A! Sharing is fun!",
+   "yay": "Best friends!",
+   "ra": "Here you go!",
+   "rb": "Mine, mine!",
+   "fxA": [
+    [
+     0.3,
+     "roll",
+     0.7
+    ],
+    [
+     1.1,
+     "tada",
+     0.4
+    ]
+   ],
+   "fxB": [
+    [
+     0.4,
+     "whoosh",
+     0.7
+    ],
+    [
+     0.9,
+     "no",
+     0.4
+    ]
+   ]
+  },
+  {
+   "cena": "trash",
+   "tema": "At the park!",
+   "a": "Drop it on the grass!",
+   "b": "Into the bin!",
+   "right": "B",
+   "ans": "B! In the bin!",
+   "yay": "Clean park!",
+   "ra": "Oops, it fell!",
+   "rb": "Bye bye, trash!",
+   "fxA": [
+    [
+     0.4,
+     "whoosh",
+     0.5
+    ],
+    [
+     0.9,
+     "no",
+     0.35
+    ]
+   ],
+   "fxB": [
+    [
+     0.6,
+     "whoosh",
+     0.6
+    ],
+    [
+     1.0,
+     "clack",
+     0.8
+    ]
+   ]
+  },
+  {
+   "cena": "shoes",
+   "tema": "Home again!",
+   "a": "Shoes on the rack!",
+   "b": "Kick them off!",
+   "right": "A",
+   "ans": "A! On the rack!",
+   "yay": "Neat and tidy!",
+   "ra": "One, two!",
+   "rb": "Boink, boink!",
+   "fxA": [
+    [
+     0.4,
+     "clack",
+     0.7
+    ],
+    [
+     0.7,
+     "clack",
+     0.7
+    ]
+   ],
+   "fxB": [
+    [
+     0.3,
+     "boing",
+     0.7
+    ],
+    [
+     0.6,
+     "boing",
+     0.7
+    ]
+   ]
+  }
+ ]
+}

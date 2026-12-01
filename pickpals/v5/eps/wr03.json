@@ -1,0 +1,112 @@
+{
+ "id": "wr03",
+ "tipo": "which",
+ "num": 3,
+ "sits": [
+  {
+   "cena": "chew",
+   "tema": "Dinner time!",
+   "a": "Talk with a full mouth!",
+   "b": "Chew, then talk!",
+   "right": "B",
+   "ans": "B! Mouth closed!",
+   "yay": "Yummy!",
+   "ra": "Blah blah, mmf!",
+   "rb": "Mmm, so good!",
+   "fxA": [
+    [
+     0.4,
+     "pop",
+     0.6
+    ],
+    [
+     0.8,
+     "squish",
+     0.7
+    ]
+   ],
+   "fxB": [
+    [
+     0.4,
+     "squish",
+     0.5
+    ],
+    [
+     1.1,
+     "sparkle",
+     0.6
+    ]
+   ]
+  },
+  {
+   "cena": "snack",
+   "tema": "At the store!",
+   "a": "Pay first!",
+   "b": "Open it now!",
+   "right": "A",
+   "ans": "A! Pay first!",
+   "yay": "Beep, beep!",
+   "ra": "Here you go!",
+   "rb": "Oops, chips!",
+   "fxA": [
+    [
+     0.2,
+     "wheels",
+     0.8
+    ],
+    [
+     1.0,
+     "ding",
+     0.6
+    ]
+   ],
+   "fxB": [
+    [
+     0.5,
+     "squish",
+     0.8
+    ],
+    [
+     0.7,
+     "roll",
+     0.6
+    ]
+   ]
+  },
+  {
+   "cena": "brush2",
+   "tema": "Brushing time!",
+   "a": "Two seconds, done!",
+   "b": "Two whole minutes!",
+   "right": "B",
+   "ans": "B! Two minutes!",
+   "yay": "Super shiny!",
+   "ra": "Bye bye, sink!",
+   "rb": "Brush, brush, brush!",
+   "fxA": [
+    [
+     0.2,
+     "rub",
+     0.6
+    ],
+    [
+     0.8,
+     "whoosh",
+     0.7
+    ]
+   ],
+   "fxB": [
+    [
+     0.3,
+     "rub",
+     0.8
+    ],
+    [
+     1.2,
+     "sparkle",
+     0.7
+    ]
+   ]
+  }
+ ]
+}

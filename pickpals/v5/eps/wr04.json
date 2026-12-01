@@ -1,0 +1,127 @@
+{
+ "id": "wr04",
+ "tipo": "which",
+ "num": 4,
+ "sits": [
+  {
+   "cena": "cookies",
+   "tema": "Bedtime!",
+   "a": "Teddy and lights out!",
+   "b": "Cookies in bed!",
+   "right": "A",
+   "ans": "A! Lights out!",
+   "yay": "Sweet dreams!",
+   "ra": "Night night, Teddy!",
+   "rb": "Crunch, crunch!",
+   "fxA": [
+    [
+     0.6,
+     "yawn",
+     0.7
+    ],
+    [
+     1.3,
+     "snore",
+     0.6
+    ]
+   ],
+   "fxB": [
+    [
+     0.3,
+     "clack",
+     0.6
+    ],
+    [
+     0.6,
+     "clack",
+     0.6
+    ],
+    [
+     0.9,
+     "clack",
+     0.6
+    ]
+   ]
+  },
+  {
+   "cena": "settable",
+   "tema": "Dinner is ready!",
+   "a": "Shout FOOD!",
+   "b": "Help set the table!",
+   "right": "B",
+   "ans": "B! Help out!",
+   "yay": "Great helper!",
+   "ra": "Food, food, food!",
+   "rb": "Plate, plate, cup!",
+   "fxA": [
+    [
+     0.3,
+     "clink",
+     0.6
+    ],
+    [
+     0.6,
+     "clink",
+     0.6
+    ],
+    [
+     0.9,
+     "clink",
+     0.6
+    ]
+   ],
+   "fxB": [
+    [
+     0.3,
+     "clack",
+     0.7
+    ],
+    [
+     0.65,
+     "clack",
+     0.7
+    ],
+    [
+     1.0,
+     "clink",
+     0.6
+    ]
+   ]
+  },
+  {
+   "cena": "line",
+   "tema": "Checkout line!",
+   "a": "Wait your turn!",
+   "b": "Cut the line!",
+   "right": "A",
+   "ans": "A! Wait your turn!",
+   "yay": "So polite!",
+   "ra": "My turn now!",
+   "rb": "Zoom, me first!",
+   "fxA": [
+    [
+     0.8,
+     "wheels",
+     0.5
+    ],
+    [
+     1.2,
+     "ding",
+     0.6
+    ]
+   ],
+   "fxB": [
+    [
+     0.2,
+     "whoosh",
+     0.8
+    ],
+    [
+     0.8,
+     "no",
+     0.4
+    ]
+   ]
+  }
+ ]
+}

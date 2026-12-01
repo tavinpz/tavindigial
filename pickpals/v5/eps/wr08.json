@@ -1,0 +1,112 @@
+{
+ "id": "wr08",
+ "tipo": "which",
+ "num": 8,
+ "sits": [
+  {
+   "cena": "slide",
+   "tema": "The big slide!",
+   "a": "Cut the line!",
+   "b": "Wait your turn!",
+   "right": "B",
+   "ans": "B! Wait your turn!",
+   "yay": "Wheee!",
+   "ra": "Me first!",
+   "rb": "My turn!",
+   "fxA": [
+    [
+     0.2,
+     "whoosh",
+     0.7
+    ],
+    [
+     0.5,
+     "no",
+     0.4
+    ]
+   ],
+   "fxB": [
+    [
+     0.5,
+     "whoosh",
+     0.6
+    ],
+    [
+     0.8,
+     "tada",
+     0.5
+    ]
+   ]
+  },
+  {
+   "cena": "swing",
+   "tema": "Swing time!",
+   "a": "Share the swing!",
+   "b": "Keep it all day!",
+   "right": "A",
+   "ans": "A! Share the swing!",
+   "yay": "Good friend!",
+   "ra": "Your turn, Kiwi!",
+   "rb": "Mine, mine!",
+   "fxA": [
+    [
+     0.2,
+     "whoosh",
+     0.5
+    ],
+    [
+     0.7,
+     "tada",
+     0.5
+    ]
+   ],
+   "fxB": [
+    [
+     0.3,
+     "whoosh",
+     0.5
+    ],
+    [
+     0.7,
+     "no",
+     0.4
+    ]
+   ]
+  },
+  {
+   "cena": "gohome",
+   "tema": "Time to go!",
+   "a": "Run away!",
+   "b": "Come when called!",
+   "right": "B",
+   "ans": "B! Coming!",
+   "yay": "Good listener!",
+   "ra": "No way!",
+   "rb": "Coming!",
+   "fxA": [
+    [
+     0.3,
+     "whoosh",
+     0.7
+    ],
+    [
+     0.6,
+     "no",
+     0.4
+    ]
+   ],
+   "fxB": [
+    [
+     0.3,
+     "pop",
+     0.5
+    ],
+    [
+     0.8,
+     "sparkle",
+     0.6
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,102 @@
+{
+ "id": "wr10",
+ "tipo": "which",
+ "num": 10,
+ "sits": [
+  {
+   "cena": "water",
+   "tema": "Thirsty plant!",
+   "a": "Forget it!",
+   "b": "Water it!",
+   "right": "B",
+   "ans": "B! Water it!",
+   "yay": "Happy plant!",
+   "ra": "Bye, plant!",
+   "rb": "Glug, glug!",
+   "fxA": [
+    [
+     0.4,
+     "no",
+     0.35
+    ]
+   ],
+   "fxB": [
+    [
+     0.25,
+     "splash",
+     0.6
+    ],
+    [
+     0.7,
+     "sparkle",
+     0.6
+    ]
+   ]
+  },
+  {
+   "cena": "flower",
+   "tema": "A pretty flower!",
+   "a": "Just smell it!",
+   "b": "Pull it out!",
+   "right": "A",
+   "ans": "A! Just smell it!",
+   "yay": "So gentle!",
+   "ra": "Mmm, nice!",
+   "rb": "Got it!",
+   "fxA": [
+    [
+     0.4,
+     "sparkle",
+     0.5
+    ]
+   ],
+   "fxB": [
+    [
+     0.3,
+     "pop",
+     0.7
+    ],
+    [
+     0.55,
+     "no",
+     0.4
+    ]
+   ]
+  },
+  {
+   "cena": "dirtyhands",
+   "tema": "Muddy hands!",
+   "a": "Eat a snack now!",
+   "b": "Wash them first!",
+   "right": "B",
+   "ans": "B! Wash first!",
+   "yay": "Squeaky clean!",
+   "ra": "Yum, cookie!",
+   "rb": "Scrub, scrub!",
+   "fxA": [
+    [
+     0.3,
+     "squish",
+     0.6
+    ],
+    [
+     0.55,
+     "no",
+     0.4
+    ]
+   ],
+   "fxB": [
+    [
+     0.35,
+     "splash",
+     0.6
+    ],
+    [
+     0.65,
+     "foam",
+     0.5
+    ]
+   ]
+  }
+ ]
+}

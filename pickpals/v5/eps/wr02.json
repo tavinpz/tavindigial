@@ -1,0 +1,112 @@
+{
+ "id": "wr02",
+ "tipo": "which",
+ "num": 2,
+ "sits": [
+  {
+   "cena": "napkin",
+   "tema": "Spaghetti hands!",
+   "a": "Wipe on your shirt!",
+   "b": "Use a napkin!",
+   "right": "B",
+   "ans": "B! Napkin please!",
+   "yay": "All clean!",
+   "fxA": [
+    [
+     0.5,
+     "wipe",
+     0.9
+    ],
+    [
+     1.1,
+     "squish",
+     0.6
+    ]
+   ],
+   "fxB": [
+    [
+     0.5,
+     "wipe",
+     0.7
+    ],
+    [
+     1.1,
+     "sparkle",
+     0.6
+    ]
+   ],
+   "ra": "Oh no, my shirt!",
+   "rb": "Wipe, wipe!"
+  },
+  {
+   "cena": "cart",
+   "tema": "At the store!",
+   "a": "Stay by the cart!",
+   "b": "Hide in the pile!",
+   "right": "A",
+   "ans": "A! Stay close!",
+   "yay": "Shopping buddy!",
+   "fxA": [
+    [
+     0.3,
+     "wheels",
+     0.8
+    ]
+   ],
+   "fxB": [
+    [
+     0.5,
+     "thud",
+     0.6
+    ],
+    [
+     0.9,
+     "roll",
+     0.9
+    ]
+   ],
+   "ra": "Vroom, vroom!",
+   "rb": "Uh-oh!"
+  },
+  {
+   "cena": "bathtoys",
+   "tema": "Bath toys!",
+   "a": "Leave them in the tub!",
+   "b": "Into the basket!",
+   "right": "B",
+   "ans": "B! Toys go home!",
+   "yay": "Bye bye, duckies!",
+   "fxA": [
+    [
+     0.6,
+     "squeak",
+     0.8
+    ],
+    [
+     1.1,
+     "squeak",
+     0.6
+    ]
+   ],
+   "fxB": [
+    [
+     0.4,
+     "clack",
+     0.8
+    ],
+    [
+     0.8,
+     "clack",
+     0.8
+    ],
+    [
+     1.2,
+     "pop2",
+     0.7
+    ]
+   ],
+   "ra": "Bye bye, tub!",
+   "rb": "One, two, three!"
+  }
+ ]
+}
