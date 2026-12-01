@@ -1,0 +1,3417 @@
+[
+ {
+  "cena": "gancho",
+  "et": null,
+  "fonte": null,
+  "dir": "snb/v10/a",
+  "falas": [
+   {
+    "txt": "He's forty eight. He's never benched heavy in his life.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "48 · NEVER BENCHED HEAVY",
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": 1,
+     "c": 1,
+     "obj": null,
+     "face": null,
+     "zoom": 1.1,
+     "foco": [
+      560,
+      400
+     ],
+     "arte": [
+      {
+       "s": "c_hang2",
+       "x": 960,
+       "h": 1080,
+       "base": 1080,
+       "ar": 1.78,
+       "ja": 1,
+       "pulso": [
+        0.2,
+        0.25,
+        150
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "txt": "And he can hang from an edge the width of a finger longer than a man twice his size can hold on at all.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "TWICE HIS SIZE · GONE",
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": 1,
+     "c": 1,
+     "obj": null,
+     "face": null,
+     "zoom": 1.16,
+     "foco": [
+      1300,
+      420
+     ],
+     "arte": [
+      {
+       "s": "c_hang2",
+       "x": 960,
+       "h": 1080,
+       "base": 1080,
+       "ar": 1.78,
+       "ja": 1,
+       "treme": 1
+      }
+     ],
+     "imp": 1
+    }
+   },
+   {
+    "txt": "Swiss doctors scanned the fingers of thirty one elite climbers, average age forty eight, with more than thirty years of climbing each.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": null,
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": null,
+     "obj": [
+      {
+       "t": "cartao",
+       "tit": "FRÖHLICH ET AL. · 2021",
+       "l": [
+        "31 elite climbers · average age 48",
+        "30+ years of climbing · fingers on ultrasound"
+       ]
+      }
+     ],
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": null
+    }
+   },
+   {
+    "txt": "Their finger tendons were thicker than in men their age who don't climb.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "THICKER TENDONS",
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": 1,
+     "c": 1,
+     "obj": null,
+     "face": null,
+     "zoom": 1.08,
+     "foco": null,
+     "arte": [
+      {
+       "s": "c_mao",
+       "x": 960,
+       "h": 1080,
+       "base": 1080,
+       "ar": 1.78,
+       "ja": 1,
+       "pulso": [
+        0.45,
+        0.45,
+        200
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "txt": "And over the previous ten years, they had kept getting thicker.",
+    "p": 0.2,
+    "v": {
+     "icone": null,
+     "big": "STILL GROWING AT 48",
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": 1,
+     "c": 1,
+     "obj": null,
+     "face": null,
+     "zoom": 1.16,
+     "foco": [
+      900,
+      480
+     ],
+     "arte": [
+      {
+       "s": "c_mao",
+       "x": 960,
+       "h": 1080,
+       "base": 1080,
+       "ar": 1.78,
+       "ja": 1,
+       "pulso": [
+        0.45,
+        0.45,
+        260
+       ]
+      }
+     ],
+     "imp": 1
+    }
+   }
+  ]
+ },
+ {
+  "cena": "aposta",
+  "et": null,
+  "fonte": null,
+  "dir": "snb/v10/a",
+  "falas": [
+   {
+    "txt": "That's the part that should bother you.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "THAT SHOULD BOTHER YOU",
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": 1,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": null
+    }
+   },
+   {
+    "txt": "Most people assume everything in your hands only gets weaker after forty.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "AFTER 40:",
+     "sub": "hands only get WEAKER?",
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": null,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": [
+      {
+       "s": "r_dor",
+       "x": 520,
+       "h": 760,
+       "base": 1040
+      }
+     ]
+    }
+   },
+   {
+    "txt": "Grip fades, knuckles ache, and one day the jar wins.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": null,
+     "sub": null,
+     "num": null,
+     "lista": {
+      "it": [
+       "grip FADES",
+       "knuckles ACHE",
+       "the JAR wins"
+      ],
+      "auto": 1,
+      "lado": 1
+     },
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": null,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": [
+      {
+       "s": "r_choque",
+       "x": 520,
+       "h": 600,
+       "base": 820
+      }
+     ]
+    }
+   },
+   {
+    "txt": "These men were nearly fifty, and their hands were still building tissue.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "STILL BUILDING · NEAR 50",
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": 1,
+     "c": 1,
+     "obj": null,
+     "face": null,
+     "zoom": 1.06,
+     "foco": null,
+     "arte": [
+      {
+       "s": "c_leve",
+       "x": 960,
+       "h": 1080,
+       "base": 1080,
+       "ar": 1.78,
+       "ja": 1
+      }
+     ]
+    }
+   },
+   {
+    "txt": "So what are climbers doing that the rest of us aren't? And can you steal it without ever touching a rock?",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "STEAL IT",
+     "sub": "without touching a ROCK",
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": null,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": [
+      {
+       "s": "h_aponta",
+       "x": 520,
+       "h": 940,
+       "base": 1040
+      }
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "cena": "anatomia",
+  "et": null,
+  "fonte": null,
+  "dir": "snb/v10/a",
+  "falas": [
+   {
+    "txt": "First, a strange fact. Your fingers have almost no muscle in them.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "FINGERS: ~NO MUSCLE",
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": 1,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": null,
+     "imp": 1
+    }
+   },
+   {
+    "txt": "The muscles that close your fingers are in your forearm.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "THE ENGINE: FOREARM",
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": 1,
+     "c": 1,
+     "obj": null,
+     "face": null,
+     "zoom": 1.12,
+     "foco": [
+      1300,
+      760
+     ],
+     "arte": [
+      {
+       "s": "c_mao",
+       "x": 960,
+       "h": 1080,
+       "base": 1080,
+       "ar": 1.78,
+       "ja": 1,
+       "pulso": [
+        0.75,
+        0.75,
+        200
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "txt": "They pull on long tendons that run all the way to your fingertips, like the strings of a puppet.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "TENDONS = STRINGS",
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": 1,
+     "c": 1,
+     "obj": null,
+     "face": null,
+     "zoom": 1.1,
+     "foco": [
+      960,
+      500
+     ],
+     "arte": [
+      {
+       "s": "c_mao",
+       "x": 960,
+       "h": 1080,
+       "base": 1080,
+       "ar": 1.78,
+       "ja": 1,
+       "pulso": [
+        0.55,
+        0.5,
+        180
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "txt": "And to keep those tendons from snapping away from the bone when you pull hard, they run through little rings of tissue called pulleys.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "PULLEYS = RINGS",
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": 1,
+     "c": 1,
+     "obj": null,
+     "face": null,
+     "zoom": 1.22,
+     "foco": [
+      760,
+      460
+     ],
+     "arte": [
+      {
+       "s": "c_mao",
+       "x": 960,
+       "h": 1080,
+       "base": 1080,
+       "ar": 1.78,
+       "ja": 1,
+       "pulso": [
+        0.38,
+        0.45,
+        120
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "txt": "So finger strength is really three things.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "3 THINGS",
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": 1,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": null
+    }
+   },
+   {
+    "txt": "Forearm muscle. Tendons. And the pulleys holding it all together.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": null,
+     "sub": null,
+     "num": null,
+     "lista": {
+      "it": [
+       "FOREARM muscle",
+       "TENDONS",
+       "PULLEYS"
+      ],
+      "auto": 1
+     },
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": null,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": null
+    }
+   },
+   {
+    "txt": "The muscle you can build in a few months. The other two take years.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": null,
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": {
+      "it": [
+       [
+        "MUSCLE",
+        "forearm",
+        "MONTHS",
+        "bom"
+       ],
+       [
+        "TENDONS + PULLEYS",
+        "the cables and rings",
+        "YEARS",
+        "mau"
+       ]
+      ]
+     },
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": null,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": null
+    }
+   },
+   {
+    "txt": "And climbers have spent years on exactly that.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "YEARS ON THAT",
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": 1,
+     "c": 1,
+     "obj": null,
+     "face": null,
+     "zoom": 1.08,
+     "foco": [
+      560,
+      420
+     ],
+     "arte": [
+      {
+       "s": "c_hang2",
+       "x": 960,
+       "h": 1080,
+       "base": 1080,
+       "ar": 1.78,
+       "ja": 1
+      }
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "cena": "motor",
+  "et": null,
+  "fonte": "Marsala, 2019 · University of Central Florida (master's thesis, ultrasound)",
+  "dir": "snb/v10/a",
+  "falas": [
+   {
+    "txt": "Start with the engine.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "1 · THE ENGINE",
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": 1,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": null
+    }
+   },
+   {
+    "txt": "A study in Florida put ultrasound on the forearms of twenty two climbers and eleven people who don't climb.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": null,
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": null,
+     "obj": [
+      {
+       "t": "cartao",
+       "tit": "MARSALA · 2019 · ULTRASOUND",
+       "l": [
+        "22 climbers vs 11 non-climbers",
+        "finger-closing muscles of the forearm"
+       ]
+      }
+     ],
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": null
+    }
+   },
+   {
+    "txt": "The finger-closing muscles on both sides of the forearm were significantly thicker in the climbers.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": null,
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": {
+      "it": [
+       [
+        "NON-CLIMBERS",
+        "forearm flexors",
+        "THINNER",
+        "mau"
+       ],
+       [
+        "CLIMBERS",
+        "forearm flexors",
+        "THICKER",
+        "bom"
+       ]
+      ]
+     },
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": null,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": null
+    }
+   },
+   {
+    "txt": "And these weren't veterans. Most were in their early twenties.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "NOT VETERANS",
+     "sub": "mostly early TWENTIES",
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": 1,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": null
+    }
+   },
+   {
+    "txt": "Now look at how most of us train grip.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "HOW WE TRAIN GRIP",
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": null,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": [
+      {
+       "s": "r_flex",
+       "x": 520,
+       "h": 820,
+       "base": 1040
+      }
+     ]
+    }
+   },
+   {
+    "txt": "Curls. Rows. Pull ups with straps.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": null,
+     "sub": null,
+     "num": null,
+     "lista": {
+      "it": [
+       "CURLS",
+       "ROWS",
+       "pull ups with STRAPS"
+      ],
+      "auto": 1,
+      "lado": 1,
+      "x": 1
+     },
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": null,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": [
+      {
+       "s": "r_flex2",
+       "x": 520,
+       "h": 820,
+       "base": 1040
+      }
+     ]
+    }
+   },
+   {
+    "txt": "Your biceps get the work. Your fingers just hold on, for a second or two, and let go.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "FINGERS: 2 SECONDS",
+     "sub": "then LET GO",
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": null,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": [
+      {
+       "s": "r_flex2",
+       "x": 520,
+       "h": 820,
+       "base": 1040
+      }
+     ]
+    }
+   },
+   {
+    "txt": "A climber's fingers are under tension for minutes at a time, on edges where the only thing between them and the floor is the tips of four fingers.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": null,
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": {
+      "it": [
+       [
+        "GYM",
+        "per rep",
+        "~2 SECONDS",
+        "mau"
+       ],
+       [
+        "CLIMBING",
+        "fingers under load",
+        "MINUTES",
+        "bom"
+       ]
+      ]
+     },
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": null,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": null
+    }
+   },
+   {
+    "txt": "That's not grip work at the end of the session. That is the session.",
+    "p": 0.2,
+    "v": {
+     "icone": null,
+     "big": "THAT IS THE SESSION",
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": 1,
+     "c": 1,
+     "obj": null,
+     "face": null,
+     "zoom": 1.12,
+     "foco": [
+      560,
+      380
+     ],
+     "arte": [
+      {
+       "s": "c_hang2",
+       "x": 960,
+       "h": 1080,
+       "base": 1080,
+       "ar": 1.78,
+       "ja": 1
+      }
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "cena": "decadas",
+  "et": null,
+  "fonte": "Fröhlich et al., 2021 · Physical Therapy in Sport",
+  "dir": "snb/v10/a",
+  "falas": [
+   {
+    "txt": "Now the slow part. The tendons and the pulleys.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "2 · THE SLOW PART",
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": 1,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": null
+    }
+   },
+   {
+    "txt": "The Swiss team had first scanned these same climbers ten years earlier.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": null,
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": null,
+     "obj": [
+      {
+       "t": "cartao",
+       "tit": "FRÖHLICH ET AL. · 2021",
+       "l": [
+        "same 31 climbers, scanned again",
+        "10 years after the first scan"
+       ]
+      }
+     ],
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": null
+    }
+   },
+   {
+    "txt": "Back then, they already had thicker finger tendons and pulleys than non-climbers.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "10 YEARS AGO:",
+     "sub": "already THICKER",
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": 1,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": null
+    }
+   },
+   {
+    "txt": "Ten years later, every one of the thirty one came back.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": null,
+     "sub": null,
+     "num": {
+      "ate": 31,
+      "suf": "/31",
+      "rot": "came back · 100% follow-up"
+     },
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": null,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": null
+    }
+   },
+   {
+    "txt": "The tendons and pulleys had grown even thicker over the decade.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "EVEN THICKER",
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": 1,
+     "c": 1,
+     "obj": null,
+     "face": null,
+     "zoom": 1.12,
+     "foco": null,
+     "arte": [
+      {
+       "s": "c_mao",
+       "x": 960,
+       "h": 1080,
+       "base": 1080,
+       "ar": 1.78,
+       "ja": 1,
+       "pulso": [
+        0.45,
+        0.45,
+        240
+       ]
+      }
+     ],
+     "imp": 1
+    }
+   },
+   {
+    "txt": "And compared with fifteen non-climbers of the same age, the difference was still clear.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": null,
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": {
+      "it": [
+       [
+        "NON-CLIMBERS",
+        "15 men · same age",
+        "THINNER",
+        "mau"
+       ],
+       [
+        "CLIMBERS",
+        "31 men · ~48",
+        "THICKER",
+        "bom"
+       ]
+      ]
+     },
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": null,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": null
+    }
+   },
+   {
+    "txt": "Think about what that means.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "THINK ABOUT IT",
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": 1,
+     "c": 1,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": [
+      {
+       "s": "h_sentado",
+       "x": 960,
+       "h": 700,
+       "base": 1000
+      }
+     ]
+    }
+   },
+   {
+    "txt": "In their late thirties and forties, when most people's hands are only losing ground, these men's hands were still adapting.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "STILL ADAPTING",
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": 1,
+     "c": 1,
+     "obj": null,
+     "face": null,
+     "zoom": 1.08,
+     "foco": [
+      600,
+      420
+     ],
+     "arte": [
+      {
+       "s": "c_leve",
+       "x": 960,
+       "h": 1080,
+       "base": 1080,
+       "ar": 1.78,
+       "ja": 1,
+       "pulso": [
+        0.28,
+        0.33,
+        130
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "txt": "One caution.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "ONE CAUTION",
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": 1,
+     "bigy": null,
+     "c": 1,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": null
+    }
+   },
+   {
+    "txt": "A follow-up paper on elite climbers like these also found early signs of wear in their finger joints, often without any pain.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "JOINT WEAR",
+     "sub": "often with NO PAIN",
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": null,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": [
+      {
+       "s": "r_dor",
+       "x": 520,
+       "h": 760,
+       "base": 1040
+      }
+     ]
+    }
+   },
+   {
+    "txt": "Load builds tissue. Too much, for decades, also costs something.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": null,
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": {
+      "it": [
+       [
+        "LOAD",
+        "builds tissue",
+        "BUILDS",
+        "bom"
+       ],
+       [
+        "TOO MUCH",
+        "for decades",
+        "COSTS",
+        "mau"
+       ]
+      ]
+     },
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": null,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": null
+    }
+   }
+  ]
+ },
+ {
+  "cena": "ripa",
+  "et": null,
+  "fonte": null,
+  "dir": "snb/v10/a",
+  "falas": [
+   {
+    "txt": "Here's why that thin edge destroys gym guys.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "THE THIN EDGE",
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": 1,
+     "c": 1,
+     "obj": null,
+     "face": null,
+     "zoom": 1.14,
+     "foco": [
+      1180,
+      460
+     ],
+     "arte": [
+      {
+       "s": "c_hang",
+       "x": 960,
+       "h": 1080,
+       "base": 1080,
+       "ar": 1.78,
+       "ja": 1,
+       "treme": 1
+      }
+     ]
+    }
+   },
+   {
+    "txt": "On a pull up bar, you wrap your whole hand around it. The bar sits in your palm. Your fingers barely work.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": null,
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": {
+      "it": [
+       [
+        "BAR",
+        "sits in your palm",
+        "EASY",
+        "bom"
+       ],
+       [
+        "THIN EDGE",
+        "?",
+        "",
+        "mau"
+       ]
+      ]
+     },
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": null,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": null
+    }
+   },
+   {
+    "txt": "On a thin edge, there's no palm. Only the last part of each finger touches anything.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": null,
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": {
+      "it": [
+       [
+        "BAR",
+        "sits in your palm",
+        "EASY",
+        "bom"
+       ],
+       [
+        "THIN EDGE",
+        "fingertips only",
+        "BRUTAL",
+        "mau"
+       ]
+      ]
+     },
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": null,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": null
+    }
+   },
+   {
+    "txt": "Now the tendons have to pull around a tight bend at the knuckle, and the pulleys take a huge amount of that force to keep the tendons against the bone.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "THE TIGHT BEND",
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": 1,
+     "c": 1,
+     "obj": null,
+     "face": null,
+     "zoom": 1.22,
+     "foco": [
+      760,
+      460
+     ],
+     "arte": [
+      {
+       "s": "c_mao",
+       "x": 960,
+       "h": 1080,
+       "base": 1080,
+       "ar": 1.78,
+       "ja": 1,
+       "pulso": [
+        0.38,
+        0.45,
+        160
+       ],
+       "treme": 1
+      }
+     ]
+    }
+   },
+   {
+    "txt": "So a thin edge doesn't test your forearm muscles first. It tests the cables and the rings.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "CABLES + RINGS",
+     "sub": "not the FOREARM first",
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": 1,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": null
+    }
+   },
+   {
+    "txt": "Which is exactly the tissue the Swiss scans found thicker in climbers.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "THE SAME TISSUE",
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": 1,
+     "c": 1,
+     "obj": null,
+     "face": null,
+     "zoom": 1.1,
+     "foco": null,
+     "arte": [
+      {
+       "s": "c_mao",
+       "x": 960,
+       "h": 1080,
+       "base": 1080,
+       "ar": 1.78,
+       "ja": 1,
+       "pulso": [
+        0.45,
+        0.45,
+        220
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "txt": "They've been loading that tight bend thousands of times a year, for decades.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": null,
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": null,
+     "obj": [
+      {
+       "t": "calend",
+       "x": 1350,
+       "rot": [
+        "YEAR 1",
+        "YEAR 30"
+       ]
+      }
+     ],
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": [
+      {
+       "s": "h_cruz",
+       "x": 520,
+       "h": 920,
+       "base": 1040
+      }
+     ]
+    }
+   },
+   {
+    "txt": "And outside a climbing gym, that's the grip you actually use.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "REAL LIFE GRIP",
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": 1,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": null
+    }
+   },
+   {
+    "txt": "Carrying a box by the edges. Holding a heavy pan. Catching yourself on a railing.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": null,
+     "sub": null,
+     "num": null,
+     "lista": {
+      "it": [
+       "a BOX by the edges",
+       "a heavy PAN",
+       "a RAILING"
+      ],
+      "auto": 1
+     },
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": null,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": null
+    }
+   },
+   {
+    "txt": "Fingertips, not palms.",
+    "p": 0.2,
+    "v": {
+     "icone": null,
+     "big": "FINGERTIPS",
+     "sub": "not PALMS",
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": 1,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": null,
+     "imp": 1
+    }
+   }
+  ]
+ },
+ {
+  "cena": "so_escalar",
+  "et": null,
+  "fonte": "Gilmore, Klimek, Abrahamsson & Baar, 2024 · Sports Medicine – Open",
+  "dir": "snb/v10/a",
+  "falas": [
+   {
+    "txt": "So the obvious move: just go climbing.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "JUST CLIMB?",
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": null,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": [
+      {
+       "s": "r_lado",
+       "x": 520,
+       "h": 900,
+       "base": 1040
+      }
+     ]
+    }
+   },
+   {
+    "txt": "Here's where it gets interesting.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "HERE IT GETS WEIRD",
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": 1,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": null
+    }
+   },
+   {
+    "txt": "In 2024, researchers looked at the training logs of over five hundred climbers who used a finger training app and tested their strength twice, four to sixteen weeks apart.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": null,
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": null,
+     "obj": [
+      {
+       "t": "cartao",
+       "tit": "GILMORE ET AL. · 2024",
+       "l": [
+        "526 climbers · finger training app logs",
+        "strength tested twice · 4 to 16 weeks apart"
+       ]
+      }
+     ],
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": null
+    }
+   },
+   {
+    "txt": "The climbers who only climbed: no change in finger strength. Basically zero.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": null,
+     "sub": null,
+     "num": {
+      "ate": 0,
+      "suf": "%",
+      "rot": "change · climbing only"
+     },
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": null,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": null
+    }
+   },
+   {
+    "txt": "Climbing alone, over a few months, didn't make strong climbers' fingers stronger.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "CLIMBING ALONE: ~0",
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": 1,
+     "c": 1,
+     "obj": null,
+     "face": null,
+     "zoom": 1.06,
+     "foco": null,
+     "arte": [
+      {
+       "s": "r_choque",
+       "x": 960,
+       "h": 600,
+       "base": 820
+      }
+     ]
+    }
+   },
+   {
+    "txt": "Which means the unfair strength isn't coming from the climbing you see.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "NOT THE CLIMBING",
+     "sub": "you SEE",
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": 1,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": null
+    }
+   },
+   {
+    "txt": "It comes from two things. Years of loading. And the specific holds they do on the side.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": null,
+     "sub": null,
+     "num": null,
+     "lista": {
+      "it": [
+       "YEARS of loading",
+       "SPECIFIC holds on the side"
+      ],
+      "auto": 1,
+      "ok": 1
+     },
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": null,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": null
+    }
+   }
+  ]
+ },
+ {
+  "cena": "quarenta",
+  "et": null,
+  "fonte": null,
+  "dir": "snb/v10/a",
+  "falas": [
+   {
+    "txt": "Now, why should you care if you'll never climb anything?",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "NEVER CLIMB?",
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": 1,
+     "c": 1,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": [
+      {
+       "s": "h_sentado",
+       "x": 960,
+       "h": 700,
+       "base": 1000
+      }
+     ]
+    }
+   },
+   {
+    "txt": "Because your fingers lose ground quietly.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "QUIETLY",
+     "sub": "your fingers LOSE GROUND",
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": 1,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": null
+    }
+   },
+   {
+    "txt": "You stop carrying heavy things by hand. You use the cart, the strap, the machine.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": null,
+     "sub": null,
+     "num": null,
+     "lista": {
+      "it": [
+       "the CART",
+       "the STRAP",
+       "the MACHINE"
+      ],
+      "auto": 1,
+      "lado": 1,
+      "x": 1
+     },
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": null,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": [
+      {
+       "s": "r_flex",
+       "x": 520,
+       "h": 820,
+       "base": 1040
+      }
+     ]
+    }
+   },
+   {
+    "txt": "Your forearms still get some work. The tendons and pulleys in your fingers get almost none.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": null,
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": {
+      "it": [
+       [
+        "FOREARMS",
+        "still some work",
+        "SOME",
+        "bom"
+       ],
+       [
+        "FINGER TISSUE",
+        "tendons + pulleys",
+        "ALMOST NONE",
+        "mau"
+       ]
+      ]
+     },
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": null,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": null
+    }
+   },
+   {
+    "txt": "And unlike your biceps, you'll never see that happen in a mirror.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "NOT IN THE MIRROR",
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": null,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": [
+      {
+       "s": "r_espelho",
+       "x": 520,
+       "h": 960,
+       "base": 1040,
+       "fade": 1
+      }
+     ]
+    }
+   },
+   {
+    "txt": "You notice it the day a heavy box slips, or your elbow starts aching every time you grab something.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "THE BOX SLIPS",
+     "sub": "the ELBOW aches",
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": null,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": [
+      {
+       "s": "r_dor",
+       "x": 520,
+       "h": 760,
+       "base": 1040
+      }
+     ]
+    }
+   },
+   {
+    "txt": "The climbers show the other path.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "THE OTHER PATH",
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": 1,
+     "c": 1,
+     "obj": null,
+     "face": null,
+     "zoom": 1.04,
+     "foco": null,
+     "arte": [
+      {
+       "s": "c_leve",
+       "x": 960,
+       "h": 1080,
+       "base": 1080,
+       "ar": 1.78,
+       "ja": 1
+      }
+     ]
+    }
+   },
+   {
+    "txt": "Keep loading the fingertips, and the tissue keeps adapting, even near fifty.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "EVEN NEAR 50",
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": 1,
+     "c": 1,
+     "obj": null,
+     "face": null,
+     "zoom": 1.08,
+     "foco": null,
+     "arte": [
+      {
+       "s": "c_mao",
+       "x": 960,
+       "h": 1080,
+       "base": 1080,
+       "ar": 1.78,
+       "ja": 1,
+       "pulso": [
+        0.45,
+        0.45,
+        200
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "txt": "That's not talent. That's a habit you can copy.",
+    "p": 0.2,
+    "v": {
+     "icone": null,
+     "big": "NOT TALENT",
+     "sub": "a HABIT you can copy",
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": 1,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": null
+    }
+   }
+  ]
+ },
+ {
+  "cena": "virada",
+  "et": null,
+  "fonte": "Gilmore, Klimek, Abrahamsson & Baar, 2024 · Sports Medicine – Open",
+  "dir": "snb/v10/a",
+  "falas": [
+   {
+    "txt": "Here's the twist.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "THE TWIST",
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": 1,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": null,
+     "imp": 1
+    }
+   },
+   {
+    "txt": "The same study compared two finger programs.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "2 PROGRAMS",
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": 1,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": null
+    }
+   },
+   {
+    "txt": "One was the classic: hanging from a small edge with nearly the heaviest load you can hold, ten seconds at a time.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": null,
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": {
+      "it": [
+       [
+        "MAX HANGS",
+        "85–95% · 10 s",
+        "HEAVY",
+        "mau"
+       ],
+       [
+        "?",
+        "",
+        "",
+        "bom"
+       ]
+      ]
+     },
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": null,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": null
+    }
+   },
+   {
+    "txt": "The other looked almost too easy.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "ALMOST TOO EASY",
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": 1,
+     "c": 1,
+     "obj": null,
+     "face": null,
+     "zoom": 1.04,
+     "foco": null,
+     "arte": [
+      {
+       "s": "c_leve",
+       "x": 960,
+       "h": 1080,
+       "base": 1080,
+       "ar": 1.78,
+       "ja": 1
+      }
+     ]
+    }
+   },
+   {
+    "txt": "Feet on the floor. Only a small strain in the forearms. Ten second holds, twenty seconds of rest, about ten minutes, several days a week.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "FEET DOWN · 10 ON / 20 OFF",
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": 1,
+     "c": 1,
+     "obj": null,
+     "face": null,
+     "zoom": 1.12,
+     "foco": [
+      640,
+      440
+     ],
+     "arte": [
+      {
+       "s": "c_leve",
+       "x": 960,
+       "h": 1080,
+       "base": 1080,
+       "ar": 1.78,
+       "ja": 1,
+       "pulso": [
+        0.28,
+        0.33,
+        130
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "txt": "The heavy program gained about three percent.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": null,
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": {
+      "it": [
+       [
+        "MAX HANGS",
+        3.2,
+        "cinza"
+       ]
+      ],
+      "un": "%"
+     },
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": null,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": null
+    }
+   },
+   {
+    "txt": "The easy one, about two and a half. Statistically, no real difference.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": null,
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": {
+      "it": [
+       [
+        "MAX HANGS",
+        3.2,
+        "cinza"
+       ],
+       [
+        "EASY HOLDS",
+        2.5,
+        "ambar"
+       ]
+      ],
+      "un": "%"
+     },
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": null,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": null
+    }
+   },
+   {
+    "txt": "And the climbers who did both gained almost six. The effects added up.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": null,
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": {
+      "it": [
+       [
+        "MAX HANGS",
+        3.2,
+        "cinza"
+       ],
+       [
+        "EASY HOLDS",
+        2.5,
+        "ambar"
+       ],
+       [
+        "BOTH",
+        5.8,
+        "verm"
+       ]
+      ],
+      "un": "%",
+      "nota": "+5.8%"
+     },
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": null,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": null
+    }
+   },
+   {
+    "txt": "A few percent sounds small. For people who are already that strong, in a few weeks, it isn't.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "SMALL?",
+     "sub": "not for people that STRONG",
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": 1,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": null
+    }
+   },
+   {
+    "txt": "And the low load version is something a forty five year old with cranky elbows can do every day.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "EVERY DAY · AT 45",
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": 1,
+     "c": 1,
+     "obj": null,
+     "face": null,
+     "zoom": 1.08,
+     "foco": null,
+     "arte": [
+      {
+       "s": "c_leve",
+       "x": 960,
+       "h": 1080,
+       "base": 1080,
+       "ar": 1.78,
+       "ja": 1
+      }
+     ]
+    }
+   },
+   {
+    "txt": "Think about why that matters.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "WHY IT MATTERS",
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": 1,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": null
+    }
+   },
+   {
+    "txt": "The heavy version is hard to recover from, so most people can only do it once or twice a week.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": null,
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": {
+      "it": [
+       [
+        "HEAVY",
+        "hard to recover",
+        "1–2x A WEEK",
+        "mau"
+       ],
+       [
+        "LIGHT",
+        "easy to recover",
+        "ALMOST DAILY",
+        "bom"
+       ]
+      ]
+     },
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": null,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": null
+    }
+   },
+   {
+    "txt": "The light version you can do almost daily, for years, without wrecking your fingers.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "DAILY · FOR YEARS",
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": 1,
+     "c": 1,
+     "obj": null,
+     "face": null,
+     "zoom": 1.06,
+     "foco": null,
+     "arte": [
+      {
+       "s": "c_leve",
+       "x": 960,
+       "h": 1080,
+       "base": 1080,
+       "ar": 1.78,
+       "ja": 1,
+       "pulso": [
+        0.28,
+        0.33,
+        150
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "txt": "And years is exactly what the Swiss scans say it takes.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "YEARS",
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": 1,
+     "c": 1,
+     "obj": null,
+     "face": null,
+     "zoom": 1.1,
+     "foco": null,
+     "arte": [
+      {
+       "s": "c_mao",
+       "x": 960,
+       "h": 1080,
+       "base": 1080,
+       "ar": 1.78,
+       "ja": 1,
+       "pulso": [
+        0.45,
+        0.45,
+        220
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "txt": "One honest note. This was app data, not a controlled trial. People chose their own programs and reported their own numbers.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "HONEST NOTE",
+     "sub": "APP DATA · not a controlled trial",
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": 1,
+     "bigy": null,
+     "c": 1,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": null
+    }
+   },
+   {
+    "txt": "But it points the same way as the Swiss scans. Frequent, long, sub-maximal tension on the fingers, kept up for years.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": null,
+     "sub": null,
+     "num": null,
+     "lista": {
+      "it": [
+       "FREQUENT",
+       "LONG holds",
+       "SUB-MAXIMAL",
+       "for YEARS"
+      ],
+      "auto": 1,
+      "ok": 1
+     },
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": null,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": null
+    }
+   }
+  ]
+ },
+ {
+  "cena": "protocolo",
+  "et": null,
+  "fonte": null,
+  "dir": "snb/v10/a",
+  "falas": [
+   {
+    "txt": "So here's how to steal it.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "HOW TO STEAL IT",
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": null,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": [
+      {
+       "s": "h_aponta",
+       "x": 520,
+       "h": 940,
+       "base": 1040
+      }
+     ]
+    }
+   },
+   {
+    "txt": "One. Get an edge. A sturdy door frame ledge, a thick book shelf, or a hangboard.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "1 · GET AN EDGE",
+     "sub": "door ledge · SHELF · hangboard",
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": 1,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": null
+    }
+   },
+   {
+    "txt": "Two. Feet on the floor. Hold the edge with your fingertips and lean back until you feel only a small strain. Ten seconds on, twenty off, for about ten minutes.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "2 · 10 ON · 20 OFF · 10 MIN",
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": 1,
+     "c": 1,
+     "obj": null,
+     "face": null,
+     "zoom": 1.1,
+     "foco": [
+      640,
+      460
+     ],
+     "arte": [
+      {
+       "s": "c_leve",
+       "x": 960,
+       "h": 1080,
+       "base": 1080,
+       "ar": 1.78,
+       "ja": 1,
+       "pulso": [
+        0.28,
+        0.33,
+        140
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "txt": "Three. Do it most days. It's supposed to feel easy.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "3 · MOST DAYS",
+     "sub": "it SHOULD feel easy",
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": 1,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": null
+    }
+   },
+   {
+    "txt": "Four. Once a week, test yourself with a real hang on the same edge, and see if the number moves.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": null,
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": {
+      "seg": 20,
+      "txt": "WEEKLY TEST · same EDGE"
+     },
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": null,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": [
+      {
+       "s": "h_barra",
+       "x": 520,
+       "h": 940,
+       "base": 1040
+      }
+     ]
+    }
+   },
+   {
+    "txt": "Five. Change the grip. Open hand some days, half closed others, and pinch a thick book between your thumb and fingers.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": null,
+     "sub": null,
+     "num": null,
+     "lista": {
+      "it": [
+       "OPEN hand",
+       "HALF closed",
+       "PINCH a book"
+      ],
+      "auto": 1
+     },
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": null,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": null
+    }
+   },
+   {
+    "txt": "Different grips load different parts of the tendons and pulleys.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "DIFFERENT GRIPS",
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": 1,
+     "c": 1,
+     "obj": null,
+     "face": null,
+     "zoom": 1.06,
+     "foco": null,
+     "arte": [
+      {
+       "s": "c_mao",
+       "x": 960,
+       "h": 1080,
+       "base": 1080,
+       "ar": 1.78,
+       "ja": 1,
+       "pulso": [
+        0.5,
+        0.5,
+        200
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "txt": "And then the part nobody wants to hear. Keep doing it for years.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": null,
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": null,
+     "obj": [
+      {
+       "t": "calend",
+       "x": 1350,
+       "rot": [
+        "YEAR 1",
+        "YEAR 10"
+       ]
+      }
+     ],
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": [
+      {
+       "s": "h_cruz",
+       "x": 520,
+       "h": 920,
+       "base": 1040
+      }
+     ]
+    }
+   },
+   {
+    "txt": "The climbers in that Swiss study didn't get those hands in a twelve week program. They got them from a habit they never stopped.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "NOT 12 WEEKS",
+     "sub": "a habit they NEVER STOPPED",
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": 1,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": null
+    }
+   },
+   {
+    "txt": "And if a finger hurts on the inside, near the base, stop. Pulley injuries are the classic climbing injury. Back off for a while before you load it again.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "PAIN AT THE BASE?",
+     "sub": "STOP · back off",
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": 1,
+     "bigy": null,
+     "c": 1,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": null
+    }
+   }
+  ]
+ },
+ {
+  "cena": "final",
+  "et": null,
+  "fonte": null,
+  "dir": "snb/v10/a",
+  "falas": [
+   {
+    "txt": "Want to know where your fingers are?",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "YOUR FINGERS?",
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": 1,
+     "c": 1,
+     "obj": null,
+     "face": null,
+     "zoom": 1.06,
+     "foco": [
+      960,
+      400
+     ],
+     "arte": [
+      {
+       "s": "h_aponta",
+       "x": 960,
+       "h": 960,
+       "base": 1040
+      }
+     ]
+    }
+   },
+   {
+    "txt": "Hang from a door frame ledge with just your fingertips, feet off the floor, and time it.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": null,
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": {
+      "seg": 30,
+      "txt": "FINGERTIPS · feet OFF · time it"
+     },
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": null,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": [
+      {
+       "s": "h_barra",
+       "x": 520,
+       "h": 940,
+       "base": 1040
+      }
+     ]
+    }
+   },
+   {
+    "txt": "Comment your age and your time.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": null,
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": {
+      "seg": 30,
+      "txt": "comment AGE + TIME"
+     },
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": null,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": [
+      {
+       "s": "h_barra",
+       "x": 520,
+       "h": 940,
+       "base": 1040
+      }
+     ]
+    }
+   },
+   {
+    "txt": "Climbers don't have magic hands. They have decades of tension.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "DECADES OF TENSION",
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": 1,
+     "c": 1,
+     "obj": null,
+     "face": null,
+     "zoom": 1.12,
+     "foco": null,
+     "arte": [
+      {
+       "s": "c_mao",
+       "x": 960,
+       "h": 1080,
+       "base": 1080,
+       "ar": 1.78,
+       "ja": 1,
+       "pulso": [
+        0.45,
+        0.45,
+        240
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "txt": "If you want strength that's still growing when everyone else's is fading, subscribe. That's the only kind we talk about here.",
+    "p": 0.6,
+    "v": {
+     "icone": null,
+     "big": "STILL GROWING",
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": 1,
+     "c": 1,
+     "obj": [
+      {
+       "t": "inscrever"
+      }
+     ],
+     "face": null,
+     "zoom": 1.1,
+     "foco": [
+      560,
+      420
+     ],
+     "arte": [
+      {
+       "s": "c_hang2",
+       "x": 960,
+       "h": 1080,
+       "base": 1080,
+       "ar": 1.78,
+       "ja": 1,
+       "pulso": [
+        0.2,
+        0.25,
+        160
+       ]
+      }
+     ]
+    }
+   }
+  ]
+ }
+]

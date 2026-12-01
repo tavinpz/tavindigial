@@ -1,0 +1,3158 @@
+[
+ {
+  "cena": "gancho",
+  "et": null,
+  "fonte": null,
+  "dir": "snb/v09/a",
+  "falas": [
+   {
+    "txt": "Close your eyes. Cross your arms. Stand on one leg for thirty seconds.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "EYES CLOSED · 30 SEC",
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": 1,
+     "c": 1,
+     "obj": null,
+     "face": null,
+     "zoom": 1.06,
+     "foco": [
+      760,
+      600
+     ],
+     "arte": [
+      {
+       "s": "c_bal",
+       "x": 960,
+       "h": 1080,
+       "base": 1080,
+       "ar": 1.78,
+       "ja": 1,
+       "pulso": [
+        0.3,
+        0.9,
+        150
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "txt": "When nurses gave this test to thousands of fifty three year olds, about three and a half percent made it to thirty.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "ONLY ~3.5% MADE IT",
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": 1,
+     "c": 1,
+     "obj": null,
+     "face": null,
+     "zoom": 1.14,
+     "foco": [
+      1360,
+      520
+     ],
+     "arte": [
+      {
+       "s": "c_bal",
+       "x": 960,
+       "h": 1080,
+       "base": 1080,
+       "ar": 1.78,
+       "ja": 1,
+       "treme": 1
+      }
+     ],
+     "imp": 1
+    }
+   },
+   {
+    "txt": "It's one of four tests from a British study that followed the same people for thirteen years.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": null,
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": null,
+     "obj": [
+      {
+       "t": "cartao",
+       "tit": "COOPER ET AL. · BMJ 2014",
+       "l": [
+        "2,766 people tested at age 53",
+        "followed for 13 years"
+       ]
+      }
+     ],
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": null
+    }
+   },
+   {
+    "txt": "The ones who scored worst at fifty three died at about three point seven times the rate of the ones who scored best.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": null,
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": {
+      "it": [
+       [
+        "BEST FIFTH",
+        1,
+        "cinza"
+       ],
+       [
+        "WORST FIFTH",
+        3.7,
+        "verm"
+       ]
+      ],
+      "un": "x",
+      "nota": "3.7x"
+     },
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": null,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": null
+    }
+   }
+  ]
+ },
+ {
+  "cena": "aposta",
+  "et": null,
+  "fonte": null,
+  "dir": "snb/v09/a",
+  "falas": [
+   {
+    "txt": "And here's the uncomfortable part. None of these tests are about how much you lift.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "NOT ABOUT",
+     "sub": "how much you LIFT",
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": null,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": [
+      {
+       "s": "r_flex",
+       "x": 520,
+       "h": 820,
+       "base": 1040
+      }
+     ]
+    }
+   },
+   {
+    "txt": "Big guys fail them all the time.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "BIG GUYS FAIL",
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": 1,
+     "c": 1,
+     "obj": null,
+     "face": null,
+     "zoom": 1.2,
+     "foco": [
+      1360,
+      500
+     ],
+     "arte": [
+      {
+       "s": "c_bal",
+       "x": 960,
+       "h": 1080,
+       "base": 1080,
+       "ar": 1.78,
+       "ja": 1,
+       "treme": 1
+      }
+     ],
+     "imp": 1
+    }
+   },
+   {
+    "txt": "They measure the strength that quietly disappears after forty: how fast your legs fire, how well you catch your balance, how hard your heart can work.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": null,
+     "sub": null,
+     "num": null,
+     "lista": {
+      "it": [
+       "LEGS that fire FAST",
+       "BALANCE you can catch",
+       "a HEART that can work"
+      ],
+      "auto": 1,
+      "lado": 1
+     },
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": null,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": [
+      {
+       "s": "h_frente",
+       "x": 520,
+       "h": 920,
+       "base": 1040
+      }
+     ]
+    }
+   },
+   {
+    "txt": "There are four tests. They get harder. Grab a chair and a timer, and keep score.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "4 TESTS",
+     "sub": "grab a CHAIR + a TIMER",
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": null,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": [
+      {
+       "s": "h_aponta",
+       "x": 520,
+       "h": 940,
+       "base": 1040
+      }
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "cena": "t1",
+  "et": null,
+  "fonte": "Protocol: MRC NSHD, age 53 · Cooper et al., BMJ 2014",
+  "dir": "snb/v09/a",
+  "falas": [
+   {
+    "txt": "Test one. A normal chair. Arms crossed on your chest.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "TEST 1 · CHAIR",
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": 1,
+     "c": 1,
+     "obj": null,
+     "face": null,
+     "zoom": 1.04,
+     "foco": null,
+     "arte": [
+      {
+       "s": "c_cad1",
+       "x": 960,
+       "h": 1080,
+       "base": 1080,
+       "ar": 1.78,
+       "ja": 1
+      }
+     ]
+    }
+   },
+   {
+    "txt": "Stand up all the way and sit back down, ten times, as fast as you can. Time it.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "10 RISES · TIME IT",
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": 1,
+     "c": 1,
+     "obj": null,
+     "face": null,
+     "zoom": 1.08,
+     "foco": [
+      700,
+      560
+     ],
+     "arte": [
+      {
+       "seq": [
+        "c_cad1",
+        "c_cad2"
+       ],
+       "fps": 2.4,
+       "loop": 1,
+       "x": 960,
+       "h": 1080,
+       "base": 1080,
+       "ar": 1.78,
+       "ja": 1
+      }
+     ]
+    }
+   },
+   {
+    "txt": "This is exactly how the British nurses did it at age fifty three. Ten rises, a stopwatch, no hands.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": null,
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": null,
+     "obj": [
+      {
+       "t": "cartao",
+       "tit": "HOW THE NURSES DID IT · AGE 53",
+       "l": [
+        "10 rises from a chair, timed",
+        "arms crossed · NO HANDS"
+       ]
+      }
+     ],
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": null
+    }
+   },
+   {
+    "txt": "Chair rise time is not about muscle size. It tracks leg power, how fast your legs can produce force.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": null,
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": {
+      "it": [
+       [
+        "SIZE",
+        "how big the muscle is",
+        "NOT THIS",
+        "mau"
+       ],
+       [
+        "POWER",
+        "how FAST it makes force",
+        "THIS",
+        "bom"
+       ]
+      ]
+     },
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": null,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": null
+    }
+   },
+   {
+    "txt": "And power is the first thing to go.",
+    "p": 0.2,
+    "v": {
+     "icone": null,
+     "big": "POWER GOES FIRST",
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": 1,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": null,
+     "imp": 1
+    }
+   },
+   {
+    "txt": "Strength drops with age. Power drops faster, because the fast fibers and the nerves that fire them are the first to fade.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "POWER DROPS FASTER",
+     "sub": "fast FIBERS + the NERVES",
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": null,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": [
+      {
+       "s": "h_lado",
+       "x": 520,
+       "h": 900,
+       "base": 1040,
+       "pulso": [
+        0.5,
+        0.62,
+        140
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "txt": "That's why a strong forty five year old can still be slow out of a chair.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "STRONG · BUT SLOW",
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": 1,
+     "c": 1,
+     "obj": null,
+     "face": null,
+     "zoom": 1.16,
+     "foco": [
+      1350,
+      560
+     ],
+     "arte": [
+      {
+       "s": "c_cad2",
+       "x": 960,
+       "h": 1080,
+       "base": 1080,
+       "ar": 1.78,
+       "ja": 1
+      }
+     ]
+    }
+   },
+   {
+    "txt": "If you needed your hands to get up, or one of those ten rises was a fight, you just found your first weak spot.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "WEAK SPOT #1",
+     "sub": "hands needed = A FAIL",
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": null,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": [
+      {
+       "s": "r_dor",
+       "x": 520,
+       "h": 760,
+       "base": 1040
+      }
+     ]
+    }
+   },
+   {
+    "txt": "Two rules so your time means something.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "2 RULES",
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": 1,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": null
+    }
+   },
+   {
+    "txt": "Stand all the way up every time, knees and hips straight. And sit all the way down, no hovering.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": null,
+     "sub": null,
+     "num": null,
+     "lista": {
+      "it": [
+       "STAND all the way UP",
+       "SIT all the way DOWN",
+       "NO hovering"
+      ],
+      "auto": 1
+     },
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": null,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": null
+    }
+   },
+   {
+    "txt": "Half reps make you faster and make the number useless.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "HALF REPS = USELESS",
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": 1,
+     "c": 1,
+     "obj": null,
+     "face": null,
+     "zoom": 1.06,
+     "foco": null,
+     "arte": [
+      {
+       "s": "r_choque",
+       "x": 960,
+       "h": 600,
+       "base": 820
+      }
+     ]
+    }
+   },
+   {
+    "txt": "If you couldn't finish all ten, that is your result too. In the study, the people who couldn't do a test at all were the ones at highest risk.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "COULDN'T FINISH?",
+     "sub": "that IS your result",
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": 1,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": null
+    }
+   },
+   {
+    "txt": "Write your time down. You'll need it at the end.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "SCORE 1",
+     "sub": "your CHAIR TIME",
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": null,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": [
+      {
+       "s": "h_cruz",
+       "x": 520,
+       "h": 920,
+       "base": 1040
+      }
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "cena": "t2",
+  "et": null,
+  "fonte": "Araújo et al., 2022 · British Journal of Sports Medicine",
+  "dir": "snb/v09/a",
+  "falas": [
+   {
+    "txt": "Test two. Eyes open this time.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "TEST 2 · ONE LEG",
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": 1,
+     "c": 1,
+     "obj": null,
+     "face": null,
+     "zoom": 1.12,
+     "foco": [
+      560,
+      560
+     ],
+     "arte": [
+      {
+       "s": "c_bal",
+       "x": 960,
+       "h": 1080,
+       "base": 1080,
+       "ar": 1.78,
+       "ja": 1
+      }
+     ]
+    }
+   },
+   {
+    "txt": "Stand on one leg. Put the other foot behind your standing calf. Arms down. Look straight ahead. Ten seconds.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": null,
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": {
+      "seg": 10,
+      "txt": "ONE LEG · eyes OPEN · 10 s"
+     },
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": null,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": [
+      {
+       "s": "h_frente",
+       "x": 520,
+       "h": 920,
+       "base": 1040,
+       "pulso": [
+        0.45,
+        0.95,
+        120
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "txt": "You get three tries, either leg.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "3 TRIES",
+     "sub": "EITHER leg",
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": null,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": [
+      {
+       "s": "h_frente",
+       "x": 520,
+       "h": 920,
+       "base": 1040
+      }
+     ]
+    }
+   },
+   {
+    "txt": "In 2022 a clinic in Rio de Janeiro published this exact test on one thousand seven hundred people aged fifty one to seventy five.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": null,
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": null,
+     "obj": [
+      {
+       "t": "cartao",
+       "tit": "ARAÚJO ET AL. · BJSM 2022",
+       "l": [
+        "1,702 people · age 51 to 75",
+        "10 s on one leg: YES or NO"
+       ]
+      }
+     ],
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": null
+    }
+   },
+   {
+    "txt": "At fifty one to fifty five, about one in twenty failed.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": null,
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": {
+      "it": [
+       [
+        "AGE 51–55",
+        5,
+        "cinza"
+       ],
+       [
+        "AGE 56–60",
+        8,
+        "cinza"
+       ]
+      ],
+      "un": "% failed"
+     },
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": null,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": null
+    }
+   },
+   {
+    "txt": "By the late sixties, more than one in three.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": null,
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": {
+      "it": [
+       [
+        "AGE 51–55",
+        5,
+        "cinza"
+       ],
+       [
+        "AGE 56–60",
+        8,
+        "cinza"
+       ],
+       [
+        "AGE 61–65",
+        18,
+        "ambar"
+       ],
+       [
+        "AGE 66–70",
+        37,
+        "verm"
+       ]
+      ],
+      "un": "% failed"
+     },
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": null,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": null
+    }
+   },
+   {
+    "txt": "Balance doesn't fade slowly. It falls off a cliff.",
+    "p": 0.2,
+    "v": {
+     "icone": null,
+     "big": "OFF A CLIFF",
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": 1,
+     "c": 1,
+     "obj": null,
+     "face": null,
+     "zoom": 1.08,
+     "foco": null,
+     "arte": [
+      {
+       "s": "c_queda",
+       "x": 960,
+       "h": 1080,
+       "base": 1080,
+       "ar": 1.78,
+       "ja": 1,
+       "treme": 1
+      }
+     ],
+     "imp": 1
+    }
+   },
+   {
+    "txt": "And over about seven years of follow-up, four point six percent of the people who passed died.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": null,
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": {
+      "it": [
+       [
+        "PASSED",
+        4.6,
+        "cinza"
+       ]
+      ],
+      "un": "% died"
+     },
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": null,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": null
+    }
+   },
+   {
+    "txt": "Of the people who failed, seventeen and a half percent.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": null,
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": {
+      "it": [
+       [
+        "PASSED",
+        4.6,
+        "cinza"
+       ],
+       [
+        "FAILED",
+        17.5,
+        "verm"
+       ]
+      ],
+      "un": "% died"
+     },
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": null,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": null
+    }
+   },
+   {
+    "txt": "To be fair, a balance test doesn't kill anyone. Failing it is a warning light that something underneath is fading.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "A WARNING LIGHT",
+     "sub": "not the CAUSE",
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": null,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": [
+      {
+       "s": "h_aponta",
+       "x": 520,
+       "h": 940,
+       "base": 1040
+      }
+     ]
+    }
+   },
+   {
+    "txt": "But that's the point of a warning light.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "PAY ATTENTION",
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": 1,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": null
+    }
+   },
+   {
+    "txt": "Why would ten seconds on one leg matter so much?",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "WHY 10 SECONDS?",
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": 1,
+     "c": 1,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": [
+      {
+       "s": "h_sentado",
+       "x": 960,
+       "h": 700,
+       "base": 1000
+      }
+     ]
+    }
+   },
+   {
+    "txt": "Because every step you take, you're on one leg for a moment.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "EVERY STEP",
+     "sub": "= ONE LEG",
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": null,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": [
+      {
+       "s": "h_lado",
+       "x": 520,
+       "h": 900,
+       "base": 1040,
+       "pulso": [
+        0.5,
+        0.95,
+        120
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "txt": "Every time you climb a stair, step off a curb, or put on your pants standing up.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": null,
+     "sub": null,
+     "num": null,
+     "lista": {
+      "it": [
+       "a STAIR",
+       "a CURB",
+       "your PANTS"
+      ],
+      "auto": 1,
+      "lado": 1
+     },
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": null,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": [
+      {
+       "s": "h_frente",
+       "x": 520,
+       "h": 920,
+       "base": 1040
+      }
+     ]
+    }
+   },
+   {
+    "txt": "If ten seconds is hard, those moments are where falls happen.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "WHERE FALLS HAPPEN",
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": 1,
+     "c": 1,
+     "obj": null,
+     "face": null,
+     "zoom": 1.12,
+     "foco": null,
+     "arte": [
+      {
+       "s": "c_queda",
+       "x": 960,
+       "h": 1080,
+       "base": 1080,
+       "ar": 1.78,
+       "ja": 1
+      }
+     ]
+    }
+   },
+   {
+    "txt": "And after fifty, a bad fall is one of the fastest ways to lose a year of your life to recovery.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "1 BAD FALL",
+     "sub": "= a YEAR of recovery",
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": null,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": [
+      {
+       "s": "r_tipoia",
+       "x": 520,
+       "h": 900,
+       "base": 1040,
+       "fade": 1
+      }
+     ]
+    }
+   },
+   {
+    "txt": "Try both legs. A lot of people pass on one side and fail on the other, and never knew.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "TRY BOTH LEGS",
+     "sub": "one side can FAIL",
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": null,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": [
+      {
+       "s": "h_frente",
+       "x": 520,
+       "h": 920,
+       "base": 1040,
+       "flip": 1
+      }
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "cena": "t3",
+  "et": null,
+  "fonte": "Peteiro et al., 2020 · European Society of Cardiology (EACVI)",
+  "dir": "snb/v09/a",
+  "falas": [
+   {
+    "txt": "Test three. Find four flights of stairs. About sixty steps.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "TEST 3 · 60 STAIRS",
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": 1,
+     "c": 1,
+     "obj": null,
+     "face": null,
+     "zoom": 1.04,
+     "foco": null,
+     "arte": [
+      {
+       "s": "c_esc",
+       "x": 960,
+       "h": 1080,
+       "base": 1080,
+       "ar": 1.78,
+       "ja": 1
+      }
+     ]
+    }
+   },
+   {
+    "txt": "Climb them fast, without running and without stopping. Time it.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "FAST · NO RUNNING",
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": 1,
+     "c": 1,
+     "obj": null,
+     "face": null,
+     "zoom": 1.14,
+     "foco": [
+      620,
+      680
+     ],
+     "arte": [
+      {
+       "s": "c_esc",
+       "x": 960,
+       "h": 1080,
+       "base": 1080,
+       "ar": 1.78,
+       "ja": 1
+      }
+     ]
+    }
+   },
+   {
+    "txt": "A cardiology team in Spain compared this with a full treadmill test in their lab.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": null,
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": null,
+     "obj": [
+      {
+       "t": "cartao",
+       "tit": "PETEIRO ET AL. · ESC 2020",
+       "l": [
+        "60 stairs vs a full treadmill test",
+        "165 patients sent for heart testing"
+       ]
+      }
+     ],
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": null
+    }
+   },
+   {
+    "txt": "People who climbed the sixty stairs in under about forty five seconds were usually reaching nine to ten METs on the treadmill.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": null,
+     "sub": null,
+     "num": {
+      "ate": 45,
+      "suf": " s",
+      "rot": "or less on 60 stairs ≈ 9–10 METs"
+     },
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": null,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": null
+    }
+   },
+   {
+    "txt": "METs are how hard your body can work compared to sitting still.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": null,
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": {
+      "it": [
+       [
+        "1 MET",
+        "sitting still",
+        "REST",
+        "mau"
+       ],
+       [
+        "10 METS",
+        "10x harder than sitting",
+        "THE ZONE",
+        "bom"
+       ]
+      ]
+     },
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": null,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": null
+    }
+   },
+   {
+    "txt": "Ten is the zone earlier research links to a low risk of dying, around one percent a year or less.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "10 METS",
+     "sub": "≈ 1% a year or LESS",
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": 1,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": null
+    }
+   },
+   {
+    "txt": "And the authors said it plainly: if it takes you more than a minute and a half, your health is suboptimal and it's worth seeing a doctor.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "OVER 1:30 → SEE A DOCTOR",
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": 1,
+     "c": 1,
+     "obj": null,
+     "face": null,
+     "zoom": 1.2,
+     "foco": [
+      780,
+      640
+     ],
+     "arte": [
+      {
+       "s": "c_esc",
+       "x": 960,
+       "h": 1080,
+       "base": 1080,
+       "ar": 1.78,
+       "ja": 1,
+       "treme": 1
+      }
+     ],
+     "imp": 1
+    }
+   },
+   {
+    "txt": "One honest note. That study was on people sent for heart testing, so it isn't a perfect scale for everyone.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "HONEST NOTE",
+     "sub": "HEART PATIENTS · not a perfect scale",
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": 1,
+     "bigy": null,
+     "c": 1,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": null
+    }
+   },
+   {
+    "txt": "But the stairs don't lie about how hard your heart and legs can work together.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "STAIRS DON'T LIE",
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": 1,
+     "c": 1,
+     "obj": null,
+     "face": null,
+     "zoom": 1.12,
+     "foco": [
+      1300,
+      360
+     ],
+     "arte": [
+      {
+       "s": "c_esc",
+       "x": 960,
+       "h": 1080,
+       "base": 1080,
+       "ar": 1.78,
+       "ja": 1,
+       "pulso": [
+        0.78,
+        0.4,
+        160
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "txt": "And that's why this test catches people who look fit.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "LOOKS FIT",
+     "sub": "still GETS CAUGHT",
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": null,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": [
+      {
+       "s": "r_flex2",
+       "x": 520,
+       "h": 820,
+       "base": 1040
+      }
+     ]
+    }
+   },
+   {
+    "txt": "You can have strong legs and a weak engine, or a good heart and legs that burn out on step thirty.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": null,
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": {
+      "it": [
+       [
+        "STRONG LEGS",
+        "weak engine",
+        "FAILS",
+        "mau"
+       ],
+       [
+        "GOOD HEART",
+        "legs burn out",
+        "FAILS",
+        "mau"
+       ]
+      ]
+     },
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": null,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": null
+    }
+   },
+   {
+    "txt": "The stairs need both at the same time.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "BOTH · AT ONCE",
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": 1,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": null,
+     "imp": 1
+    }
+   },
+   {
+    "txt": "If you finished but couldn't talk at the top, note that too. That's part of your score.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "SCORE 3",
+     "sub": "+ could you TALK?",
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": null,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": [
+      {
+       "s": "r_dor",
+       "x": 520,
+       "h": 760,
+       "base": 1040
+      }
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "cena": "grandoes",
+  "et": null,
+  "fonte": null,
+  "dir": "snb/v09/a",
+  "falas": [
+   {
+    "txt": "So far, here's the pattern. Three tests, and the bigger guy struggles with all of them.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "THE PATTERN",
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": 1,
+     "c": 1,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": [
+      {
+       "s": "h_cruz",
+       "x": 420,
+       "h": 900,
+       "base": 1040
+      },
+      {
+       "s": "r_dor",
+       "x": 1500,
+       "h": 760,
+       "base": 1040
+      }
+     ]
+    }
+   },
+   {
+    "txt": "That's not a coincidence.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "NOT A COINCIDENCE",
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": 1,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": null
+    }
+   },
+   {
+    "txt": "Chair rises and stairs are about moving your own body fast.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "MOVE YOUR BODY · FAST",
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": 1,
+     "c": 1,
+     "obj": null,
+     "face": null,
+     "zoom": 1.06,
+     "foco": null,
+     "arte": [
+      {
+       "seq": [
+        "c_cad1",
+        "c_cad2"
+       ],
+       "fps": 2.4,
+       "loop": 1,
+       "x": 960,
+       "h": 1080,
+       "base": 1080,
+       "ar": 1.78,
+       "ja": 1
+      }
+     ]
+    }
+   },
+   {
+    "txt": "The heavier you are, the more weight every rise and every step has to move.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "MORE BODY",
+     "sub": "= more to MOVE",
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": null,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": [
+      {
+       "s": "r_flex",
+       "x": 520,
+       "h": 820,
+       "base": 1040
+      }
+     ]
+    }
+   },
+   {
+    "txt": "Big muscle helps. Big everything else does not.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": null,
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": {
+      "it": [
+       [
+        "BIG MUSCLE",
+        "moves you",
+        "HELPS",
+        "bom"
+       ],
+       [
+        "BIG EVERYTHING",
+        "dead weight",
+        "HURTS",
+        "mau"
+       ]
+      ]
+     },
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": null,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": null
+    }
+   },
+   {
+    "txt": "And balance isn't about strength at all.",
+    "p": 0.2,
+    "v": {
+     "icone": null,
+     "big": "BALANCE ≠ STRENGTH",
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": 1,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": null,
+     "imp": 1
+    }
+   },
+   {
+    "txt": "It's about how fast tiny muscles in your feet, ankles and hips can correct a wobble you don't even notice.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": null,
+     "sub": null,
+     "num": null,
+     "lista": {
+      "it": [
+       "FEET",
+       "ANKLES",
+       "HIPS"
+      ],
+      "auto": 1,
+      "lado": 1
+     },
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": null,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": [
+      {
+       "s": "h_frente",
+       "x": 520,
+       "h": 920,
+       "base": 1040,
+       "pulso": [
+        0.45,
+        0.95,
+        140
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "txt": "You never train that by sitting on a bench.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "NOT ON A BENCH",
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": 1,
+     "c": 1,
+     "obj": null,
+     "face": null,
+     "zoom": 1.06,
+     "foco": null,
+     "arte": [
+      {
+       "s": "r_supino",
+       "x": 960,
+       "h": 640,
+       "base": 900
+      }
+     ]
+    }
+   },
+   {
+    "txt": "Think about a normal week after forty. Sitting to drive, sitting to work, sitting to train on machines.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": null,
+     "sub": null,
+     "num": null,
+     "lista": {
+      "it": [
+       "sitting to DRIVE",
+       "sitting to WORK",
+       "sitting to TRAIN"
+      ],
+      "auto": 1,
+      "x": 1
+     },
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": null,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": null
+    }
+   },
+   {
+    "txt": "Your legs get strong in one direction, at one speed, on a stable seat.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "1 DIRECTION · 1 SPEED",
+     "sub": "on a STABLE seat",
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": 1,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": null
+    }
+   },
+   {
+    "txt": "Then real life asks for something fast, on one leg, on a moving surface.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "FAST · ONE LEG · MOVING",
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": 1,
+     "c": 1,
+     "obj": null,
+     "face": null,
+     "zoom": 1.1,
+     "foco": null,
+     "arte": [
+      {
+       "s": "c_queda",
+       "x": 960,
+       "h": 1080,
+       "base": 1080,
+       "ar": 1.78,
+       "ja": 1,
+       "treme": 1
+      }
+     ]
+    }
+   },
+   {
+    "txt": "That's where the gap shows up.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "THE GAP",
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": 1,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": null
+    }
+   },
+   {
+    "txt": "Not in the mirror. On the stairs, on the ice, on the curb you didn't see.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "NOT IN THE MIRROR",
+     "sub": "on the STAIRS · the ICE · the CURB",
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": null,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": [
+      {
+       "s": "r_espelho",
+       "x": 520,
+       "h": 960,
+       "base": 1040,
+       "fade": 1
+      }
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "cena": "virada",
+  "et": null,
+  "fonte": "Cooper et al., 2014 · BMJ · MRC National Survey of Health and Development",
+  "dir": "snb/v09/a",
+  "falas": [
+   {
+    "txt": "Which brings us back to the test from the beginning. The one only about three and a half percent of fifty three year olds finished.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "BACK TO TEST 4",
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": 1,
+     "c": 1,
+     "obj": null,
+     "face": null,
+     "zoom": 1.1,
+     "foco": [
+      560,
+      520
+     ],
+     "arte": [
+      {
+       "s": "c_bal",
+       "x": 960,
+       "h": 1080,
+       "base": 1080,
+       "ar": 1.78,
+       "ja": 1,
+       "pulso": [
+        0.3,
+        0.9,
+        170
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "txt": "Same as before: one leg, but now eyes closed and arms crossed. Up to thirty seconds.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": null,
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": {
+      "seg": 30,
+      "txt": "eyes CLOSED · arms CROSSED · 30 s"
+     },
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": null,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": [
+      {
+       "s": "h_cruz",
+       "x": 520,
+       "h": 920,
+       "base": 1040,
+       "pulso": [
+        0.45,
+        0.95,
+        120
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "txt": "With your eyes open, your eyes do most of the work.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": null,
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": {
+      "it": [
+       [
+        "EYES OPEN",
+        "your eyes do the work",
+        "EASY",
+        "bom"
+       ],
+       [
+        "EYES CLOSED",
+        "?",
+        "",
+        "mau"
+       ]
+      ]
+     },
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": null,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": null
+    }
+   },
+   {
+    "txt": "Close them, and everything falls on your ankles, your feet and the sensors in your joints.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": null,
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": {
+      "it": [
+       [
+        "EYES OPEN",
+        "your eyes do the work",
+        "EASY",
+        "bom"
+       ],
+       [
+        "EYES CLOSED",
+        "ankles · feet · joints",
+        "BRUTAL",
+        "mau"
+       ]
+      ]
+     },
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": null,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": null
+    }
+   },
+   {
+    "txt": "That's why this one is brutal.",
+    "p": 0.2,
+    "v": {
+     "icone": null,
+     "big": "BRUTAL",
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": 1,
+     "c": 1,
+     "obj": null,
+     "face": null,
+     "zoom": 1.22,
+     "foco": [
+      1380,
+      480
+     ],
+     "arte": [
+      {
+       "s": "c_bal",
+       "x": 960,
+       "h": 1080,
+       "base": 1080,
+       "ar": 1.78,
+       "ja": 1,
+       "treme": 1
+      }
+     ],
+     "imp": 1
+    }
+   },
+   {
+    "txt": "In that British study, the researchers compared all three tests they gave: grip, chair rises and this balance test.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": null,
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": null,
+     "obj": [
+      {
+       "t": "cartao",
+       "tit": "COOPER ET AL. · BMJ 2014",
+       "l": [
+        "3 tests at age 53: grip · chair rises · balance",
+        "which one predicted death best?"
+       ]
+      }
+     ],
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": null
+    }
+   },
+   {
+    "txt": "This was the one with the somewhat strongest link to death over the next thirteen years.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": null,
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": {
+      "tit": "STRONGEST LINK TO DEATH · 13 YEARS",
+      "it": [
+       "BALANCE",
+       "CHAIR RISES",
+       "GRIP"
+      ]
+     },
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": null,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": null
+    }
+   },
+   {
+    "txt": "And people who could not do the tests at all had about eight times the death rate of people who could do all three.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": null,
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": {
+      "it": [
+       [
+        "DID ALL 3",
+        1,
+        "cinza"
+       ],
+       [
+        "COULD DO NONE",
+        8.4,
+        "verm"
+       ]
+      ],
+      "un": "x",
+      "nota": "8x"
+     },
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": null,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": null
+    }
+   },
+   {
+    "txt": "So if you got to five seconds, you're not weird. You're normal.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "5 SECONDS = NORMAL",
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": 1,
+     "c": 1,
+     "obj": null,
+     "face": null,
+     "zoom": 1.06,
+     "foco": null,
+     "arte": [
+      {
+       "s": "r_choque",
+       "x": 960,
+       "h": 600,
+       "base": 820
+      }
+     ]
+    }
+   },
+   {
+    "txt": "And normal, at fifty three, is exactly what this study was warning about.",
+    "p": 0.3,
+    "v": {
+     "icone": null,
+     "big": "NORMAL",
+     "sub": "is the WARNING",
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": 1,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": null
+    }
+   }
+  ]
+ },
+ {
+  "cena": "protocolo",
+  "et": null,
+  "fonte": null,
+  "dir": "snb/v09/a",
+  "falas": [
+   {
+    "txt": "Here's the good news. All four of these are trainable. Ten minutes a day, at home.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "ALL 4: TRAINABLE",
+     "sub": "10 MIN a day · at HOME",
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": null,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": [
+      {
+       "s": "h_aponta",
+       "x": 520,
+       "h": 940,
+       "base": 1040
+      }
+     ]
+    }
+   },
+   {
+    "txt": "Chair rises: three sets of ten, as fast as you can stand up, slow on the way down.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "3 × 10 · FAST UP",
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": 1,
+     "c": 1,
+     "obj": null,
+     "face": null,
+     "zoom": 1.05,
+     "foco": null,
+     "arte": [
+      {
+       "seq": [
+        "c_cad1",
+        "c_cad2"
+       ],
+       "fps": 2.4,
+       "loop": 1,
+       "x": 960,
+       "h": 1080,
+       "base": 1080,
+       "ar": 1.78,
+       "ja": 1
+      }
+     ]
+    }
+   },
+   {
+    "txt": "Balance: brush your teeth on one leg. Thirty seconds each side, morning and night. When that's easy, close your eyes.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "TEETH ON ONE LEG",
+     "sub": "30 s each side · then EYES CLOSED",
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": null,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": [
+      {
+       "s": "h_frente",
+       "x": 520,
+       "h": 920,
+       "base": 1040,
+       "pulso": [
+        0.45,
+        0.95,
+        110
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "txt": "Stairs: take them every time, and once a week, time the four flights.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "STAIRS · TIME THEM WEEKLY",
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": 1,
+     "c": 1,
+     "obj": null,
+     "face": null,
+     "zoom": 1.06,
+     "foco": null,
+     "arte": [
+      {
+       "s": "c_esc",
+       "x": 960,
+       "h": 1080,
+       "base": 1080,
+       "ar": 1.78,
+       "ja": 1
+      }
+     ]
+    }
+   },
+   {
+    "txt": "Start with your worst number. That's the one that tells you the most.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "YOUR WORST NUMBER",
+     "sub": "tells you the MOST",
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": 1,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": null
+    }
+   },
+   {
+    "txt": "If it was the chair, train power. If it was the stairs, train your heart and legs together. If it was balance, train balance every single day, because it fades fastest and comes back fastest.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": null,
+     "sub": null,
+     "num": null,
+     "lista": {
+      "it": [
+       "CHAIR → train POWER",
+       "STAIRS → heart + legs",
+       "BALANCE → EVERY DAY"
+      ],
+      "auto": 1
+     },
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": null,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": null
+    }
+   },
+   {
+    "txt": "Balance usually improves within a few weeks of daily practice. Stairs take longer.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": null,
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": null,
+     "obj": [
+      {
+       "t": "calend",
+       "x": 1350,
+       "rot": [
+        "WEEK 1",
+        "WEEK 4"
+       ]
+      }
+     ],
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": [
+      {
+       "s": "h_cruz",
+       "x": 520,
+       "h": 920,
+       "base": 1040
+      }
+     ]
+    }
+   },
+   {
+    "txt": "Retest in four weeks. Same chair, same stairs, same timer.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "RETEST · 4 WEEKS",
+     "sub": "same CHAIR · same STAIRS · same TIMER",
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": 1,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": null
+    }
+   },
+   {
+    "txt": "And if you fall easily, feel dizzy, or get chest pain on stairs, skip the testing and talk to a doctor first.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "DIZZY · CHEST PAIN?",
+     "sub": "skip it · TALK TO A DOCTOR",
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": 1,
+     "bigy": null,
+     "c": 1,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": null
+    }
+   }
+  ]
+ },
+ {
+  "cena": "final",
+  "et": null,
+  "fonte": null,
+  "dir": "snb/v09/a",
+  "falas": [
+   {
+    "txt": "So, your four numbers: chair rise time, one leg eyes open, the stairs, one leg eyes closed.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": null,
+     "sub": null,
+     "num": null,
+     "lista": {
+      "it": [
+       "1 · CHAIR time",
+       "2 · ONE LEG eyes open",
+       "3 · the STAIRS",
+       "4 · ONE LEG eyes CLOSED"
+      ],
+      "auto": 1
+     },
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": null,
+     "c": null,
+     "obj": null,
+     "face": null,
+     "zoom": null,
+     "foco": null,
+     "arte": null
+    }
+   },
+   {
+    "txt": "Comment your age and your four numbers. I'll read them.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "AGE + 4 NUMBERS",
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": 1,
+     "c": 1,
+     "obj": null,
+     "face": null,
+     "zoom": 1.06,
+     "foco": [
+      960,
+      400
+     ],
+     "arte": [
+      {
+       "s": "h_aponta",
+       "x": 960,
+       "h": 960,
+       "base": 1040
+      }
+     ]
+    }
+   },
+   {
+    "txt": "Most people over forty never test any of this until something goes wrong.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "UNTIL SOMETHING GOES WRONG",
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": 1,
+     "c": 1,
+     "obj": null,
+     "face": null,
+     "zoom": 1.06,
+     "foco": null,
+     "arte": [
+      {
+       "s": "c_queda",
+       "x": 960,
+       "h": 1080,
+       "base": 1080,
+       "ar": 1.78,
+       "ja": 1
+      }
+     ]
+    }
+   },
+   {
+    "txt": "If you want to be the one still standing at thirty seconds, subscribe. Every video here is a test you can actually pass.",
+    "p": 0.6,
+    "v": {
+     "icone": null,
+     "big": "STILL STANDING",
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": 1,
+     "c": 1,
+     "obj": [
+      {
+       "t": "inscrever"
+      }
+     ],
+     "face": null,
+     "zoom": 1.14,
+     "foco": [
+      560,
+      540
+     ],
+     "arte": [
+      {
+       "s": "c_bal",
+       "x": 960,
+       "h": 1080,
+       "base": 1080,
+       "ar": 1.78,
+       "ja": 1,
+       "pulso": [
+        0.3,
+        0.9,
+        180
+       ]
+      }
+     ]
+    }
+   }
+  ]
+ }
+]

@@ -1,0 +1,3785 @@
+{
+ "total": 465.895,
+ "blocos": [
+  {
+   "cena": "gancho",
+   "et": null,
+   "fonte": null,
+   "ini": 0.15,
+   "fim": 10.952,
+   "falas": [
+    {
+     "t": 0.15,
+     "d": 3.487,
+     "txt": "Two men. Same weight. One is lifting it. One is just holding it.",
+     "v": {
+      "icone": null,
+      "big": "LIFT · OR HOLD?",
+      "sub": null,
+      "num": null,
+      "lista": null,
+      "cart": null,
+      "rank": null,
+      "barras": null,
+      "anel": null,
+      "brilho": null,
+      "figs": null,
+      "mao": null,
+      "aviso": null,
+      "bigy": 1,
+      "c": 1,
+      "obj": null,
+      "face": null,
+      "zoom": 1.06,
+      "foco": null,
+      "arte": [
+       {
+        "s": "c_duelo",
+        "x": 960,
+        "h": 1080,
+        "base": 1080,
+        "ar": 1.78,
+        "ja": 1,
+        "treme": 1
+       }
+      ]
+     }
+    },
+    {
+     "t": 4.058,
+     "d": 5.975,
+     "txt": "After forty, only one of them is training the part of the body that actually decides how strong you stay.",
+     "v": {
+      "icone": null,
+      "big": "ONLY ONE",
+      "sub": null,
+      "num": null,
+      "lista": null,
+      "cart": null,
+      "rank": null,
+      "barras": null,
+      "anel": null,
+      "brilho": null,
+      "figs": null,
+      "mao": null,
+      "aviso": null,
+      "bigy": 1,
+      "c": 1,
+      "obj": null,
+      "face": null,
+      "zoom": 1.14,
+      "foco": [
+       1380,
+       480
+      ],
+      "arte": [
+       {
+        "s": "c_duelo",
+        "x": 960,
+        "h": 1080,
+        "base": 1080,
+        "ar": 1.78,
+        "ja": 1,
+        "pulso": [
+         0.72,
+         0.45,
+         200
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "dir": "snb/v08/a"
+  },
+  {
+   "cena": "estudo74",
+   "et": null,
+   "fonte": "Reeves, Maganaris & Narici, 2003 · Journal of Physiology",
+   "ini": 10.952,
+   "fim": 23.944,
+   "falas": [
+    {
+     "t": 10.952,
+     "d": 6.916,
+     "txt": "In 2003, scientists put men and women around seventy four years old on a leg machine for fourteen weeks.",
+     "v": {
+      "icone": null,
+      "big": null,
+      "sub": null,
+      "num": null,
+      "lista": null,
+      "cart": null,
+      "rank": null,
+      "barras": null,
+      "anel": null,
+      "brilho": null,
+      "figs": null,
+      "mao": null,
+      "aviso": null,
+      "bigy": null,
+      "c": null,
+      "obj": [
+       {
+        "t": "cartao",
+        "tit": "REEVES ET AL. · 2003",
+        "l": [
+         "men and women · ~74 years old",
+         "14 weeks on a leg machine"
+        ]
+       }
+      ],
+      "face": null,
+      "zoom": null,
+      "foco": null,
+      "arte": null
+     }
+    },
+    {
+     "t": 18.288,
+     "d": 3.007,
+     "txt": "Their knee tendons got about sixty five percent stiffer.",
+     "v": {
+      "icone": null,
+      "big": null,
+      "sub": null,
+      "num": {
+       "ate": 65,
+       "suf": "%",
+       "rot": "stiffer knee tendons · in 14 weeks"
+      },
+      "lista": null,
+      "cart": null,
+      "rank": null,
+      "barras": null,
+      "anel": null,
+      "brilho": null,
+      "figs": null,
+      "mao": null,
+      "aviso": null,
+      "bigy": null,
+      "c": null,
+      "obj": null,
+      "face": null,
+      "zoom": null,
+      "foco": null,
+      "arte": null
+     }
+    },
+    {
+     "t": 21.715,
+     "d": 1.009,
+     "txt": "At seventy four.",
+     "v": {
+      "icone": null,
+      "big": "AT 74",
+      "sub": null,
+      "num": null,
+      "lista": null,
+      "cart": null,
+      "rank": null,
+      "barras": null,
+      "anel": null,
+      "brilho": null,
+      "figs": null,
+      "mao": null,
+      "aviso": null,
+      "bigy": 1,
+      "c": 1,
+      "obj": null,
+      "face": null,
+      "zoom": 1.12,
+      "foco": [
+       560,
+       560
+      ],
+      "arte": [
+       {
+        "s": "c_74",
+        "x": 960,
+        "h": 1080,
+        "base": 1080,
+        "ar": 1.78,
+        "ja": 1,
+        "pulso": [
+         0.25,
+         0.55,
+         200
+        ]
+       }
+      ],
+      "imp": 1
+     }
+    }
+   ],
+   "dir": "snb/v08/a"
+  },
+  {
+   "cena": "aposta",
+   "et": null,
+   "fonte": null,
+   "ini": 23.944,
+   "fim": 50.606,
+   "falas": [
+    {
+     "t": 23.944,
+     "d": 4.855,
+     "txt": "That matters, because after forty the thing that quits first is usually not the muscle.",
+     "v": {
+      "icone": null,
+      "big": "AFTER 40",
+      "sub": "the MUSCLE is not what quits",
+      "num": null,
+      "lista": null,
+      "cart": null,
+      "rank": null,
+      "barras": null,
+      "anel": null,
+      "brilho": null,
+      "figs": null,
+      "mao": null,
+      "aviso": null,
+      "bigy": null,
+      "c": null,
+      "obj": null,
+      "face": null,
+      "zoom": null,
+      "foco": null,
+      "arte": [
+       {
+        "s": "r_flex",
+        "x": 520,
+        "h": 820,
+        "base": 1040
+       }
+      ]
+     }
+    },
+    {
+     "t": 29.219,
+     "d": 2.776,
+     "txt": "It's the tendon. The cable between muscle and bone.",
+     "v": {
+      "icone": null,
+      "big": "THE TENDON",
+      "sub": "muscle → CABLE → bone",
+      "num": null,
+      "lista": null,
+      "cart": null,
+      "rank": null,
+      "barras": null,
+      "anel": null,
+      "brilho": null,
+      "figs": null,
+      "mao": null,
+      "aviso": null,
+      "bigy": null,
+      "c": null,
+      "obj": null,
+      "face": null,
+      "zoom": null,
+      "foco": null,
+      "arte": [
+       {
+        "s": "r_corrente",
+        "x": 520,
+        "h": 960,
+        "base": 1040,
+        "fade": 1,
+        "pulso": [
+         0.2,
+         0.86,
+         120
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "t": 32.415,
+     "d": 7.59,
+     "txt": "It gets softer with age, it stretches more under load, and that is where the knee pain, the elbow pain and the torn Achilles come from.",
+     "v": {
+      "icone": null,
+      "big": "KNEES · ELBOWS · ACHILLES",
+      "sub": null,
+      "num": null,
+      "lista": null,
+      "cart": null,
+      "rank": null,
+      "barras": null,
+      "anel": null,
+      "brilho": null,
+      "figs": null,
+      "mao": null,
+      "aviso": null,
+      "bigy": 1,
+      "c": 1,
+      "obj": null,
+      "face": null,
+      "zoom": 1.16,
+      "foco": [
+       1380,
+       600
+      ],
+      "arte": [
+       {
+        "s": "c_74",
+        "x": 960,
+        "h": 1080,
+        "base": 1080,
+        "ar": 1.78,
+        "ja": 1,
+        "pulso": [
+         0.75,
+         0.6,
+         180
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "t": 40.425,
+     "d": 2.676,
+     "txt": "So the real question is not lifting or holding.",
+     "v": {
+      "icone": null,
+      "big": "NOT LIFT OR HOLD",
+      "sub": null,
+      "num": null,
+      "lista": null,
+      "cart": null,
+      "rank": null,
+      "barras": null,
+      "anel": null,
+      "brilho": null,
+      "figs": null,
+      "mao": null,
+      "aviso": null,
+      "bigy": null,
+      "c": 1,
+      "obj": null,
+      "face": null,
+      "zoom": null,
+      "foco": null,
+      "arte": null
+     }
+    },
+    {
+     "t": 43.521,
+     "d": 6.165,
+     "txt": "It's which one tells your tendons to get stronger. And the answer is not the one the internet keeps selling you.",
+     "v": {
+      "icone": null,
+      "big": "WHAT TELLS",
+      "sub": "your TENDONS to grow?",
+      "num": null,
+      "lista": null,
+      "cart": null,
+      "rank": null,
+      "barras": null,
+      "anel": null,
+      "brilho": null,
+      "figs": null,
+      "mao": null,
+      "aviso": null,
+      "bigy": null,
+      "c": null,
+      "obj": null,
+      "face": null,
+      "zoom": null,
+      "foco": null,
+      "arte": [
+       {
+        "s": "h_aponta",
+        "x": 520,
+        "h": 940,
+        "base": 1040
+       }
+      ]
+     }
+    }
+   ],
+   "dir": "snb/v08/a"
+  },
+  {
+   "cena": "rigidez",
+   "et": null,
+   "fonte": "Reeves, Maganaris & Narici, 2003 · Journal of Physiology",
+   "ini": 50.606,
+   "fim": 100.2,
+   "falas": [
+    {
+     "t": 50.606,
+     "d": 2.117,
+     "txt": "First, what does a \"strong\" tendon even mean?",
+     "v": {
+      "icone": null,
+      "big": "A STRONG TENDON?",
+      "sub": null,
+      "num": null,
+      "lista": null,
+      "cart": null,
+      "rank": null,
+      "barras": null,
+      "anel": null,
+      "brilho": null,
+      "figs": null,
+      "mao": null,
+      "aviso": null,
+      "bigy": null,
+      "c": 1,
+      "obj": null,
+      "face": null,
+      "zoom": null,
+      "foco": null,
+      "arte": null
+     }
+    },
+    {
+     "t": 53.142,
+     "d": 4.873,
+     "txt": "Scientists measure stiffness. How much the tendon stretches when the muscle pulls on it.",
+     "v": {
+      "icone": null,
+      "big": "STIFFNESS",
+      "sub": "how much it STRETCHES",
+      "num": null,
+      "lista": null,
+      "cart": null,
+      "rank": null,
+      "barras": null,
+      "anel": null,
+      "brilho": null,
+      "figs": null,
+      "mao": null,
+      "aviso": null,
+      "bigy": null,
+      "c": 1,
+      "obj": null,
+      "face": null,
+      "zoom": null,
+      "foco": null,
+      "arte": null
+     }
+    },
+    {
+     "t": 58.435,
+     "d": 3.676,
+     "txt": "A soft tendon stretches a lot. A stiff tendon stretches a little.",
+     "v": {
+      "icone": null,
+      "big": null,
+      "sub": null,
+      "num": null,
+      "lista": null,
+      "cart": {
+       "it": [
+        [
+         "SOFT",
+         "same pull",
+         "STRETCHES A LOT",
+         "mau"
+        ],
+        [
+         "STIFF",
+         "same pull",
+         "STRETCHES A LITTLE",
+         "bom"
+        ]
+       ]
+      },
+      "rank": null,
+      "barras": null,
+      "anel": null,
+      "brilho": null,
+      "figs": null,
+      "mao": null,
+      "aviso": null,
+      "bigy": null,
+      "c": null,
+      "obj": null,
+      "face": null,
+      "zoom": null,
+      "foco": null,
+      "arte": null
+     }
+    },
+    {
+     "t": 62.531,
+     "d": 2.585,
+     "txt": "Stiff sounds bad. For a tendon it's the opposite.",
+     "v": {
+      "icone": null,
+      "big": "STIFF = GOOD",
+      "sub": null,
+      "num": null,
+      "lista": null,
+      "cart": null,
+      "rank": null,
+      "barras": null,
+      "anel": null,
+      "brilho": null,
+      "figs": null,
+      "mao": null,
+      "aviso": null,
+      "bigy": null,
+      "c": 1,
+      "obj": null,
+      "face": null,
+      "zoom": null,
+      "foco": null,
+      "arte": null,
+      "imp": 1
+     }
+    },
+    {
+     "t": 65.537,
+     "d": 5.631,
+     "txt": "A stiffer tendon passes force to the bone faster, so you are quicker to catch yourself when you trip.",
+     "v": {
+      "icone": null,
+      "big": "FASTER FORCE",
+      "sub": "you CATCH yourself",
+      "num": null,
+      "lista": null,
+      "cart": null,
+      "rank": null,
+      "barras": null,
+      "anel": null,
+      "brilho": null,
+      "figs": null,
+      "mao": null,
+      "aviso": null,
+      "bigy": null,
+      "c": null,
+      "obj": null,
+      "face": null,
+      "zoom": null,
+      "foco": null,
+      "arte": [
+       {
+        "s": "h_lado",
+        "x": 520,
+        "h": 900,
+        "base": 1040,
+        "pulso": [
+         0.5,
+         0.62,
+         140
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "t": 71.587,
+     "d": 2.34,
+     "txt": "And it is further away from the point where it fails.",
+     "v": {
+      "icone": null,
+      "big": "FURTHER FROM",
+      "sub": "the BREAKING point",
+      "num": null,
+      "lista": null,
+      "cart": null,
+      "rank": null,
+      "barras": null,
+      "anel": null,
+      "brilho": null,
+      "figs": null,
+      "mao": null,
+      "aviso": null,
+      "bigy": null,
+      "c": null,
+      "obj": null,
+      "face": null,
+      "zoom": null,
+      "foco": null,
+      "arte": [
+       {
+        "s": "r_dor",
+        "x": 520,
+        "h": 760,
+        "base": 1040
+       }
+      ]
+     }
+    },
+    {
+     "t": 74.348,
+     "d": 5.224,
+     "txt": "In that study, before training, the tendon stretched almost five millimeters at full effort.",
+     "v": {
+      "icone": null,
+      "big": null,
+      "sub": null,
+      "num": null,
+      "lista": null,
+      "cart": null,
+      "rank": null,
+      "barras": {
+       "it": [
+        [
+         "BEFORE",
+         4.7,
+         "verm"
+        ]
+       ],
+       "un": " mm"
+      },
+      "anel": null,
+      "brilho": null,
+      "figs": null,
+      "mao": null,
+      "aviso": null,
+      "bigy": null,
+      "c": null,
+      "obj": null,
+      "face": null,
+      "zoom": null,
+      "foco": null,
+      "arte": null
+     }
+    },
+    {
+     "t": 79.992,
+     "d": 3.928,
+     "txt": "After fourteen weeks, under even more force, it stretched less than three.",
+     "v": {
+      "icone": null,
+      "big": null,
+      "sub": null,
+      "num": null,
+      "lista": null,
+      "cart": null,
+      "rank": null,
+      "barras": {
+       "it": [
+        [
+         "BEFORE",
+         4.7,
+         "verm"
+        ],
+        [
+         "AFTER 14 WEEKS",
+         2.9,
+         "verde"
+        ]
+       ],
+       "un": " mm"
+      },
+      "anel": null,
+      "brilho": null,
+      "figs": null,
+      "mao": null,
+      "aviso": null,
+      "bigy": null,
+      "c": null,
+      "obj": null,
+      "face": null,
+      "zoom": null,
+      "foco": null,
+      "arte": null
+     }
+    },
+    {
+     "t": 84.341,
+     "d": 1.755,
+     "txt": "And here is what nobody mentions.",
+     "v": {
+      "icone": null,
+      "big": "NOBODY MENTIONS THIS",
+      "sub": null,
+      "num": null,
+      "lista": null,
+      "cart": null,
+      "rank": null,
+      "barras": null,
+      "anel": null,
+      "brilho": null,
+      "figs": null,
+      "mao": null,
+      "aviso": null,
+      "bigy": null,
+      "c": 1,
+      "obj": null,
+      "face": null,
+      "zoom": null,
+      "foco": null,
+      "arte": null
+     }
+    },
+    {
+     "t": 86.515,
+     "d": 2.59,
+     "txt": "What they did was not a special tendon program.",
+     "v": {
+      "icone": null,
+      "big": "NOT A TENDON PROGRAM",
+      "sub": null,
+      "num": null,
+      "lista": null,
+      "cart": null,
+      "rank": null,
+      "barras": null,
+      "anel": null,
+      "brilho": null,
+      "figs": null,
+      "mao": null,
+      "aviso": null,
+      "bigy": 1,
+      "c": 1,
+      "obj": null,
+      "face": null,
+      "zoom": 1.08,
+      "foco": [
+       560,
+       540
+      ],
+      "arte": [
+       {
+        "s": "c_74",
+        "x": 960,
+        "h": 1080,
+        "base": 1080,
+        "ar": 1.78,
+        "ja": 1
+       }
+      ]
+     }
+    },
+    {
+     "t": 89.525,
+     "d": 5.31,
+     "txt": "Leg press and leg extension. Two sets of about ten reps. Heavy. Three times a week.",
+     "v": {
+      "icone": null,
+      "big": null,
+      "sub": null,
+      "num": null,
+      "lista": {
+       "it": [
+        "LEG PRESS + LEG EXTENSION",
+        "2 sets × ~10 · HEAVY",
+        "3 times a WEEK"
+       ],
+       "auto": 1
+      },
+      "cart": null,
+      "rank": null,
+      "barras": null,
+      "anel": null,
+      "brilho": null,
+      "figs": null,
+      "mao": null,
+      "aviso": null,
+      "bigy": null,
+      "c": null,
+      "obj": null,
+      "face": null,
+      "zoom": null,
+      "foco": null,
+      "arte": null
+     }
+    },
+    {
+     "t": 95.256,
+     "d": 0.783,
+     "txt": "They lifted.",
+     "v": {
+      "icone": null,
+      "big": "THEY LIFTED",
+      "sub": null,
+      "num": null,
+      "lista": null,
+      "cart": null,
+      "rank": null,
+      "barras": null,
+      "anel": null,
+      "brilho": null,
+      "figs": null,
+      "mao": null,
+      "aviso": null,
+      "bigy": null,
+      "c": 1,
+      "obj": null,
+      "face": null,
+      "zoom": null,
+      "foco": null,
+      "arte": null,
+      "imp": 1
+     }
+    },
+    {
+     "t": 96.659,
+     "d": 2.621,
+     "txt": "So round one goes to lifting. But there is a catch.",
+     "v": {
+      "icone": null,
+      "big": null,
+      "sub": null,
+      "num": null,
+      "lista": null,
+      "cart": {
+       "it": [
+        [
+         "LIFTING",
+         "round 1",
+         "WINS",
+         "bom"
+        ],
+        [
+         "HOLDING",
+         "round 1",
+         "?",
+         "mau"
+        ]
+       ]
+      },
+      "rank": null,
+      "barras": null,
+      "anel": null,
+      "brilho": null,
+      "figs": null,
+      "mao": null,
+      "aviso": null,
+      "bigy": null,
+      "c": null,
+      "obj": null,
+      "face": null,
+      "zoom": null,
+      "foco": null,
+      "arte": null
+     }
+    }
+   ],
+   "dir": "snb/v08/a"
+  },
+  {
+   "cena": "kubo",
+   "et": null,
+   "fonte": "Kubo, Kanehisa & Fukunaga, 2001 · Journal of Physiology",
+   "ini": 100.2,
+   "fim": 156.128,
+   "falas": [
+    {
+     "t": 100.2,
+     "d": 3.221,
+     "txt": "In 2001, a team in Japan did something clever.",
+     "v": {
+      "icone": null,
+      "big": "JAPAN · 2001",
+      "sub": null,
+      "num": null,
+      "lista": null,
+      "cart": null,
+      "rank": null,
+      "barras": null,
+      "anel": null,
+      "brilho": null,
+      "figs": null,
+      "mao": null,
+      "aviso": null,
+      "bigy": 1,
+      "c": 1,
+      "obj": null,
+      "face": null,
+      "zoom": 1.04,
+      "foco": null,
+      "arte": [
+       {
+        "s": "c_pernas",
+        "x": 960,
+        "h": 1080,
+        "base": 1080,
+        "ar": 1.78,
+        "ja": 1
+       }
+      ]
+     }
+    },
+    {
+     "t": 103.841,
+     "d": 7.554,
+     "txt": "Eight young men trained one leg one way and the other leg another way. Same machine, same weight. Seventy percent of their max.",
+     "v": {
+      "icone": null,
+      "big": null,
+      "sub": null,
+      "num": null,
+      "lista": null,
+      "cart": null,
+      "rank": null,
+      "barras": null,
+      "anel": null,
+      "brilho": null,
+      "figs": null,
+      "mao": null,
+      "aviso": null,
+      "bigy": null,
+      "c": null,
+      "obj": [
+       {
+        "t": "cartao",
+        "tit": "KUBO ET AL. · 2001",
+        "l": [
+         "8 men · one leg each way",
+         "same machine · same weight · 70% of max"
+        ]
+       }
+      ],
+      "face": null,
+      "zoom": null,
+      "foco": null,
+      "arte": null
+     }
+    },
+    {
+     "t": 111.815,
+     "d": 5.545,
+     "txt": "One leg did short squeezes. One second on, two seconds off. Fifty times. Three sets.",
+     "v": {
+      "icone": null,
+      "big": "LEG A: 1 SECOND × 50",
+      "sub": null,
+      "num": null,
+      "lista": null,
+      "cart": null,
+      "rank": null,
+      "barras": null,
+      "anel": null,
+      "brilho": null,
+      "figs": null,
+      "mao": null,
+      "aviso": null,
+      "bigy": 1,
+      "c": 1,
+      "obj": null,
+      "face": null,
+      "zoom": 1.2,
+      "foco": [
+       860,
+       760
+      ],
+      "arte": [
+       {
+        "s": "c_pernas",
+        "x": 960,
+        "h": 1080,
+        "base": 1080,
+        "ar": 1.78,
+        "ja": 1
+       }
+      ]
+     }
+    },
+    {
+     "t": 117.78,
+     "d": 3.316,
+     "txt": "The other leg did long holds. Twenty seconds. Four sets.",
+     "v": {
+      "icone": null,
+      "big": "LEG B: 20 SECONDS × 4",
+      "sub": null,
+      "num": null,
+      "lista": null,
+      "cart": null,
+      "rank": null,
+      "barras": null,
+      "anel": null,
+      "brilho": null,
+      "figs": null,
+      "mao": null,
+      "aviso": null,
+      "bigy": 1,
+      "c": 1,
+      "obj": null,
+      "face": null,
+      "zoom": 1.2,
+      "foco": [
+       1180,
+       560
+      ],
+      "arte": [
+       {
+        "s": "c_pernas",
+        "x": 960,
+        "h": 1080,
+        "base": 1080,
+        "ar": 1.78,
+        "ja": 1,
+        "pulso": [
+         0.55,
+         0.48,
+         160
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "t": 121.515,
+     "d": 1.592,
+     "txt": "Twelve weeks. Four days a week.",
+     "v": {
+      "icone": null,
+      "big": null,
+      "sub": null,
+      "num": null,
+      "lista": null,
+      "cart": null,
+      "rank": null,
+      "barras": null,
+      "anel": null,
+      "brilho": null,
+      "figs": null,
+      "mao": null,
+      "aviso": null,
+      "bigy": null,
+      "c": null,
+      "obj": [
+       {
+        "t": "calend",
+        "x": 1350,
+        "rot": [
+         "WEEK 1",
+         "WEEK 12"
+        ]
+       }
+      ],
+      "face": null,
+      "zoom": null,
+      "foco": null,
+      "arte": [
+       {
+        "s": "h_cruz",
+        "x": 520,
+        "h": 920,
+        "base": 1040
+       }
+      ]
+     }
+    },
+    {
+     "t": 123.527,
+     "d": 2.859,
+     "txt": "Strength went up the same in both legs. About a third.",
+     "v": {
+      "icone": null,
+      "big": null,
+      "sub": null,
+      "num": null,
+      "lista": null,
+      "cart": null,
+      "rank": null,
+      "barras": {
+       "it": [
+        [
+         "1 SECOND",
+         32,
+         "cinza"
+        ],
+        [
+         "20 SECONDS",
+         34,
+         "cinza"
+        ]
+       ],
+       "un": "% strength"
+      },
+      "anel": null,
+      "brilho": null,
+      "figs": null,
+      "mao": null,
+      "aviso": null,
+      "bigy": null,
+      "c": null,
+      "obj": null,
+      "face": null,
+      "zoom": null,
+      "foco": null,
+      "arte": null
+     }
+    },
+    {
+     "t": 126.806,
+     "d": 2.505,
+     "txt": "Muscle size, the same. Around seven percent.",
+     "v": {
+      "icone": null,
+      "big": null,
+      "sub": null,
+      "num": null,
+      "lista": null,
+      "cart": null,
+      "rank": null,
+      "barras": {
+       "it": [
+        [
+         "1 SECOND",
+         7.4,
+         "cinza"
+        ],
+        [
+         "20 SECONDS",
+         7.6,
+         "cinza"
+        ]
+       ],
+       "un": "% muscle"
+      },
+      "anel": null,
+      "brilho": null,
+      "figs": null,
+      "mao": null,
+      "aviso": null,
+      "bigy": null,
+      "c": null,
+      "obj": null,
+      "face": null,
+      "zoom": null,
+      "foco": null,
+      "arte": null
+     }
+    },
+    {
+     "t": 129.731,
+     "d": 3.898,
+     "txt": "If you only looked in the mirror, you would say both methods worked equally.",
+     "v": {
+      "icone": null,
+      "big": "THE MIRROR SAYS:",
+      "sub": "SAME RESULT",
+      "num": null,
+      "lista": null,
+      "cart": null,
+      "rank": null,
+      "barras": null,
+      "anel": null,
+      "brilho": null,
+      "figs": null,
+      "mao": null,
+      "aviso": null,
+      "bigy": null,
+      "c": null,
+      "obj": null,
+      "face": null,
+      "zoom": null,
+      "foco": null,
+      "arte": [
+       {
+        "s": "r_espelho",
+        "x": 520,
+        "h": 960,
+        "base": 1040,
+        "fade": 1
+       }
+      ]
+     }
+    },
+    {
+     "t": 134.049,
+     "d": 1.152,
+     "txt": "Then they looked at the tendon.",
+     "v": {
+      "icone": null,
+      "big": "THEN: THE TENDON",
+      "sub": null,
+      "num": null,
+      "lista": null,
+      "cart": null,
+      "rank": null,
+      "barras": null,
+      "anel": null,
+      "brilho": null,
+      "figs": null,
+      "mao": null,
+      "aviso": null,
+      "bigy": null,
+      "c": 1,
+      "obj": null,
+      "face": null,
+      "zoom": null,
+      "foco": null,
+      "arte": null
+     }
+    },
+    {
+     "t": 135.821,
+     "d": 4.223,
+     "txt": "The short-squeeze leg: a small change the scientists couldn't even call real.",
+     "v": {
+      "icone": null,
+      "big": null,
+      "sub": null,
+      "num": null,
+      "lista": null,
+      "cart": null,
+      "rank": null,
+      "barras": {
+       "it": [
+        [
+         "1 SECOND",
+         17,
+         "cinza"
+        ]
+       ],
+       "un": "% ≈ not significant"
+      },
+      "anel": null,
+      "brilho": null,
+      "figs": null,
+      "mao": null,
+      "aviso": null,
+      "bigy": null,
+      "c": null,
+      "obj": null,
+      "face": null,
+      "zoom": null,
+      "foco": null,
+      "arte": null
+     }
+    },
+    {
+     "t": 140.464,
+     "d": 3.996,
+     "txt": "The long-hold leg: the tendon got roughly fifty seven percent stiffer.",
+     "v": {
+      "icone": null,
+      "big": null,
+      "sub": null,
+      "num": null,
+      "lista": null,
+      "cart": null,
+      "rank": null,
+      "barras": {
+       "it": [
+        [
+         "1 SECOND",
+         17,
+         "cinza"
+        ],
+        [
+         "20 SECONDS",
+         57,
+         "verm"
+        ]
+       ],
+       "un": "% stiffer",
+       "nota": "≈ +57%"
+      },
+      "anel": null,
+      "brilho": null,
+      "figs": null,
+      "mao": null,
+      "aviso": null,
+      "bigy": null,
+      "c": null,
+      "obj": null,
+      "face": null,
+      "zoom": null,
+      "foco": null,
+      "arte": null
+     }
+    },
+    {
+     "t": 144.879,
+     "d": 2.427,
+     "txt": "Same weight. Same strength gain. Same muscle.",
+     "v": {
+      "icone": null,
+      "big": null,
+      "sub": null,
+      "num": null,
+      "lista": {
+       "it": [
+        "same WEIGHT",
+        "same STRENGTH",
+        "same MUSCLE"
+       ],
+       "auto": 1,
+       "ok": 1
+      },
+      "cart": null,
+      "rank": null,
+      "barras": null,
+      "anel": null,
+      "brilho": null,
+      "figs": null,
+      "mao": null,
+      "aviso": null,
+      "bigy": null,
+      "c": null,
+      "obj": null,
+      "face": null,
+      "zoom": null,
+      "foco": null,
+      "arte": null
+     }
+    },
+    {
+     "t": 147.727,
+     "d": 1.346,
+     "txt": "Completely different tendon.",
+     "v": {
+      "icone": null,
+      "big": "DIFFERENT TENDON",
+      "sub": null,
+      "num": null,
+      "lista": null,
+      "cart": null,
+      "rank": null,
+      "barras": null,
+      "anel": null,
+      "brilho": null,
+      "figs": null,
+      "mao": null,
+      "aviso": null,
+      "bigy": 1,
+      "c": 1,
+      "obj": null,
+      "face": null,
+      "zoom": 1.18,
+      "foco": [
+       1180,
+       540
+      ],
+      "arte": [
+       {
+        "s": "c_pernas",
+        "x": 960,
+        "h": 1080,
+        "base": 1080,
+        "ar": 1.78,
+        "ja": 1,
+        "pulso": [
+         0.6,
+         0.5,
+         220
+        ]
+       }
+      ],
+      "imp": 1
+     }
+    },
+    {
+     "t": 149.693,
+     "d": 5.516,
+     "txt": "So round two goes to holding. And now we have a problem. Because lifting just won round one.",
+     "v": {
+      "icone": null,
+      "big": null,
+      "sub": null,
+      "num": null,
+      "lista": null,
+      "cart": {
+       "it": [
+        [
+         "LIFTING",
+         "round 1",
+         "WINS",
+         "bom"
+        ],
+        [
+         "HOLDING",
+         "round 2",
+         "WINS",
+         "bom"
+        ]
+       ]
+      },
+      "rank": null,
+      "barras": null,
+      "anel": null,
+      "brilho": null,
+      "figs": null,
+      "mao": null,
+      "aviso": null,
+      "bigy": null,
+      "c": null,
+      "obj": null,
+      "face": null,
+      "zoom": null,
+      "foco": null,
+      "arte": null
+     }
+    }
+   ],
+   "dir": "snb/v08/a"
+  },
+  {
+   "cena": "arampatzis",
+   "et": null,
+   "fonte": "Arampatzis, Karamanidis & Albracht, 2007 · Journal of Experimental Biology",
+   "ini": 156.128,
+   "fim": 212.546,
+   "falas": [
+    {
+     "t": 156.128,
+     "d": 3.33,
+     "txt": "To understand who really wins, you need one more experiment.",
+     "v": {
+      "icone": null,
+      "big": "ONE MORE TEST",
+      "sub": null,
+      "num": null,
+      "lista": null,
+      "cart": null,
+      "rank": null,
+      "barras": null,
+      "anel": null,
+      "brilho": null,
+      "figs": null,
+      "mao": null,
+      "aviso": null,
+      "bigy": null,
+      "c": 1,
+      "obj": null,
+      "face": null,
+      "zoom": null,
+      "foco": null,
+      "arte": null
+     }
+    },
+    {
+     "t": 159.878,
+     "d": 9.63,
+     "txt": "In 2007, researchers in Germany trained the Achilles tendon of one leg hard and the other leg light, with the exact same total amount of work.",
+     "v": {
+      "icone": null,
+      "big": null,
+      "sub": null,
+      "num": null,
+      "lista": null,
+      "cart": null,
+      "rank": null,
+      "barras": null,
+      "anel": null,
+      "brilho": null,
+      "figs": null,
+      "mao": null,
+      "aviso": null,
+      "bigy": null,
+      "c": null,
+      "obj": [
+       {
+        "t": "cartao",
+        "tit": "ARAMPATZIS ET AL. · 2007",
+        "l": [
+         "Achilles: one leg HARD, one leg LIGHT",
+         "same total work · 14 weeks"
+        ]
+       }
+      ],
+      "face": null,
+      "zoom": null,
+      "foco": null,
+      "arte": null
+     }
+    },
+    {
+     "t": 169.928,
+     "d": 3.624,
+     "txt": "The light leg stretched its tendon about three percent on every rep.",
+     "v": {
+      "icone": null,
+      "big": null,
+      "sub": null,
+      "num": null,
+      "lista": null,
+      "cart": null,
+      "rank": null,
+      "barras": {
+       "it": [
+        [
+         "LIGHT",
+         2.9,
+         "cinza"
+        ]
+       ],
+       "un": "% stretch per rep"
+      },
+      "anel": null,
+      "brilho": null,
+      "figs": null,
+      "mao": null,
+      "aviso": null,
+      "bigy": null,
+      "c": null,
+      "obj": null,
+      "face": null,
+      "zoom": null,
+      "foco": null,
+      "arte": null
+     }
+    },
+    {
+     "t": 173.973,
+     "d": 1.701,
+     "txt": "The hard leg, about four and a half.",
+     "v": {
+      "icone": null,
+      "big": null,
+      "sub": null,
+      "num": null,
+      "lista": null,
+      "cart": null,
+      "rank": null,
+      "barras": {
+       "it": [
+        [
+         "LIGHT",
+         2.9,
+         "cinza"
+        ],
+        [
+         "HARD",
+         4.6,
+         "verm"
+        ]
+       ],
+       "un": "% stretch per rep"
+      },
+      "anel": null,
+      "brilho": null,
+      "figs": null,
+      "mao": null,
+      "aviso": null,
+      "bigy": null,
+      "c": null,
+      "obj": null,
+      "face": null,
+      "zoom": null,
+      "foco": null,
+      "arte": null
+     }
+    },
+    {
+     "t": 176.094,
+     "d": 4.748,
+     "txt": "After fourteen weeks, only the hard leg changed. Stiffer tendon. More tendon.",
+     "v": {
+      "icone": null,
+      "big": null,
+      "sub": null,
+      "num": null,
+      "lista": null,
+      "cart": {
+       "it": [
+        [
+         "LIGHT LEG",
+         "14 weeks",
+         "NO CHANGE",
+         "mau"
+        ],
+        [
+         "HARD LEG",
+         "14 weeks",
+         "STIFFER · BIGGER",
+         "bom"
+        ]
+       ]
+      },
+      "rank": null,
+      "barras": null,
+      "anel": null,
+      "brilho": null,
+      "figs": null,
+      "mao": null,
+      "aviso": null,
+      "bigy": null,
+      "c": null,
+      "obj": null,
+      "face": null,
+      "zoom": null,
+      "foco": null,
+      "arte": null
+     }
+    },
+    {
+     "t": 181.262,
+     "d": 6.142,
+     "txt": "The light leg? Nothing. The authors said that kind of load was basically no more than walking around all day.",
+     "v": {
+      "icone": null,
+      "big": "LIGHT LOAD",
+      "sub": "= just WALKING AROUND",
+      "num": null,
+      "lista": null,
+      "cart": null,
+      "rank": null,
+      "barras": null,
+      "anel": null,
+      "brilho": null,
+      "figs": null,
+      "mao": null,
+      "aviso": null,
+      "bigy": null,
+      "c": null,
+      "obj": null,
+      "face": null,
+      "zoom": null,
+      "foco": null,
+      "arte": [
+       {
+        "s": "h_lado",
+        "x": 520,
+        "h": 900,
+        "base": 1040
+       }
+      ]
+     }
+    },
+    {
+     "t": 187.824,
+     "d": 1.697,
+     "txt": "That's the rule your tendon follows.",
+     "v": {
+      "icone": null,
+      "big": "THE RULE",
+      "sub": null,
+      "num": null,
+      "lista": null,
+      "cart": null,
+      "rank": null,
+      "barras": null,
+      "anel": null,
+      "brilho": null,
+      "figs": null,
+      "mao": null,
+      "aviso": null,
+      "bigy": null,
+      "c": 1,
+      "obj": null,
+      "face": null,
+      "zoom": null,
+      "foco": null,
+      "arte": null,
+      "imp": 1
+     }
+    },
+    {
+     "t": 189.941,
+     "d": 2.79,
+     "txt": "It does not count reps. It does not care about the pump.",
+     "v": {
+      "icone": null,
+      "big": null,
+      "sub": null,
+      "num": null,
+      "lista": {
+       "it": [
+        "doesn't count REPS",
+        "doesn't care about the PUMP"
+       ],
+       "auto": 1,
+       "x": 1
+      },
+      "cart": null,
+      "rank": null,
+      "barras": null,
+      "anel": null,
+      "brilho": null,
+      "figs": null,
+      "mao": null,
+      "aviso": null,
+      "bigy": null,
+      "c": null,
+      "obj": null,
+      "face": null,
+      "zoom": null,
+      "foco": null,
+      "arte": null
+     }
+    },
+    {
+     "t": 193.151,
+     "d": 3.662,
+     "txt": "It only reacts when the load is heavy enough to stretch it past a line.",
+     "v": {
+      "icone": null,
+      "big": "PAST A LINE",
+      "sub": "or NOTHING happens",
+      "num": null,
+      "lista": null,
+      "cart": null,
+      "rank": null,
+      "barras": null,
+      "anel": null,
+      "brilho": null,
+      "figs": null,
+      "mao": null,
+      "aviso": null,
+      "bigy": null,
+      "c": null,
+      "obj": null,
+      "face": null,
+      "zoom": null,
+      "foco": null,
+      "arte": [
+       {
+        "s": "r_corrente",
+        "x": 520,
+        "h": 960,
+        "base": 1040,
+        "fade": 1,
+        "pulso": [
+         0.2,
+         0.86,
+         140
+        ],
+        "treme": 1
+       }
+      ]
+     }
+    },
+    {
+     "t": 197.233,
+     "d": 4.708,
+     "txt": "Below that line, you can train for years and your tendons stay exactly where they are.",
+     "v": {
+      "icone": null,
+      "big": "BELOW THE LINE",
+      "sub": "YEARS of nothing",
+      "num": null,
+      "lista": null,
+      "cart": null,
+      "rank": null,
+      "barras": null,
+      "anel": null,
+      "brilho": null,
+      "figs": null,
+      "mao": null,
+      "aviso": null,
+      "bigy": null,
+      "c": 1,
+      "obj": null,
+      "face": null,
+      "zoom": null,
+      "foco": null,
+      "arte": null
+     }
+    },
+    {
+     "t": 202.361,
+     "d": 2.848,
+     "txt": "Which is the most common way people over forty train.",
+     "v": {
+      "icone": null,
+      "big": "HOW MOST PEOPLE",
+      "sub": "over 40 TRAIN",
+      "num": null,
+      "lista": null,
+      "cart": null,
+      "rank": null,
+      "barras": null,
+      "anel": null,
+      "brilho": null,
+      "figs": null,
+      "mao": null,
+      "aviso": null,
+      "bigy": null,
+      "c": null,
+      "obj": null,
+      "face": null,
+      "zoom": null,
+      "foco": null,
+      "arte": [
+       {
+        "s": "r_flex2",
+        "x": 520,
+        "h": 820,
+        "base": 1040
+       }
+      ]
+     }
+    },
+    {
+     "t": 205.629,
+     "d": 2.327,
+     "txt": "Light weights. High reps. Fast. To be \"safe\".",
+     "v": {
+      "icone": null,
+      "big": null,
+      "sub": null,
+      "num": null,
+      "lista": {
+       "it": [
+        "LIGHT weights",
+        "HIGH reps",
+        "FAST"
+       ],
+       "auto": 1,
+       "x": 1
+      },
+      "cart": null,
+      "rank": null,
+      "barras": null,
+      "anel": null,
+      "brilho": null,
+      "figs": null,
+      "mao": null,
+      "aviso": null,
+      "bigy": null,
+      "c": null,
+      "obj": null,
+      "face": null,
+      "zoom": null,
+      "foco": null,
+      "arte": null
+     }
+    },
+    {
+     "t": 208.376,
+     "d": 3.05,
+     "txt": "It feels like tendon care. For the tendon, it's nothing.",
+     "v": {
+      "icone": null,
+      "big": "FOR THE TENDON:",
+      "sub": "NOTHING",
+      "num": null,
+      "lista": null,
+      "cart": null,
+      "rank": null,
+      "barras": null,
+      "anel": null,
+      "brilho": null,
+      "figs": null,
+      "mao": null,
+      "aviso": null,
+      "bigy": null,
+      "c": 1,
+      "obj": null,
+      "face": null,
+      "zoom": null,
+      "foco": null,
+      "arte": null
+     }
+    }
+   ],
+   "dir": "snb/v08/a"
+  },
+  {
+   "cena": "idade",
+   "et": null,
+   "fonte": "Epro et al., 2017 · Journal of Experimental Biology",
+   "ini": 212.546,
+   "fim": 281.328,
+   "falas": [
+    {
+     "t": 212.546,
+     "d": 6.886,
+     "txt": "So if you're over forty, maybe over sixty, you are probably thinking: my tendons are old, this is for young guys.",
+     "v": {
+      "icone": null,
+      "big": "TOO OLD?",
+      "sub": null,
+      "num": null,
+      "lista": null,
+      "cart": null,
+      "rank": null,
+      "barras": null,
+      "anel": null,
+      "brilho": null,
+      "figs": null,
+      "mao": null,
+      "aviso": null,
+      "bigy": 1,
+      "c": 1,
+      "obj": null,
+      "face": null,
+      "zoom": null,
+      "foco": null,
+      "arte": [
+       {
+        "s": "h_sentado",
+        "x": 960,
+        "h": 700,
+        "base": 1000
+       }
+      ]
+     }
+    },
+    {
+     "t": 219.852,
+     "d": 2.424,
+     "txt": "That's exactly what researchers wanted to check.",
+     "v": {
+      "icone": null,
+      "big": "THEY CHECKED",
+      "sub": null,
+      "num": null,
+      "lista": null,
+      "cart": null,
+      "rank": null,
+      "barras": null,
+      "anel": null,
+      "brilho": null,
+      "figs": null,
+      "mao": null,
+      "aviso": null,
+      "bigy": null,
+      "c": 1,
+      "obj": null,
+      "face": null,
+      "zoom": null,
+      "foco": null,
+      "arte": null
+     }
+    },
+    {
+     "t": 222.696,
+     "d": 8.274,
+     "txt": "In 2017 a group took women aged sixty to seventy five and gave them fourteen weeks of heavy, high-strain calf training.",
+     "v": {
+      "icone": null,
+      "big": null,
+      "sub": null,
+      "num": null,
+      "lista": null,
+      "cart": null,
+      "rank": null,
+      "barras": null,
+      "anel": null,
+      "brilho": null,
+      "figs": null,
+      "mao": null,
+      "aviso": null,
+      "bigy": null,
+      "c": null,
+      "obj": [
+       {
+        "t": "cartao",
+        "tit": "EPRO ET AL. · 2017",
+        "l": [
+         "women aged 60 to 75",
+         "14 weeks · heavy, high-strain calf training"
+        ]
+       }
+      ],
+      "face": null,
+      "zoom": null,
+      "foco": null,
+      "arte": null
+     }
+    },
+    {
+     "t": 231.39,
+     "d": 5.909,
+     "txt": "Their Achilles tendons got stiffer. The material of the tendon itself changed, not just the size.",
+     "v": {
+      "icone": null,
+      "big": "STIFFER",
+      "sub": "the MATERIAL changed",
+      "num": null,
+      "lista": null,
+      "cart": null,
+      "rank": null,
+      "barras": null,
+      "anel": null,
+      "brilho": null,
+      "figs": null,
+      "mao": null,
+      "aviso": null,
+      "bigy": null,
+      "c": null,
+      "obj": null,
+      "face": null,
+      "zoom": null,
+      "foco": null,
+      "arte": [
+       {
+        "s": "h_pontas",
+        "x": 520,
+        "h": 940,
+        "base": 1040,
+        "pulso": [
+         0.5,
+         0.86,
+         140
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "t": 237.719,
+     "d": 5.338,
+     "txt": "The authors' conclusion was simple. The aging Achilles tendon still responds to loading.",
+     "v": {
+      "icone": null,
+      "big": "OLD TENDONS",
+      "sub": "still RESPOND",
+      "num": null,
+      "lista": null,
+      "cart": null,
+      "rank": null,
+      "barras": null,
+      "anel": null,
+      "brilho": null,
+      "figs": null,
+      "mao": null,
+      "aviso": null,
+      "bigy": null,
+      "c": 1,
+      "obj": null,
+      "face": null,
+      "zoom": null,
+      "foco": null,
+      "arte": null
+     }
+    },
+    {
+     "t": 243.477,
+     "d": 4.061,
+     "txt": "Two studies. Two different tendons. People in their sixties and seventies.",
+     "v": {
+      "icone": null,
+      "big": null,
+      "sub": null,
+      "num": null,
+      "lista": null,
+      "cart": {
+       "it": [
+        [
+         "AGE ~74",
+         "knee tendon",
+         "+65% STIFFER",
+         "bom"
+        ],
+        [
+         "AGE 60–75",
+         "Achilles",
+         "STIFFER",
+         "bom"
+        ]
+       ]
+      },
+      "rank": null,
+      "barras": null,
+      "anel": null,
+      "brilho": null,
+      "figs": null,
+      "mao": null,
+      "aviso": null,
+      "bigy": null,
+      "c": null,
+      "obj": null,
+      "face": null,
+      "zoom": null,
+      "foco": null,
+      "arte": null
+     }
+    },
+    {
+     "t": 247.958,
+     "d": 2.68,
+     "txt": "Same answer. Heavy load in. Stronger tendon out.",
+     "v": {
+      "icone": null,
+      "big": "HEAVY IN",
+      "sub": "STRONGER OUT",
+      "num": null,
+      "lista": null,
+      "cart": null,
+      "rank": null,
+      "barras": null,
+      "anel": null,
+      "brilho": null,
+      "figs": null,
+      "mao": null,
+      "aviso": null,
+      "bigy": null,
+      "c": 1,
+      "obj": null,
+      "face": null,
+      "zoom": null,
+      "foco": null,
+      "arte": null,
+      "imp": 1
+     }
+    },
+    {
+     "t": 251.058,
+     "d": 2.878,
+     "txt": "Your tendons are not too old. They're just underloaded.",
+     "v": {
+      "icone": null,
+      "big": "NOT TOO OLD · UNDERLOADED",
+      "sub": null,
+      "num": null,
+      "lista": null,
+      "cart": null,
+      "rank": null,
+      "barras": null,
+      "anel": null,
+      "brilho": null,
+      "figs": null,
+      "mao": null,
+      "aviso": null,
+      "bigy": 1,
+      "c": 1,
+      "obj": null,
+      "face": null,
+      "zoom": 1.1,
+      "foco": [
+       560,
+       560
+      ],
+      "arte": [
+       {
+        "s": "c_74",
+        "x": 960,
+        "h": 1080,
+        "base": 1080,
+        "ar": 1.78,
+        "ja": 1,
+        "pulso": [
+         0.25,
+         0.55,
+         220
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "t": 254.555,
+     "d": 2.677,
+     "txt": "And underloading is the normal path after forty.",
+     "v": {
+      "icone": null,
+      "big": "THE NORMAL PATH",
+      "sub": null,
+      "num": null,
+      "lista": null,
+      "cart": null,
+      "rank": null,
+      "barras": null,
+      "anel": null,
+      "brilho": null,
+      "figs": null,
+      "mao": null,
+      "aviso": null,
+      "bigy": null,
+      "c": 1,
+      "obj": null,
+      "face": null,
+      "zoom": null,
+      "foco": null,
+      "arte": null
+     }
+    },
+    {
+     "t": 257.652,
+     "d": 3.587,
+     "txt": "You sit more. You stop jumping, sprinting, carrying heavy things.",
+     "v": {
+      "icone": null,
+      "big": null,
+      "sub": null,
+      "num": null,
+      "lista": {
+       "it": [
+        "no JUMPING",
+        "no SPRINTING",
+        "no CARRYING"
+       ],
+       "auto": 1,
+       "lado": 1,
+       "x": 1
+      },
+      "cart": null,
+      "rank": null,
+      "barras": null,
+      "anel": null,
+      "brilho": null,
+      "figs": null,
+      "mao": null,
+      "aviso": null,
+      "bigy": null,
+      "c": null,
+      "obj": null,
+      "face": null,
+      "zoom": null,
+      "foco": null,
+      "arte": [
+       {
+        "s": "h_sentado",
+        "x": 520,
+        "h": 700,
+        "base": 1000
+       }
+      ]
+     }
+    },
+    {
+     "t": 261.659,
+     "d": 6.908,
+     "txt": "Your tendons only get the load of walking around, which, as the German study showed, is not enough to change them.",
+     "v": {
+      "icone": null,
+      "big": "JUST WALKING",
+      "sub": "NOT ENOUGH",
+      "num": null,
+      "lista": null,
+      "cart": null,
+      "rank": null,
+      "barras": null,
+      "anel": null,
+      "brilho": null,
+      "figs": null,
+      "mao": null,
+      "aviso": null,
+      "bigy": null,
+      "c": null,
+      "obj": null,
+      "face": null,
+      "zoom": null,
+      "foco": null,
+      "arte": [
+       {
+        "s": "h_lado",
+        "x": 520,
+        "h": 900,
+        "base": 1040
+       }
+      ]
+     }
+    },
+    {
+     "t": 268.987,
+     "d": 5.883,
+     "txt": "So they slowly get softer, not because of your birthday, but because nothing is asking them to stay stiff.",
+     "v": {
+      "icone": null,
+      "big": "NOT YOUR BIRTHDAY",
+      "sub": "nothing ASKS them",
+      "num": null,
+      "lista": null,
+      "cart": null,
+      "rank": null,
+      "barras": null,
+      "anel": null,
+      "brilho": null,
+      "figs": null,
+      "mao": null,
+      "aviso": null,
+      "bigy": null,
+      "c": 1,
+      "obj": null,
+      "face": null,
+      "zoom": null,
+      "foco": null,
+      "arte": null
+     }
+    },
+    {
+     "t": 275.29,
+     "d": 2.688,
+     "txt": "The good news is that the same rule works in reverse.",
+     "v": {
+      "icone": null,
+      "big": "THE GOOD NEWS",
+      "sub": null,
+      "num": null,
+      "lista": null,
+      "cart": null,
+      "rank": null,
+      "barras": null,
+      "anel": null,
+      "brilho": null,
+      "figs": null,
+      "mao": null,
+      "aviso": null,
+      "bigy": null,
+      "c": 1,
+      "obj": null,
+      "face": null,
+      "zoom": null,
+      "foco": null,
+      "arte": null
+     }
+    },
+    {
+     "t": 278.398,
+     "d": 2.01,
+     "txt": "Give them a reason, and they still answer.",
+     "v": {
+      "icone": null,
+      "big": "GIVE THEM A REASON",
+      "sub": null,
+      "num": null,
+      "lista": null,
+      "cart": null,
+      "rank": null,
+      "barras": null,
+      "anel": null,
+      "brilho": null,
+      "figs": null,
+      "mao": null,
+      "aviso": null,
+      "bigy": null,
+      "c": null,
+      "obj": null,
+      "face": null,
+      "zoom": null,
+      "foco": null,
+      "arte": [
+       {
+        "s": "h_cruz",
+        "x": 520,
+        "h": 920,
+        "base": 1040,
+        "pulso": [
+         0.5,
+         0.86,
+         120
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "dir": "snb/v08/a"
+  },
+  {
+   "cena": "erros",
+   "et": null,
+   "fonte": null,
+   "ini": 281.328,
+   "fim": 335.201,
+   "falas": [
+    {
+     "t": 281.328,
+     "d": 5.491,
+     "txt": "So why do so many people over forty lift for years and still end up with sore knees and elbows?",
+     "v": {
+      "icone": null,
+      "big": "LIFT FOR YEARS",
+      "sub": "still SORE KNEES",
+      "num": null,
+      "lista": null,
+      "cart": null,
+      "rank": null,
+      "barras": null,
+      "anel": null,
+      "brilho": null,
+      "figs": null,
+      "mao": null,
+      "aviso": null,
+      "bigy": null,
+      "c": null,
+      "obj": null,
+      "face": null,
+      "zoom": null,
+      "foco": null,
+      "arte": [
+       {
+        "s": "r_dor",
+        "x": 520,
+        "h": 760,
+        "base": 1040
+       }
+      ]
+     }
+    },
+    {
+     "t": 287.24,
+     "d": 1.706,
+     "txt": "Usually it's one of three mistakes.",
+     "v": {
+      "icone": null,
+      "big": "3 MISTAKES",
+      "sub": null,
+      "num": null,
+      "lista": null,
+      "cart": null,
+      "rank": null,
+      "barras": null,
+      "anel": null,
+      "brilho": null,
+      "figs": null,
+      "mao": null,
+      "aviso": null,
+      "bigy": null,
+      "c": 1,
+      "obj": null,
+      "face": null,
+      "zoom": null,
+      "foco": null,
+      "arte": null
+     }
+    },
+    {
+     "t": 289.365,
+     "d": 1.39,
+     "txt": "Mistake one. Bouncing.",
+     "v": {
+      "icone": null,
+      "big": "1 · BOUNCING",
+      "sub": null,
+      "num": null,
+      "lista": null,
+      "cart": null,
+      "rank": null,
+      "barras": null,
+      "anel": null,
+      "brilho": null,
+      "figs": null,
+      "mao": null,
+      "aviso": null,
+      "bigy": 1,
+      "c": 1,
+      "obj": null,
+      "face": null,
+      "zoom": 1.18,
+      "foco": [
+       520,
+       480
+      ],
+      "arte": [
+       {
+        "s": "c_duelo",
+        "x": 960,
+        "h": 1080,
+        "base": 1080,
+        "ar": 1.78,
+        "ja": 1,
+        "treme": 1
+       }
+      ],
+      "imp": 1
+     }
+    },
+    {
+     "t": 291.175,
+     "d": 5.106,
+     "txt": "The heavy part of the rep is the bottom, and that's exactly where most people bounce and rush.",
+     "v": {
+      "icone": null,
+      "big": "THE BOTTOM",
+      "sub": "where they BOUNCE",
+      "num": null,
+      "lista": null,
+      "cart": null,
+      "rank": null,
+      "barras": null,
+      "anel": null,
+      "brilho": null,
+      "figs": null,
+      "mao": null,
+      "aviso": null,
+      "bigy": 1,
+      "c": 1,
+      "obj": null,
+      "face": null,
+      "zoom": 1.06,
+      "foco": null,
+      "arte": [
+       {
+        "s": "r_supino",
+        "x": 960,
+        "h": 640,
+        "base": 900
+       }
+      ]
+     }
+    },
+    {
+     "t": 296.701,
+     "d": 4.687,
+     "txt": "The tendon gets a quick jolt instead of long tension. Spike, not signal.",
+     "v": {
+      "icone": null,
+      "big": "SPIKE",
+      "sub": "not SIGNAL",
+      "num": null,
+      "lista": null,
+      "cart": null,
+      "rank": null,
+      "barras": null,
+      "anel": null,
+      "brilho": null,
+      "figs": null,
+      "mao": null,
+      "aviso": null,
+      "bigy": null,
+      "c": 1,
+      "obj": null,
+      "face": null,
+      "zoom": null,
+      "foco": null,
+      "arte": null
+     }
+    },
+    {
+     "t": 301.808,
+     "d": 1.381,
+     "txt": "Mistake two. On and off.",
+     "v": {
+      "icone": null,
+      "big": "2 · ON AND OFF",
+      "sub": null,
+      "num": null,
+      "lista": null,
+      "cart": null,
+      "rank": null,
+      "barras": null,
+      "anel": null,
+      "brilho": null,
+      "figs": null,
+      "mao": null,
+      "aviso": null,
+      "bigy": null,
+      "c": 1,
+      "obj": null,
+      "face": null,
+      "zoom": null,
+      "foco": null,
+      "arte": null
+     }
+    },
+    {
+     "t": 303.61,
+     "d": 3.001,
+     "txt": "Three weeks of training, two weeks off, back to the old weight.",
+     "v": {
+      "icone": null,
+      "big": null,
+      "sub": null,
+      "num": null,
+      "lista": null,
+      "cart": null,
+      "rank": null,
+      "barras": null,
+      "anel": null,
+      "brilho": null,
+      "figs": null,
+      "mao": null,
+      "aviso": null,
+      "bigy": null,
+      "c": null,
+      "obj": [
+       {
+        "t": "calend",
+        "x": 1350,
+        "rot": [
+         "WEEK 1",
+         "WEEK 5"
+        ]
+       }
+      ],
+      "face": null,
+      "zoom": null,
+      "foco": null,
+      "arte": [
+       {
+        "s": "h_sentado",
+        "x": 520,
+        "h": 700,
+        "base": 1000
+       }
+      ]
+     }
+    },
+    {
+     "t": 307.031,
+     "d": 8.602,
+     "txt": "Every study here ran at least twelve weeks without stopping. Tendons are slow. If you keep restarting, they never get to the part where they change.",
+     "v": {
+      "icone": null,
+      "big": null,
+      "sub": null,
+      "num": {
+       "ate": 12,
+       "suf": "+",
+       "rot": "weeks without stopping · every study here"
+      },
+      "lista": null,
+      "cart": null,
+      "rank": null,
+      "barras": null,
+      "anel": null,
+      "brilho": null,
+      "figs": null,
+      "mao": null,
+      "aviso": null,
+      "bigy": null,
+      "c": null,
+      "obj": null,
+      "face": null,
+      "zoom": null,
+      "foco": null,
+      "arte": null
+     }
+    },
+    {
+     "t": 316.053,
+     "d": 2.787,
+     "txt": "Mistake three. Adding weight at the speed of your muscles.",
+     "v": {
+      "icone": null,
+      "big": "3 · TOO FAST",
+      "sub": "weight at MUSCLE speed",
+      "num": null,
+      "lista": null,
+      "cart": null,
+      "rank": null,
+      "barras": null,
+      "anel": null,
+      "brilho": null,
+      "figs": null,
+      "mao": null,
+      "aviso": null,
+      "bigy": null,
+      "c": 1,
+      "obj": null,
+      "face": null,
+      "zoom": null,
+      "foco": null,
+      "arte": null
+     }
+    },
+    {
+     "t": 319.26,
+     "d": 4.62,
+     "txt": "Your muscles feel ready in a couple of weeks. Your tendons need months to catch up.",
+     "v": {
+      "icone": null,
+      "big": null,
+      "sub": null,
+      "num": null,
+      "lista": null,
+      "cart": {
+       "it": [
+        [
+         "MUSCLES",
+         "feel ready",
+         "WEEKS",
+         "bom"
+        ],
+        [
+         "TENDONS",
+         "catch up",
+         "MONTHS",
+         "mau"
+        ]
+       ]
+      },
+      "rank": null,
+      "barras": null,
+      "anel": null,
+      "brilho": null,
+      "figs": null,
+      "mao": null,
+      "aviso": null,
+      "bigy": null,
+      "c": null,
+      "obj": null,
+      "face": null,
+      "zoom": null,
+      "foco": null,
+      "arte": null
+     }
+    },
+    {
+     "t": 324.3,
+     "d": 4.487,
+     "txt": "So the weight goes up, the tendon hasn't changed yet, and that's when the pain starts.",
+     "v": {
+      "icone": null,
+      "big": "THEN THE PAIN",
+      "sub": null,
+      "num": null,
+      "lista": null,
+      "cart": null,
+      "rank": null,
+      "barras": null,
+      "anel": null,
+      "brilho": null,
+      "figs": null,
+      "mao": null,
+      "aviso": null,
+      "bigy": null,
+      "c": null,
+      "obj": null,
+      "face": null,
+      "zoom": null,
+      "foco": null,
+      "arte": [
+       {
+        "s": "r_dor",
+        "x": 520,
+        "h": 760,
+        "base": 1040
+       }
+      ],
+      "imp": 1
+     }
+    },
+    {
+     "t": 329.207,
+     "d": 5.074,
+     "txt": "Slow reps, no breaks, small jumps. Boring. And exactly what the research rewards.",
+     "v": {
+      "icone": null,
+      "big": null,
+      "sub": null,
+      "num": null,
+      "lista": {
+       "it": [
+        "SLOW reps",
+        "NO breaks",
+        "SMALL jumps"
+       ],
+       "auto": 1,
+       "ok": 1
+      },
+      "cart": null,
+      "rank": null,
+      "barras": null,
+      "anel": null,
+      "brilho": null,
+      "figs": null,
+      "mao": null,
+      "aviso": null,
+      "bigy": null,
+      "c": null,
+      "obj": null,
+      "face": null,
+      "zoom": null,
+      "foco": null,
+      "arte": null
+     }
+    }
+   ],
+   "dir": "snb/v08/a"
+  },
+  {
+   "cena": "virada",
+   "et": null,
+   "fonte": null,
+   "ini": 335.201,
+   "fim": 374.743,
+   "falas": [
+    {
+     "t": 335.201,
+     "d": 2.296,
+     "txt": "So who wins? Lifting or tendon training?",
+     "v": {
+      "icone": null,
+      "big": "WHO WINS?",
+      "sub": null,
+      "num": null,
+      "lista": null,
+      "cart": null,
+      "rank": null,
+      "barras": null,
+      "anel": null,
+      "brilho": null,
+      "figs": null,
+      "mao": null,
+      "aviso": null,
+      "bigy": 1,
+      "c": 1,
+      "obj": null,
+      "face": null,
+      "zoom": 1.06,
+      "foco": null,
+      "arte": [
+       {
+        "s": "c_duelo",
+        "x": 960,
+        "h": 1080,
+        "base": 1080,
+        "ar": 1.78,
+        "ja": 1
+       }
+      ]
+     }
+    },
+    {
+     "t": 337.918,
+     "d": 2.108,
+     "txt": "Look at what actually happened in each study.",
+     "v": {
+      "icone": null,
+      "big": "LOOK AGAIN",
+      "sub": null,
+      "num": null,
+      "lista": null,
+      "cart": null,
+      "rank": null,
+      "barras": null,
+      "anel": null,
+      "brilho": null,
+      "figs": null,
+      "mao": null,
+      "aviso": null,
+      "bigy": null,
+      "c": 1,
+      "obj": null,
+      "face": null,
+      "zoom": null,
+      "foco": null,
+      "arte": null
+     }
+    },
+    {
+     "t": 340.446,
+     "d": 5.103,
+     "txt": "The seventy four year olds lifted, and their tendons got stronger, because the weight was heavy.",
+     "v": {
+      "icone": null,
+      "big": null,
+      "sub": null,
+      "num": null,
+      "lista": null,
+      "cart": {
+       "it": [
+        [
+         "AGE ~74",
+         "they LIFTED",
+         "HEAVY",
+         "bom"
+        ],
+        [
+         "",
+         "",
+         "",
+         "bom"
+        ]
+       ]
+      },
+      "rank": null,
+      "barras": null,
+      "anel": null,
+      "brilho": null,
+      "figs": null,
+      "mao": null,
+      "aviso": null,
+      "bigy": null,
+      "c": null,
+      "obj": null,
+      "face": null,
+      "zoom": null,
+      "foco": null,
+      "arte": null
+     }
+    },
+    {
+     "t": 345.968,
+     "d": 6.293,
+     "txt": "The Japanese men held, and the tendon changed most when the heavy effort lasted twenty seconds instead of one.",
+     "v": {
+      "icone": null,
+      "big": null,
+      "sub": null,
+      "num": null,
+      "lista": null,
+      "cart": {
+       "it": [
+        [
+         "AGE ~74",
+         "they LIFTED",
+         "HEAVY",
+         "bom"
+        ],
+        [
+         "JAPAN",
+         "they HELD",
+         "HEAVY + LONG",
+         "bom"
+        ]
+       ]
+      },
+      "rank": null,
+      "barras": null,
+      "anel": null,
+      "brilho": null,
+      "figs": null,
+      "mao": null,
+      "aviso": null,
+      "bigy": null,
+      "c": null,
+      "obj": null,
+      "face": null,
+      "zoom": null,
+      "foco": null,
+      "arte": null
+     }
+    },
+    {
+     "t": 352.681,
+     "d": 3.551,
+     "txt": "The German study: same work, but only the heavy side changed.",
+     "v": {
+      "icone": null,
+      "big": "GERMANY",
+      "sub": "only the HEAVY side",
+      "num": null,
+      "lista": null,
+      "cart": null,
+      "rank": null,
+      "barras": null,
+      "anel": null,
+      "brilho": null,
+      "figs": null,
+      "mao": null,
+      "aviso": null,
+      "bigy": null,
+      "c": 1,
+      "obj": null,
+      "face": null,
+      "zoom": null,
+      "foco": null,
+      "arte": null
+     }
+    },
+    {
+     "t": 356.652,
+     "d": 1.929,
+     "txt": "The winner was never lifting or holding.",
+     "v": {
+      "icone": null,
+      "big": "NOT LIFT · NOT HOLD",
+      "sub": null,
+      "num": null,
+      "lista": null,
+      "cart": null,
+      "rank": null,
+      "barras": null,
+      "anel": null,
+      "brilho": null,
+      "figs": null,
+      "mao": null,
+      "aviso": null,
+      "bigy": null,
+      "c": 1,
+      "obj": null,
+      "face": null,
+      "zoom": null,
+      "foco": null,
+      "arte": null
+     }
+    },
+    {
+     "t": 359.201,
+     "d": 1.31,
+     "txt": "The winner was heavy and slow.",
+     "v": {
+      "icone": null,
+      "big": "HEAVY + SLOW",
+      "sub": null,
+      "num": null,
+      "lista": null,
+      "cart": null,
+      "rank": null,
+      "barras": null,
+      "anel": null,
+      "brilho": null,
+      "figs": null,
+      "mao": null,
+      "aviso": null,
+      "bigy": 1,
+      "c": 1,
+      "obj": null,
+      "face": null,
+      "zoom": 1.2,
+      "foco": [
+       1380,
+       480
+      ],
+      "arte": [
+       {
+        "s": "c_duelo",
+        "x": 960,
+        "h": 1080,
+        "base": 1080,
+        "ar": 1.78,
+        "ja": 1,
+        "pulso": [
+         0.72,
+         0.45,
+         240
+        ]
+       }
+      ],
+      "imp": 1
+     }
+    },
+    {
+     "t": 361.231,
+     "d": 6.058,
+     "txt": "Long, hard tension on the tendon. Whether you get it from a slow rep or a hold doesn't matter much.",
+     "v": {
+      "icone": null,
+      "big": "LONG · HARD TENSION",
+      "sub": "slow rep OR hold",
+      "num": null,
+      "lista": null,
+      "cart": null,
+      "rank": null,
+      "barras": null,
+      "anel": null,
+      "brilho": null,
+      "figs": null,
+      "mao": null,
+      "aviso": null,
+      "bigy": null,
+      "c": 1,
+      "obj": null,
+      "face": null,
+      "zoom": null,
+      "foco": null,
+      "arte": null
+     }
+    },
+    {
+     "t": 367.709,
+     "d": 1.663,
+     "txt": "Fast and light loses either way.",
+     "v": {
+      "icone": null,
+      "big": "FAST + LIGHT LOSES",
+      "sub": null,
+      "num": null,
+      "lista": null,
+      "cart": null,
+      "rank": null,
+      "barras": null,
+      "anel": null,
+      "brilho": null,
+      "figs": null,
+      "mao": null,
+      "aviso": null,
+      "bigy": 1,
+      "c": 1,
+      "obj": null,
+      "face": null,
+      "zoom": 1.06,
+      "foco": null,
+      "arte": [
+       {
+        "s": "r_choque",
+        "x": 960,
+        "h": 600,
+        "base": 820
+       }
+      ]
+     }
+    },
+    {
+     "t": 369.792,
+     "d": 4.031,
+     "txt": "Which means you don't need to quit lifting. You need to change how you lift.",
+     "v": {
+      "icone": null,
+      "big": "CHANGE HOW YOU LIFT",
+      "sub": null,
+      "num": null,
+      "lista": null,
+      "cart": null,
+      "rank": null,
+      "barras": null,
+      "anel": null,
+      "brilho": null,
+      "figs": null,
+      "mao": null,
+      "aviso": null,
+      "bigy": 1,
+      "c": 1,
+      "obj": null,
+      "face": null,
+      "zoom": 1.04,
+      "foco": null,
+      "arte": [
+       {
+        "s": "h_supino",
+        "x": 960,
+        "h": 760,
+        "base": 960,
+        "pulso": [
+         0.42,
+         0.35,
+         150
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "dir": "snb/v08/a"
+  },
+  {
+   "cena": "protocolo",
+   "et": null,
+   "fonte": null,
+   "ini": 374.743,
+   "fim": 437.389,
+   "falas": [
+    {
+     "t": 374.743,
+     "d": 2.874,
+     "txt": "Here's how to turn your normal lifts into tendon training.",
+     "v": {
+      "icone": null,
+      "big": "YOUR LIFTS",
+      "sub": "→ TENDON TRAINING",
+      "num": null,
+      "lista": null,
+      "cart": null,
+      "rank": null,
+      "barras": null,
+      "anel": null,
+      "brilho": null,
+      "figs": null,
+      "mao": null,
+      "aviso": null,
+      "bigy": null,
+      "c": null,
+      "obj": null,
+      "face": null,
+      "zoom": null,
+      "foco": null,
+      "arte": [
+       {
+        "s": "h_aponta",
+        "x": 520,
+        "h": 940,
+        "base": 1040
+       }
+      ]
+     }
+    },
+    {
+     "t": 378.038,
+     "d": 2.893,
+     "txt": "One. Pick a weight you could lift about eight to ten times.",
+     "v": {
+      "icone": null,
+      "big": "1 · AN 8–10 REP WEIGHT",
+      "sub": null,
+      "num": null,
+      "lista": null,
+      "cart": null,
+      "rank": null,
+      "barras": null,
+      "anel": null,
+      "brilho": null,
+      "figs": null,
+      "mao": null,
+      "aviso": null,
+      "bigy": null,
+      "c": 1,
+      "obj": null,
+      "face": null,
+      "zoom": null,
+      "foco": null,
+      "arte": null
+     }
+    },
+    {
+     "t": 381.35,
+     "d": 6.442,
+     "txt": "Two. Lower it in three or four seconds. Then, on the last rep, stop halfway and hold it for twenty seconds.",
+     "v": {
+      "icone": null,
+      "big": null,
+      "sub": null,
+      "num": null,
+      "lista": null,
+      "cart": null,
+      "rank": null,
+      "barras": null,
+      "anel": {
+       "seg": 20,
+       "txt": "LAST REP · stop HALFWAY · 20 s"
+      },
+      "brilho": null,
+      "figs": null,
+      "mao": null,
+      "aviso": null,
+      "bigy": null,
+      "c": null,
+      "obj": null,
+      "face": null,
+      "zoom": null,
+      "foco": null,
+      "arte": [
+       {
+        "s": "h_supino",
+        "x": 960,
+        "h": 760,
+        "base": 960,
+        "pulso": [
+         0.42,
+         0.35,
+         150
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "t": 388.212,
+     "d": 11.234,
+     "txt": "Three. One or two exercises per area that hurts. Split squats or leg press for knees. Calf raises held at the top for the Achilles. Slow rows or hangs for elbows.",
+     "v": {
+      "icone": null,
+      "big": null,
+      "sub": null,
+      "num": null,
+      "lista": {
+       "it": [
+        "KNEES · split squat / leg press",
+        "ACHILLES · calf raise HOLD",
+        "ELBOWS · slow rows / HANGS"
+       ],
+       "auto": 1
+      },
+      "cart": null,
+      "rank": null,
+      "barras": null,
+      "anel": null,
+      "brilho": null,
+      "figs": null,
+      "mao": null,
+      "aviso": null,
+      "bigy": null,
+      "c": null,
+      "obj": null,
+      "face": null,
+      "zoom": null,
+      "foco": null,
+      "arte": null
+     }
+    },
+    {
+     "t": 399.866,
+     "d": 7.205,
+     "txt": "Four. Do it two to four times a week, and give it at least twelve to fourteen weeks. That's how long every study here lasted.",
+     "v": {
+      "icone": null,
+      "big": null,
+      "sub": null,
+      "num": null,
+      "lista": null,
+      "cart": null,
+      "rank": null,
+      "barras": null,
+      "anel": null,
+      "brilho": null,
+      "figs": null,
+      "mao": null,
+      "aviso": null,
+      "bigy": null,
+      "c": null,
+      "obj": [
+       {
+        "t": "calend",
+        "x": 1350,
+        "rot": [
+         "WEEK 1",
+         "WEEK 14"
+        ]
+       }
+      ],
+      "face": null,
+      "zoom": null,
+      "foco": null,
+      "arte": [
+       {
+        "s": "h_cruz",
+        "x": 520,
+        "h": 920,
+        "base": 1040
+       }
+      ]
+     }
+    },
+    {
+     "t": 407.491,
+     "d": 1.83,
+     "txt": "So a normal week could look like this.",
+     "v": {
+      "icone": null,
+      "big": "A NORMAL WEEK",
+      "sub": null,
+      "num": null,
+      "lista": null,
+      "cart": null,
+      "rank": null,
+      "barras": null,
+      "anel": null,
+      "brilho": null,
+      "figs": null,
+      "mao": null,
+      "aviso": null,
+      "bigy": null,
+      "c": 1,
+      "obj": null,
+      "face": null,
+      "zoom": null,
+      "foco": null,
+      "arte": null
+     }
+    },
+    {
+     "t": 409.741,
+     "d": 5.624,
+     "txt": "Monday: slow split squats, last rep held for twenty seconds. Slow rows, last rep held.",
+     "v": {
+      "icone": null,
+      "big": "MONDAY",
+      "sub": "split squats · ROWS · hold",
+      "num": null,
+      "lista": null,
+      "cart": null,
+      "rank": null,
+      "barras": null,
+      "anel": null,
+      "brilho": null,
+      "figs": null,
+      "mao": null,
+      "aviso": null,
+      "bigy": null,
+      "c": null,
+      "obj": null,
+      "face": null,
+      "zoom": null,
+      "foco": null,
+      "arte": [
+       {
+        "s": "h_agacha",
+        "x": 520,
+        "h": 880,
+        "base": 1040,
+        "pulso": [
+         0.5,
+         0.62,
+         140
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "t": 415.786,
+     "d": 7.486,
+     "txt": "Wednesday: calf raises, up in one second, down in four, last rep held at the top. A dead hang for as long as you can.",
+     "v": {
+      "icone": null,
+      "big": "WEDNESDAY",
+      "sub": "CALVES · dead HANG",
+      "num": null,
+      "lista": null,
+      "cart": null,
+      "rank": null,
+      "barras": null,
+      "anel": null,
+      "brilho": null,
+      "figs": null,
+      "mao": null,
+      "aviso": null,
+      "bigy": null,
+      "c": null,
+      "obj": null,
+      "face": null,
+      "zoom": null,
+      "foco": null,
+      "arte": [
+       {
+        "s": "h_pontas",
+        "x": 520,
+        "h": 940,
+        "base": 1040,
+        "pulso": [
+         0.5,
+         0.86,
+         120
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "t": 423.692,
+     "d": 1.264,
+     "txt": "Friday: repeat Monday.",
+     "v": {
+      "icone": null,
+      "big": "FRIDAY",
+      "sub": "repeat MONDAY",
+      "num": null,
+      "lista": null,
+      "cart": null,
+      "rank": null,
+      "barras": null,
+      "anel": null,
+      "brilho": null,
+      "figs": null,
+      "mao": null,
+      "aviso": null,
+      "bigy": null,
+      "c": 1,
+      "obj": null,
+      "face": null,
+      "zoom": null,
+      "foco": null,
+      "arte": null
+     }
+    },
+    {
+     "t": 425.375,
+     "d": 3.456,
+     "txt": "That's it. Fifteen to twenty minutes on top of whatever else you do.",
+     "v": {
+      "icone": null,
+      "big": null,
+      "sub": null,
+      "num": {
+       "ate": 20,
+       "suf": " min",
+       "rot": "on top of what you already do"
+      },
+      "lista": null,
+      "cart": null,
+      "rank": null,
+      "barras": null,
+      "anel": null,
+      "brilho": null,
+      "figs": null,
+      "mao": null,
+      "aviso": null,
+      "bigy": null,
+      "c": null,
+      "obj": null,
+      "face": null,
+      "zoom": null,
+      "foco": null,
+      "arte": null
+     }
+    },
+    {
+     "t": 429.251,
+     "d": 2.715,
+     "txt": "Your muscles will barely notice. Your tendons will.",
+     "v": {
+      "icone": null,
+      "big": "TENDONS",
+      "sub": "WILL NOTICE",
+      "num": null,
+      "lista": null,
+      "cart": null,
+      "rank": null,
+      "barras": null,
+      "anel": null,
+      "brilho": null,
+      "figs": null,
+      "mao": null,
+      "aviso": null,
+      "bigy": null,
+      "c": null,
+      "obj": null,
+      "face": null,
+      "zoom": null,
+      "foco": null,
+      "arte": [
+       {
+        "s": "h_cruz",
+        "x": 520,
+        "h": 920,
+        "base": 1040,
+        "pulso": [
+         0.5,
+         0.86,
+         140
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "t": 432.386,
+     "d": 4.083,
+     "txt": "And if a tendon already hurts for weeks, get it checked before you load it heavy.",
+     "v": {
+      "icone": null,
+      "big": "HURTS FOR WEEKS?",
+      "sub": "get it CHECKED first",
+      "num": null,
+      "lista": null,
+      "cart": null,
+      "rank": null,
+      "barras": null,
+      "anel": null,
+      "brilho": null,
+      "figs": null,
+      "mao": null,
+      "aviso": 1,
+      "bigy": null,
+      "c": 1,
+      "obj": null,
+      "face": null,
+      "zoom": null,
+      "foco": null,
+      "arte": null
+     }
+    }
+   ],
+   "dir": "snb/v08/a"
+  },
+  {
+   "cena": "final",
+   "et": null,
+   "fonte": null,
+   "ini": 437.389,
+   "fim": 461.895,
+   "falas": [
+    {
+     "t": 437.389,
+     "d": 1.602,
+     "txt": "Want a quick check on your Achilles?",
+     "v": {
+      "icone": null,
+      "big": "YOUR ACHILLES?",
+      "sub": null,
+      "num": null,
+      "lista": null,
+      "cart": null,
+      "rank": null,
+      "barras": null,
+      "anel": null,
+      "brilho": null,
+      "figs": null,
+      "mao": null,
+      "aviso": null,
+      "bigy": 1,
+      "c": 1,
+      "obj": null,
+      "face": null,
+      "zoom": 1.06,
+      "foco": [
+       960,
+       400
+      ],
+      "arte": [
+       {
+        "s": "h_aponta",
+        "x": 960,
+        "h": 960,
+        "base": 1040
+       }
+      ]
+     }
+    },
+    {
+     "t": 439.41,
+     "d": 6.18,
+     "txt": "Stand on one leg on a step and do slow calf raises, all the way up, all the way down, until you can't.",
+     "v": {
+      "icone": null,
+      "big": "ONE LEG · SLOW",
+      "sub": "calf raises until you CAN'T",
+      "num": null,
+      "lista": null,
+      "cart": null,
+      "rank": null,
+      "barras": null,
+      "anel": null,
+      "brilho": null,
+      "figs": null,
+      "mao": null,
+      "aviso": null,
+      "bigy": null,
+      "c": null,
+      "obj": null,
+      "face": null,
+      "zoom": null,
+      "foco": null,
+      "arte": [
+       {
+        "s": "h_pontas",
+        "x": 520,
+        "h": 940,
+        "base": 1040,
+        "pulso": [
+         0.5,
+         0.86,
+         120
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "t": 446.011,
+     "d": 1.996,
+     "txt": "Comment your age and how many you got.",
+     "v": {
+      "icone": null,
+      "big": "AGE + REPS",
+      "sub": "in the COMMENTS",
+      "num": null,
+      "lista": null,
+      "cart": null,
+      "rank": null,
+      "barras": null,
+      "anel": null,
+      "brilho": null,
+      "figs": null,
+      "mao": null,
+      "aviso": null,
+      "bigy": null,
+      "c": null,
+      "obj": null,
+      "face": null,
+      "zoom": null,
+      "foco": null,
+      "arte": [
+       {
+        "s": "h_pontas",
+        "x": 520,
+        "h": 940,
+        "base": 1040
+       }
+      ]
+     }
+    },
+    {
+     "t": 448.427,
+     "d": 1.308,
+     "txt": "Same weight. Same age.",
+     "v": {
+      "icone": null,
+      "big": "SAME WEIGHT · SAME AGE",
+      "sub": null,
+      "num": null,
+      "lista": null,
+      "cart": null,
+      "rank": null,
+      "barras": null,
+      "anel": null,
+      "brilho": null,
+      "figs": null,
+      "mao": null,
+      "aviso": null,
+      "bigy": 1,
+      "c": 1,
+      "obj": null,
+      "face": null,
+      "zoom": 1.04,
+      "foco": null,
+      "arte": [
+       {
+        "s": "c_duelo",
+        "x": 960,
+        "h": 1080,
+        "base": 1080,
+        "ar": 1.78,
+        "ja": 1
+       }
+      ]
+     }
+    },
+    {
+     "t": 450.154,
+     "d": 3.225,
+     "txt": "One trained his muscles. The other trained what holds them on.",
+     "v": {
+      "icone": null,
+      "big": "WHAT HOLDS THEM ON",
+      "sub": null,
+      "num": null,
+      "lista": null,
+      "cart": null,
+      "rank": null,
+      "barras": null,
+      "anel": null,
+      "brilho": null,
+      "figs": null,
+      "mao": null,
+      "aviso": null,
+      "bigy": 1,
+      "c": 1,
+      "obj": null,
+      "face": null,
+      "zoom": 1.14,
+      "foco": [
+       1380,
+       480
+      ],
+      "arte": [
+       {
+        "s": "c_duelo",
+        "x": 960,
+        "h": 1080,
+        "base": 1080,
+        "ar": 1.78,
+        "ja": 1,
+        "pulso": [
+         0.72,
+         0.45,
+         220
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "t": 454.099,
+     "d": 6.276,
+     "txt": "If you want to stay strong when everyone your age starts breaking, subscribe. That's all this channel is about.",
+     "v": {
+      "icone": null,
+      "big": "STAY STRONG",
+      "sub": null,
+      "num": null,
+      "lista": null,
+      "cart": null,
+      "rank": null,
+      "barras": null,
+      "anel": null,
+      "brilho": null,
+      "figs": null,
+      "mao": null,
+      "aviso": null,
+      "bigy": 1,
+      "c": 1,
+      "obj": [
+       {
+        "t": "inscrever"
+       }
+      ],
+      "face": null,
+      "zoom": 1.08,
+      "foco": [
+       560,
+       560
+      ],
+      "arte": [
+       {
+        "s": "c_74",
+        "x": 960,
+        "h": 1080,
+        "base": 1080,
+        "ar": 1.78,
+        "ja": 1,
+        "pulso": [
+         0.25,
+         0.55,
+         200
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "dir": "snb/v08/a"
+  }
+ ]
+}
