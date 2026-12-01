@@ -7,51 +7,62 @@ import { usePainel } from './Painel'
 // Ideia com destaque manda alerta no WhatsApp quando entra (gatilho no banco). A rotina diária das 7:37 adiciona as novas.
 const GRUPOS = [
   ['agora', 'Surfar agora', 'Assunto em alta: grave e poste antes do prazo.'],
-  ['validado', 'Validados', 'Formato com prova: grave e programe.'],
+  ['validado', 'Validadas', 'Formato com prova: grave e programe.'],
 ]
 const STATUS = [['nova', 'Nova'], ['gravando', 'Gravando'], ['gravado', 'Gravado'], ['postado', 'Postado']]
 const fmtDia = (d) => new Date(`${d}T12:00:00-03:00`).toLocaleDateString('pt-BR', { weekday: 'short', day: '2-digit', month: '2-digit' })
 const diasAte = (d) => Math.ceil((new Date(`${d}T23:59:00-03:00`) - Date.now()) / 86400000)
-const links = (t) => String(t || '').split(/\s*·\s*/).filter((u) => /^https?:\/\//.test(u))
 
 function textoParaGravar(i) {
-  return [i.titulo, i.capa && `Capa: ${i.capa}`, i.gancho && `Gancho (0–5 s): ${i.gancho}`, i.roteiro && `\nO que falar:\n${i.roteiro}`,
+  return [i.titulo, i.capa && `Capa: ${i.capa}`, i.gancho && `Gancho (0–5 s): ${i.gancho}`, i.palavras && `Palavras-chave: ${i.palavras}`, i.roteiro && `\nO que falar:\n${i.roteiro}`,
     i.formato && `\nFormato: ${i.formato}${i.duracao ? ` · ${i.duracao}` : ''}`].filter(Boolean).join('\n')
 }
+
+const fmtN = (n) => (n >= 1e6 ? `${(n / 1e6).toFixed(1).replace('.', ',')} mi` : n >= 1e3 ? `${Math.round(n / 1e3)} mil` : String(n || 0))
 
 function Cartao({ i, mudar }) {
   const { avisar } = usePainel()
   const [aberto, setAberto] = useState(false)
   const d = i.postar_ate ? diasAte(i.postar_ate) : null
-  const urg = d !== null && d <= 3
+  const refs = Array.isArray(i.refs) ? i.refs : []
   async function copiar() {
     try { await navigator.clipboard.writeText(textoParaGravar(i)); avisar('Roteiro copiado') } catch { avisar('Não consegui copiar') }
   }
   return (
-    <article className={`id-card ${i.destaque ? 'id-card--top' : ''} ${i.status !== 'nova' ? 'id-card--anda' : ''}`}>
-      <header className="id-card-cab">
-        <div className="id-tags">
-          {i.destaque && <span className="id-tag id-tag--top">Ideia muito boa</span>}
-          {i.postar_ate && <span className={`id-tag ${urg ? 'id-tag--urg' : ''}`}>{d < 0 ? 'Prazo passou' : `Postar até ${fmtDia(i.postar_ate)}${d <= 7 ? ` · ${d === 0 ? 'hoje' : `${d} d`}` : ''}`}</span>}
-          {i.formato && <span className="id-tag id-tag--leve">{i.formato}{i.duracao ? ` · ${i.duracao}` : ''}</span>}
-        </div>
+    <article className={`id-card ${i.destaque ? 'id-card--top' : ''}`}>
+      <div className="id-linha">
+        <h3>{i.titulo}</h3>
         <select className="id-status" value={i.status} onChange={(e) => mudar(i, { status: e.target.value })} aria-label="Situação da ideia">
           {STATUS.map(([k, n]) => <option key={k} value={k}>{n}</option>)}
         </select>
-      </header>
-      <h3>{i.titulo}</h3>
-      {i.capa && <p className="id-capa"><b>Capa:</b> {i.capa}</p>}
-      {i.gancho && <p className="id-gancho">{i.gancho}</p>}
+      </div>
+      <div className="id-tags">
+        {i.destaque && <span className="id-tag id-tag--top">Muito boa</span>}
+        {d !== null && <span className={`id-tag ${d <= 3 ? 'id-tag--urg' : ''}`}>{d < 0 ? 'Prazo passou' : `Até ${fmtDia(i.postar_ate)}`}</span>}
+        {i.capa && <span className="id-tag id-tag--leve">Capa: {i.capa}</span>}
+      </div>
+      {refs.length > 0 && (
+        <ul className="id-refs" aria-label="Onde viralizou">
+          {refs.map((r, k) => (
+            <li key={k}>
+              <b>{r.v ? fmtN(r.v) : '—'}</b>
+              {r.u ? <a href={r.u} target="_blank" rel="noreferrer">{r.t}</a> : <span>{r.t}</span>}
+              <small>{r.c}{r.i ? ` · ${fmtN(r.i)} inscritos` : ''}{r.nota ? ` · ${r.nota}` : ''}</small>
+            </li>
+          ))}
+        </ul>
+      )}
       {aberto && <>
-        {i.roteiro && <div className="id-roteiro"><b>O que falar</b><p>{i.roteiro}</p></div>}
-        {i.prova && <p className="id-prova"><b>Por que funciona:</b> {i.prova}</p>}
-        {links(i.fonte).length > 0 && <p className="id-fontes">{links(i.fonte).map((u) => <a key={u} href={u} target="_blank" rel="noreferrer">{new URL(u).hostname.replace(/^www\./, '')}</a>)}</p>}
+        {i.gancho && <p className="id-gancho">{i.gancho}</p>}
+        {i.palavras && <p className="id-palavras"><b>Palavras-chave:</b> {i.palavras}</p>}
+        {i.roteiro && <p className="id-roteiro">{i.roteiro}</p>}
+        {i.formato && <p className="id-palavras">{i.formato}{i.duracao ? ` · ${i.duracao}` : ''}</p>}
       </>}
-      <footer className="id-acoes">
+      <div className="id-acoes">
         <button type="button" className="p-btn p-btn--mini" onClick={() => setAberto(!aberto)}>{aberto ? 'Fechar' : 'Ver roteiro'}</button>
-        <button type="button" className="p-btn p-btn--mini" onClick={copiar}>Copiar para gravar</button>
+        <button type="button" className="p-btn p-btn--mini" onClick={copiar}>Copiar</button>
         <button type="button" className="p-btn p-btn--mini p-btn--fraco" onClick={() => mudar(i, { status: 'descartada' })}>Descartar</button>
-      </footer>
+      </div>
     </article>
   )
 }
@@ -60,6 +71,7 @@ export default function Ideias({ canal }) {
   const { avisar } = usePainel()
   const [lista, setLista] = useState(null)
   const [verFeitas, setVerFeitas] = useState(false)
+  const [filtro, setFiltro] = useState('todas')
   async function carregar() {
     const { data, error } = await supabase.from('ideias_conteudo').select('*').eq('canal', canal.id).order('ordem').order('criado_em', { ascending: false })
     if (error) { avisar('Não carregou as ideias'); setLista([]); return }
@@ -74,24 +86,20 @@ export default function Ideias({ canal }) {
   if (!lista) return <p className="p-vazio">Carregando ideias…</p>
   const ativas = lista.filter((i) => !['postado', 'descartada'].includes(i.status))
   const feitas = lista.filter((i) => i.status === 'postado')
+  const lista2 = ativas.filter((i) => filtro === 'todas' || i.tipo === filtro)
   return (
     <div className="id">
-      <p className="id-intro">Toda manhã a rotina procura assunto em alta nos temas do canal e coloca aqui. As marcadas como <b>Ideia muito boa</b> também chegam no WhatsApp.</p>
-      {GRUPOS.map(([k, nome, dica]) => {
-        const g = ativas.filter((i) => i.tipo === k)
-        return (
-          <section key={k} className="id-grupo">
-            <header><h2>{nome} <small>{g.length}</small></h2><p>{dica}</p></header>
-            {g.length ? <div className="id-grade">{g.map((i) => <Cartao key={i.id} i={i} mudar={mudar} />)}</div> : <p className="p-vazio">Nada agora.</p>}
-          </section>
-        )
-      })}
-      {feitas.length > 0 && (
-        <section className="id-grupo">
-          <button type="button" className="p-btn p-btn--fraco" onClick={() => setVerFeitas(!verFeitas)}>{verFeitas ? 'Esconder postadas' : `Postadas (${feitas.length})`}</button>
-          {verFeitas && <div className="id-grade">{feitas.map((i) => <Cartao key={i.id} i={i} mudar={mudar} />)}</div>}
-        </section>
-      )}
+      <div className="id-barra">
+        <div className="cal-filtros" role="group" aria-label="Filtrar ideias">
+          {[['todas', 'Todas'], ...GRUPOS.map(([k, n]) => [k, n])].map(([k, n]) => (
+            <button key={k} type="button" className={filtro === k ? 'on' : ''} onClick={() => setFiltro(k)}>{n} {k === 'todas' ? ativas.length : ativas.filter((i) => i.tipo === k).length}</button>
+          ))}
+        </div>
+        {feitas.length > 0 && <button type="button" className="p-btn p-btn--mini p-btn--fraco" onClick={() => setVerFeitas(!verFeitas)}>{verFeitas ? 'Esconder postadas' : `Postadas (${feitas.length})`}</button>}
+      </div>
+      {lista2.length ? <div className="id-grade">{lista2.map((i) => <Cartao key={i.id} i={i} mudar={mudar} />)}</div> : <p className="p-vazio">Nada aqui agora.</p>}
+      {verFeitas && <div className="id-grade">{feitas.map((i) => <Cartao key={i.id} i={i} mudar={mudar} />)}</div>}
+      <p className="id-intro">Cada ideia mostra onde o formato viralizou. A rotina das 7:13 coloca pautas novas aqui; as muito boas chegam no WhatsApp.</p>
     </div>
   )
 }
