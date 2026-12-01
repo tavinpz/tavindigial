@@ -37,6 +37,9 @@ import { U2Teste3D } from './u2/Teste3D';
 import { Crosswind04_3D, CW04_FRAMES } from './u2/Video3D';
 import { CapaU2 } from './u2/Capas04';
 import temposCW04 from '../public/u2/tempos.json';
+import { LJTeste } from './lj60/TesteModelo';
+import { Crosswind06, LJ_FRAMES } from './lj60/Video';
+import { CapaLJ } from './lj60/Capas';
 import { Thumb03 } from './a380/Thumbs03';
 import { CWThumbV3 } from './b52/ThumbsV3';
 import temposCW03 from '../public/a380/tempos.json';
@@ -68,6 +71,9 @@ export const Root: React.FC = () => (
       <Composition id="SNBTeste" component={SNBTeste as any} width={1920} height={1080} fps={30} durationInFrames={Math.ceil(temposSNB.total * 30)} defaultProps={{ tempos: temposSNB as any }} />
       <Composition id="CWThumb" component={Thumb as any} durationInFrames={1} fps={30} width={1280} height={720} defaultProps={{ v: 'a' }} />
     <Composition id="CW04Capa" component={CapaU2 as any} durationInFrames={1} fps={30} width={1280} height={720} defaultProps={{ v: 'a' }} />
+    <Composition id="CW06Capa" component={CapaLJ as any} durationInFrames={1} fps={30} width={1280} height={720} defaultProps={{ v: 'a' }} />
+    <Composition id="CW06Video" component={Crosswind06 as any} durationInFrames={LJ_FRAMES} fps={30} width={1920} height={1080} defaultProps={{}} />
+    <Composition id="LJTeste" component={LJTeste as any} durationInFrames={5} fps={30} width={1920} height={1080} defaultProps={{}} />
     <Composition id="CW04Video" component={Crosswind04_3D as any} durationInFrames={CW04_FRAMES} fps={30} width={1920} height={1080} defaultProps={{}} />
     <Composition id="U2Teste3D" component={U2Teste3D} durationInFrames={180} fps={30} width={1920} height={1080} />
     <Composition id="Crosswind04" component={Crosswind04 as any} durationInFrames={Math.ceil(temposCW04.total * 30)} fps={30} width={1920} height={1080} defaultProps={{ tempos: temposCW04 }} />

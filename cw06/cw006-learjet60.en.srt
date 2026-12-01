@@ -1,0 +1,411 @@
+1
+00:00:00,600 --> 00:00:02,150
+This is a Learjet 60.
+
+2
+00:00:02,420 --> 00:00:07,993
+On November 1, one of them fell about 27,000 feet in roughly one minute.
+
+3
+00:00:08,263 --> 00:00:12,948
+And part of its tail was found almost four miles away from where it hit the ground.
+
+4
+00:00:13,219 --> 00:00:17,799
+A piece of an airplane doesn't end up four miles from the crater by accident.
+
+5
+00:00:18,068 --> 00:00:20,681
+It means this jet was coming apart in the air.
+
+6
+00:00:21,851 --> 00:00:25,517
+Nine people died in that crash, near Greenacres, Florida.
+
+7
+00:00:25,787 --> 00:00:31,213
+The NTSB has not named a cause. Their final answer could take a year or two.
+
+8
+00:00:31,483 --> 00:00:34,597
+But the evidence they've already released tells us a lot.
+
+9
+00:00:34,867 --> 00:00:39,754
+Because airplanes don't fail at random. They fail inside the rules of physics.
+
+10
+00:00:40,024 --> 00:00:42,926
+So let's use those rules. One piece at a time.
+
+11
+00:00:43,546 --> 00:00:45,018
+Here's what we know for sure.
+
+12
+00:00:45,288 --> 00:00:48,554
+The jet left Austin, Texas, heading for the Bahamas.
+
+13
+00:00:48,824 --> 00:00:55,229
+About two hours in, high over Florida, the crew reported light clear ice and moderate turbulence.
+
+14
+00:00:55,499 --> 00:00:57,763
+They asked to climb, to find smoother air.
+
+15
+00:00:58,032 --> 00:01:00,161
+Seconds later, they declared a Mayday.
+
+16
+00:01:00,431 --> 00:01:02,127
+And that's where the physics starts.
+
+17
+00:01:02,747 --> 00:01:06,590
+First, the piece they found miles away. It's called the elevator.
+
+18
+00:01:06,859 --> 00:01:10,954
+On a Learjet, the tail sits high, on top of the fin. A T-tail.
+
+19
+00:01:11,224 --> 00:01:17,494
+The horizontal part of that tail is pushing down, all the time, like a lever holding the nose-up.
+
+20
+00:01:17,765 --> 00:01:20,623
+The elevator is the hinged strip on its back edge.
+
+21
+00:01:20,893 --> 00:01:27,025
+Tilt it up, the tail pushes down harder, and the nose rises. Tilt it down, the nose drops.
+
+22
+00:01:27,295 --> 00:01:30,279
+It's the only thing the pilots have to pull the nose-up.
+
+23
+00:01:30,549 --> 00:01:39,349
+NTSB board member Tom Chapman said it plainly. Without that elevator intact, the pilots could not have pulled out of the dive.
+
+24
+00:01:39,970 --> 00:01:41,178
+But here's the catch.
+
+25
+00:01:41,447 --> 00:01:45,837
+Finding the elevator miles away proves it left the airplane in flight.
+
+26
+00:01:46,107 --> 00:01:48,549
+It does not prove it was the first thing to go.
+
+27
+00:01:48,819 --> 00:01:54,388
+Did the tail fail, and the dive followed? Or did the dive come first, and tear the tail apart?
+
+28
+00:01:54,658 --> 00:01:59,888
+To even ask that question properly, you need to understand where this jet was flying.
+
+29
+00:02:00,507 --> 00:02:06,354
+Up high, the air is thin. A wing needs a lot of speed just to keep holding the airplane up.
+
+30
+00:02:06,624 --> 00:02:08,503
+Go too slow, and the wing stalls.
+
+31
+00:02:08,773 --> 00:02:15,479
+But there's also a ceiling on speed. Push close to the speed of sound, and shock waves start forming on the wing.
+
+32
+00:02:15,750 --> 00:02:19,200
+Pilots call the gap between those two limits the coffin corner.
+
+33
+00:02:19,469 --> 00:02:29,288
+And up there, the speed of sound itself is lower, because the air is so cold. At 41,000 feet, it's only about 570 knots.
+
+34
+00:02:29,558 --> 00:02:34,836
+So the fast edge of the box comes closer, at the same time the slow edge climbs.
+
+35
+00:02:35,105 --> 00:02:38,247
+And on the Learjet 60, that gap is famously tight.
+
+36
+00:02:38,518 --> 00:02:44,836
+Aviation Week notes its wing shape goes back to the Learjet 23, from the 1960s.
+
+37
+00:02:45,105 --> 00:02:55,733
+Between 37,000 and 43,000 feet, its maximum Mach number drops from 0.81 to 0.78, just to keep a safe margin from buffet.
+
+38
+00:02:56,353 --> 00:02:57,679
+Now add turbulence.
+
+39
+00:02:57,950 --> 00:03:05,135
+Moderate turbulence, by the official definition, means people on board feel definite strain against their seat belts.
+
+40
+00:03:05,405 --> 00:03:10,870
+A strong gust can change the speed of the air over the wing by many knots, in a second.
+
+41
+00:03:11,139 --> 00:03:13,164
+In a wide speed band, that's nothing.
+
+42
+00:03:13,435 --> 00:03:19,481
+In a narrow one, one gust can push you toward the slow edge, and the next one toward the fast edge.
+
+43
+00:03:19,751 --> 00:03:20,912
+And then add ice.
+
+44
+00:03:21,182 --> 00:03:27,385
+Even a thin layer of clear ice changes the shape of a surface, and the shape is what makes lift.
+
+45
+00:03:27,654 --> 00:03:32,017
+Investigators have said the weather is a major focus. This is why.
+
+46
+00:03:32,637 --> 00:03:35,289
+Here's the part most people have never heard of.
+
+47
+00:03:35,560 --> 00:03:41,373
+As a jet gets close to the speed of sound, the shock wave on top of the wing slides backward.
+
+48
+00:03:41,643 --> 00:03:44,464
+And it drags the wing's center of lift backward with it.
+
+49
+00:03:44,734 --> 00:03:49,706
+The lift moves behind the balance point, so the nose starts to drop. On its own.
+
+50
+00:03:49,976 --> 00:03:51,301
+It's called Mach tuck.
+
+51
+00:03:51,571 --> 00:03:58,257
+And the nasty part is that it feeds itself. Nose down means more speed. More speed means more tuck.
+
+52
+00:03:58,527 --> 00:04:06,983
+That's why jets like the Learjet 60 carry a system called Mach trim. It automatically adds nose-up trim as the speed builds.
+
+53
+00:04:07,252 --> 00:04:14,355
+Whether anything like that happened on this flight is exactly what the recorders and the preliminary report have to show.
+
+54
+00:04:14,975 --> 00:04:17,506
+Now let's look at the numbers the crew reported.
+
+55
+00:04:17,776 --> 00:04:20,374
+First, a descent of 10,000 feet per minute.
+
+56
+00:04:20,644 --> 00:04:22,838
+Then 20,000, with an overspeed.
+
+57
+00:04:23,108 --> 00:04:26,981
+Then 22,000 feet per minute, in a 60-degree bank.
+
+58
+00:04:27,251 --> 00:04:33,109
+Twenty two thousand feet per minute is about 250 mph. Straight down.
+
+59
+00:04:33,379 --> 00:04:37,899
+That's just the vertical part. The jet was also moving forward, fast.
+
+60
+00:04:38,170 --> 00:04:45,879
+On average, losing 27,000 feet in about a minute works out to roughly 300 mph, straight down.
+
+61
+00:04:46,499 --> 00:04:49,414
+And the 60-degree bank matters more than it sounds.
+
+62
+00:04:49,684 --> 00:04:52,013
+A wing lifts at a right angle to itself.
+
+63
+00:04:52,282 --> 00:04:56,644
+Tilt it 60-degrees, and only half of that lift is still pointing up.
+
+64
+00:04:56,914 --> 00:05:02,419
+To hold altitude like that, the wing would have to make twice its normal lift. 2 G.
+
+65
+00:05:02,690 --> 00:05:10,324
+So a steep bank in a dive is a trap. Pull back on the controls, and you mostly tighten the turn instead of raising the nose.
+
+66
+00:05:10,594 --> 00:05:14,896
+The textbook recovery is to roll the wings level first. Then pull.
+
+67
+00:05:15,517 --> 00:05:17,518
+But pulling at that speed has a price.
+
+68
+00:05:17,788 --> 00:05:21,633
+The force of the air on any surface grows with the square of the speed.
+
+69
+00:05:21,903 --> 00:05:25,583
+Twice as fast is not twice the force. It's four times.
+
+70
+00:05:25,853 --> 00:05:35,903
+Jets in this category are designed for a limit of 2.5 G, with a 50% safety margin beyond that before the structure is expected to fail.
+
+71
+00:05:36,173 --> 00:05:41,233
+So the faster a jet is going, the less time and the less margin the pilots have.
+
+72
+00:05:41,503 --> 00:05:48,477
+Pull too gently, and the ground arrives. Pull too hard, and the loads can go past what the structure was built for.
+
+73
+00:05:48,747 --> 00:05:51,085
+And the tail takes a huge share of that load.
+
+74
+00:05:51,705 --> 00:05:56,751
+There's one more thing engineers check whenever a control surface comes off in flight.
+
+75
+00:05:57,021 --> 00:05:58,166
+It's called flutter.
+
+76
+00:05:58,436 --> 00:06:02,445
+Every structure has a natural frequency, like a guitar string.
+
+77
+00:06:02,714 --> 00:06:08,818
+Above a certain speed, the airflow can start pumping energy into that vibration instead of damping it.
+
+78
+00:06:09,088 --> 00:06:15,049
+Each swing gets bigger than the last. And it can go from invisible to destroyed in a few seconds.
+
+79
+00:06:15,318 --> 00:06:22,707
+In 1959 and 1960, a form of flutter tore the wings off two Lockheed Electra airliners.
+
+80
+00:06:22,978 --> 00:06:30,796
+That's why every airliner and business jet is tested and certified to stay flutter-free beyond its maximum dive speed.
+
+81
+00:06:31,065 --> 00:06:38,976
+Was this jet past that speed? Was the elevator damaged before? Those are open questions. Nobody has answered them yet.
+
+82
+00:06:39,596 --> 00:06:42,976
+Which brings us back to the strangest clue. The distance.
+
+83
+00:06:43,246 --> 00:06:45,839
+The left elevator was found in three pieces.
+
+84
+00:06:46,110 --> 00:06:50,240
+Between 1.3 and 3.8 miles from the impact site.
+
+85
+00:06:50,510 --> 00:06:51,987
+Think about what that means.
+
+86
+00:06:52,257 --> 00:06:56,910
+A heavy jet in a dive keeps its speed and goes almost straight to the ground.
+
+87
+00:06:57,180 --> 00:07:04,495
+A light, flat piece of tail is different. The moment it breaks free, it slows down, tumbles, and drifts with the wind.
+
+88
+00:07:04,765 --> 00:07:09,347
+The higher it separates, the longer it falls, and the farther the wind can carry it.
+
+89
+00:07:09,618 --> 00:07:17,237
+So a spread of 2.5 miles between three pieces tells investigators the tail was breaking up well above the ground.
+
+90
+00:07:17,507 --> 00:07:23,280
+With the wind data and the radar track, they can work backward and estimate when each piece left.
+
+91
+00:07:23,549 --> 00:07:29,571
+And that timing is the key to the whole case. Because it's the difference between the cause and the result.
+
+92
+00:07:30,191 --> 00:07:31,597
+There's one more witness.
+
+93
+00:07:31,866 --> 00:07:38,831
+The cockpit voice recorder was found at the impact site, and it's now in the NTSB lab in Washington.
+
+94
+00:07:39,101 --> 00:07:44,524
+If it worked, it can tell investigators what the crew saw and felt, second by second.
+
+95
+00:07:44,794 --> 00:07:49,990
+The preliminary report should come out around now. It will list facts, not a cause.
+
+96
+00:07:50,260 --> 00:07:53,166
+But facts are exactly what this kind of physics needs.
+
+97
+00:07:53,786 --> 00:07:56,091
+So here's what the evidence says so far.
+
+98
+00:07:56,361 --> 00:08:02,050
+A jet flying near the top of its range, in a narrow speed band, in ice and turbulence.
+
+99
+00:08:02,320 --> 00:08:05,176
+A dive that reached 22,000 feet per minute.
+
+100
+00:08:05,446 --> 00:08:08,658
+And a tail that was coming apart miles before the ground.
+
+101
+00:08:08,928 --> 00:08:12,809
+What came first is the question nine families are waiting on.
+
+102
+00:08:13,079 --> 00:08:18,596
+When the report comes out, we'll break down what it changes. Subscribe if you want to see that.
+
+103
+00:08:19,216 --> 00:08:27,204
+And if you want to see an airplane built for the opposite problem, a jet so fast it had to be designed to leak, watch this one next.

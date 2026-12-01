@@ -1,0 +1,632 @@
+{
+ "total": 511.824,
+ "blocos": [
+  {
+   "cena": "gancho",
+   "ini": 0.6,
+   "fim": 21.851,
+   "falas": [
+    {
+     "t": 0.6,
+     "d": 1.4,
+     "txt": "This is a Learjet sixty."
+    },
+    {
+     "t": 2.42,
+     "d": 5.423,
+     "txt": "On November first, one of them fell about twenty seven thousand feet in roughly one minute."
+    },
+    {
+     "t": 8.263,
+     "d": 4.535,
+     "txt": "And part of its tail was found almost four miles away from where it hit the ground."
+    },
+    {
+     "t": 13.219,
+     "d": 4.43,
+     "txt": "A piece of an airplane doesn't end up four miles from the crater by accident."
+    },
+    {
+     "t": 18.068,
+     "d": 2.463,
+     "txt": "It means this jet was coming apart in the air."
+    }
+   ]
+  },
+  {
+   "cena": "aposta",
+   "ini": 21.851,
+   "fim": 43.546,
+   "falas": [
+    {
+     "t": 21.851,
+     "d": 3.516,
+     "txt": "Nine people died in that crash, near Greenacres, Florida."
+    },
+    {
+     "t": 25.787,
+     "d": 5.276,
+     "txt": "The N T S B has not named a cause. Their final answer could take a year or two."
+    },
+    {
+     "t": 31.483,
+     "d": 2.964,
+     "txt": "But the evidence they've already released tells us a lot."
+    },
+    {
+     "t": 34.867,
+     "d": 4.737,
+     "txt": "Because airplanes don't fail at random. They fail inside the rules of physics."
+    },
+    {
+     "t": 40.024,
+     "d": 2.752,
+     "txt": "So let's use those rules. One piece at a time."
+    }
+   ]
+  },
+  {
+   "cena": "rota",
+   "ini": 43.546,
+   "fim": 62.747,
+   "falas": [
+    {
+     "t": 43.546,
+     "d": 1.322,
+     "txt": "Here's what we know for sure."
+    },
+    {
+     "t": 45.288,
+     "d": 3.116,
+     "txt": "The jet left Austin, Texas, heading for the Bahamas."
+    },
+    {
+     "t": 48.824,
+     "d": 6.255,
+     "txt": "About two hours in, high over Florida, the crew reported light clear ice and moderate turbulence."
+    },
+    {
+     "t": 55.499,
+     "d": 2.114,
+     "txt": "They asked to climb, to find smoother air."
+    },
+    {
+     "t": 58.032,
+     "d": 1.979,
+     "txt": "Seconds later, they declared a Mayday."
+    },
+    {
+     "t": 60.431,
+     "d": 1.546,
+     "txt": "And that's where the physics starts."
+    }
+   ]
+  },
+  {
+   "cena": "profundor",
+   "ini": 62.747,
+   "fim": 99.97,
+   "falas": [
+    {
+     "t": 62.747,
+     "d": 3.693,
+     "txt": "First, the piece they found miles away. It's called the elevator."
+    },
+    {
+     "t": 66.859,
+     "d": 3.945,
+     "txt": "On a Learjet, the tail sits high, on top of the fin. A T tail."
+    },
+    {
+     "t": 71.224,
+     "d": 6.12,
+     "txt": "The horizontal part of that tail is pushing down, all the time, like a lever holding the nose up."
+    },
+    {
+     "t": 77.765,
+     "d": 2.708,
+     "txt": "The elevator is the hinged strip on its back edge."
+    },
+    {
+     "t": 80.893,
+     "d": 5.982,
+     "txt": "Tilt it up, the tail pushes down harder, and the nose rises. Tilt it down, the nose drops."
+    },
+    {
+     "t": 87.295,
+     "d": 2.834,
+     "txt": "It's the only thing the pilots have to pull the nose up."
+    },
+    {
+     "t": 90.549,
+     "d": 8.65,
+     "txt": "N T S B board member Tom Chapman said it plainly. Without that elevator intact, the pilots could not have pulled out of the dive."
+    }
+   ]
+  },
+  {
+   "cena": "virada1",
+   "ini": 99.97,
+   "fim": 120.507,
+   "falas": [
+    {
+     "t": 99.97,
+     "d": 1.058,
+     "txt": "But here's the catch."
+    },
+    {
+     "t": 101.447,
+     "d": 4.24,
+     "txt": "Finding the elevator miles away proves it left the airplane in flight."
+    },
+    {
+     "t": 106.107,
+     "d": 2.292,
+     "txt": "It does not prove it was the first thing to go."
+    },
+    {
+     "t": 108.819,
+     "d": 5.419,
+     "txt": "Did the tail fail, and the dive followed? Or did the dive come first, and tear the tail apart?"
+    },
+    {
+     "t": 114.658,
+     "d": 5.08,
+     "txt": "To even ask that question properly, you need to understand where this jet was flying."
+    }
+   ]
+  },
+  {
+   "cena": "corner",
+   "ini": 120.507,
+   "fim": 176.353,
+   "falas": [
+    {
+     "t": 120.507,
+     "d": 5.697,
+     "txt": "Up high, the air is thin. A wing needs a lot of speed just to keep holding the airplane up."
+    },
+    {
+     "t": 126.624,
+     "d": 1.729,
+     "txt": "Go too slow, and the wing stalls."
+    },
+    {
+     "t": 128.773,
+     "d": 6.556,
+     "txt": "But there's also a ceiling on speed. Push close to the speed of sound, and shock waves start forming on the wing."
+    },
+    {
+     "t": 135.75,
+     "d": 3.3,
+     "txt": "Pilots call the gap between those two limits the coffin corner."
+    },
+    {
+     "t": 139.469,
+     "d": 9.669,
+     "txt": "And up there, the speed of sound itself is lower, because the air is so cold. At forty one thousand feet, it's only about five hundred and seventy knots."
+    },
+    {
+     "t": 149.558,
+     "d": 5.128,
+     "txt": "So the fast edge of the box comes closer, at the same time the slow edge climbs."
+    },
+    {
+     "t": 155.105,
+     "d": 2.992,
+     "txt": "And on the Learjet sixty, that gap is famously tight."
+    },
+    {
+     "t": 158.518,
+     "d": 6.168,
+     "txt": "Aviation Week notes its wing shape goes back to the Learjet twenty three, from the nineteen sixties."
+    },
+    {
+     "t": 165.105,
+     "d": 10.478,
+     "txt": "Between thirty seven and forty three thousand feet, its maximum Mach number drops from point eight one to point seven eight, just to keep a safe margin from buffet."
+    }
+   ]
+  },
+  {
+   "cena": "turbulencia",
+   "ini": 176.353,
+   "fim": 212.637,
+   "falas": [
+    {
+     "t": 176.353,
+     "d": 1.176,
+     "txt": "Now add turbulence."
+    },
+    {
+     "t": 177.95,
+     "d": 7.035,
+     "txt": "Moderate turbulence, by the official definition, means people on board feel definite strain against their seat belts."
+    },
+    {
+     "t": 185.405,
+     "d": 5.315,
+     "txt": "A strong gust can change the speed of the air over the wing by many knots, in a second."
+    },
+    {
+     "t": 191.139,
+     "d": 1.875,
+     "txt": "In a wide speed band, that's nothing."
+    },
+    {
+     "t": 193.435,
+     "d": 5.896,
+     "txt": "In a narrow one, one gust can push you toward the slow edge, and the next one toward the fast edge."
+    },
+    {
+     "t": 199.751,
+     "d": 1.011,
+     "txt": "And then add ice."
+    },
+    {
+     "t": 201.182,
+     "d": 6.053,
+     "txt": "Even a thin layer of clear ice changes the shape of a surface, and the shape is what makes lift."
+    },
+    {
+     "t": 207.654,
+     "d": 4.213,
+     "txt": "Investigators have said the weather is a major focus. This is why."
+    }
+   ]
+  },
+  {
+   "cena": "tuck",
+   "ini": 212.637,
+   "fim": 254.975,
+   "falas": [
+    {
+     "t": 212.637,
+     "d": 2.502,
+     "txt": "Here's the part most people have never heard of."
+    },
+    {
+     "t": 215.56,
+     "d": 5.663,
+     "txt": "As a jet gets close to the speed of sound, the shock wave on top of the wing slides backward."
+    },
+    {
+     "t": 221.643,
+     "d": 2.671,
+     "txt": "And it drags the wing's center of lift backward with it."
+    },
+    {
+     "t": 224.734,
+     "d": 4.822,
+     "txt": "The lift moves behind the balance point, so the nose starts to drop. On its own."
+    },
+    {
+     "t": 229.976,
+     "d": 1.175,
+     "txt": "It's called Mach tuck."
+    },
+    {
+     "t": 231.571,
+     "d": 6.536,
+     "txt": "And the nasty part is that it feeds itself. Nose down means more speed. More speed means more tuck."
+    },
+    {
+     "t": 238.527,
+     "d": 8.306,
+     "txt": "That's why jets like the Learjet sixty carry a system called Mach trim. It automatically adds nose up trim as the speed builds."
+    },
+    {
+     "t": 247.252,
+     "d": 6.953,
+     "txt": "Whether anything like that happened on this flight is exactly what the recorders and the preliminary report have to show."
+    }
+   ]
+  },
+  {
+   "cena": "numeros",
+   "ini": 254.975,
+   "fim": 286.499,
+   "falas": [
+    {
+     "t": 254.975,
+     "d": 2.381,
+     "txt": "Now let's look at the numbers the crew reported."
+    },
+    {
+     "t": 257.776,
+     "d": 2.448,
+     "txt": "First, a descent of ten thousand feet per minute."
+    },
+    {
+     "t": 260.644,
+     "d": 2.044,
+     "txt": "Then twenty thousand, with an overspeed."
+    },
+    {
+     "t": 263.108,
+     "d": 3.723,
+     "txt": "Then twenty two thousand feet per minute, in a sixty degree bank."
+    },
+    {
+     "t": 267.251,
+     "d": 5.708,
+     "txt": "Twenty two thousand feet per minute is about two hundred and fifty miles per hour. Straight down."
+    },
+    {
+     "t": 273.379,
+     "d": 4.37,
+     "txt": "That's just the vertical part. The jet was also moving forward, fast."
+    },
+    {
+     "t": 278.17,
+     "d": 7.559,
+     "txt": "On average, losing twenty seven thousand feet in about a minute works out to roughly three hundred miles per hour, straight down."
+    }
+   ]
+  },
+  {
+   "cena": "banco",
+   "ini": 286.499,
+   "fim": 315.517,
+   "falas": [
+    {
+     "t": 286.499,
+     "d": 2.765,
+     "txt": "And the sixty degree bank matters more than it sounds."
+    },
+    {
+     "t": 289.684,
+     "d": 2.179,
+     "txt": "A wing lifts at a right angle to itself."
+    },
+    {
+     "t": 292.282,
+     "d": 4.212,
+     "txt": "Tilt it sixty degrees, and only half of that lift is still pointing up."
+    },
+    {
+     "t": 296.914,
+     "d": 5.355,
+     "txt": "To hold altitude like that, the wing would have to make twice its normal lift. Two G."
+    },
+    {
+     "t": 302.69,
+     "d": 7.484,
+     "txt": "So a steep bank in a dive is a trap. Pull back on the controls, and you mostly tighten the turn instead of raising the nose."
+    },
+    {
+     "t": 310.594,
+     "d": 4.152,
+     "txt": "The textbook recovery is to roll the wings level first. Then pull."
+    }
+   ]
+  },
+  {
+   "cena": "carga",
+   "ini": 315.517,
+   "fim": 351.705,
+   "falas": [
+    {
+     "t": 315.517,
+     "d": 1.851,
+     "txt": "But pulling at that speed has a price."
+    },
+    {
+     "t": 317.788,
+     "d": 3.695,
+     "txt": "The force of the air on any surface grows with the square of the speed."
+    },
+    {
+     "t": 321.903,
+     "d": 3.53,
+     "txt": "Twice as fast is not twice the force. It's four times."
+    },
+    {
+     "t": 325.853,
+     "d": 9.9,
+     "txt": "Jets in this category are designed for a limit of two and a half G, with a fifty percent safety margin beyond that before the structure is expected to fail."
+    },
+    {
+     "t": 336.173,
+     "d": 4.91,
+     "txt": "So the faster a jet is going, the less time and the less margin the pilots have."
+    },
+    {
+     "t": 341.503,
+     "d": 6.824,
+     "txt": "Pull too gently, and the ground arrives. Pull too hard, and the loads can go past what the structure was built for."
+    },
+    {
+     "t": 348.747,
+     "d": 2.188,
+     "txt": "And the tail takes a huge share of that load."
+    }
+   ]
+  },
+  {
+   "cena": "flutter",
+   "ini": 351.705,
+   "fim": 399.596,
+   "falas": [
+    {
+     "t": 351.705,
+     "d": 4.896,
+     "txt": "There's one more thing engineers check whenever a control surface comes off in flight."
+    },
+    {
+     "t": 357.021,
+     "d": 0.995,
+     "txt": "It's called flutter."
+    },
+    {
+     "t": 358.436,
+     "d": 3.859,
+     "txt": "Every structure has a natural frequency, like a guitar string."
+    },
+    {
+     "t": 362.714,
+     "d": 5.954,
+     "txt": "Above a certain speed, the airflow can start pumping energy into that vibration instead of damping it."
+    },
+    {
+     "t": 369.088,
+     "d": 5.811,
+     "txt": "Each swing gets bigger than the last. And it can go from invisible to destroyed in a few seconds."
+    },
+    {
+     "t": 375.318,
+     "d": 7.239,
+     "txt": "In nineteen fifty nine and nineteen sixty, a form of flutter tore the wings off two Lockheed Electra airliners."
+    },
+    {
+     "t": 382.978,
+     "d": 7.668,
+     "txt": "That's why every airliner and business jet is tested and certified to stay flutter free beyond its maximum dive speed."
+    },
+    {
+     "t": 391.065,
+     "d": 7.761,
+     "txt": "Was this jet past that speed? Was the elevator damaged before? Those are open questions. Nobody has answered them yet."
+    }
+   ]
+  },
+  {
+   "cena": "virada2",
+   "ini": 399.596,
+   "fim": 450.191,
+   "falas": [
+    {
+     "t": 399.596,
+     "d": 3.23,
+     "txt": "Which brings us back to the strangest clue. The distance."
+    },
+    {
+     "t": 403.246,
+     "d": 2.443,
+     "txt": "The left elevator was found in three pieces."
+    },
+    {
+     "t": 406.11,
+     "d": 3.98,
+     "txt": "Between one point three and three point eight miles from the impact site."
+    },
+    {
+     "t": 410.51,
+     "d": 1.327,
+     "txt": "Think about what that means."
+    },
+    {
+     "t": 412.257,
+     "d": 4.503,
+     "txt": "A heavy jet in a dive keeps its speed and goes almost straight to the ground."
+    },
+    {
+     "t": 417.18,
+     "d": 7.165,
+     "txt": "A light, flat piece of tail is different. The moment it breaks free, it slows down, tumbles, and drifts with the wind."
+    },
+    {
+     "t": 424.765,
+     "d": 4.432,
+     "txt": "The higher it separates, the longer it falls, and the farther the wind can carry it."
+    },
+    {
+     "t": 429.618,
+     "d": 7.469,
+     "txt": "So a spread of two and a half miles between three pieces tells investigators the tail was breaking up well above the ground."
+    },
+    {
+     "t": 437.507,
+     "d": 5.623,
+     "txt": "With the wind data and the radar track, they can work backward and estimate when each piece left."
+    },
+    {
+     "t": 443.549,
+     "d": 5.872,
+     "txt": "And that timing is the key to the whole case. Because it's the difference between the cause and the result."
+    }
+   ]
+  },
+  {
+   "cena": "caixa",
+   "ini": 450.191,
+   "fim": 473.786,
+   "falas": [
+    {
+     "t": 450.191,
+     "d": 1.256,
+     "txt": "There's one more witness."
+    },
+    {
+     "t": 451.866,
+     "d": 6.815,
+     "txt": "The cockpit voice recorder was found at the impact site, and it's now in the N T S B lab in Washington."
+    },
+    {
+     "t": 459.101,
+     "d": 5.273,
+     "txt": "If it worked, it can tell investigators what the crew saw and felt, second by second."
+    },
+    {
+     "t": 464.794,
+     "d": 5.046,
+     "txt": "The preliminary report should come out around now. It will list facts, not a cause."
+    },
+    {
+     "t": 470.26,
+     "d": 2.756,
+     "txt": "But facts are exactly what this kind of physics needs."
+    }
+   ]
+  },
+  {
+   "cena": "fecho",
+   "ini": 473.786,
+   "fim": 499.216,
+   "falas": [
+    {
+     "t": 473.786,
+     "d": 2.155,
+     "txt": "So here's what the evidence says so far."
+    },
+    {
+     "t": 476.361,
+     "d": 5.539,
+     "txt": "A jet flying near the top of its range, in a narrow speed band, in ice and turbulence."
+    },
+    {
+     "t": 482.32,
+     "d": 2.706,
+     "txt": "A dive that reached twenty two thousand feet per minute."
+    },
+    {
+     "t": 485.446,
+     "d": 3.062,
+     "txt": "And a tail that was coming apart miles before the ground."
+    },
+    {
+     "t": 488.928,
+     "d": 3.731,
+     "txt": "What came first is the question nine families are waiting on."
+    },
+    {
+     "t": 493.079,
+     "d": 5.367,
+     "txt": "When the report comes out, we'll break down what it changes. Subscribe if you want to see that."
+    }
+   ]
+  },
+  {
+   "cena": "final",
+   "ini": 499.216,
+   "fim": 507.824,
+   "falas": [
+    {
+     "t": 499.216,
+     "d": 7.838,
+     "txt": "And if you want to see an airplane built for the opposite problem, a jet so fast it had to be designed to leak, watch this one next."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,185 @@
+[
+ {
+  "cena": "gancho",
+  "falas": [
+   "This is a Learjet sixty.",
+   "On November first, one of them fell about twenty seven thousand feet in roughly one minute.",
+   "And part of its tail was found almost four miles away from where it hit the ground.",
+   "A piece of an airplane doesn't end up four miles from the crater by accident.",
+   "It means this jet was coming apart in the air."
+  ]
+ },
+ {
+  "cena": "aposta",
+  "falas": [
+   "Nine people died in that crash, near Greenacres, Florida.",
+   "The N T S B has not named a cause. Their final answer could take a year or two.",
+   "But the evidence they've already released tells us a lot.",
+   "Because airplanes don't fail at random. They fail inside the rules of physics.",
+   "So let's use those rules. One piece at a time."
+  ]
+ },
+ {
+  "cena": "rota",
+  "falas": [
+   "Here's what we know for sure.",
+   "The jet left Austin, Texas, heading for the Bahamas.",
+   "About two hours in, high over Florida, the crew reported light clear ice and moderate turbulence.",
+   "They asked to climb, to find smoother air.",
+   "Seconds later, they declared a Mayday.",
+   "And that's where the physics starts."
+  ]
+ },
+ {
+  "cena": "profundor",
+  "falas": [
+   "First, the piece they found miles away. It's called the elevator.",
+   "On a Learjet, the tail sits high, on top of the fin. A T tail.",
+   "The horizontal part of that tail is pushing down, all the time, like a lever holding the nose up.",
+   "The elevator is the hinged strip on its back edge.",
+   "Tilt it up, the tail pushes down harder, and the nose rises. Tilt it down, the nose drops.",
+   "It's the only thing the pilots have to pull the nose up.",
+   "N T S B board member Tom Chapman said it plainly. Without that elevator intact, the pilots could not have pulled out of the dive."
+  ]
+ },
+ {
+  "cena": "virada1",
+  "falas": [
+   "But here's the catch.",
+   "Finding the elevator miles away proves it left the airplane in flight.",
+   "It does not prove it was the first thing to go.",
+   "Did the tail fail, and the dive followed? Or did the dive come first, and tear the tail apart?",
+   "To even ask that question properly, you need to understand where this jet was flying."
+  ]
+ },
+ {
+  "cena": "corner",
+  "falas": [
+   "Up high, the air is thin. A wing needs a lot of speed just to keep holding the airplane up.",
+   "Go too slow, and the wing stalls.",
+   "But there's also a ceiling on speed. Push close to the speed of sound, and shock waves start forming on the wing.",
+   "Pilots call the gap between those two limits the coffin corner.",
+   "And up there, the speed of sound itself is lower, because the air is so cold. At forty one thousand feet, it's only about five hundred and seventy knots.",
+   "So the fast edge of the box comes closer, at the same time the slow edge climbs.",
+   "And on the Learjet sixty, that gap is famously tight.",
+   "Aviation Week notes its wing shape goes back to the Learjet twenty three, from the nineteen sixties.",
+   "Between thirty seven and forty three thousand feet, its maximum Mach number drops from point eight one to point seven eight, just to keep a safe margin from buffet."
+  ]
+ },
+ {
+  "cena": "turbulencia",
+  "falas": [
+   "Now add turbulence.",
+   "Moderate turbulence, by the official definition, means people on board feel definite strain against their seat belts.",
+   "A strong gust can change the speed of the air over the wing by many knots, in a second.",
+   "In a wide speed band, that's nothing.",
+   "In a narrow one, one gust can push you toward the slow edge, and the next one toward the fast edge.",
+   "And then add ice.",
+   "Even a thin layer of clear ice changes the shape of a surface, and the shape is what makes lift.",
+   "Investigators have said the weather is a major focus. This is why."
+  ]
+ },
+ {
+  "cena": "tuck",
+  "falas": [
+   "Here's the part most people have never heard of.",
+   "As a jet gets close to the speed of sound, the shock wave on top of the wing slides backward.",
+   "And it drags the wing's center of lift backward with it.",
+   "The lift moves behind the balance point, so the nose starts to drop. On its own.",
+   "It's called Mach tuck.",
+   "And the nasty part is that it feeds itself. Nose down means more speed. More speed means more tuck.",
+   "That's why jets like the Learjet sixty carry a system called Mach trim. It automatically adds nose up trim as the speed builds.",
+   "Whether anything like that happened on this flight is exactly what the recorders and the preliminary report have to show."
+  ]
+ },
+ {
+  "cena": "numeros",
+  "falas": [
+   "Now let's look at the numbers the crew reported.",
+   "First, a descent of ten thousand feet per minute.",
+   "Then twenty thousand, with an overspeed.",
+   "Then twenty two thousand feet per minute, in a sixty degree bank.",
+   "Twenty two thousand feet per minute is about two hundred and fifty miles per hour. Straight down.",
+   "That's just the vertical part. The jet was also moving forward, fast.",
+   "On average, losing twenty seven thousand feet in about a minute works out to roughly three hundred miles per hour, straight down."
+  ]
+ },
+ {
+  "cena": "banco",
+  "falas": [
+   "And the sixty degree bank matters more than it sounds.",
+   "A wing lifts at a right angle to itself.",
+   "Tilt it sixty degrees, and only half of that lift is still pointing up.",
+   "To hold altitude like that, the wing would have to make twice its normal lift. Two G.",
+   "So a steep bank in a dive is a trap. Pull back on the controls, and you mostly tighten the turn instead of raising the nose.",
+   "The textbook recovery is to roll the wings level first. Then pull."
+  ]
+ },
+ {
+  "cena": "carga",
+  "falas": [
+   "But pulling at that speed has a price.",
+   "The force of the air on any surface grows with the square of the speed.",
+   "Twice as fast is not twice the force. It's four times.",
+   "Jets in this category are designed for a limit of two and a half G, with a fifty percent safety margin beyond that before the structure is expected to fail.",
+   "So the faster a jet is going, the less time and the less margin the pilots have.",
+   "Pull too gently, and the ground arrives. Pull too hard, and the loads can go past what the structure was built for.",
+   "And the tail takes a huge share of that load."
+  ]
+ },
+ {
+  "cena": "flutter",
+  "falas": [
+   "There's one more thing engineers check whenever a control surface comes off in flight.",
+   "It's called flutter.",
+   "Every structure has a natural frequency, like a guitar string.",
+   "Above a certain speed, the airflow can start pumping energy into that vibration instead of damping it.",
+   "Each swing gets bigger than the last. And it can go from invisible to destroyed in a few seconds.",
+   "In nineteen fifty nine and nineteen sixty, a form of flutter tore the wings off two Lockheed Electra airliners.",
+   "That's why every airliner and business jet is tested and certified to stay flutter free beyond its maximum dive speed.",
+   "Was this jet past that speed? Was the elevator damaged before? Those are open questions. Nobody has answered them yet."
+  ]
+ },
+ {
+  "cena": "virada2",
+  "falas": [
+   "Which brings us back to the strangest clue. The distance.",
+   "The left elevator was found in three pieces.",
+   "Between one point three and three point eight miles from the impact site.",
+   "Think about what that means.",
+   "A heavy jet in a dive keeps its speed and goes almost straight to the ground.",
+   "A light, flat piece of tail is different. The moment it breaks free, it slows down, tumbles, and drifts with the wind.",
+   "The higher it separates, the longer it falls, and the farther the wind can carry it.",
+   "So a spread of two and a half miles between three pieces tells investigators the tail was breaking up well above the ground.",
+   "With the wind data and the radar track, they can work backward and estimate when each piece left.",
+   "And that timing is the key to the whole case. Because it's the difference between the cause and the result."
+  ]
+ },
+ {
+  "cena": "caixa",
+  "falas": [
+   "There's one more witness.",
+   "The cockpit voice recorder was found at the impact site, and it's now in the N T S B lab in Washington.",
+   "If it worked, it can tell investigators what the crew saw and felt, second by second.",
+   "The preliminary report should come out around now. It will list facts, not a cause.",
+   "But facts are exactly what this kind of physics needs."
+  ]
+ },
+ {
+  "cena": "fecho",
+  "falas": [
+   "So here's what the evidence says so far.",
+   "A jet flying near the top of its range, in a narrow speed band, in ice and turbulence.",
+   "A dive that reached twenty two thousand feet per minute.",
+   "And a tail that was coming apart miles before the ground.",
+   "What came first is the question nine families are waiting on.",
+   "When the report comes out, we'll break down what it changes. Subscribe if you want to see that."
+  ]
+ },
+ {
+  "cena": "final",
+  "falas": [
+   "And if you want to see an airplane built for the opposite problem, a jet so fast it had to be designed to leak, watch this one next."
+  ]
+ }
+]
