@@ -63,7 +63,7 @@ async function graph(c: Conta, caminho: string, params: Record<string, string>, 
 }
 
 type Video = { id: string; canal: string; formato?: string | null; video_url: string | null; capa_url: string | null; ig_legenda: string | null; ig_container_id: string | null;
-  ig_feed?: boolean; ig_story?: boolean; ig_story_status?: string; ig_story_container?: string | null; ig_story_para?: string | null };
+  ig_teste?: boolean; ig_feed?: boolean; ig_story?: boolean; ig_story_status?: string; ig_story_container?: string | null; ig_story_para?: string | null };
 
 async function criarContainer(db: SupabaseClient, c: Conta, v: Video) {
   // Post estático (formato = 'post'): imagem única no feed, a partir de capa_url
@@ -77,6 +77,8 @@ async function criarContainer(db: SupabaseClient, c: Conta, v: Video) {
   const d = await graph(c, `${c.userId}/media`, {
     media_type: "REELS", video_url: v.video_url, caption: v.ig_legenda ?? "", share_to_feed: v.ig_feed === false ? "false" : "true", // false = só na aba Reels, fora do feed
     ...(v.capa_url ? { cover_url: v.capa_url } : {}),
+    // Reel de teste (trial reel): só quando videos.ig_teste = true; MANUAL = o dono decide no app se promove
+    ...(v.ig_teste === true ? { trial_params: JSON.stringify({ graduation_strategy: "MANUAL" }) } : {}),
   });
   await db.from("videos").update({ ig_status: "processando", ig_container_id: d.id, ig_erro: null }).eq("id", v.id);
   return d.id as string;
@@ -157,7 +159,7 @@ Deno.serve(async (req) => {
     } catch (e) { return json(200, { ok: false, erro: (e as Error).message }); }
   }
 
-  const campos = "id,canal,formato,video_url,capa_url,ig_legenda,ig_container_id,ig_feed,ig_story,ig_story_status,ig_story_container,ig_story_para";
+  const campos = "id,canal,formato,video_url,capa_url,ig_legenda,ig_container_id,ig_teste,ig_feed,ig_story,ig_story_status,ig_story_container,ig_story_para";
   const resultado: unknown[] = [];
 
   // 1) publicar agora (painel)
