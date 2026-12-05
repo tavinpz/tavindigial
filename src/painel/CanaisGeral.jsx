@@ -134,9 +134,80 @@ function parseRadar(txt) {
   })
 }
 
+// Ranking único por canal + rede: cada perfil do Instagram, YouTube e TikTok vira uma linha,
+// para ver qual plataforma está puxando as views. TikTok só entrega curtidas (o perfil público não mostra views).
+const REDES = { youtube: ['YouTube', '#E02424'], instagram: ['Instagram', '#D62F8C'], tiktok: ['TikTok', '#1D1622'] }
+
+export function RankingRedes({ canais, redes, irPara }) {
+  const [por, setPor] = useState('g24')
+  const [tudo, setTudo] = useState(false)
+  const porId = Object.fromEntries(canais.map((c) => [c.id, c]))
+  const linhas = redes.filter((r) => porId[r.canal] && REDES[r.rede]).map((r) => {
+    const tt = r.rede === 'tiktok'
+    return { ...r, c: porId[r.canal], tt, g24: tt ? (r.curtidas_hoje || 0) : (r.views_hoje || 0), total: r.total_atual || 0 }
+  })
+  if (!linhas.length) return null
+  const views = linhas.filter((l) => !l.tt).sort((a, b) => b[por] - a[por] || b.total - a.total)
+  const curtidas = linhas.filter((l) => l.tt).sort((a, b) => b[por] - a[por])
+  const max = Math.max(1, ...views.map((l) => l[por]))
+  const soma = views.reduce((s, l) => s + l[por], 0)
+  const porRede = ['youtube', 'instagram'].map((k) => ({ k, n: views.filter((l) => l.rede === k).reduce((s, l) => s + l[por], 0), perfis: views.filter((l) => l.rede === k).length }))
+    .filter((x) => x.perfis).sort((a, b) => b.n - a.n)
+  const curto = views.filter((l) => l[por] > 0).slice(0, 10)
+  const lista = tudo ? views : curto
+  const sinal = por === 'g24' ? '+' : ''
+  return (
+    <div className="cc-painel cc-rank">
+      <div className="cc-sec-cab">
+        <h2><Ico d={P.barras} /> Ranking por plataforma</h2>
+        <div className="cc-seg">
+          {[['g24', '24 h'], ['total', 'Total']].map(([k, n]) => <button key={k} type="button" className={por === k ? 'on' : ''} onClick={() => setPor(k)}>{n}</button>)}
+        </div>
+      </div>
+      <div className="cc-rank-redes">
+        {porRede.map((x, i) => (
+          <div key={x.k} className={i === 0 && x.n > 0 ? 'lider' : ''}>
+            <small><i className="cc-dot" style={{ '--c': REDES[x.k][1] }} />{REDES[x.k][0]} · {x.perfis} {x.perfis === 1 ? 'perfil' : 'perfis'}</small>
+            <strong>{sinal}{num(x.n)}</strong>
+            <span>{soma ? `${Math.round((x.n / soma) * 100)}% das views` : 'sem views'}</span>
+          </div>
+        ))}
+        {curtidas.map((l) => (
+          <div key={`${l.canal}-tt`}>
+            <small><i className="cc-dot" style={{ '--c': REDES.tiktok[1] }} />TikTok · {l.c.nome}</small>
+            <strong>{sinal}{num(l[por])}</strong>
+            <span>curtidas (o TikTok não mostra views)</span>
+          </div>
+        ))}
+      </div>
+      {lista.length === 0 && <p className="p-vazio">Nenhuma view nas últimas 24 h.</p>}
+      <ol className="cc-rank-lista">
+        {lista.map((l, i) => (
+          <li key={`${l.canal}-${l.rede}`} onClick={() => irPara(`canal:${l.canal}`)}>
+            <span className="cc-rank-pos">{i + 1}</span>
+            <Logo c={l.c} />
+            <div className="cc-rank-meio">
+              <p><strong>{l.c.nome}</strong><em><i className="cc-dot" style={{ '--c': REDES[l.rede][1] }} />{REDES[l.rede][0]}</em></p>
+              <span className="cc-rank-trilho"><i style={{ width: `${(l[por] / max) * 100}%`, background: REDES[l.rede][1] }} /></span>
+            </div>
+            <div className="cc-rank-n">
+              <b className={por === 'g24' && l.g24 > 0 ? 'sobe' : ''}>{l[por] > 0 ? sinal : ''}{num(l[por])}</b>
+              <small>{por === 'g24' ? `${num(l.total)} no total` : `${l.g24 > 0 ? '+' : ''}${num(l.g24)} em 24 h`}</small>
+            </div>
+          </li>
+        ))}
+      </ol>
+      {views.length > curto.length && (
+        <button type="button" className="cc-link" onClick={() => setTudo(!tudo)}>{tudo ? 'mostrar menos' : `ver todos (${views.length})`}</button>
+      )}
+    </div>
+  )
+}
+
 export default function CanaisGeral() {
   const { irPara, avisar, versao } = usePainel()
   const [d, setD] = useState(null)
+  const [redes, setRedes] = useState([])
   const [erro, setErro] = useState('')
   const [filtro, setFiltro] = useState('todos')
   const [verFeitas, setVerFeitas] = useState(false)
@@ -154,6 +225,13 @@ export default function CanaisGeral() {
       if (error) setErro(error.message)
       else { setErro(''); setD(data) }
     })
+    // views das últimas 24 h e total de cada canal em cada rede (a linha mais recente de cada par)
+    const ontem = new Date(Date.now() - 2 * 864e5).toISOString().slice(0, 10)
+    supabase.from('views_dia').select('canal,rede,dia,views_hoje,curtidas_hoje,total_atual').gte('dia', ontem).order('dia', { ascending: false })
+      .then(({ data }) => {
+        const visto = new Set()
+        setRedes((data || []).filter((r) => { const k = `${r.canal}|${r.rede}`; if (visto.has(k)) return false; visto.add(k); return true }))
+      })
   }, [])
   useEffect(() => { carregar() }, [carregar, versao])
 
@@ -232,6 +310,8 @@ export default function CanaisGeral() {
           {d.estouros.map((e, i) => <p key={i}>{e.texto}</p>)}
         </div>
       )}
+
+      <RankingRedes canais={canais} redes={redes} irPara={irPara} />
 
       <div className="cc-grade">
         <div className="cc-col">
