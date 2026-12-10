@@ -35,6 +35,8 @@ export const CONFIG = {
   META_WHATS: 20,
   META_DM: 20,
   META_DIARIA: 40,
+  // Gringos (EUA e Portugal): lista do dia curta, só as melhores oportunidades, para caprichar em cada prévia
+  META_GRINGO: 15,
 
   // Supabase (a chave anon é pública por natureza; o acesso aos dados é travado por RLS)
   SUPABASE_URL: import.meta.env.VITE_SUPABASE_URL || 'https://vvlzverpxojrecxysmhm.supabase.co',

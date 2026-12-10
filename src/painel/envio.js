@@ -12,7 +12,7 @@ export const ehGringo = (lead) => !!lead?.mercado && lead.mercado !== 'br'
 export const extrasGringo = (lead) => (ehGringo(lead) ? { moeda: lead.pais === 'PT' ? '€' : 'US$', cidade: lead.cidade || lead.bairro || '' } : {})
 
 // Qual texto o gringo recebe: inglês (americano), português de Portugal (negócio português) ou o de brasileiro fora
-const BR_NOME = /brazil|brasil|brasileir|carioca|mineir|baian|ga[uú]ch|capixab|goian|paulist|nordestin|p[aã]o de queijo|a[cç]a[ií]|coxinha|tapioca|rod[ií]zio|feijoada|brigadeiro|churrascaria|guaran[aá]|picanha/i
+export const BR_NOME = /brazil|brasil|brasileir|brasuca|tupiniquim|carioca|mineir|baian|bahia|ga[uú]ch|capixab|goian|paulist|nordest|cearense|paraense|pernambuc|ipanema|copacabana|compadre|p[aã]o de queijo|a[cç]a[ií]|coxinha|tapioca|pamonha|cuscuz|moqueca|acaraj|esfiha|rod[ií]zio|feijoada|brigadeiro|churrascaria|guaran[aá]|picanha|forr[oó]|sertanej/i
 export const publicoGringo = (lead) => (lead?.idioma === 'en' ? 'gringa_en' : lead?.pais === 'PT' && !BR_NOME.test(lead?.nome || '') ? 'portugal' : 'gringa')
 
 export function mensagemPara(mensagens, lead, etapa, variante) {

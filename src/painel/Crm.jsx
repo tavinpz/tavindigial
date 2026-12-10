@@ -4,7 +4,7 @@ import { CONFIG, brl } from '../config'
 import { formatTel } from '../lib/msg'
 import { COLUNAS, EVENTOS, STATUS, moverEtapa, registrarEnvio, registrarEvento, tempoAtras } from './api'
 import { usePainel } from './Painel'
-import { abrirCanal, canalDe, dicaDm, etapaNoCanal, mensagemPara, separarFilas } from './envio'
+import { BR_NOME, abrirCanal, canalDe, dicaDm, etapaNoCanal, mensagemPara, separarFilas } from './envio'
 import DestinoWa from './DestinoWa'
 import Responder from './Responder'
 import { diasDesde, haDias, proximoPasso } from './Acompanhamento'
@@ -52,20 +52,21 @@ const dataDia = (iso) => new Date(iso).toLocaleDateString('pt-BR', { day: '2-dig
 
 const POR_COLUNA = 60
 
-// Melhores oportunidades de gringo primeiro: negócio estabelecido, sem site bom, nicho que paga, EUA (dólar)
-const NICHO_RICO = /dent|odont|est[eé]tic|m[eé]dic|clinic|cl[ií]nic|spa|advog|law|contab|account|imobil|real.?estate|constru|contractor|remodel|roof|clean|limpeza|auto|mec[aâ]n|sal[aã]o|salon|barb|nail|restaur|bakery|padaria/i
+// Melhores oportunidades de gringo primeiro. Pesos tirados de quem respondeu: negócio brasileiro fora do Brasil,
+// sem site bom, com Instagram ativo e celular. Português local respondeu 0 em 45, então fica atrás.
+const NICHO_RICO = /dent|odont|est[eé]tic|m[eé]dic|clinic|cl[ií]nic|spa|advog|law|contab|account|imobil|real.?estate|constru|contractor|remodel|roof|clean|limpeza|auto|mec[aâ]n|sal[aã]o|salon|barb|nail|c[ií]lio|lash|restaur|bakery|padaria/i
 export function pontosGringo(l) {
   let p = Math.min(30, Math.round(Math.log10((l.avaliacoes || 0) + 1) * 15))
   if (l.nota >= 4.5) p += 10; else if (l.nota >= 4) p += 5
   if (l.tipo_site !== 'site_ok') p += 20
-  if (l.instagram) p += 8
-  if (l.email) p += 6
+  if (l.instagram) p += 12
+  if (l.email) p += 3
   if (l.pais === 'US') p += 15
+  if (BR_NOME.test(l.nome || '')) p += 30
   if (NICHO_RICO.test(`${l.categoria || ''} ${l.nicho || ''} ${l.nome || ''}`)) p += 10
   if (l.wa_status === 'ok') p += 5
-  // o perfil que mais respondeu até agora: casa de comida em Portugal, sem site, com celular
-  if (l.pais === 'PT' && /restaurante|cafeteria|padaria/.test(l.nicho || '') && l.wa_status === 'ok' && l.tipo_site !== 'site_ok') p += 25
-  if (l.qualificado) p += 30
+  if (l.pais === 'PT' && /restaurante|cafeteria|padaria/.test(l.nicho || '') && l.wa_status === 'ok' && l.tipo_site !== 'site_ok') p += 10
+  if (l.qualificado) p += 15
   if (REDE.test(l.nome || '')) p -= 100
   return p
 }
@@ -351,7 +352,7 @@ export default function Crm() {
   const visiveis = filtro ? leads.filter((l) => bateBusca(l, filtro)) : leads
   const achados = filtro ? visiveis.length + Object.values(fila).reduce((s, l) => s + l.filter((x) => bateBusca(x, filtro)).length, 0) : 0
   const FILAS = gringa
-    ? [['chamar_gringa', 'Chamar no WhatsApp', 'gr', null], ['chamar_dm', 'Chamar no Instagram', 'dm', null], ['chamar_email', 'E-mail automático', 'em', null]]
+    ? [['chamar_gringa', 'Lista do dia', 'gr', CONFIG.META_GRINGO], ['chamar_dm', 'Chamar no Instagram', 'dm', null], ['chamar_email', 'E-mail automático', 'em', null]]
     : [['chamar_wa', 'Chamar no WhatsApp', 'wa', CONFIG.META_WHATS], ['chamar_dm', 'Chamar no Instagram', 'dm', CONFIG.META_DM]]
   const semEmail = fila.em.filter((l) => !emails[l.id])
   const linhaEmail = (l) => {
@@ -388,7 +389,7 @@ export default function Crm() {
             </div>
           )}
           <p className="p-sub">{gringa
-            ? <>EUA e Portugal, com as <b>melhores oportunidades no topo</b>. Número sem WhatsApp? Toque em <b>Sem Whats</b> e o lead segue no Instagram ou no e-mail. O selo <b>PT/EN</b> no card troca o idioma das mensagens.</>
+            ? <>EUA e Portugal. A <b>Lista do dia</b> mostra só as {CONFIG.META_GRINGO} melhores oportunidades, para você caprichar em cada prévia. Número sem WhatsApp? Toque em <b>Sem Whats</b> e o lead segue no Instagram ou no e-mail. O selo <b>PT/EN</b> no card troca o idioma das mensagens.</>
             : <>Em cada card: <b>Web</b> abre na sua aba do WhatsApp Web, <b>App</b> abre no WhatsApp do computador. Lead respondeu? Clique em <b>Respondeu</b> e a mensagem certa (com o link) aparece pronta para copiar.</>}</p>
         </div>
         <div className="crm-ferr">
@@ -407,7 +408,9 @@ export default function Crm() {
       <div className="p-quadro" ref={quadro}>
         {FILAS.map(([col, nome, k, meta]) => {
           const canal = CHAMAR[col]
-          const lista = fila[k].filter((l) => bateBusca(l, filtro))
+          const todos = fila[k].filter((l) => bateBusca(l, filtro))
+          // Gringos: só as melhores do dia, até bater a meta (o resto espera o dia seguinte)
+          const lista = gringa && col === 'chamar_gringa' && !filtro ? todos.slice(0, Math.max(0, meta - feitos[canal])) : todos
           const mostrar = lista.slice(0, VISIVEIS + extra[k])
           const bateu = meta && feitos[canal] >= meta
           return (
@@ -447,7 +450,7 @@ export default function Crm() {
                   </div>
                 ))}
                 {mostrar.length === 0 && (
-                  <p className="p-col-vazia">{canal === 'instagram' ? 'Ninguém com Instagram na fila' : gringa ? 'Fila vazia: clique em “Buscar leads”' : 'Fila vazia'}</p>
+                  <p className="p-col-vazia">{canal === 'instagram' ? 'Ninguém com Instagram na fila' : gringa ? (col === 'chamar_gringa' && bateu ? 'Lista do dia feita. Agora capriche nas prévias de quem responder.' : 'Fila vazia: clique em “Buscar leads”') : 'Fila vazia'}</p>
                 )}
                 {lista.length > mostrar.length && (
                   <button className="p-col-mais p-col-mais--btn" onClick={() => setExtra((x) => ({ ...x, [k]: x[k] + 40 }))}>
