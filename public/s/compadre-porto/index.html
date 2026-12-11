@@ -74,14 +74,14 @@ h2{font-size:clamp(36px,8vw,56px);letter-spacing:-.01em}
 .marca{text-decoration:none;line-height:1;display:flex;align-items:center;gap:10px}
 .marca svg{width:34px;height:34px;border-radius:7px;box-shadow:0 0 0 2px var(--cal2)}
 .marca b{display:block;font:400 25px var(--serif);color:var(--fundo)}
-.marca small{display:block;font-size:12px;color:var(--suave);margin-top:4px}
+.marca small{display:block;font-size:12px;color:var(--suave);margin-top:4px;white-space:nowrap}
 .topo nav{display:none;gap:26px;font-weight:500;font-size:15px}
 .topo nav a{text-decoration:none;position:relative;padding:6px 0}
 .topo nav a::after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;background:var(--ocre);transform:scaleX(0);transform-origin:left;transition:transform .3s var(--mola)}
 .topo nav a:hover::after,.topo nav a.atual::after{transform:scaleX(1)}
 .direita{display:flex;align-items:center;gap:8px}
 .lang{position:relative}
-.lang>button{height:44px;padding:0 12px;border-radius:999px;border:1px solid var(--linha);background:var(--papel);font-weight:600;font-size:14px;color:var(--fundo);display:flex;align-items:center;gap:7px;cursor:pointer}
+.lang>button{height:44px;padding:0 11px;border-radius:999px;border:1px solid var(--linha);background:var(--papel);font-weight:600;font-size:14px;color:var(--fundo);display:flex;align-items:center;gap:7px;cursor:pointer}
 .lang>button .seta{transition:transform .25s}
 .lang.aberto>button .seta{transform:rotate(180deg)}
 .lang ul{position:absolute;right:0;top:52px;margin:0;padding:6px;list-style:none;background:var(--papel);border:1px solid var(--linha);border-radius:16px;box-shadow:0 22px 40px -22px rgba(18,51,107,.55);min-width:178px;opacity:0;transform:translateY(-6px) scale(.98);transform-origin:top right;pointer-events:none;transition:opacity .2s,transform .25s var(--mola)}
@@ -267,6 +267,7 @@ h2{font-size:clamp(36px,8vw,56px);letter-spacing:-.01em}
 .az .v .og{display:inline-block;font-size:11px;font-weight:700;border-radius:999px;padding:2px 8px;background:var(--ocre);color:var(--tinta);margin-bottom:5px}
 .az .v strong{display:block;font:400 15.5px/1.15 var(--serif)}
 .az .v em{display:block;font-style:normal;font-size:12.5px;line-height:1.35;color:#DCE5F7;margin-top:3px}
+@media(max-width:600px){.az .v em{display:none}.az .v .tx{padding:8px 9px 9px}.az .v strong{font-size:14px}}
 .carta .rodape-c{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center;justify-content:space-between;margin-top:20px}
 .nota-carta{color:var(--suave);font-size:15px;margin:0;max-width:52ch}
 </style>
