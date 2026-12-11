@@ -1,0 +1,33 @@
+{
+  "_como_editar": "Troque o prato de cada dia em pratoDoDia (1 = segunda ... 6 = sábado; domingo fechado). Para tirar um prato da carta, apague o bloco dele em pratos. A foto é o nome do arquivo em img/ sem a extensão.",
+  "pratoDoDia": { "1": "caril", "2": "arroz-pescada", "3": "porco-alentejana", "4": "bacalhau", "5": "muamba", "6": "cachupa" },
+  "pratos": [
+    { "id": "muamba", "cat": "africa", "foto": "muamba",
+      "nome": { "pt": "Muamba de galinha à angolana", "en": "Angolan chicken muamba", "fr": "Muamba de poulet à l'angolaise", "de": "Angolanisches Hähnchen-Muamba" },
+      "desc": { "pt": "Galinha cozinhada devagar em molho de dendém, com quiabo e abóbora.", "en": "Chicken slow-cooked in palm oil sauce with okra and squash.", "fr": "Poulet mijoté dans une sauce à l'huile de palme, gombo et courge.", "de": "Hähnchen, langsam in Palmölsauce geschmort, mit Okra und Kürbis." } },
+    { "id": "polvo", "cat": "norte", "foto": "polvo",
+      "nome": { "pt": "Polvo à lagareiro", "en": "Roast octopus, lagareiro style", "fr": "Poulpe rôti « à lagareiro »", "de": "Ofen-Oktopus „à lagareiro“" },
+      "desc": { "pt": "Polvo assado com batata a murro, pimentos e muito azeite.", "en": "Roast octopus with crushed potatoes, peppers and plenty of olive oil.", "fr": "Poulpe rôti, pommes de terre écrasées, poivrons et beaucoup d'huile d'olive.", "de": "Gebratener Oktopus mit Quetschkartoffeln, Paprika und reichlich Olivenöl." } },
+    { "id": "porco-alentejana", "cat": "alentejo", "foto": "porco-alentejana",
+      "nome": { "pt": "Carne de porco à alentejana", "en": "Alentejo pork with clams", "fr": "Porc à l'alentejana aux palourdes", "de": "Schweinefleisch mit Venusmuscheln nach Alentejo-Art" },
+      "desc": { "pt": "Porco marinado, amêijoas e batata frita aos cubos, com coentros.", "en": "Marinated pork, clams and diced fried potatoes with coriander.", "fr": "Porc mariné, palourdes et pommes de terre sautées, coriandre.", "de": "Mariniertes Schweinefleisch, Venusmuscheln und Bratkartoffeln mit Koriander." } },
+    { "id": "caril", "cat": "africa", "foto": "caril",
+      "nome": { "pt": "Caril de frango à angolana", "en": "Angolan chicken curry", "fr": "Curry de poulet à l'angolaise", "de": "Hähnchencurry nach angolanischer Art" },
+      "desc": { "pt": "Frango em molho de caril, à maneira de Luanda.", "en": "Chicken in a curry sauce, Luanda style.", "fr": "Poulet en sauce curry, façon Luanda.", "de": "Hähnchen in Currysauce, nach Art von Luanda." } },
+    { "id": "arroz-pescada", "cat": "norte", "foto": "arroz-pescada",
+      "nome": { "pt": "Arroz de pescada com camarão e coentros", "en": "Hake and prawn rice with coriander", "fr": "Riz de merlu aux crevettes et coriandre", "de": "Seehecht-Garnelen-Reis mit Koriander" },
+      "desc": { "pt": "Arroz malandro com pescada, camarão e coentros.", "en": "Soupy rice with hake, prawns and coriander.", "fr": "Riz moelleux au merlu, crevettes et coriandre.", "de": "Saftiger Reis mit Seehecht, Garnelen und Koriander." } },
+    { "id": "cachupa", "cat": "africa", "foto": "cachupa",
+      "nome": { "pt": "Cachupa de Cabo Verde", "en": "Cape Verdean cachupa", "fr": "Cachupa du Cap-Vert", "de": "Kapverdische Cachupa" },
+      "desc": { "pt": "Milho, feijão, enchidos e legumes em lume brando.", "en": "Corn, beans, sausages and vegetables, slow-cooked.", "fr": "Maïs, haricots, charcuterie et légumes mijotés.", "de": "Mais, Bohnen, Wurst und Gemüse, langsam gekocht." } },
+    { "id": "pataniscas", "cat": "norte", "foto": "pataniscas",
+      "nome": { "pt": "Pataniscas de bacalhau", "en": "Salt cod fritters", "fr": "Beignets de morue", "de": "Stockfisch-Küchlein" },
+      "desc": { "pt": "Pataniscas estaladiças, servidas com arroz.", "en": "Crispy salt cod fritters, served with rice.", "fr": "Beignets de morue croustillants, servis avec du riz.", "de": "Knusprige Stockfisch-Küchlein, mit Reis serviert." } },
+    { "id": "bacalhau", "cat": "alentejo", "foto": "bacalhau",
+      "nome": { "pt": "Bacalhau com coentros e ovo escalfado", "en": "Salt cod with coriander and poached egg", "fr": "Morue à la coriandre et œuf poché", "de": "Stockfisch mit Koriander und pochiertem Ei" },
+      "desc": { "pt": "Bacalhau, alho, coentros e ovo escalfado, à moda do Alentejo.", "en": "Salt cod, garlic, coriander and poached egg, Alentejo style.", "fr": "Morue, ail, coriandre et œuf poché, à la mode de l'Alentejo.", "de": "Stockfisch, Knoblauch, Koriander und pochiertes Ei nach Alentejo-Art." } },
+    { "id": "sericaia", "cat": "doces", "foto": "sericaia",
+      "nome": { "pt": "Sericaia com gelado de baunilha", "en": "Sericaia with vanilla ice cream", "fr": "Sericaia et glace vanille", "de": "Sericaia mit Vanilleeis" },
+      "desc": { "pt": "O doce alentejano de ovos e canela, cozido em barro.", "en": "The Alentejo egg and cinnamon pudding, baked in clay.", "fr": "Le flan soufflé à la cannelle de l'Alentejo, cuit dans l'argile.", "de": "Die Eier-Zimt-Süßspeise aus dem Alentejo, im Tontopf gebacken." } }
+  ]
+}
