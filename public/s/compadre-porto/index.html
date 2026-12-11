@@ -186,7 +186,23 @@ section p{line-height:1.6}
 .prova small{display:block;margin-top:5px;font-size:13px;color:var(--suave)}
 .foto-h{position:relative;margin:0;border-radius:24px;overflow:hidden;aspect-ratio:4/4.3;background:#3a2c20;clip-path:inset(100% 0 0 0 round 24px);animation:abreF 1.3s cubic-bezier(.7,0,.2,1) forwards .25s;box-shadow:0 34px 50px -36px rgba(18,51,107,.6)}
 @keyframes abreF{to{clip-path:inset(0 0 0 0 round 24px)}}
-.foto-h img{width:100%;height:100%;object-fit:cover;transform:scale(1.18);animation:aproxima 2.6s cubic-bezier(.2,.8,.2,1) forwards .25s}
+.foto-h{touch-action:pan-y;cursor:grab;user-select:none;-webkit-user-select:none}
+.foto-h .fotos{position:absolute;inset:0;animation:aproxima 2.6s cubic-bezier(.2,.8,.2,1) forwards .25s;transform:scale(1.18)}
+.foto-h .fotos img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:translateX(var(--de,0)) scale(1.04);transition:opacity .7s ease,transform .9s cubic-bezier(.2,.8,.2,1);pointer-events:none}
+.foto-h .fotos img.on{opacity:1;transform:none}
+.foto-h figcaption{transition:opacity .35s}
+.foto-h figcaption.sai{opacity:0}
+.foto-h .pts{position:absolute;z-index:2;right:16px;top:16px;display:flex;gap:6px}
+.foto-h .pts button{width:8px;height:8px;padding:0;border:0;border-radius:8px;background:rgba(255,255,255,.55);cursor:pointer;transition:width .35s,background .35s}
+.foto-h .pts button[aria-current=true]{width:22px;background:#fff}
+.foto-h .pts button::before{content:"";display:block;margin:-10px}
+.abre h1 .troca{display:inline-grid;overflow:hidden;vertical-align:top;padding-bottom:.1em;margin-bottom:-.1em}
+.abre h1 .troca .w{grid-area:1/1;white-space:nowrap;color:var(--azul);transition:transform .7s cubic-bezier(.2,.8,.2,1),opacity .5s}
+.abre h1 .troca .w.entra{transform:translateY(100%);opacity:0}
+.abre h1 .troca .w.sai{transform:translateY(-100%);opacity:0}
+.prova{transition:opacity .35s}
+.prova.sai{opacity:0}
+.prova .reg{display:block;font:700 12px var(--sans);color:var(--ocre2);margin-bottom:4px}
 @keyframes aproxima{to{transform:scale(1)}}
 .foto-h::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(14,22,38,.6),rgba(14,22,38,0) 38%);pointer-events:none}
 .foto-h figcaption{position:absolute;z-index:1;left:18px;right:18px;bottom:16px;color:#fff;font:400 17px/1.3 var(--serif)}
@@ -214,14 +230,14 @@ section p{line-height:1.6}
  .acoes .btn{flex:none}
  .depois{margin-top:22px}
 }
-@media(prefers-reduced-motion:reduce){.abre h1 .p>span{transform:none;animation:none}.prova{opacity:1;animation:none}.foto-h{clip-path:none;animation:none}.foto-h img{transform:none;animation:none}}
+@media(prefers-reduced-motion:reduce){.foto-h .fotos{transform:none;animation:none}.abre h1 .troca .w{transition:none}.abre h1 .p>span{transform:none;animation:none}.prova{opacity:1;animation:none}.foto-h{clip-path:none;animation:none}.foto-h img{transform:none;animation:none}}
 </style>
 <section class="abre" id="inicio" aria-labelledby="t1">
   <div class="wrap grade">
     <div class="txt">
       <button class="pilula" id="placa" type="button" aria-live="polite"><i></i><b id="placaT">Aberto</b><span id="placaS"></span><span id="placaR"></span></button>
-      <h1 id="t1" data-i="hero.h1">Há quem venha todos os meses só pela muamba.</h1>
-      <div class="prova"><img src="https://lh3.googleusercontent.com/a-/ALV-UjXb42dizJSVZXVp_yvfaED5Vix6KJsor8pzbjOvcsDKn9aJ9H98=s120-c-k-no" alt="" referrerpolicy="no-referrer" onerror="this.remove()"><div><blockquote data-i="hero.q">“Não passa um único mês em que não coma a moamba de galinha do Compadre.”</blockquote><small><span>Carla Rodrigues</span>, <span data-i="hero.qc">cliente há mais de 2 anos, no Google</span></small></div></div>
+      <h1 id="t1"><span id="hPre">Há quem venha todos os meses só</span> <span class="troca" id="hTail"><span class="w">pela muamba.</span></span></h1>
+      <div class="prova" id="prova"><img src="https://lh3.googleusercontent.com/a-/ALV-UjXb42dizJSVZXVp_yvfaED5Vix6KJsor8pzbjOvcsDKn9aJ9H98=s120-c-k-no" alt="" referrerpolicy="no-referrer" onerror="this.remove()"><div><blockquote data-i="hero.q">“Não passa um único mês em que não coma a moamba de galinha do Compadre.”</blockquote><small><span>Carla Rodrigues</span>, <span data-i="hero.qc">cliente há mais de 2 anos, no Google</span></small></div></div>
       <div class="depois">
         <p class="lead" data-i="hero.sub">Cozinha do Norte, do Alentejo e de Angola, feita pelo Sr. Carlos Fortunato a três minutos da estação de Campanhã.</p>
         <p class="nota"><span class="estrelas" aria-hidden="true">★★★★★</span><span><b>4,6</b> <span data-i="hero.nota">em 758 críticas no Google</span></span></p>
@@ -229,7 +245,7 @@ section p{line-height:1.6}
       </div>
     </div>
     <div class="foto-w">
-      <figure class="foto-h"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9R4DJGqYf7ta_EP0-vcRBPzw1scWI-ktwNGPpXkTcs_Vs-YXJWafqcgRWPd6r0w90K3PDqXucDG4pS1r0df40HviH9j7emYr4XkY64z5m9Gh-4abcWcfnmIXtRR5FZlMVAl4VO9gUJYCYlm=w1400-h1400-k-no" alt="Muamba de galinha à angolana do Compadre" fetchpriority="high"><figcaption data-i="hero.cap">A estrela da casa: muamba de galinha à angolana.</figcaption></figure>
+      <figure class="foto-h" id="fotoH"><div class="fotos" id="hFotos"><img class="on" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9R4DJGqYf7ta_EP0-vcRBPzw1scWI-ktwNGPpXkTcs_Vs-YXJWafqcgRWPd6r0w90K3PDqXucDG4pS1r0df40HviH9j7emYr4XkY64z5m9Gh-4abcWcfnmIXtRR5FZlMVAl4VO9gUJYCYlm=w1400-h1400-k-no" alt="Muamba de galinha à angolana do Compadre" fetchpriority="high"></div><figcaption id="hCap" data-i="hero.cap">A estrela da casa: muamba de galinha à angolana.</figcaption><div class="pts" id="hPts" role="group" aria-label="Escolher prato"></div></figure>
     </div>
   </div>
 </section>
@@ -787,9 +803,37 @@ window.__estado=estado;window.__turnos=TURNOS;
 $('#placa').addEventListener('click',()=>{$('#placa').classList.toggle('conta');vibrar(8)});
 
 /* ===== abertura: fotos em formato de stories ===== */
-/* abertura: título palavra a palavra */
-let si=0;function montarHero(){}function legenda(){}function irSlide(){}
-function partirTitulo(){const h=$('#t1');if(!h)return;const w=h.textContent.trim().split(/\s+/);h.setAttribute('aria-label',h.textContent.trim());h.innerHTML=w.map((x,i)=>`<span class="p" aria-hidden="true"><span style="--i:${i}">${esc(x)}</span></span>`).join(' ')}
+/* abertura: o nome do prato e a foto trocam juntos */
+const HP=['muamba','polvo','cachupa','porco-alentejana','sericaia'];
+const HT={
+ pt:{pre:'Há quem venha todos os meses só',fim:{muamba:'pela muamba.',polvo:'pelo polvo.',cachupa:'pela cachupa.','porco-alentejana':'pelo porco.',sericaia:'pela sericaia.'}},
+ en:{pre:'Some people come back every month just for',fim:{muamba:'the muamba.',polvo:'the octopus.',cachupa:'the cachupa.','porco-alentejana':'the pork.',sericaia:'the sericaia.'}},
+ fr:{pre:'Certains reviennent chaque mois rien que pour',fim:{muamba:'la muamba.',polvo:'le poulpe.',cachupa:'la cachupa.','porco-alentejana':'le porc.',sericaia:'la sericaia.'}},
+ de:{pre:'Manche kommen jeden Monat nur wegen',fim:{muamba:'der Muamba.',polvo:'des Oktopus.',cachupa:'der Cachupa.','porco-alentejana':'des Schweins.',sericaia:'der Sericaia.'}}};
+let si=0,timer=null,primeiraVez=true,provaMuamba=null;
+const HTL=()=>HT[L]||HT.pt;
+function montarHero(){const f=$('#hFotos');HP.forEach((id,i)=>{if(i===0)return;const im=new Image();im.alt='';im.loading='lazy';im.src=foto(id,1400);f.appendChild(im)});
+ $('#hPts').innerHTML=HP.map((id,i)=>`<button type="button" data-s="${i}" aria-label="${i+1}"></button>`).join('');provaMuamba=$('#prova').innerHTML;ligarArrasto()}
+function legenda(){}
+function heroTexto(animar){const h=$('#t1'),tl=HTL();$('#hPre').innerHTML=primeiraVez?tl.pre.split(/\s+/).map((x,i)=>`<span class="p"><span style="--i:${i}">${esc(x)}</span></span>`).join(' '):esc(tl.pre);
+ const tail=$('#hTail'),novo=document.createElement('span');novo.className='w';novo.textContent=tl.fim[HP[si]];
+ const velhos=[...tail.children];if(animar&&velhos.length){novo.classList.add('entra');tail.appendChild(novo);requestAnimationFrame(()=>requestAnimationFrame(()=>novo.classList.remove('entra')));velhos.forEach(v=>{v.classList.add('sai');setTimeout(()=>v.remove(),700)})}else{tail.innerHTML='';tail.appendChild(novo)}
+ if(primeiraVez){novo.style.cssText='transform:translateY(105%);animation:sobe .9s cubic-bezier(.2,.8,.2,1) forwards;animation-delay:'+(tl.pre.split(/\s+/).length*70+150)+'ms';primeiraVez=false}
+ h.setAttribute('aria-label',tl.pre+' '+tl.fim[HP[si]]);
+ const id=HP[si],p=prato(id),cap=$('#hCap'),pv=$('#prova');
+ const capTxt=id==='muamba'?t('hero.cap'):(p?t('o.'+p.cat)+': '+nomeP(p):'');
+ if(animar){cap.classList.add('sai');pv.classList.add('sai');setTimeout(()=>{cap.textContent=capTxt;provaDe(id,p);cap.classList.remove('sai');pv.classList.remove('sai')},300)}else{cap.textContent=capTxt;provaDe(id,p)}
+ $$('#hPts button').forEach((b,i)=>b.setAttribute('aria-current',i===si))}
+function provaDe(id,p){const pv=$('#prova');if(id==='muamba'||!p){if(provaMuamba)pv.innerHTML=provaMuamba;$$('#prova [data-i]').forEach(e=>e.textContent=t(e.dataset.i));return}
+ pv.innerHTML=`<div><span class="reg">${esc(t('o.'+p.cat))}</span><blockquote>${esc(p.desc[L]||p.desc.pt)}</blockquote></div>`}
+function irSlide(n,auto,dir){const novo=((n%HP.length)+HP.length)%HP.length;
+ if(novo!==si){const ims=$$('#hFotos img'),d=dir||(novo>si?1:-1);ims.forEach((im,i)=>{im.style.setProperty('--de',(i===novo?d*6:-d*6)+'%');im.classList.toggle('on',i===novo)});si=novo;heroTexto(true)}
+ clearTimeout(timer);timer=setTimeout(()=>irSlide(si+1,true,1),auto?4800:9000)}
+function ligarArrasto(){const f=$('#fotoH');let x0=null,y0=0;
+ f.addEventListener('pointerdown',e=>{if(e.target.closest('.pts'))return;x0=e.clientX;y0=e.clientY});
+ f.addEventListener('pointerup',e=>{if(x0===null)return;const dx=e.clientX-x0,dy=e.clientY-y0;x0=null;if(Math.abs(dx)>40&&Math.abs(dx)>Math.abs(dy)){irSlide(si+(dx<0?1:-1),false,dx<0?1:-1);vibrar(6)}});
+ f.addEventListener('pointercancel',()=>{x0=null});
+ $('#hPts').addEventListener('click',e=>{const b=e.target.closest('button');if(b)irSlide(+b.dataset.s,false)})}
 document.addEventListener('visibilitychange',()=>{if(document.hidden)clearTimeout(timer);else{placa();irSlide(si,true)}});
 
 /* ===== fita ===== */
@@ -797,7 +841,7 @@ function fita(){if(!cardapio||!$('#fita'))return;const it=cardapio.pratos.map((p
 
 /* ===== idioma ===== */
 function marcarLingua(){$('#langAtual').textContent=L.toUpperCase();$('#flagAtual use').setAttribute('href','#f-'+L);$$('[data-l]').forEach(b=>b.setAttribute('aria-current',b.dataset.l===L))}
-function aplicar(){document.documentElement.lang=L==='pt'?'pt-PT':L;$$('[data-i]').forEach(e=>{e.textContent=t(e.dataset.i)});marcarLingua();placa();desenharCarta();fita();legenda();desenharCritica(false);desenharBilhete();marcarHoje();bolha();partirTitulo()}
+function aplicar(){document.documentElement.lang=L==='pt'?'pt-PT':L;$$('[data-i]').forEach(e=>{e.textContent=t(e.dataset.i)});marcarLingua();placa();desenharCarta();fita();legenda();desenharCritica(false);desenharBilhete();marcarHoje();bolha();heroTexto(false)}
 function mudar(l,aviso){if(!T[l])return;L=l;guardar('compadre-lang',l);aplicar();if(aviso){const ts=$('#toast');ts.innerHTML=`<svg class="flag" style="border-radius:50%;width:20px;height:20px" preserveAspectRatio="xMidYMid slice"><use href="#f-${l}"/></svg>${esc(t('toast'))}`;ts.classList.add('vis');clearTimeout(ts._t);ts._t=setTimeout(()=>ts.classList.remove('vis'),2200)}}
 $('.lang>button').addEventListener('click',e=>{const w=$('#lang'),a=!w.classList.contains('aberto');w.classList.toggle('aberto',a);e.currentTarget.setAttribute('aria-expanded',a)});
 document.addEventListener('click',e=>{const b=e.target.closest('[data-l]');if(b){$('#lang').classList.remove('aberto');mudar(b.dataset.l,true);return}if(!e.target.closest('#lang'))$('#lang').classList.remove('aberto')});
