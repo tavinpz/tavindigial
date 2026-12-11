@@ -248,18 +248,20 @@ section p{line-height:1.6}
 
 <style>
 .rota{background:var(--cal2);padding:var(--sec) 0}
-.paragens{position:relative;margin-top:32px;display:grid;gap:26px;padding-left:46px}
-.paragens>svg{position:absolute;left:14px;top:46px;width:20px;height:calc(100% - 92px);overflow:visible}
-.paragem{display:grid;grid-template-columns:84px 1fr;gap:16px;align-items:center;position:relative}
-.paragem::before{content:"";position:absolute;left:-40px;top:50%;width:16px;height:16px;margin-top:-8px;border-radius:50%;background:var(--cal2);border:3px solid var(--azul);transition:background .3s,transform .4s var(--mola)}
-.paragem.viva::before{background:var(--ocre);transform:scale(1.25)}
-.paragem .ph{width:84px;height:84px;border-radius:50%;box-shadow:0 0 0 5px var(--papel),0 16px 24px -16px rgba(28,26,23,.6);transform:scale(.86);transition:transform .6s var(--mola)}
+.paragens{--foto:84px;--gap:28px;position:relative;margin-top:32px;display:grid;gap:var(--gap);padding-left:44px}
+.paragem{display:grid;grid-template-columns:var(--foto) 1fr;gap:18px;align-items:start;position:relative}
+.paragem::before{content:"";box-sizing:border-box;position:absolute;z-index:2;left:-40px;top:calc(var(--foto)/2 - 10px);width:20px;height:20px;border-radius:50%;background:var(--cal2);border:3px solid var(--azul);transition:background .3s,transform .4s var(--mola)}
+.paragem:not(:last-child)::after{content:"";position:absolute;z-index:1;left:-31.5px;top:calc(var(--foto)/2);width:3px;height:calc(100% + var(--gap));background:var(--linha);background-image:linear-gradient(var(--azul),var(--azul));background-repeat:no-repeat;background-size:100% 0;transition:background-size .5s ease .15s}
+.paragem.viva::before{background:var(--ocre);transform:scale(1.12)}
+.paragem.viva:not(:last-child)::after{background-size:100% 100%}
+.paragem .ph{width:var(--foto);height:var(--foto);border-radius:50%;box-shadow:0 0 0 5px var(--papel),0 16px 24px -16px rgba(28,26,23,.6);transform:scale(.9);transition:transform .6s var(--mola)}
 .paragem.viva .ph{transform:none}
-.paragem h3{font-size:22px}
-.paragem p{margin:6px 0 0;color:var(--suave);font-size:16px;line-height:1.5}
+.paragem>div:last-child{padding-top:calc(var(--foto)/2 - 26px)}
+.paragem h3{font-size:22px;line-height:1.2}
+.paragem p{margin:6px 0 0;color:var(--suave);font-size:16px;line-height:1.5;max-width:46ch}
 .paragem .km{display:inline-block;margin-top:6px;font-size:13px;font-weight:600;color:var(--azul)}
-@media(min-width:960px){.rota .wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:64px;align-items:center}.paragens{margin-top:0}}
-#linhaRota{transition:stroke-dashoffset 1.6s ease}
+@media(min-width:960px){.rota .wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:64px;align-items:center}.paragens{--foto:96px;margin-top:0}}
+@media(prefers-reduced-motion:reduce){.paragem::after,.paragem .ph{transition:none}}
 </style>
 <section class="rota" aria-labelledby="t2">
   <div class="wrap">
@@ -268,7 +270,6 @@ section p{line-height:1.6}
       <p class="lead" data-i="rota.p">No Compadre cruzam-se o Porto, o Alentejo, Angola e Cabo Verde. Cada paragem tem o seu prato.</p>
     </div>
     <div class="paragens" id="paragens">
-      <svg aria-hidden="true" preserveAspectRatio="none" viewBox="0 0 20 100"><line x1="10" y1="0" x2="10" y2="100" stroke="#DDD4C0" stroke-width="3" vector-effect="non-scaling-stroke"/><line id="linhaRota" x1="10" y1="0" x2="10" y2="100" stroke="#1D4FA0" stroke-width="3" vector-effect="non-scaling-stroke" pathLength="100" stroke-dasharray="100" stroke-dashoffset="100"/></svg>
       <div class="paragem"><div class="ph"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9T2_0VIemUmmGqzGgBwbUJJWrpK3WtrrOMtx0dx3paGc-yzzZSv56UQbkBsPb4kvaX-jj-mpZULovzEl2o0aMw2fJB4bt7SprG_L7E7q4-IU6-2LbTeCtoerQEWr7XuK_v6yvZz=w300-h300-k-no" alt="Polvo à lagareiro" loading="lazy"></div><div><h3>Porto</h3><p data-i="rota.porto">Polvo à lagareiro e pataniscas, à moda do Norte.</p><span class="km" data-i="rota.aqui">É aqui, em Campanhã</span></div></div>
       <div class="paragem"><div class="ph"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9R91EtEnoHJ0cKQ-agSFNKH_jxTqQyGEqaiz4VGajNA2flI44Di7vSkWX4WqXzPM7xx5QX6GW-EUjt3xiWkWg7Wz-5atr_pA4VgGsdtcOpVXKFOy2QLe-AvswulrURndJXXRM9X=w300-h300-k-no" alt="Carne de porco à alentejana" loading="lazy"></div><div><h3>Alentejo</h3><p data-i="rota.alentejo">Carne de porco à alentejana e sericaia cozida no barro.</p></div></div>
       <div class="paragem"><div class="ph"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9R4DJGqYf7ta_EP0-vcRBPzw1scWI-ktwNGPpXkTcs_Vs-YXJWafqcgRWPd6r0w90K3PDqXucDG4pS1r0df40HviH9j7emYr4XkY64z5m9Gh-4abcWcfnmIXtRR5FZlMVAl4VO9gUJYCYlm=w300-h300-k-no" alt="Muamba de galinha" loading="lazy"></div><div><h3>Angola</h3><p data-i="rota.angola">A muamba de galinha, a estrela da casa, e o caril. Com uma Cuca bem fresca.</p></div></div>
@@ -897,7 +898,7 @@ function mapa(){const m=$('.mapa'),b=$('#mBaixa');if(!m)return;const cel=innerWi
 addEventListener('resize',mapa);mapa();
 
 /* ===== rolagem ===== */
-const linha=$('#linhaRota'),par=$('#paragens'),stops=$$('.paragem'),secs=['carta','chef','visitas','chegar'];
+const par=$('#paragens'),stops=$$('.paragem'),secs=['carta','chef','visitas','chegar'];
 let pedido=false;
 function rolar(){pedido=false;const vh=innerHeight;
  $('#topo').classList.toggle('sombra',scrollY>8);$('#fixa').classList.toggle('vis',scrollY>vh*.55&&!document.body.classList.contains('menu-aberto'));
@@ -905,7 +906,7 @@ function rolar(){pedido=false;const vh=innerHeight;
  $$('#navd a').forEach(a=>a.classList.toggle('atual',a.getAttribute('href')==='#'+atual));bolha()}
 addEventListener('scroll',()=>{if(!pedido){pedido=true;requestAnimationFrame(rolar)}},{passive:true});addEventListener('resize',rolar);
 const obsRev=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');obsRev.unobserve(e.target)}}),{threshold:.12});$$('.revela').forEach(el=>obsRev.observe(el));
-const obsRota=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){linha.setAttribute('stroke-dashoffset','0');stops.forEach((s,i)=>setTimeout(()=>s.classList.add('viva'),250+i*380));obsRota.disconnect()}}),{threshold:.25});obsRota.observe(par);
+const obsRota=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){stops.forEach((s,i)=>setTimeout(()=>s.classList.add('viva'),200+i*450));obsRota.disconnect()}}),{threshold:.25});obsRota.observe(par);
 const obsChef=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){$('#recorte').classList.add('revelado');obsChef.disconnect()}}),{threshold:.4});obsChef.observe($('#recorte'));
 
 /* ===== arranque ===== */
