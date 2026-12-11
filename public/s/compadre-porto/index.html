@@ -166,24 +166,32 @@ section p{line-height:1.6}
 
 <main>
 <style>
-.abre{padding:22px 0 var(--sec)}
-.abre .grade{display:grid;gap:26px;align-items:center}
-.quadro{position:relative;overflow:hidden;border-radius:20px;aspect-ratio:4/3;background:#3a2c20;box-shadow:0 26px 40px -30px rgba(18,51,107,.55)}
-.palco{position:absolute;inset:0}
-.palco .sl{position:absolute;inset:0;opacity:0;transition:opacity 1s ease}
-.palco .sl.on{opacity:1}
-.palco .sl img{width:100%;height:100%;object-fit:cover}
-.palco .cap{display:none}
-.toques{position:absolute;z-index:2;inset:0;display:flex}
-.toques button{flex:1;border:0;background:transparent;cursor:pointer}
-.legenda-h{display:flex;justify-content:space-between;align-items:center;gap:14px;margin-top:14px}
-.legenda-h #legNome{font:400 17px/1.25 var(--serif);color:var(--fundo);transition:opacity .3s}
-.legenda-h #legNome.sai{opacity:0}
-.ctl{display:flex;align-items:center;gap:8px;flex:none}
-.ctl button{width:40px;height:40px;border-radius:50%;border:1px solid var(--linha);background:var(--papel);display:grid;place-items:center;cursor:pointer;color:var(--fundo);transition:background .2s,border-color .2s}
-.ctl button:hover{border-color:var(--fundo)}
-.ctl #hNum{min-width:34px;text-align:center;font-size:13px;font-weight:600;color:var(--suave);font-variant-numeric:tabular-nums}
-.mini{display:none}
+.abre{padding:24px 0 var(--sec)}
+.abre .grade{display:grid;gap:34px;align-items:center}
+.cena{position:relative;padding-bottom:22%}
+.sala-f{position:relative;border-radius:22px;overflow:hidden;aspect-ratio:16/11;background:#3a2c20;box-shadow:0 30px 44px -34px rgba(18,51,107,.6)}
+.sala-f img{width:100%;height:100%;object-fit:cover;transform:scale(1.06);animation:respira 18s ease-in-out infinite alternate}
+@keyframes respira{to{transform:scale(1)}}
+.sala-f::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(14,22,38,.55),rgba(14,22,38,0) 45%)}
+.sala-f .etq{position:absolute;z-index:1;left:16px;top:14px;font-size:12px;font-weight:600;color:#fff;background:rgba(14,22,38,.45);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-radius:999px;padding:5px 11px}
+.prato{position:absolute;right:4%;bottom:0;width:50%;aspect-ratio:1;border-radius:50%;box-shadow:0 0 0 7px var(--cal),0 0 0 8.5px var(--ocre),0 34px 40px -22px rgba(28,26,23,.65);background:#e9e1d0;overflow:hidden}
+.prato .disco{position:absolute;inset:0;border-radius:50%;overflow:hidden;animation:gira 90s linear infinite}
+@keyframes gira{to{transform:rotate(360deg)}}
+.prato .disco img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border-radius:50%}
+.prato .disco img.entra{animation:entra .9s cubic-bezier(.2,.8,.2,1) both}
+.prato .disco img.sai{animation:sai .6s ease both}
+@keyframes entra{from{transform:rotate(-160deg) scale(.55);opacity:0}to{transform:none;opacity:1}}
+@keyframes sai{to{transform:rotate(90deg) scale(1.1);opacity:0}}
+.nome-p{position:absolute;left:4px;bottom:0;width:42%;min-height:22%;display:flex;flex-direction:column;justify-content:flex-end}
+.nome-p small{font-size:12px;font-weight:700;color:var(--ocre2)}
+.nome-p strong{display:block;margin-top:4px;font:400 clamp(18px,4.8vw,24px)/1.15 var(--serif);color:var(--fundo);transition:opacity .3s,transform .4s var(--mola)}
+.nome-p.troca strong,.nome-p.troca small{opacity:0;transform:translateY(6px)}
+.nome-p small{transition:opacity .3s}
+.escolha{display:flex;gap:8px;margin-top:22px;overflow-x:auto;scrollbar-width:none;padding:2px 20px 4px;margin-inline:-20px}
+.escolha::-webkit-scrollbar{display:none}
+.escolha button{flex:none;display:flex;align-items:center;gap:8px;height:42px;padding:0 14px 0 5px;border-radius:999px;border:1px solid var(--linha);background:var(--papel);color:var(--fundo);font-size:14px;font-weight:600;cursor:pointer;transition:background .25s,border-color .25s,color .25s}
+.escolha button img{width:32px;height:32px;border-radius:50%;object-fit:cover;background:var(--cal2)}
+.escolha button[aria-current=true]{background:var(--fundo);border-color:var(--fundo);color:var(--cal)}
 .pilula{display:inline-flex;align-items:center;gap:6px;height:34px;padding:0 14px;border-radius:999px;border:1px solid var(--linha);background:var(--papel);color:var(--tinta);font-size:13px;cursor:pointer;white-space:nowrap;max-width:100%;margin-bottom:18px}
 .pilula i{width:8px;height:8px;border-radius:50%;background:#2E9E57;flex:none;margin-right:2px;animation:pulso 2s infinite}
 .pilula.fechada i{background:#D2553F;animation:none}
@@ -191,56 +199,33 @@ section p{line-height:1.6}
 .pilula #placaS,.pilula #placaR{color:var(--suave);overflow:hidden;text-overflow:ellipsis}
 .pilula #placaR{display:none;font-variant-numeric:tabular-nums}
 .pilula.conta #placaS{display:none}.pilula.conta #placaR{display:inline}
-.abre h1{font-size:clamp(34px,8vw,56px);line-height:1.06;letter-spacing:-.015em;max-width:16ch}
+.abre h1{font-size:clamp(34px,8vw,58px);line-height:1.05;letter-spacing:-.015em;max-width:15ch}
 .nota{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px;margin:16px 0 0;font-size:15px}
 .estrelas{color:#C88A12;letter-spacing:2px}
 .acoes{display:flex;gap:10px;margin-top:24px}
 .acoes .btn{flex:1 1 0;white-space:nowrap;padding:0 16px}
 @media(min-width:1000px){
  .abre{padding:56px 0 var(--sec)}
- .abre .grade{grid-template-columns:1fr 1fr;gap:72px}
- .vis{order:2;width:100%;max-width:500px;justify-self:end}
- .quadro{aspect-ratio:1/1.08}
+ .abre .grade{grid-template-columns:.95fr 1.05fr;gap:64px}
+ .vis{order:2;min-width:0}
+ .vis{max-width:540px;justify-self:end;width:100%}
+ .sala-f{aspect-ratio:4/2.9}
+ .prato{width:42%;right:-2%}
+ .nome-p{width:48%}
+ .escolha{margin-inline:0;padding-inline:0;flex-wrap:wrap}
  .acoes .btn{flex:none}
 }
-/* B: pratos em cartões para deslizar */
-[data-home=b] .vis{order:2;min-width:0}
-[data-home=b] .quadro{aspect-ratio:auto;overflow:visible;background:none;box-shadow:none;border-radius:0}
-[data-home=b] .palco{position:static;display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;margin-inline:-20px;padding:4px 20px 18px;scroll-padding-inline:20px}
-[data-home=b] .palco::-webkit-scrollbar{display:none}
-[data-home=b] .palco .sl{position:relative;inset:auto;opacity:1;flex:none;width:70%;max-width:300px;aspect-ratio:4/5;border-radius:18px;overflow:hidden;scroll-snap-align:start;background:#3a2c20;box-shadow:0 20px 30px -24px rgba(28,26,23,.6)}
-[data-home=b] .palco .cap{display:block;position:absolute;left:0;right:0;bottom:0;padding:40px 14px 14px;color:#fff;font:400 18px/1.2 var(--serif);background:linear-gradient(transparent,rgba(14,22,38,.75))}
-[data-home=b] .toques,[data-home=b] #legNome,[data-home=b] #hNum{display:none}
-[data-home=b] .legenda-h{margin-top:0}
-@media(min-width:1000px){[data-home=b] .abre .grade{grid-template-columns:.9fr 1.1fr;gap:56px}[data-home=b] .vis{max-width:none}[data-home=b] .palco{margin-inline:0;padding-inline:0;scroll-padding-inline:0}[data-home=b] .palco .sl{width:280px}}
-/* C: janela em arco, clássico português */
-[data-home=c] .abre .grade{text-align:center;justify-items:center}
-[data-home=c] .vis{width:min(80%,320px)}
-[data-home=c] .quadro{aspect-ratio:4/5;border-radius:999px 999px 18px 18px;box-shadow:0 0 0 6px var(--cal),0 0 0 7.5px var(--ocre),0 30px 44px -30px rgba(18,51,107,.6)}
-[data-home=c] .legenda-h{flex-direction:column;gap:10px;margin-top:20px}
-[data-home=c] .ctl #hNum{display:none}
-[data-home=c] .mini{display:flex;justify-content:center;gap:8px}
-[data-home=c] .mini button{width:42px;height:42px;padding:0;border-radius:50%;border:2px solid transparent;background:none;cursor:pointer;transition:border-color .3s}
-[data-home=c] .mini button .ph{width:100%;height:100%;border-radius:50%}
-[data-home=c] .mini button[aria-current=true]{border-color:var(--ocre)}
-[data-home=c] .ctl{display:none}
-[data-home=c] .abre h1{margin-inline:auto}
-[data-home=c] .abre .lead{margin-inline:auto}
-[data-home=c] .nota,[data-home=c] .acoes{justify-content:center}
-@media(min-width:1000px){[data-home=c] .abre .grade{text-align:left;justify-items:stretch}[data-home=c] .vis{width:100%;max-width:400px;justify-self:end}[data-home=c] .abre h1,[data-home=c] .abre .lead{margin-inline:0}[data-home=c] .nota,[data-home=c] .acoes{justify-content:flex-start}}
+@media(prefers-reduced-motion:reduce){.sala-f img,.prato .disco{animation:none}}
 </style>
 <section class="abre" id="inicio" aria-labelledby="t1">
   <div class="wrap grade">
     <div class="vis">
-      <div class="quadro">
-        <div class="palco" id="palco" aria-label="Fotografias do Compadre"></div>
-        <div class="toques"><button type="button" data-p="-1" aria-label="Fotografia anterior"></button><button type="button" data-p="1" aria-label="Fotografia seguinte"></button></div>
+      <div class="cena">
+        <div class="sala-f"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9S7pOtSpCeS93RVPv7otYORUvbd6wap5zFT52cAlujEkc0e8JnNFPyWJDpE4CDIMj_ZEGavvS9YulSo-945GrAjl8CcXHT_9TtVZyKnvM3QZIowTnaBw_jqbw7rq8QAj_nRqbGC=w1400-h1400-k-no" alt="A sala do Compadre" fetchpriority="high"><span class="etq" data-i="hs.sala">A sala do Compadre</span></div>
+        <div class="prato" aria-hidden="true"><div class="disco" id="disco"></div></div>
+        <div class="nome-p" id="nomeP" aria-live="polite"><small id="pReg"></small><strong id="legNome"></strong></div>
       </div>
-      <div class="legenda-h">
-        <span id="legNome"></span>
-        <span class="ctl"><button type="button" id="hAnt" aria-label="Anterior"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><span id="hNum">1/5</span><button type="button" id="hSeg" aria-label="Seguinte"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></span>
-        <div class="mini" id="mini" role="group" aria-label="Escolher fotografia"></div>
-      </div>
+      <div class="escolha" id="mini" role="group" aria-label="Escolher prato"></div>
     </div>
     <div class="txt">
       <button class="pilula" id="placa" type="button" aria-live="polite"><i></i><b id="placaT">Aberto</b><span id="placaS"></span><span id="placaR"></span></button>
@@ -805,21 +790,15 @@ window.__estado=estado;window.__turnos=TURNOS;
 $('#placa').addEventListener('click',()=>{$('#placa').classList.toggle('conta');vibrar(8)});
 
 /* ===== abertura: fotos em formato de stories ===== */
-const HOME=(()=>{try{const h=new URLSearchParams(location.search).get('home');return /^[abc]$/.test(h||'')?h:'a'}catch(e){return 'a'}})();document.documentElement.dataset.home=HOME;
-const SLIDES=[{f:'muamba',p:'muamba'},{f:'sala'},{f:'polvo',p:'polvo'},{f:'porco-alentejana',p:'porco-alentejana'},{f:'sala-laranja'},{f:'cachupa',p:'cachupa'}];
-const DUR=6000;let si=0,timer=null;
-const nomeSlide=s=>{const p=s.p&&prato(s.p);return p?nomeP(p):(s.f==='sala'?t('hs.sala'):t('g.1'))};
-function montarHero(){$('#palco').innerHTML=SLIDES.map((s,i)=>`<div class="sl${i===0?' on':''}"><img src="${foto(s.f,1200)}" alt="" ${i===0?'fetchpriority="high"':'loading="lazy"'}><span class="cap"></span></div>`).join('');
- $('#mini').innerHTML=SLIDES.map((s,i)=>`<button type="button" data-s="${i}" aria-label="${i+1}"><span class="ph"><img src="${foto(s.f,160)}" alt="" loading="lazy"></span></button>`).join('');ligarFotos($('#mini'))}
-function legenda(){const tx=$('#legNome');$$('#palco .cap').forEach((c,i)=>c.textContent=nomeSlide(SLIDES[i]));$('#hNum').textContent=(si+1)+'/'+SLIDES.length;
- tx.classList.add('sai');setTimeout(()=>{tx.textContent=nomeSlide(SLIDES[si]);tx.classList.remove('sai')},200)}
-function irSlide(n,auto){si=(n+SLIDES.length)%SLIDES.length;
- if(HOME==='b'){const sl=$$('#palco .sl')[si];if(!auto&&sl)$('#palco').scrollTo({left:sl.offsetLeft-$('#palco').offsetLeft-($('#palco').scrollLeft?0:0)-20,behavior:'smooth'});legenda();return}
- $$('#palco .sl').forEach((e,i)=>e.classList.toggle('on',i===si));$$('#mini button').forEach((b,i)=>b.setAttribute('aria-current',i===si));legenda();
+const SLIDES=['muamba','polvo','porco-alentejana','cachupa','sericaia'];
+const CURTOP={pt:{muamba:'Muamba','polvo':'Polvo','porco-alentejana':'Porco à alentejana',cachupa:'Cachupa',sericaia:'Sericaia'},en:{muamba:'Muamba','polvo':'Octopus','porco-alentejana':'Alentejo pork',cachupa:'Cachupa',sericaia:'Sericaia'},fr:{muamba:'Muamba','polvo':'Poulpe','porco-alentejana':'Porc alentejano',cachupa:'Cachupa',sericaia:'Sericaia'},de:{muamba:'Muamba','polvo':'Oktopus','porco-alentejana':'Alentejo-Schwein',cachupa:'Cachupa',sericaia:'Sericaia'}};
+const DUR=5500;let si=0,timer=null;
+function montarHero(){$('#mini').innerHTML=SLIDES.map((id,i)=>`<button type="button" data-s="${i}"><img src="${foto(id,96)}" alt="" loading="lazy" referrerpolicy="no-referrer"><span></span></button>`).join('');pratoHero(true)}
+function legenda(){$$('#mini button span').forEach((s,i)=>s.textContent=(CURTOP[L]||CURTOP.pt)[SLIDES[i]]);const p=prato(SLIDES[si]),n=$('#nomeP');n.classList.add('troca');setTimeout(()=>{$('#pReg').textContent=p?t('o.'+p.cat):'';$('#legNome').textContent=p?nomeP(p):(CURTOP[L]||CURTOP.pt)[SLIDES[si]];n.classList.remove('troca')},220)}
+function pratoHero(primeiro){const d=$('#disco'),velho=d.querySelector('img:not(.sai)'),im=new Image();im.alt='';im.src=foto(SLIDES[si],700);im.className=primeiro?'':'entra';d.appendChild(im);if(velho){velho.classList.add('sai');setTimeout(()=>velho.remove(),650)}}
+function irSlide(n,auto){const novo=(n+SLIDES.length)%SLIDES.length;const mudou=novo!==si;si=novo;if(mudou)pratoHero(false);
+ $$('#mini button').forEach((b,i)=>b.setAttribute('aria-current',i===si));legenda();
  clearTimeout(timer);timer=setTimeout(()=>irSlide(si+1,true),auto?DUR:DUR*2);if(!auto)vibrar(6)}
-$('#hSeg').addEventListener('click',()=>{if(HOME==='b'){$('#palco').scrollBy({left:$('#palco .sl').offsetWidth+12,behavior:'smooth'});return}irSlide(si+1)});
-$('#hAnt').addEventListener('click',()=>{if(HOME==='b'){$('#palco').scrollBy({left:-($('#palco .sl').offsetWidth+12),behavior:'smooth'});return}irSlide(si-1)});
-$$('.toques button').forEach(b=>b.addEventListener('click',()=>irSlide(si+ +b.dataset.p)));
 $('#mini').addEventListener('click',e=>{const b=e.target.closest('button');if(b)irSlide(+b.dataset.s)});
 document.addEventListener('visibilitychange',()=>{if(document.hidden)clearTimeout(timer);else{placa();irSlide(si,true)}});
 
