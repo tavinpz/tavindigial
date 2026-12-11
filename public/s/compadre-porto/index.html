@@ -68,129 +68,163 @@ h2{font-size:clamp(36px,8vw,56px);letter-spacing:-.01em}
 </svg>
 
 <style>
-.topo{position:sticky;top:0;z-index:40;background:rgba(247,244,236,.92);backdrop-filter:blur(12px) saturate(1.2);-webkit-backdrop-filter:blur(12px) saturate(1.2);border-bottom:1px solid transparent;transition:border-color .25s,box-shadow .25s}
-.topo.sombra{border-color:var(--linha);box-shadow:0 10px 24px -22px rgba(18,51,107,.6)}
-.topo .wrap{display:flex;align-items:center;justify-content:space-between;gap:14px;height:66px}
-.marca{text-decoration:none;line-height:1;display:flex;align-items:center;gap:10px}
-.marca svg{width:34px;height:34px;border-radius:7px;box-shadow:0 0 0 2px var(--cal2)}
-.marca b{display:block;font:400 25px var(--serif);color:var(--fundo)}
-.marca small{display:block;font-size:12px;color:var(--suave);margin-top:4px;white-space:nowrap}
-.topo nav{display:none;gap:26px;font-weight:500;font-size:15px}
-.topo nav a{text-decoration:none;position:relative;padding:6px 0}
-.topo nav a::after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;background:var(--ocre);transform:scaleX(0);transform-origin:left;transition:transform .3s var(--mola)}
-.topo nav a:hover::after,.topo nav a.atual::after{transform:scaleX(1)}
-.direita{display:flex;align-items:center;gap:8px}
+.topo{position:sticky;top:0;z-index:40;padding:10px 12px 0;transition:padding .3s}
+.cap{max-width:1200px;margin:auto;display:flex;align-items:center;gap:10px;height:64px;padding:0 8px 0 8px;background:rgba(251,249,243,.82);backdrop-filter:blur(16px) saturate(1.3);-webkit-backdrop-filter:blur(16px) saturate(1.3);border:1px solid rgba(221,212,192,.9);border-radius:999px;box-shadow:0 16px 34px -26px rgba(18,51,107,.6);transition:box-shadow .3s,background .3s}
+.topo.sombra .cap{background:rgba(251,249,243,.95);box-shadow:0 18px 40px -22px rgba(18,51,107,.55)}
+.marca{text-decoration:none;display:flex;align-items:center;gap:10px;padding-right:6px;line-height:1}
+.marca .tile{width:46px;height:46px;border-radius:999px;overflow:hidden;flex:none;box-shadow:inset 0 0 0 2px var(--cal2);transition:transform .6s var(--mola)}
+.marca:hover .tile{transform:rotate(90deg)}
+.marca .tile svg{width:100%;height:100%;display:block}
+.marca b{display:block;font:400 23px var(--serif);color:var(--fundo)}
+.vivo{display:inline-flex;align-items:center;gap:6px;margin-top:5px;font-size:12px;font-weight:600;color:var(--suave);white-space:nowrap}
+.vivo i{width:7px;height:7px;border-radius:50%;background:#1E7B3C;flex:none;box-shadow:0 0 0 0 rgba(30,123,60,.55);animation:pulso 2s infinite}
+.vivo.fechado i{background:#D9534F;animation:none}
+@keyframes pulso{0%{box-shadow:0 0 0 0 rgba(30,123,60,.55)}80%,100%{box-shadow:0 0 0 7px rgba(30,123,60,0)}}
+.navd{display:none;position:relative;margin:0 auto;padding:5px;background:var(--cal2);border-radius:999px;gap:2px}
+.navd a{position:relative;z-index:1;text-decoration:none;font-weight:600;font-size:15px;color:var(--fundo);padding:10px 16px;border-radius:999px;transition:color .25s}
+.navd a.atual{color:var(--tinta)}
+.navd .bolha{position:absolute;z-index:0;top:5px;bottom:5px;left:0;width:0;border-radius:999px;background:var(--ocre);box-shadow:0 6px 14px -8px rgba(168,111,7,.8);transition:left .45s var(--mola),width .45s var(--mola),opacity .25s;opacity:0}
+.direita{display:flex;align-items:center;gap:6px;margin-left:auto}
 .lang{position:relative}
-.lang>button{height:44px;padding:0 11px;border-radius:999px;border:1px solid var(--linha);background:var(--papel);font-weight:600;font-size:14px;color:var(--fundo);display:flex;align-items:center;gap:7px;cursor:pointer}
+.lang>button{height:46px;padding:0 12px 0 8px;border-radius:999px;border:1px solid var(--linha);background:#fff;font-weight:700;font-size:13px;color:var(--fundo);display:flex;align-items:center;gap:7px;cursor:pointer}
+.lang>button .flag{width:26px;height:26px;border-radius:50%;box-shadow:0 0 0 2px #fff,0 0 0 3px var(--linha)}
 .lang>button .seta{transition:transform .25s}
 .lang.aberto>button .seta{transform:rotate(180deg)}
-.lang ul{position:absolute;right:0;top:52px;margin:0;padding:6px;list-style:none;background:var(--papel);border:1px solid var(--linha);border-radius:16px;box-shadow:0 22px 40px -22px rgba(18,51,107,.55);min-width:178px;opacity:0;transform:translateY(-6px) scale(.98);transform-origin:top right;pointer-events:none;transition:opacity .2s,transform .25s var(--mola)}
+.lang ul{position:absolute;right:0;top:56px;margin:0;padding:8px;list-style:none;background:var(--papel);border:1px solid var(--linha);border-radius:20px;box-shadow:0 26px 44px -24px rgba(18,51,107,.6);min-width:200px;opacity:0;transform:translateY(-8px) scale(.97);transform-origin:top right;pointer-events:none;transition:opacity .2s,transform .3s var(--mola)}
 .lang.aberto ul{opacity:1;transform:none;pointer-events:auto}
-.lang li button{width:100%;display:flex;align-items:center;gap:10px;text-align:left;padding:11px 12px;border:0;background:none;border-radius:10px;cursor:pointer;font-size:15px}
+.lang li button{width:100%;display:flex;align-items:center;gap:12px;text-align:left;padding:10px 12px;border:0;background:none;border-radius:12px;cursor:pointer;font-size:15px;font-weight:500}
+.lang li .flag{width:28px;height:28px;border-radius:50%;box-shadow:0 0 0 1px var(--linha)}
 .lang li button:hover,.lang li button[aria-current=true]{background:var(--cal2)}
 .lang li button[aria-current=true]::after{content:"";margin-left:auto;width:8px;height:8px;border-radius:50%;background:var(--ocre)}
-.menu-btn{width:44px;height:44px;border-radius:50%;border:1px solid var(--linha);background:var(--papel);display:grid;place-items:center;cursor:pointer}
-.menu-btn i{display:block;width:18px;height:2px;background:var(--fundo);border-radius:2px;position:relative;transition:background .2s}
-.menu-btn i::before,.menu-btn i::after{content:"";position:absolute;left:0;width:18px;height:2px;background:var(--fundo);border-radius:2px;transition:transform .3s var(--mola)}
+.menu-btn{width:46px;height:46px;border-radius:50%;border:0;background:var(--fundo);display:grid;place-items:center;cursor:pointer}
+.menu-btn i{display:block;width:18px;height:2px;background:var(--cal);border-radius:2px;position:relative;transition:background .2s}
+.menu-btn i::before,.menu-btn i::after{content:"";position:absolute;left:0;width:18px;height:2px;background:var(--cal);border-radius:2px;transition:transform .3s var(--mola)}
 .menu-btn i::before{top:-6px}.menu-btn i::after{top:6px}
 .menu-aberto .menu-btn i{background:transparent}
 .menu-aberto .menu-btn i::before{transform:translateY(6px) rotate(45deg)}
 .menu-aberto .menu-btn i::after{transform:translateY(-6px) rotate(-45deg)}
-.topo .btn{display:none;min-height:44px;padding:0 18px;font-size:15px}
-.gaveta{position:fixed;inset:66px 0 0;z-index:39;background:var(--fundo);color:var(--cal);padding:26px 24px calc(30px + env(safe-area-inset-bottom));display:flex;flex-direction:column;gap:6px;transform:translateY(-102%);transition:transform .45s cubic-bezier(.7,0,.2,1);overflow:auto}
-.menu-aberto .gaveta{transform:none}
-.gaveta a.l{font:400 34px/1.15 var(--serif);text-decoration:none;padding:8px 0;border-bottom:1px solid rgba(247,244,236,.14);display:flex;justify-content:space-between;align-items:center}
-.gaveta a.l span{font:600 13px var(--sans);color:#B8C8EA}
-.gaveta .langs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-top:22px}
-.gaveta .langs button{height:50px;border-radius:12px;border:1px solid rgba(247,244,236,.25);background:transparent;color:var(--cal);display:flex;align-items:center;justify-content:center;gap:7px;font-weight:600;cursor:pointer}
+.topo .reserva{display:none;min-height:46px;padding:0 20px;font-size:15px}
+.gaveta{position:fixed;inset:0;z-index:39;background:var(--fundo);color:var(--cal);padding:96px 20px calc(24px + env(safe-area-inset-bottom));display:flex;flex-direction:column;gap:8px;clip-path:circle(0 at calc(100% - 44px) 44px);transition:clip-path .55s cubic-bezier(.7,0,.2,1);overflow:auto}
+.menu-aberto .gaveta{clip-path:circle(150% at calc(100% - 44px) 44px)}
+.gaveta a.l{display:flex;align-items:center;gap:14px;text-decoration:none;padding:10px 6px;border-bottom:1px solid rgba(247,244,236,.12);opacity:0;transform:translateX(20px);transition:opacity .35s,transform .45s var(--mola)}
+.menu-aberto .gaveta a.l{opacity:1;transform:none}
+.menu-aberto .gaveta a.l:nth-child(2){transition-delay:.05s}.menu-aberto .gaveta a.l:nth-child(3){transition-delay:.1s}.menu-aberto .gaveta a.l:nth-child(4){transition-delay:.15s}.menu-aberto .gaveta a.l:nth-child(5){transition-delay:.2s}.menu-aberto .gaveta a.l:nth-child(6){transition-delay:.25s}
+.gaveta a.l .ph{width:52px;height:52px;border-radius:50%;flex:none;box-shadow:0 0 0 3px rgba(247,244,236,.15)}
+.gaveta a.l b{font:400 30px/1.1 var(--serif)}
+.gaveta .langs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-top:18px}
+.gaveta .langs button{height:54px;border-radius:14px;border:1px solid rgba(247,244,236,.25);background:transparent;color:var(--cal);display:flex;align-items:center;justify-content:center;gap:7px;font-weight:700;cursor:pointer}
+.gaveta .langs .flag{width:22px;height:22px;border-radius:50%}
 .gaveta .langs button[aria-current=true]{background:var(--ocre);border-color:var(--ocre);color:var(--tinta)}
-.gaveta .btn{margin-top:auto}
-@media(max-width:420px){.marca small{display:none}.marca b{font-size:24px}}
-@media(min-width:960px){.topo nav{display:flex}.topo .btn{display:inline-flex}.menu-btn,.gaveta{display:none}}
+@media(min-width:1000px){.navd{display:flex}.topo .reserva{display:inline-flex}.menu-btn{display:none}.gaveta{display:none}}
+@media(max-width:380px){.marca .tile{width:40px;height:40px}.marca b{font-size:21px}.lang>button .code{display:none}.lang>button{padding:0 8px}}
 </style>
 <header class="topo" id="topo">
-  <div class="wrap">
-    <a class="marca" href="#inicio" aria-label="Compadre, início"><svg aria-hidden="true"><use href="#flor"/></svg><span><b>Compadre</b><small data-i="marca.sub">antigo Campo Alegre, Porto</small></span></a>
-    <nav aria-label="Secções" id="navd">
+  <div class="cap">
+    <a class="marca" href="#inicio" aria-label="Compadre"><span class="tile"><svg aria-hidden="true"><use href="#flor"/></svg></span><span><b>Compadre</b><span class="vivo" id="vivo"><i></i><span id="vivoT">Aberto</span></span></span></a>
+    <nav class="navd" aria-label="Secções" id="navd">
+      <span class="bolha" id="bolha" aria-hidden="true"></span>
       <a href="#carta" data-i="nav.carta">A carta</a><a href="#chef" data-i="nav.casa">A casa</a><a href="#visitas" data-i="nav.visitas">Críticas</a><a href="#chegar" data-i="nav.chegar">Como chegar</a>
     </nav>
     <div class="direita">
       <div class="lang" id="lang">
-        <button type="button" aria-haspopup="true" aria-expanded="false" aria-label="Idioma, language"><svg class="flag" id="flagAtual"><use href="#f-pt"/></svg><span id="langAtual">PT</span><svg class="seta" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+        <button type="button" aria-haspopup="true" aria-expanded="false" aria-label="Idioma, language"><svg class="flag" id="flagAtual" preserveAspectRatio="xMidYMid slice"><use href="#f-pt"/></svg><span class="code" id="langAtual">PT</span><svg class="seta" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
         <ul>
-          <li><button type="button" data-l="pt"><svg class="flag"><use href="#f-pt"/></svg>Português</button></li>
-          <li><button type="button" data-l="en"><svg class="flag"><use href="#f-en"/></svg>English</button></li>
-          <li><button type="button" data-l="fr"><svg class="flag"><use href="#f-fr"/></svg>Français</button></li>
-          <li><button type="button" data-l="de"><svg class="flag"><use href="#f-de"/></svg>Deutsch</button></li>
+          <li><button type="button" data-l="pt"><svg class="flag" preserveAspectRatio="xMidYMid slice"><use href="#f-pt"/></svg>Português</button></li>
+          <li><button type="button" data-l="en"><svg class="flag" preserveAspectRatio="xMidYMid slice"><use href="#f-en"/></svg>English</button></li>
+          <li><button type="button" data-l="fr"><svg class="flag" preserveAspectRatio="xMidYMid slice"><use href="#f-fr"/></svg>Français</button></li>
+          <li><button type="button" data-l="de"><svg class="flag" preserveAspectRatio="xMidYMid slice"><use href="#f-de"/></svg>Deutsch</button></li>
         </ul>
       </div>
-      <a class="btn b-azul" href="#bilhete" data-i="cta.reservar">Reservar mesa</a>
+      <a class="btn b-azul reserva" href="#bilhete" data-i="cta.reservar">Reservar mesa</a>
       <button class="menu-btn" type="button" id="menuBtn" aria-expanded="false" aria-controls="gaveta" aria-label="Menu"><i></i></button>
     </div>
   </div>
 </header>
 <nav class="gaveta" id="gaveta" aria-label="Menu">
-  <a class="l" href="#carta"><b data-i="nav.carta">A carta</b></a>
-  <a class="l" href="#chef"><b data-i="nav.casa">A casa</b></a>
-  <a class="l" href="#visitas"><b data-i="nav.visitas">Críticas</b></a>
-  <a class="l" href="#sala"><b data-i="sala.h2">A sala</b></a>
-  <a class="l" href="#bilhete"><b data-i="nav.reserva">Reserva</b></a>
-  <a class="l" href="#chegar"><b data-i="nav.chegar">Como chegar</b></a>
+  <a class="l" href="#carta"><span class="ph"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9R4DJGqYf7ta_EP0-vcRBPzw1scWI-ktwNGPpXkTcs_Vs-YXJWafqcgRWPd6r0w90K3PDqXucDG4pS1r0df40HviH9j7emYr4XkY64z5m9Gh-4abcWcfnmIXtRR5FZlMVAl4VO9gUJYCYlm=w200-h200-k-no" alt=""></span><b data-i="nav.carta">A carta</b></a>
+  <a class="l" href="#chef"><span class="ph"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QyFOtwWqlbca0DiwrIGg-4hAHSdQAiEBrjTk1iWEbUNW38xpiqmaH4uGow3wRD4vpi6FXgQMa1H0MLUM7HFW1VXdxlpzJrhtJC26Lmobqho5hoxupMuMTrJOe3d9C-gArWbITv=w200-h200-k-no" alt=""></span><b data-i="nav.casa">A casa</b></a>
+  <a class="l" href="#visitas"><span class="ph"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9T2_0VIemUmmGqzGgBwbUJJWrpK3WtrrOMtx0dx3paGc-yzzZSv56UQbkBsPb4kvaX-jj-mpZULovzEl2o0aMw2fJB4bt7SprG_L7E7q4-IU6-2LbTeCtoerQEWr7XuK_v6yvZz=w200-h200-k-no" alt=""></span><b data-i="nav.visitas">Críticas</b></a>
+  <a class="l" href="#sala"><span class="ph"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QhjPmyRRBaGLcRcwQ5OOY2Pyg6J2AwSXTJ9o9RCzk23i-jxgPPXfNwXGR9bZb-4zjFC4vJmT0KjffcmDbJebLTUQWhkRjwaNwfpO_QtNhKbugcg88HAgdqXmIH7ZqPwX8tckwH=w200-h200-k-no" alt=""></span><b data-i="sala.h2">A sala</b></a>
+  <a class="l" href="#bilhete"><span class="ph"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9R5ZdasY2wFFVZ5lQ64zrrFssvfOqlYJhuKfm2DZS7kFXmDIW3p9Jh5h9bzBRv3aAuyq53o3RTaGjEFn-5gBNH7gJlm8IMsu7FHtFvZH0tzsWxR-2C_ZCnPdSlPJd9T9B5rkASIs4q1MpE=w200-h200-k-no" alt=""></span><b data-i="nav.reserva">Reserva</b></a>
+  <a class="l" href="#chegar"><span class="ph"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TcOeCER2lytSmUifOQCicIFLYDCxUMHZ8K6TE5RaqaWH96fB7cDuJvGM4yxlg97g6Icy8BxnLVJ8Se0S6sHQ6ikHbpLRBkuwxGHfw8---aTlWFc2CWf4nMXtxvlMUBXonbYPvmbQ=w200-h200-k-no" alt=""></span><b data-i="nav.chegar">Como chegar</b></a>
   <div class="langs" id="langsGaveta">
-    <button type="button" data-l="pt"><svg class="flag"><use href="#f-pt"/></svg>PT</button>
-    <button type="button" data-l="en"><svg class="flag"><use href="#f-en"/></svg>EN</button>
-    <button type="button" data-l="fr"><svg class="flag"><use href="#f-fr"/></svg>FR</button>
-    <button type="button" data-l="de"><svg class="flag"><use href="#f-de"/></svg>DE</button>
+    <button type="button" data-l="pt"><svg class="flag" preserveAspectRatio="xMidYMid slice"><use href="#f-pt"/></svg>PT</button>
+    <button type="button" data-l="en"><svg class="flag" preserveAspectRatio="xMidYMid slice"><use href="#f-en"/></svg>EN</button>
+    <button type="button" data-l="fr"><svg class="flag" preserveAspectRatio="xMidYMid slice"><use href="#f-fr"/></svg>FR</button>
+    <button type="button" data-l="de"><svg class="flag" preserveAspectRatio="xMidYMid slice"><use href="#f-de"/></svg>DE</button>
   </div>
-  <a class="btn b-ocre" href="#bilhete" data-i="cta.reservar" style="margin-top:22px">Reservar mesa</a>
+  <a class="btn b-ocre" href="#bilhete" data-i="cta.reservar" style="margin-top:16px">Reservar mesa</a>
 </nav>
 
 <main>
 <style>
-.abre{padding:6px 0 44px}
-.abre .wrap{display:grid;gap:28px}
+.abre{padding:18px 0 48px}
+.abre .wrap{display:grid;gap:26px}
 .cena{position:relative}
-.moldura{position:relative;border-radius:30px;overflow:hidden;aspect-ratio:4/4.4;max-height:64svh;width:100%;box-shadow:0 30px 50px -36px rgba(18,51,107,.7)}
+.moldura{position:relative;border-radius:30px;overflow:hidden;aspect-ratio:4/4.6;max-height:66svh;width:100%;box-shadow:0 34px 56px -38px rgba(18,51,107,.75)}
 .moldura>svg.az{position:absolute;inset:0;width:100%;height:100%;animation:desenha 1.3s cubic-bezier(.6,0,.2,1) both}
-.moldura .ph{position:absolute;inset:14px;border-radius:19px}
-.moldura .ph img{animation:assenta 2.4s .4s cubic-bezier(.2,.7,.2,1) both}
 @keyframes desenha{from{clip-path:inset(0 100% 100% 0)}to{clip-path:inset(0)}}
-@keyframes assenta{from{transform:scale(1.12)}to{transform:scale(1)}}
-.placa{position:absolute;top:30px;left:30px;z-index:3;text-align:left;border:2px solid var(--fundo);border-radius:12px;background:var(--ocre);color:var(--tinta);padding:9px 15px 10px;box-shadow:inset 0 0 0 3px #F3D68E,0 14px 24px -12px rgba(18,51,107,.75);transform-origin:50% 0;animation:vira .7s 1s var(--mola) both;cursor:pointer}
-.placa.fechada{background:var(--fundo);color:var(--cal);border-color:var(--ocre);box-shadow:inset 0 0 0 3px var(--azul),0 14px 24px -12px rgba(18,51,107,.75)}
+.palco{position:absolute;inset:14px;border-radius:19px;overflow:hidden;background:#3a2a1c}
+.palco .sl{position:absolute;inset:0;opacity:0;transition:opacity 1.1s ease}
+.palco .sl.on{opacity:1}
+.palco .sl img{width:100%;height:100%;object-fit:cover;transform:scale(1.14);transition:transform 6.5s ease-out}
+.palco .sl.on img{transform:scale(1)}
+.palco::after{content:"";position:absolute;inset:auto 0 0;height:44%;background:linear-gradient(transparent,rgba(18,26,40,.72));pointer-events:none;z-index:1}
+.barras{position:absolute;z-index:3;top:12px;left:12px;right:12px;display:flex;gap:5px}
+.barras i{flex:1;height:3px;border-radius:3px;background:rgba(255,255,255,.38);overflow:hidden}
+.barras i b{display:block;height:100%;width:0;background:#fff}
+.barras i.feito b{width:100%}
+.barras i.agora b{animation:enche var(--dur) linear forwards}
+@keyframes enche{to{width:100%}}
+.toques{position:absolute;z-index:2;inset:0;display:flex}
+.toques button{flex:1;border:0;background:transparent;cursor:pointer}
+.legenda{position:absolute;z-index:3;left:16px;right:16px;bottom:16px;color:#fff;pointer-events:none}
+.legenda small{display:inline-block;font-size:12px;font-weight:700;background:var(--ocre);color:var(--tinta);border-radius:999px;padding:3px 10px}
+.legenda strong{display:block;margin-top:7px;font:400 clamp(22px,5.4vw,30px)/1.1 var(--serif);text-shadow:0 2px 14px rgba(0,0,0,.35)}
+.legenda .tx{transition:opacity .4s,transform .5s var(--mola)}
+.legenda .tx.sai{opacity:0;transform:translateY(10px)}
+.placa{position:absolute;top:30px;left:28px;z-index:4;text-align:left;border:2px solid var(--fundo);border-radius:14px;background:var(--ocre);color:var(--tinta);padding:9px 14px 10px;box-shadow:inset 0 0 0 3px #F3D68E,0 14px 24px -12px rgba(0,0,0,.6);transform-origin:50% 0;animation:vira .7s 1s var(--mola) both;cursor:pointer;min-width:178px}
+.placa.fechada{background:var(--fundo);color:var(--cal);border-color:var(--ocre);box-shadow:inset 0 0 0 3px var(--azul),0 14px 24px -12px rgba(0,0,0,.6)}
+.placa.virar{animation:vira .7s var(--mola) both}
 .placa b{display:flex;align-items:center;gap:7px;font:400 21px/1.1 var(--serif)}
-.placa b i{width:9px;height:9px;border-radius:50%;background:#1E7B3C;box-shadow:0 0 0 0 rgba(30,123,60,.6);animation:pulso 2s 2s infinite}
+.placa b i{width:9px;height:9px;border-radius:50%;background:#1E7B3C;animation:pulso 2s 2s infinite}
 .placa.fechada b i{background:#E56B5A;animation:none}
-.placa span{display:block;font-size:13px;font-weight:500}
+.placa .s1{display:block;font-size:13px;font-weight:600;margin-top:2px}
+.placa .s2{display:block;font-size:12px;font-weight:500;opacity:.8;font-variant-numeric:tabular-nums}
 @keyframes vira{from{transform:perspective(500px) rotateX(-95deg)}to{transform:perspective(500px) rotateX(0)}}
-@keyframes pulso{0%{box-shadow:0 0 0 0 rgba(30,123,60,.55)}80%,100%{box-shadow:0 0 0 9px rgba(30,123,60,0)}}
-.prato-flut{position:absolute;right:-6px;bottom:-26px;z-index:3;width:min(36%,180px);aspect-ratio:1;border-radius:50%;background:#fff;padding:7px;box-shadow:0 24px 36px -18px rgba(28,26,23,.55),inset 0 0 0 1px var(--linha);animation:chega 1s 1.3s var(--mola) both}
-.prato-flut .ph{width:100%;height:100%;border-radius:50%}
-.prato-flut small{position:absolute;left:50%;bottom:-12px;transform:translateX(-50%);white-space:nowrap;background:var(--fundo);color:var(--cal);font-size:12px;font-weight:600;padding:4px 10px;border-radius:999px}
-@keyframes chega{from{transform:translate(30px,30px) rotate(40deg);opacity:0}to{transform:none;opacity:1}}
-.abre h1{font-size:clamp(40px,10vw,76px);letter-spacing:-.015em;margin-top:18px}
-.nota{display:flex;align-items:center;flex-wrap:wrap;gap:8px 10px;margin-top:18px;font-size:15px}
+.miniaturas{display:flex;gap:8px;margin-top:14px;overflow-x:auto;scrollbar-width:none;padding:2px}
+.miniaturas::-webkit-scrollbar{display:none}
+.miniaturas button{flex:none;width:58px;height:58px;padding:0;border-radius:50%;border:3px solid transparent;background:none;cursor:pointer;transition:border-color .3s,transform .3s var(--mola)}
+.miniaturas button .ph{width:100%;height:100%;border-radius:50%}
+.miniaturas button[aria-current=true]{border-color:var(--ocre);transform:scale(1.06)}
+.abre h1{font-size:clamp(40px,10vw,76px);letter-spacing:-.015em}
+.nota{display:flex;align-items:center;flex-wrap:wrap;gap:8px 12px;margin-top:18px;font-size:15px}
+.rostos{display:flex}
+.rostos img{width:30px;height:30px;border-radius:50%;border:2px solid var(--cal);margin-left:-9px;object-fit:cover;background:var(--cal2)}
+.rostos img:first-child{margin-left:0}
 .estrelas{color:#C88A12;letter-spacing:2px}
-.nota a{color:var(--suave)}
 .acoes{display:flex;gap:10px;margin-top:24px;flex-wrap:wrap}
 .acoes .btn{flex:1 1 150px}
-@media(min-width:960px){.abre{padding:40px 0 84px}.abre .wrap{grid-template-columns:.95fr 1.05fr;align-items:center;gap:64px}.cena{order:2}.moldura{max-height:none}.abre h1{margin-top:0}.acoes .btn{flex:none}.prato-flut{left:-46px;right:auto;bottom:40px}}
+@media(min-width:1000px){.abre{padding:44px 0 88px}.abre .wrap{grid-template-columns:.95fr 1.05fr;align-items:center;gap:64px}.cena{order:2}.moldura{max-height:none;aspect-ratio:4/4.3}.acoes .btn{flex:none}}
 </style>
 <section class="abre" id="inicio" aria-labelledby="t1">
   <div class="wrap">
     <div class="cena">
       <div class="moldura">
         <svg class="az" aria-hidden="true"><rect width="100%" height="100%" fill="url(#mold)"/></svg>
-        <div class="ph"><img srcset="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9S7pOtSpCeS93RVPv7otYORUvbd6wap5zFT52cAlujEkc0e8JnNFPyWJDpE4CDIMj_ZEGavvS9YulSo-945GrAjl8CcXHT_9TtVZyKnvM3QZIowTnaBw_jqbw7rq8QAj_nRqbGC=w900-h900-k-no 900w, https://lh3.googleusercontent.com/gps-cs-s/ANWiy9S7pOtSpCeS93RVPv7otYORUvbd6wap5zFT52cAlujEkc0e8JnNFPyWJDpE4CDIMj_ZEGavvS9YulSo-945GrAjl8CcXHT_9TtVZyKnvM3QZIowTnaBw_jqbw7rq8QAj_nRqbGC=w1600-h1600-k-no 1600w" sizes="(min-width:960px) 600px, 100vw" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9S7pOtSpCeS93RVPv7otYORUvbd6wap5zFT52cAlujEkc0e8JnNFPyWJDpE4CDIMj_ZEGavvS9YulSo-945GrAjl8CcXHT_9TtVZyKnvM3QZIowTnaBw_jqbw7rq8QAj_nRqbGC=w900-h900-k-no" alt="A sala do Compadre, com toalhas bordô, quadros nas paredes e a janela de vidros quadrados" fetchpriority="high"></div>
-        <button class="placa" id="placa" type="button" aria-live="polite"><b><i></i><span id="placaT">Aberto</span></b><span id="placaS">a cozinha fecha às 14h30</span></button>
+        <div class="palco" id="palco" aria-roledescription="galeria" aria-label="Fotografias do Compadre"></div>
+        <div class="barras" id="barras" aria-hidden="true"></div>
+        <div class="toques"><button type="button" id="hAnt" aria-label="Fotografia anterior"></button><button type="button" id="hSeg" aria-label="Fotografia seguinte"></button></div>
+        <div class="legenda"><div class="tx" id="legTx"><small id="legTag"></small><strong id="legNome"></strong></div></div>
+        <button class="placa" id="placa" type="button" aria-live="polite"><b><i></i><span id="placaT">Aberto</span></b><span class="s1" id="placaS">a cozinha fecha às 14h30</span><span class="s2" id="placaR"></span></button>
       </div>
-      <div class="prato-flut" aria-hidden="true"><div class="ph"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9R4DJGqYf7ta_EP0-vcRBPzw1scWI-ktwNGPpXkTcs_Vs-YXJWafqcgRWPd6r0w90K3PDqXucDG4pS1r0df40HviH9j7emYr4XkY64z5m9Gh-4abcWcfnmIXtRR5FZlMVAl4VO9gUJYCYlm=w400-h400-k-no" alt=""></div><small data-i="hero.estrela">A estrela: muamba</small></div>
+      <div class="miniaturas" id="mini" role="group" aria-label="Escolher fotografia"></div>
     </div>
     <div>
       <h1 id="t1" data-i="hero.h1">Alentejo, Angola e o Porto na mesma mesa.</h1>
       <p class="lead" data-i="hero.sub">Cozinha de tacho do Sr. Carlos Fortunato, numa sala pequena em Campanhã.</p>
-      <p class="nota"><span class="estrelas" aria-hidden="true">★★★★★</span><span><b>4,6</b> <span data-i="hero.nota">em 758 críticas no Google</span></span></p>
-      <div class="acoes"><a class="btn b-azul" href="#bilhete"><span data-i="cta.reservar">Reservar mesa</span></a><a class="btn b-linha" href="#carta" data-i="cta.carta">Ver a carta</a></div>
+      <p class="nota"><span class="rostos" id="rostos"></span><span class="estrelas" aria-hidden="true">★★★★★</span><span><b>4,6</b> <span data-i="hero.nota">em 758 críticas no Google</span></span></p>
+      <div class="acoes"><a class="btn b-azul" href="#bilhete" data-i="cta.reservar">Reservar mesa</a><a class="btn b-linha" href="#carta" data-i="cta.carta">Ver a carta</a></div>
     </div>
   </div>
 </section>
@@ -237,135 +271,212 @@ h2{font-size:clamp(36px,8vw,56px);letter-spacing:-.01em}
 
 <style>
 .carta{padding:80px 0}
-.carta .topo-c{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:18px}
-.hoje{margin-top:26px;background:var(--fundo);color:var(--cal);border-radius:22px;padding:12px;display:grid;grid-template-columns:84px 1fr;gap:16px;align-items:center;position:relative;overflow:hidden}
-.hoje .ph{width:84px;height:84px;border-radius:14px}
-.hoje .selo{display:inline-block;border:2px solid #F3D68E;background:var(--ocre);color:var(--tinta);border-radius:8px;padding:3px 9px;font:400 14px var(--serif);margin-bottom:6px}
+.hoje{margin-top:26px;background:var(--fundo);color:var(--cal);border-radius:24px;padding:12px;display:grid;grid-template-columns:96px 1fr auto;gap:16px;align-items:center;cursor:pointer;border:0;width:100%;text-align:left;font:inherit;transition:transform .3s var(--mola)}
+.hoje:active{transform:scale(.98)}
+.hoje .ph{width:96px;height:96px;border-radius:16px}
+.hoje .selo{display:inline-block;border:2px solid #F3D68E;background:var(--ocre);color:var(--tinta);border-radius:8px;padding:2px 9px;font:400 14px var(--serif);margin-bottom:6px}
 .hoje small{display:block;color:#B8C8EA;font-size:14px}
 .hoje strong{display:block;font:400 21px/1.2 var(--serif)}
-.filtros{display:flex;gap:8px;overflow-x:auto;padding:20px 20px 16px;scrollbar-width:none;margin-inline:-20px}
+.hoje .seta{width:40px;height:40px;border-radius:50%;background:rgba(255,255,255,.1);display:grid;place-items:center}
+.filtros{display:flex;gap:8px;overflow-x:auto;padding:22px 20px 16px;scrollbar-width:none;margin-inline:-20px}
 .filtros::-webkit-scrollbar{display:none}
 .filtros button{flex:none;height:44px;padding:0 17px;border-radius:999px;border:1px solid var(--linha);background:var(--papel);color:var(--fundo);font-weight:600;font-size:15px;cursor:pointer;display:flex;align-items:center;gap:8px;transition:background .2s,border-color .2s}
 .filtros button em{font-style:normal;font-size:12px;color:var(--suave);background:var(--cal2);border-radius:999px;padding:1px 7px}
 .filtros button[aria-pressed=true]{background:var(--ocre);border-color:var(--ocre);color:var(--tinta)}
 .filtros button[aria-pressed=true] em{background:rgba(255,255,255,.5);color:var(--tinta)}
-.painel{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;background:var(--cal2);padding:10px;border-radius:16px;box-shadow:inset 0 0 0 1px var(--linha)}
-@media(min-width:700px){.painel{grid-template-columns:repeat(3,minmax(0,1fr))}}
-@media(min-width:1040px){.painel{grid-template-columns:repeat(4,minmax(0,1fr))}}
-.az{perspective:1000px;border:0;padding:0;background:none;cursor:pointer;aspect-ratio:1;display:block;width:100%;animation:poe .5s var(--mola) both;animation-delay:calc(var(--i)*55ms)}
-@keyframes poe{from{opacity:0;transform:scale(.85) rotate(-4deg)}to{opacity:1;transform:none}}
-.az .in{display:block;position:relative;width:100%;height:100%;transform-style:preserve-3d;transition:transform .75s var(--mola)}
-.az.on .in{transform:rotateY(180deg)}
-.az.espreita .in{animation:espreita 1.4s .2s ease-in-out}
-@keyframes espreita{0%,100%{transform:none}35%,55%{transform:rotateY(38deg)}}
-.az .f{display:block;position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:7px;overflow:hidden;box-shadow:0 1px 0 rgba(28,26,23,.08)}
-.az .f>svg{width:100%;height:100%;display:block}
-.az .nm{display:flex;justify-content:space-between;align-items:flex-end;gap:6px;position:absolute;left:8px;right:8px;bottom:8px;background:rgba(251,249,243,.96);border-radius:8px;padding:7px 9px;font:400 14.5px/1.2 var(--serif);color:var(--fundo);text-align:left}
-.az .nm svg{flex:none;width:16px;height:16px;color:var(--ocre2)}
-.az .v{transform:rotateY(180deg);background:var(--fundo);color:var(--cal);text-align:left}
-.az .v .ph{display:block;position:absolute;inset:0;background:#3b5b93}
-.az .v .tx{display:block;position:absolute;left:0;right:0;bottom:0;padding:10px 11px 11px;background:linear-gradient(transparent,rgba(18,51,107,.96) 26%)}
-.az .v .og{display:inline-block;font-size:11px;font-weight:700;border-radius:999px;padding:2px 8px;background:var(--ocre);color:var(--tinta);margin-bottom:5px}
-.az .v strong{display:block;font:400 15.5px/1.15 var(--serif)}
-.az .v em{display:block;font-style:normal;font-size:12.5px;line-height:1.35;color:#DCE5F7;margin-top:3px}
-@media(max-width:600px){.az .nm{font-size:13px;padding:6px 7px;left:6px;right:6px;bottom:6px}.az .v em{display:none}.az .v .tx{padding:8px 9px 9px}.az .v strong{font-size:14px}}
-.carta .rodape-c{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center;justify-content:space-between;margin-top:20px}
+.pratos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+@media(min-width:760px){.pratos{grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}}
+@media(min-width:1100px){.pratos{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.pc{display:flex;flex-direction:column;text-align:left;border:0;padding:0;background:var(--papel);border-radius:20px;overflow:hidden;cursor:pointer;box-shadow:0 0 0 1px var(--linha),0 18px 30px -26px rgba(18,51,107,.6);animation:poe .55s var(--mola) both;animation-delay:calc(var(--i)*60ms);transition:transform .35s var(--mola),box-shadow .35s}
+.pc:hover{transform:translateY(-4px);box-shadow:0 0 0 1px var(--linha),0 26px 40px -26px rgba(18,51,107,.7)}
+.pc:active{transform:scale(.98)}
+@keyframes poe{from{opacity:0;transform:translateY(16px) scale(.96)}to{opacity:1;transform:none}}
+.pc .ph{aspect-ratio:1/1;width:100%}
+.pc .ph img{transition:transform .8s var(--mola),opacity .6s}
+.pc:hover .ph img{transform:scale(1.07)}
+.pc .az{position:absolute;z-index:1;top:10px;right:10px;width:34px;height:34px;border-radius:7px;overflow:hidden;box-shadow:0 6px 14px -6px rgba(0,0,0,.5);transition:transform .7s var(--mola)}
+.pc:hover .az{transform:rotate(180deg)}
+.pc .az svg{width:100%;height:100%;display:block}
+.pc .og{position:absolute;z-index:1;left:10px;bottom:10px;font-size:11.5px;font-weight:700;border-radius:999px;padding:3px 9px;background:rgba(251,249,243,.94);color:var(--fundo)}
+.pc .og.africa{background:var(--ocre);color:var(--tinta)}
+.pc .cp{padding:12px 13px 14px;display:flex;flex-direction:column;gap:5px;flex:1}
+.pc strong{font:400 17px/1.18 var(--serif);color:var(--fundo)}
+.pc span.d{font-size:13.5px;line-height:1.4;color:var(--suave);display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.pc .ver{margin-top:auto;padding-top:6px;font-size:13px;font-weight:700;color:var(--azul);display:flex;align-items:center;gap:6px}
+@media(min-width:760px){.pc strong{font-size:19px}.pc span.d{font-size:14.5px}.pc .cp{padding:16px 16px 18px}}
+.carta .rodape-c{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center;justify-content:space-between;margin-top:24px}
 .nota-carta{color:var(--suave);font-size:15px;margin:0;max-width:52ch}
+.folha{position:fixed;inset:0;z-index:70;display:flex;align-items:flex-end;justify-content:center;background:rgba(14,22,38,.55);opacity:0;pointer-events:none;transition:opacity .3s}
+.folha.on{opacity:1;pointer-events:auto}
+.folha .c{width:min(560px,100%);max-height:92svh;overflow:auto;background:var(--papel);border-radius:28px 28px 0 0;transform:translateY(100%);transition:transform .5s var(--mola);padding-bottom:env(safe-area-inset-bottom)}
+.folha.on .c{transform:none}
+.folha .ph{aspect-ratio:4/3.3;border-radius:28px 28px 0 0}
+.folha .puxa{position:absolute;z-index:2;top:10px;left:50%;width:44px;height:5px;margin-left:-22px;border-radius:5px;background:rgba(255,255,255,.75)}
+.folha .fechar{position:absolute;z-index:2;top:14px;right:14px;width:44px;height:44px;border-radius:50%;border:0;background:rgba(251,249,243,.92);display:grid;place-items:center;cursor:pointer}
+.folha .corpo{padding:20px 22px 24px}
+.folha .og{display:inline-block;font-size:12px;font-weight:700;border-radius:999px;padding:3px 10px;background:var(--cal2);color:var(--fundo)}
+.folha h3{font-size:30px;margin-top:10px}
+.folha p{color:var(--suave);font-size:17px;margin:10px 0 0}
+.folha .ac{display:flex;gap:10px;margin-top:20px}
+.folha .ac .btn{flex:1}
+.folha .nav{display:flex;gap:8px;margin-top:12px}
+.folha .nav button{flex:1;height:46px;border-radius:999px;border:1px solid var(--linha);background:transparent;color:var(--fundo);font-weight:600;cursor:pointer}
+@media(min-width:760px){.folha{align-items:center}.folha .c{border-radius:28px}}
 </style>
 <section class="carta" id="carta" aria-labelledby="t3">
   <div class="wrap">
-    <div class="topo-c revela">
-      <div>
-        <h2 id="t3" data-i="carta.h2">A carta</h2>
-        <p class="lead" data-i="carta.p">Escolha um azulejo. O prato está do outro lado.</p>
-      </div>
+    <div class="revela">
+      <h2 id="t3" data-i="carta.h2">A carta</h2>
+      <p class="lead" data-i="carta.p">Pratos de tacho, do Norte, do Alentejo e de Angola. Toque num prato para ver de perto.</p>
     </div>
-    <div class="hoje revela" id="hoje" hidden><div class="ph"><img id="hojeImg" alt="" loading="lazy"></div><div><span class="selo" data-i="carta.selo">Hoje</span><small id="hojeDia"></small><strong id="hojePrato"></strong></div></div>
+    <button type="button" class="hoje revela" id="hoje" hidden><span class="ph"><img id="hojeImg" alt="" loading="lazy"></span><span><span class="selo" data-i="carta.selo">Hoje</span><small id="hojeDia"></small><strong id="hojePrato"></strong></span><span class="seta" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#F7F4EC" stroke-width="2.2"><path d="M9 5l7 7-7 7"/></svg></span></button>
     <div class="filtros" role="group" aria-label="Filtrar por origem" id="filtros"></div>
-    <div class="painel" id="painel"></div>
+    <div class="pratos" id="pratos"></div>
     <div class="rodape-c">
       <p class="nota-carta" data-i="carta.nota">A carta muda com a estação. Pergunte pelo prato do dia ao reservar.</p>
       <a class="btn b-linha" href="menu.html"><svg width="18" height="18" aria-hidden="true"><use href="#i-wa"/></svg><span data-i="carta.leve">Carta para enviar</span></a>
     </div>
   </div>
 </section>
+<div class="folha" id="folha" role="dialog" aria-modal="true" aria-labelledby="fNome">
+  <div class="c" style="position:relative">
+    <span class="puxa" aria-hidden="true"></span>
+    <button type="button" class="fechar" id="fFechar" aria-label="Fechar"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#12336B" stroke-width="2.4"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+    <div class="ph"><img id="fImg" alt=""></div>
+    <div class="corpo">
+      <span class="og" id="fOg"></span>
+      <h3 id="fNome"></h3>
+      <p id="fDesc"></p>
+      <div class="ac"><button type="button" class="btn b-azul" id="fPedir" data-i="f.pedir">Reservar e pedir este prato</button></div>
+      <div class="nav"><button type="button" id="fsAnt" data-i="f.ant">Anterior</button><button type="button" id="fsSeg" data-i="f.seg">Seguinte</button></div>
+    </div>
+  </div>
+</div>
 
 <style>
-.chef{background:var(--fundo);color:var(--cal);padding:84px 0;position:relative;overflow:hidden}
+.chef{background:var(--fundo);color:var(--cal);padding:88px 0;position:relative;overflow:hidden}
 .chef h2{color:var(--cal)}
-.chef .wrap{display:grid;gap:40px}
-.recorte{background:var(--cal2);color:var(--tinta);padding:14px 14px 16px;border-radius:3px;transform:rotate(-2.2deg);box-shadow:0 34px 50px -26px rgba(0,0,0,.75);max-width:440px;margin:0;position:relative}
-.recorte::before{content:"";position:absolute;top:-12px;left:50%;width:96px;height:26px;margin-left:-48px;background:rgba(225,163,38,.75);transform:rotate(3deg)}
+.chef .wrap{display:grid;gap:44px}
+.chef .bio{font-size:18px;color:#DCE5F7;max-width:46ch}
+.chef .bio p{margin:18px 0 0}
+.chef .bio b{color:var(--cal);font-weight:600}
+.linha-t{display:grid;grid-template-columns:auto 1fr;gap:0 14px;margin-top:28px;max-width:440px}
+.linha-t .pt{width:14px;height:14px;border-radius:50%;border:3px solid var(--ocre);background:var(--fundo);margin-top:5px;position:relative}
+.linha-t .pt.agora{background:var(--ocre)}
+.linha-t .pt:not(.ult)::after{content:"";position:absolute;left:50%;top:14px;width:2px;height:56px;margin-left:-1px;background:rgba(225,163,38,.45)}
+.linha-t div{padding-bottom:22px}
+.linha-t small{display:block;font-size:13px;color:#B8C8EA}
+.linha-t strong{display:block;font:400 20px/1.2 var(--serif);color:var(--cal)}
+.equipa{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+.equipa span{display:inline-flex;align-items:center;gap:8px;border:1px solid rgba(247,244,236,.25);border-radius:999px;padding:7px 14px 7px 7px;font-size:14px;color:var(--cal)}
+.equipa i{width:26px;height:26px;border-radius:50%;background:var(--ocre);color:var(--tinta);display:grid;place-items:center;font:400 13px var(--serif);font-style:normal}
+.dizem{display:grid;gap:12px;margin-top:30px}
+.dizem figure{margin:0;background:rgba(255,255,255,.06);border:1px solid rgba(247,244,236,.14);border-radius:20px;padding:16px 18px}
+.dizem blockquote{margin:0;font:400 20px/1.3 var(--serif);color:#F3D68E}
+.dizem figcaption{display:flex;align-items:center;gap:10px;margin-top:12px;font-size:14px;color:#DCE5F7}
+.dizem figcaption img{width:34px;height:34px;border-radius:50%;object-fit:cover;background:var(--azul)}
+.dizem figcaption small{display:block;color:#B8C8EA;font-size:12px}
+.fotos-chef{position:relative;justify-self:center;width:min(100%,460px)}
+.recorte{background:var(--cal2);color:var(--tinta);padding:14px 14px 16px;border-radius:3px;transform:rotate(-2.2deg);box-shadow:0 34px 50px -26px rgba(0,0,0,.75);margin:0;position:relative}
+.recorte::before{content:"";position:absolute;top:-12px;left:50%;width:96px;height:26px;margin-left:-48px;background:rgba(225,163,38,.8);transform:rotate(3deg)}
 .recorte .ph{aspect-ratio:4/3.2;filter:sepia(1) contrast(.7) brightness(1.15) blur(2px);transition:filter 2.6s ease-out}
 .recorte.revelado .ph{filter:none}
-.recorte figcaption{margin-top:10px;font:400 16px var(--serif);display:flex;justify-content:space-between;gap:10px}
+.recorte figcaption{margin-top:10px;font:400 17px var(--serif);display:flex;justify-content:space-between;gap:10px}
 .recorte figcaption span{font:600 12px var(--sans);color:var(--suave);align-self:center}
-.chef blockquote{margin:30px 0 0;padding-left:0}
-.chef blockquote p{margin:0;font:400 clamp(24px,5vw,30px)/1.25 var(--serif);color:#F3D68E}
-.chef blockquote footer{margin-top:10px;font-size:14px;color:#B8C8EA}
-.chef .txt{font-size:18px;color:#DCE5F7;max-width:44ch;margin:20px 0 0}
-.equipa{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}
-.equipa span{border:1px solid rgba(247,244,236,.25);border-radius:999px;padding:7px 14px;font-size:14px;color:var(--cal)}
-.chef .az-fundo{position:absolute;right:-60px;top:-60px;width:240px;height:240px;opacity:.07;transform:rotate(12deg)}
-@media(min-width:960px){.chef .wrap{grid-template-columns:1fr 1fr;align-items:center;gap:80px}.recorte{justify-self:end}}
+.prato-chef{position:absolute;right:-14px;bottom:-34px;width:42%;aspect-ratio:1;border-radius:50%;background:#fff;padding:6px;box-shadow:0 22px 34px -16px rgba(0,0,0,.6);transform:rotate(8deg)}
+.prato-chef .ph{width:100%;height:100%;border-radius:50%}
+.chef .az-fundo{position:absolute;right:-70px;top:-70px;width:260px;height:260px;opacity:.07;transform:rotate(12deg)}
+@media(min-width:1000px){.chef .wrap{grid-template-columns:1.05fr .95fr;align-items:center;gap:88px}.dizem{grid-template-columns:1fr 1fr}}
 </style>
 <section class="chef" id="chef" aria-labelledby="t4">
   <svg class="az-fundo" aria-hidden="true"><use href="#flor"/></svg>
   <div class="wrap">
     <div class="revela">
       <h2 id="t4" data-i="chef.h2">O Compadre é o Sr. Carlos.</h2>
-      <p class="txt" data-i="chef.p">Cozinheiro e anfitrião. Na cozinha, o Alentejo e Angola. Na sala, a conversa de quem recebe em casa.</p>
-      <div class="equipa"><span data-i="chef.e1">Carlos, na cozinha</span><span data-i="chef.e2">Mane, a filha</span><span data-i="chef.e3">Ritinha, na sala</span></div>
-      <blockquote><p data-i="chef.q">“Um expert na arte de bem receber.”</p><footer data-i="chef.c">Sergio Vasconcelos, cliente, no Google</footer></blockquote>
+      <div class="bio">
+        <p data-i="chef.b1">Carlos Fortunato é o compadre que dá nome à casa. Cozinha e recebe, e faz as duas coisas com o mesmo cuidado: passa pelas mesas, conversa e faz cada cliente sentir-se em casa.</p>
+        <p data-i="chef.b2">Antes de Campanhã teve outro restaurante, o Campo Alegre, na zona com o mesmo nome. Quando mudou para a Rua do Freixo trouxe o nome consigo, e há quem ainda chame à casa Campo Alegre.</p>
+        <p data-i="chef.b3">Na cozinha estão o Alentejo e Angola, lado a lado. Na sala, poucas mesas, quadros nas paredes e livros que os clientes leem e até oferecem.</p>
+      </div>
+      <div class="linha-t">
+        <span class="pt"></span><div><small data-i="chef.t1a">Primeiro</small><strong data-i="chef.t1b">Campo Alegre, na zona do Campo Alegre</strong></div>
+        <span class="pt agora ult"></span><div><small data-i="chef.t2a">Hoje</small><strong data-i="chef.t2b">Compadre, Rua do Freixo, Campanhã</strong></div>
+      </div>
+      <div class="equipa"><span><i>C</i><span data-i="chef.e1">Carlos, na cozinha e na sala</span></span><span><i>M</i><span data-i="chef.e2">Mane, a filha</span></span><span><i>R</i><span data-i="chef.e3">Ritinha, na sala</span></span></div>
+      <div class="dizem">
+        <figure><blockquote data-i="chef.q1">“O Sr. Carlos é um expert na arte de bem receber.”</blockquote><figcaption><img src="https://lh3.googleusercontent.com/a-/ALV-UjUwPltjmild4n-I_wpVGf0366HtSzYXL9g4LCeKRb56w4l8c6hfMw=s120-c-k-no" alt="" loading="lazy" referrerpolicy="no-referrer"><span>Sergio Vasconcelos<small data-i="chef.qg">no Google</small></span></figcaption></figure>
+        <figure><blockquote data-i="chef.q2">“O Sr. Carlos é um genio da restauração e, agora com a Mane, sua filha, fazem um duo maravilha.”</blockquote><figcaption><img src="https://lh3.googleusercontent.com/a-/ALV-UjUf6owaSJ7TjFkMiB8CXZoB24LjRau8kWA13fwQ5FqiWE4_0wxE=s120-c-k-no" alt="" loading="lazy" referrerpolicy="no-referrer"><span>Sergio Rodrigues<small data-i="chef.qg">no Google</small></span></figcaption></figure>
+      </div>
     </div>
-    <figure class="recorte" id="recorte">
-      <div class="ph"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QyFOtwWqlbca0DiwrIGg-4hAHSdQAiEBrjTk1iWEbUNW38xpiqmaH4uGow3wRD4vpi6FXgQMa1H0MLUM7HFW1VXdxlpzJrhtJC26Lmobqho5hoxupMuMTrJOe3d9C-gArWbITv=w900-h900-k-no" alt="Carlos Fortunato sentado numa mesa do Compadre" loading="lazy"></div>
-      <figcaption><b data-i="chef.cap">Carlos Fortunato, no Compadre.</b><span>Campanhã, Porto</span></figcaption>
-    </figure>
+    <div class="fotos-chef">
+      <figure class="recorte" id="recorte">
+        <div class="ph"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QyFOtwWqlbca0DiwrIGg-4hAHSdQAiEBrjTk1iWEbUNW38xpiqmaH4uGow3wRD4vpi6FXgQMa1H0MLUM7HFW1VXdxlpzJrhtJC26Lmobqho5hoxupMuMTrJOe3d9C-gArWbITv=w900-h900-k-no" alt="Carlos Fortunato sentado numa mesa do Compadre" loading="lazy"></div>
+        <figcaption><b data-i="chef.cap">Carlos Fortunato, no Compadre.</b><span>Campanhã, Porto</span></figcaption>
+      </figure>
+      <div class="prato-chef" aria-hidden="true"><div class="ph"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9R4DJGqYf7ta_EP0-vcRBPzw1scWI-ktwNGPpXkTcs_Vs-YXJWafqcgRWPd6r0w90K3PDqXucDG4pS1r0df40HviH9j7emYr4XkY64z5m9Gh-4abcWcfnmIXtRR5FZlMVAl4VO9gUJYCYlm=w400-h400-k-no" alt="" loading="lazy"></div></div>
+    </div>
   </div>
 </section>
 
 <style>
-.visitas{padding:84px 0}
-.selo-g{display:inline-flex;align-items:center;gap:12px;margin-top:22px;background:var(--papel);border:1px solid var(--linha);border-radius:18px;padding:12px 16px}
-.selo-g svg{width:28px;height:28px;color:var(--azul)}
-.selo-g b{font:400 34px/1 var(--serif);color:var(--fundo)}
+.visitas{padding:88px 0}
+.selo-g{display:flex;align-items:center;gap:14px;margin-top:22px;background:var(--papel);border:1px solid var(--linha);border-radius:22px;padding:14px 16px;max-width:420px}
+.selo-g .g{width:42px;height:42px;border-radius:50%;background:#fff;display:grid;place-items:center;box-shadow:0 0 0 1px var(--linha)}
+.selo-g .g svg{width:24px;height:24px;color:var(--azul)}
+.selo-g b{font:400 38px/1 var(--serif);color:var(--fundo)}
 .selo-g small{display:block;font-size:13px;color:var(--suave)}
-.baralho{position:relative;height:350px;margin-top:30px;max-width:540px;touch-action:pan-y}
-.baralho .tras{position:absolute;inset:0;border-radius:22px}
+.barras-g{display:grid;gap:4px;margin-top:16px;max-width:420px}
+.barras-g div{display:grid;grid-template-columns:14px 1fr 40px;gap:8px;align-items:center;font-size:13px;color:var(--suave)}
+.barras-g span.b{height:8px;border-radius:8px;background:var(--cal2);overflow:hidden}
+.barras-g span.b i{display:block;height:100%;width:0;background:var(--ocre);border-radius:8px;transition:width 1.2s var(--mola)}
+.visitas .revela.in .barras-g span.b i{width:var(--w)}
+.baralho{position:relative;height:380px;margin-top:30px;max-width:560px;touch-action:pan-y}
+.baralho .tras{position:absolute;inset:0;border-radius:24px}
 .baralho .t1{background:#E3D9C3;transform:rotate(4deg) translate(6px,10px)}
 .baralho .t2{background:var(--cal2);transform:rotate(-2.5deg) translate(-4px,4px)}
-.cartao{position:absolute;inset:0;background:var(--papel);border:1px solid var(--linha);border-radius:22px;padding:24px;display:flex;flex-direction:column;box-shadow:0 22px 36px -24px rgba(18,51,107,.55);cursor:grab;user-select:none}
+.cartao{position:absolute;inset:0;background:var(--papel);border:1px solid var(--linha);border-radius:24px;padding:22px;display:flex;flex-direction:column;box-shadow:0 22px 36px -24px rgba(18,51,107,.55);cursor:grab;user-select:none}
 .cartao:active{cursor:grabbing}
 .cartao.entra{animation:entra .5s var(--mola) both}
 @keyframes entra{from{transform:translateX(90px) rotate(8deg);opacity:0}to{transform:none;opacity:1}}
-.cartao .cab{display:flex;justify-content:space-between;align-items:center}
-.cartao .lg{display:flex;align-items:center;gap:6px;font-size:12px;font-weight:700;color:var(--fundo);background:var(--cal2);border-radius:999px;padding:4px 10px 4px 6px}
-.cartao .lg .flag{width:18px;height:12px}
-.cartao blockquote{margin:16px 0 0;flex:1;font:400 20px/1.4 var(--serif);overflow:auto}
-.cartao .au{display:flex;align-items:center;gap:10px}
-.cartao .ini{width:38px;height:38px;border-radius:50%;background:var(--azul);color:#fff;display:grid;place-items:center;font:400 17px var(--serif)}
-.cartao .au b{display:block;font-size:15px}
+.cartao .au{display:flex;align-items:center;gap:12px}
+.cartao .au img,.cartao .au .ini{width:52px;height:52px;border-radius:50%;object-fit:cover;flex:none;background:var(--azul);color:#fff;display:grid;place-items:center;font:400 20px var(--serif);box-shadow:0 0 0 3px var(--papel),0 0 0 4px var(--linha)}
+.cartao .au b{display:block;font-size:16px}
 .cartao .au small{display:block;font-size:13px;color:var(--suave)}
+.cartao .au .gg{margin-left:auto;width:26px;height:26px;color:var(--azul);flex:none}
+.cartao .lin{display:flex;align-items:center;justify-content:space-between;margin-top:14px}
+.cartao .lin span.q{font-size:13px;color:var(--suave)}
+.cartao .lg{display:flex;align-items:center;gap:6px;font-size:12px;font-weight:700;color:var(--fundo);background:var(--cal2);border-radius:999px;padding:4px 10px 4px 5px}
+.cartao .lg .flag{width:18px;height:18px;border-radius:50%}
+.cartao blockquote{margin:12px 0 0;flex:1;font:400 19px/1.42 var(--serif);overflow:auto}
 .ctrl{display:flex;gap:10px;align-items:center;margin-top:24px;flex-wrap:wrap}
 .ctrl .r{width:52px;height:52px;border-radius:50%;border:1px solid var(--linha);background:var(--papel);display:grid;place-items:center;cursor:pointer;transition:transform .2s var(--mola)}
 .ctrl .r:active{transform:scale(.9)}
-.ctrl .tr{height:52px;padding:0 18px;border-radius:999px;border:1px solid var(--linha);background:var(--papel);font-weight:600;color:var(--fundo);cursor:pointer}
+.ctrl .tr{height:52px;padding:0 18px;border-radius:999px;border:1px solid var(--linha);background:var(--papel);font-weight:600;color:var(--fundo);cursor:pointer;display:flex;align-items:center;gap:8px}
 .pontos{display:flex;gap:6px;margin-left:auto}
-.pontos i{width:8px;height:8px;border-radius:50%;background:var(--linha);transition:background .2s,transform .2s}
-.pontos i.on{background:var(--ocre);transform:scale(1.3)}
-.visitas .links{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
-@media(min-width:960px){.visitas .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:64px;align-items:center}.baralho{margin-top:0}}
+.pontos button{width:34px;height:34px;padding:0;border-radius:50%;border:2px solid transparent;background:none;cursor:pointer;transition:border-color .2s,transform .2s}
+.pontos button img,.pontos button span{width:100%;height:100%;border-radius:50%;object-fit:cover;display:grid;place-items:center;background:var(--azul);color:#fff;font:400 13px var(--serif);opacity:.55;transition:opacity .2s}
+.pontos button[aria-current=true]{border-color:var(--ocre);transform:scale(1.1)}
+.pontos button[aria-current=true] img,.pontos button[aria-current=true] span{opacity:1}
+.visitas .links{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+@media(min-width:1000px){.visitas .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:64px;align-items:center}.baralho{margin-top:0}}
+@media(max-width:420px){.pontos{width:100%;margin-left:0;justify-content:center;order:5}}
 </style>
 <section class="visitas" id="visitas" aria-labelledby="t5">
   <div class="wrap">
     <div class="revela">
       <h2 id="t5" data-i="vis.h2">Livro de visitas</h2>
-      <p class="lead" data-i="vis.p">O que escrevem os clientes, nas línguas em que escreveram.</p>
-      <div class="selo-g"><svg aria-hidden="true"><use href="#i-g"/></svg><div><b>4,6</b></div><div><span class="estrelas" aria-hidden="true">★★★★★</span><small data-i="hero.nota">em 758 críticas no Google</small></div></div>
+      <p class="lead" data-i="vis.p">O que escrevem os clientes no Google, com nome e cara.</p>
+      <div class="selo-g"><span class="g"><svg aria-hidden="true"><use href="#i-g"/></svg></span><b>4,6</b><div><span class="estrelas" aria-hidden="true">★★★★★</span><small data-i="hero.nota">em 758 críticas no Google</small></div></div>
+      <div class="barras-g" aria-label="579 de 5 estrelas, 121 de 4, 29 de 3, 10 de 2, 19 de 1">
+        <div><span>5</span><span class="b"><i style="--w:76%"></i></span><span>579</span></div>
+        <div><span>4</span><span class="b"><i style="--w:16%"></i></span><span>121</span></div>
+        <div><span>3</span><span class="b"><i style="--w:4%"></i></span><span>29</span></div>
+        <div><span>2</span><span class="b"><i style="--w:1.3%"></i></span><span>10</span></div>
+        <div><span>1</span><span class="b"><i style="--w:2.5%"></i></span><span>19</span></div>
+      </div>
       <div class="links">
         <a class="btn b-azul" href="https://www.google.com/maps/place/Restaurante+Compadre/@41.1473148,-8.5876606,17z/data=!4m8!3m7!1s0xd24649169b6d947:0xf10ac399c922df43!8m2!3d41.1473148!4d-8.5876606!9m1!1b1" target="_blank" rel="noopener" data-i="vis.avaliar">Deixe a sua avaliação</a>
-        <a class="btn b-linha" href="https://www.google.com/maps/place/Restaurante+Compadre/@41.1473148,-8.5876606,17z/data=!4m6!3m5!1s0xd24649169b6d947:0xf10ac399c922df43!8m2!3d41.1473148!4d-8.5876606" target="_blank" rel="noopener" data-i="vis.todas">Ler todas</a>
+        <a class="btn b-linha" href="https://www.google.com/maps/place/Restaurante+Compadre/@41.1473148,-8.5876606,17z/data=!4m8!3m7!1s0xd24649169b6d947:0xf10ac399c922df43!8m2!3d41.1473148!4d-8.5876606!9m1!1b1" target="_blank" rel="noopener" data-i="vis.todas">Ler todas</a>
       </div>
     </div>
     <div>
@@ -374,7 +485,7 @@ h2{font-size:clamp(36px,8vw,56px);letter-spacing:-.01em}
         <button class="r" type="button" id="ant" aria-label="Anterior"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#12336B" stroke-width="2" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
         <button class="r" type="button" id="seg" aria-label="Seguinte"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#12336B" stroke-width="2" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
         <button class="tr" type="button" id="trad" hidden></button>
-        <span class="pontos" id="pontos" aria-hidden="true"></span>
+        <span class="pontos" id="pontos"></span>
       </div>
     </div>
   </div>
@@ -510,21 +621,55 @@ h2{font-size:clamp(36px,8vw,56px);letter-spacing:-.01em}
 <section class="chegar" id="chegar" aria-labelledby="t8">
   <div class="wrap">
     <div class="mapa-w revela">
-      <svg class="mapa" viewBox="0 0 358 270" role="img" aria-label="Mapa: da estação de Campanhã ao Compadre pela Rua da Estação">
-        <path d="M-10 48 L240 60" stroke="#FBF9F3" stroke-width="12" stroke-linecap="round"/>
-        <path d="M-10 196 C90 186 200 200 370 222" stroke="#FBF9F3" stroke-width="16" stroke-linecap="round" fill="none"/>
-        <path d="M112 182 L246 84" stroke="#FBF9F3" stroke-width="12" stroke-linecap="round"/>
-        <path d="M60 280 L96 186" stroke="#FBF9F3" stroke-width="10" stroke-linecap="round"/>
-        <path d="M268 -10 L338 280 M282 -10 L352 280" stroke="#1D4FA0" stroke-width="1.5"/>
-        <path d="M275 -10 L345 280" stroke="#1D4FA0" stroke-width="7" stroke-dasharray="1.5 7" opacity=".55"/>
-        <rect x="236" y="66" width="80" height="34" rx="6" fill="#12336B"/>
-        <text x="276" y="88" text-anchor="middle" font-family="Instrument Sans,sans-serif" font-size="12" font-weight="600" fill="#F7F4EC">Estação</text>
-        <text x="250" y="122" font-family="Instrument Sans,sans-serif" font-size="11" fill="#5B574F">Campanhã</text>
-        <text x="18" y="38" font-family="Instrument Sans,sans-serif" font-size="10" fill="#7A7262">R. de Pinto Bessa</text>
-        <text x="196" y="228" font-family="Instrument Sans,sans-serif" font-size="10" fill="#7A7262" transform="rotate(7 196 228)">R. do Freixo</text>
-        <text x="150" y="126" font-family="Instrument Sans,sans-serif" font-size="10" fill="#7A7262" transform="rotate(-36 150 126)">R. da Estação</text>
-        <path d="M246 98 L118 178" stroke="#C88A12" stroke-width="4" stroke-linecap="round" fill="none" stroke-dasharray="6 8"><animate attributeName="stroke-dashoffset" from="42" to="0" dur="1.2s" repeatCount="indefinite"/></path>
-        <g transform="translate(92 152)"><rect width="40" height="40" rx="5" fill="#FBF9F3" stroke="#12336B" stroke-width="2.5"/><use href="#flor" x="4" y="4" width="32" height="32"/><rect x="-14" y="48" width="68" height="24" rx="12" fill="#12336B"/><text x="20" y="64" text-anchor="middle" font-family="Young Serif,Georgia,serif" font-size="13" fill="#F7F4EC">Compadre</text></g>
+      <svg class="mapa" viewBox="0 0 400 270" role="img" aria-label="Mapa: da estação de Campanhã ao Compadre, cerca de 3 minutos a pé pela Rua da Estação. Perto ficam o metro Campanhã, o metro Heroísmo, o Terminal Intermodal e a Moagem Ceres.">
+        <defs>
+          <pattern id="trav" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(-10)"><rect width="6" height="6" fill="#DCD3BF"/><rect x="0" y="2.4" width="6" height="1.2" fill="#C7BCA4"/></pattern>
+          <filter id="somb" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="2" stdDeviation="2.5" flood-color="#12336B" flood-opacity=".3"/></filter>
+        </defs>
+        <rect width="400" height="270" fill="#F1ECE0"/>
+        <g fill="#E8E1D1">
+          <rect x="20" y="60" width="70" height="40" rx="5" transform="rotate(17 55 80)"/><rect x="110" y="88" width="80" height="40" rx="5" transform="rotate(17 150 108)"/><rect x="40" y="150" width="90" height="34" rx="5" transform="rotate(-12 85 167)"/><rect x="150" y="150" width="60" height="38" rx="5" transform="rotate(-30 180 169)"/><rect x="195" y="20" width="50" height="60" rx="5"/><rect x="215" y="160" width="40" height="30" rx="5" transform="rotate(-48 235 175)"/><rect x="320" y="160" width="60" height="50" rx="5"/><rect x="40" y="215" width="110" height="34" rx="5" transform="rotate(-12 95 232)"/><rect x="250" y="245" width="80" height="30" rx="5" transform="rotate(14 290 260)"/>
+        </g>
+        <path d="M330 -5 L284 275" stroke="url(#trav)" stroke-width="34"/>
+        <path d="M318 -5 L272 275 M342 -5 L296 275" stroke="#1D4FA0" stroke-width="1.2" opacity=".7"/>
+        <g fill="none" stroke-linecap="round">
+          <path d="M-10 42 L282 132" stroke="#D8CFBB" stroke-width="11"/><path d="M-10 42 L282 132" stroke="#FFFFFF" stroke-width="8.5"/>
+          <path d="M-10 256 L195 211 L300 237 L410 292" stroke="#D8CFBB" stroke-width="14"/><path d="M-10 256 L195 211 L300 237 L410 292" stroke="#FFFFFF" stroke-width="11"/>
+          <path d="M222 212 L285 140" stroke="#D8CFBB" stroke-width="11"/><path d="M222 212 L285 140" stroke="#FFFFFF" stroke-width="8.5"/>
+          <path d="M262 60 L252 130" stroke="#D8CFBB" stroke-width="8"/><path d="M262 60 L252 130" stroke="#FFFFFF" stroke-width="6"/>
+          <path d="M262 240 L244 280" stroke="#D8CFBB" stroke-width="8"/><path d="M262 240 L244 280" stroke="#FFFFFF" stroke-width="6"/>
+        </g>
+        <g font-family="Instrument Sans,sans-serif" font-size="8.5" fill="#857C6B" font-weight="500">
+          <text transform="translate(60 66) rotate(17.5)">R. de Pinto Bessa</text>
+          <text transform="translate(70 236) rotate(-12.4)">R. do Heroísmo</text>
+          <text transform="translate(232 232) rotate(14)">R. do Freixo</text>
+          <text transform="translate(238 190) rotate(-48.8)">R. da Estação</text>
+          <text transform="translate(236 101) rotate(-82)">R. Justino Teixeira</text>
+        </g>
+        <path d="M276 152 L226 206" stroke="#C88A12" stroke-width="3.5" stroke-linecap="round" fill="none" stroke-dasharray="5 6"><animate attributeName="stroke-dashoffset" from="33" to="0" dur="1.1s" repeatCount="indefinite"/></path>
+        <g filter="url(#somb)">
+          <rect x="258" y="124" width="54" height="26" rx="7" fill="#12336B"/>
+          <g transform="translate(264 129)" fill="#F7F4EC"><rect x="0" y="0" width="12" height="11" rx="2.5"/><rect x="2" y="2" width="8" height="4" rx="1" fill="#12336B"/><path d="M2 13l-1.5 3M10 13l1.5 3" stroke="#F7F4EC" stroke-width="1.3"/></g>
+          <text x="281" y="141" font-family="Instrument Sans,sans-serif" font-size="9" font-weight="700" fill="#F7F4EC">CP</text>
+        </g>
+        <text x="314" y="120" font-family="Instrument Sans,sans-serif" font-size="9.5" font-weight="700" fill="#12336B" text-anchor="start">Estação de</text>
+        <text x="314" y="131" font-family="Instrument Sans,sans-serif" font-size="9.5" font-weight="700" fill="#12336B">Campanhã</text>
+        <g filter="url(#somb)"><circle cx="265" cy="48" r="10" fill="#1D4FA0"/><text x="265" y="52" text-anchor="middle" font-family="Instrument Sans,sans-serif" font-size="11" font-weight="700" fill="#fff">M</text></g>
+        <text x="279" y="44" font-family="Instrument Sans,sans-serif" font-size="8.5" font-weight="600" fill="#12336B">Metro</text><text x="279" y="54" font-family="Instrument Sans,sans-serif" font-size="8.5" font-weight="600" fill="#12336B">Campanhã</text>
+        <g filter="url(#somb)"><circle cx="20" cy="226" r="10" fill="#1D4FA0"/><text x="20" y="230" text-anchor="middle" font-family="Instrument Sans,sans-serif" font-size="11" font-weight="700" fill="#fff">M</text></g>
+        <text x="8" y="208" font-family="Instrument Sans,sans-serif" font-size="8.5" font-weight="600" fill="#12336B">Metro Heroísmo</text>
+        <g filter="url(#somb)"><rect x="350" y="10" width="22" height="22" rx="6" fill="#12336B"/><g transform="translate(355 15)" fill="none" stroke="#F7F4EC" stroke-width="1.4"><rect x="0" y="0" width="12" height="10" rx="2"/><path d="M0 6h12M3 12v1.5M9 12v1.5"/></g></g>
+        <text x="346" y="20" text-anchor="end" font-family="Instrument Sans,sans-serif" font-size="8.5" font-weight="600" fill="#12336B">Terminal</text><text x="346" y="30" text-anchor="end" font-family="Instrument Sans,sans-serif" font-size="8.5" font-weight="600" fill="#12336B">Intermodal</text>
+        <g transform="translate(354 172)"><path d="M0 14V5l5 3V5l5 3V0h4v14Z" fill="#B7AD98"/><text x="7" y="25" text-anchor="middle" font-family="Instrument Sans,sans-serif" font-size="8" font-weight="600" fill="#857C6B">Moagem Ceres</text></g>
+        <g transform="translate(250 168)" filter="url(#somb)"><rect x="-22" y="-9" width="44" height="18" rx="9" fill="#E1A326"/><text x="0" y="3.5" text-anchor="middle" font-family="Instrument Sans,sans-serif" font-size="8.5" font-weight="700" fill="#1C1A17">3 min a pé</text></g>
+        <g transform="translate(207 219)">
+          <circle r="18" fill="#1D4FA0" opacity=".18"><animate attributeName="r" values="14;30;14" dur="2.4s" repeatCount="indefinite"/><animate attributeName="opacity" values=".3;0;.3" dur="2.4s" repeatCount="indefinite"/></circle>
+          <g filter="url(#somb)"><rect x="-17" y="-17" width="34" height="34" rx="6" fill="#FBF9F3" stroke="#12336B" stroke-width="2.4"/><use href="#flor" x="-13" y="-13" width="26" height="26"/></g>
+          <g filter="url(#somb)"><rect x="-30" y="21" width="60" height="19" rx="9.5" fill="#12336B"/><text x="0" y="34.5" text-anchor="middle" font-family="Young Serif,Georgia,serif" font-size="11" fill="#F7F4EC">Compadre</text></g>
+        </g>
+        <g transform="translate(22 22)"><circle r="12" fill="#FBF9F3" stroke="#DDD4C0"/><path d="M0 -8L4 3H-4Z" fill="#12336B"/><text y="9.5" text-anchor="middle" font-family="Instrument Sans,sans-serif" font-size="6.5" font-weight="700" fill="#12336B">N</text></g>
+        <g transform="translate(12 258)" font-family="Instrument Sans,sans-serif" font-size="7.5" fill="#857C6B"><path d="M0 0h56" stroke="#857C6B" stroke-width="1.5"/><path d="M0 -3v6M56 -3v6" stroke="#857C6B" stroke-width="1.2"/><text x="62" y="3">100 m</text></g>
+        <g transform="translate(30 130)" filter="url(#somb)"><rect x="-22" y="-10" width="86" height="20" rx="10" fill="#FBF9F3"/><text x="21" y="3.5" text-anchor="middle" font-family="Instrument Sans,sans-serif" font-size="8.5" font-weight="600" fill="#12336B" data-i="m.baixa">← Baixa do Porto</text></g>
       </svg>
       <a class="btn b-azul" href="https://www.google.com/maps/dir/?api=1&destination=41.1473148,-8.5876606&travelmode=walking" target="_blank" rel="noopener"><svg width="18" height="18" aria-hidden="true"><use href="#i-pin"/></svg><span data-i="ch.btn">Abrir trajeto</span></a>
     </div>
@@ -587,113 +732,170 @@ footer.rod .base{margin-top:40px;padding-top:20px;border-top:1px solid rgba(247,
 
 <script>
 {
-const FOTOS={"muamba": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9R4DJGqYf7ta_EP0-vcRBPzw1scWI-ktwNGPpXkTcs_Vs-YXJWafqcgRWPd6r0w90K3PDqXucDG4pS1r0df40HviH9j7emYr4XkY64z5m9Gh-4abcWcfnmIXtRR5FZlMVAl4VO9gUJYCYlm", "polvo": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9T2_0VIemUmmGqzGgBwbUJJWrpK3WtrrOMtx0dx3paGc-yzzZSv56UQbkBsPb4kvaX-jj-mpZULovzEl2o0aMw2fJB4bt7SprG_L7E7q4-IU6-2LbTeCtoerQEWr7XuK_v6yvZz", "porco-alentejana": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9R91EtEnoHJ0cKQ-agSFNKH_jxTqQyGEqaiz4VGajNA2flI44Di7vSkWX4WqXzPM7xx5QX6GW-EUjt3xiWkWg7Wz-5atr_pA4VgGsdtcOpVXKFOy2QLe-AvswulrURndJXXRM9X", "caril": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SncEP7yTwIEXmqp7VLU2r62HUbcIH3gI_gkV7HYG2MEXba4u1Ky2uesLx0V-YCK4vnj6UZvZCG5_gQN2lRR-qJG1fJ3J1KwgGOA7QYlYqajTfFRtSOvAA2dO-bL7fHSqzcQnOdNWj5jj4", "arroz-pescada": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Rt8iYz5CK5b3hDIpSNU4YGVIk2GfWYROwHe9F1SqWi0VKQF59zQHe9nLVxOcAwtpfBstfJOPtEFQNEeSIF12NhzghTzOC9j89gLMaOeRc1BA8N8L73_OLgMelU_u2DCwhcjOl9N8r0oPkJ", "cachupa": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QxZusyPnSTxsRS-9jHqNFseuqQ7uWQPU4M8J9o8iAHSsCmuCD1KG3yQY1jw7sQZ6QwyYmUExsFSNdOSAdjgCFgXbbbqfe4Ys8Bm-Go8m-ITTmNF0uzNi4lgyKhvTaH3kv2TkM7Yg", "pataniscas": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9S2d9fA0inl1QpSvzQbDIG9-luAKDVpYkihDg06eTIRSQkot5AWxULmuDxqRkWBAlAD8vGbhE55tA_r_2LGm0DE4-WomtSi8FvYwEtdv9IDHaaPPsIWsSXh1MkgzthXLyy0deQ", "bacalhau": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RDChmPlIOMMy7rF7by8HaDmpq7JSHtfABYz-ZCCfTAe1CqBcgEmI6xbL0TmE22hOmyJHyNHKbEcLkF5out7lNGMr3kYla6iPjOrMKVUM_oluYA66WUbeoMHfpkT4eur7vl3YVjQA", "sericaia": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9R5ZdasY2wFFVZ5lQ64zrrFssvfOqlYJhuKfm2DZS7kFXmDIW3p9Jh5h9bzBRv3aAuyq53o3RTaGjEFn-5gBNH7gJlm8IMsu7FHtFvZH0tzsWxR-2C_ZCnPdSlPJd9T9B5rkASIs4q1MpE"};
+const FOTOS={"sala": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9S7pOtSpCeS93RVPv7otYORUvbd6wap5zFT52cAlujEkc0e8JnNFPyWJDpE4CDIMj_ZEGavvS9YulSo-945GrAjl8CcXHT_9TtVZyKnvM3QZIowTnaBw_jqbw7rq8QAj_nRqbGC", "sala-laranja": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QhjPmyRRBaGLcRcwQ5OOY2Pyg6J2AwSXTJ9o9RCzk23i-jxgPPXfNwXGR9bZb-4zjFC4vJmT0KjffcmDbJebLTUQWhkRjwaNwfpO_QtNhKbugcg88HAgdqXmIH7ZqPwX8tckwH", "carlos": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QyFOtwWqlbca0DiwrIGg-4hAHSdQAiEBrjTk1iWEbUNW38xpiqmaH4uGow3wRD4vpi6FXgQMa1H0MLUM7HFW1VXdxlpzJrhtJC26Lmobqho5hoxupMuMTrJOe3d9C-gArWbITv", "cuca": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TcOeCER2lytSmUifOQCicIFLYDCxUMHZ8K6TE5RaqaWH96fB7cDuJvGM4yxlg97g6Icy8BxnLVJ8Se0S6sHQ6ikHbpLRBkuwxGHfw8---aTlWFc2CWf4nMXtxvlMUBXonbYPvmbQ", "muamba": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9R4DJGqYf7ta_EP0-vcRBPzw1scWI-ktwNGPpXkTcs_Vs-YXJWafqcgRWPd6r0w90K3PDqXucDG4pS1r0df40HviH9j7emYr4XkY64z5m9Gh-4abcWcfnmIXtRR5FZlMVAl4VO9gUJYCYlm", "polvo": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9T2_0VIemUmmGqzGgBwbUJJWrpK3WtrrOMtx0dx3paGc-yzzZSv56UQbkBsPb4kvaX-jj-mpZULovzEl2o0aMw2fJB4bt7SprG_L7E7q4-IU6-2LbTeCtoerQEWr7XuK_v6yvZz", "porco-alentejana": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9R91EtEnoHJ0cKQ-agSFNKH_jxTqQyGEqaiz4VGajNA2flI44Di7vSkWX4WqXzPM7xx5QX6GW-EUjt3xiWkWg7Wz-5atr_pA4VgGsdtcOpVXKFOy2QLe-AvswulrURndJXXRM9X", "caril": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SncEP7yTwIEXmqp7VLU2r62HUbcIH3gI_gkV7HYG2MEXba4u1Ky2uesLx0V-YCK4vnj6UZvZCG5_gQN2lRR-qJG1fJ3J1KwgGOA7QYlYqajTfFRtSOvAA2dO-bL7fHSqzcQnOdNWj5jj4", "arroz-pescada": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Rt8iYz5CK5b3hDIpSNU4YGVIk2GfWYROwHe9F1SqWi0VKQF59zQHe9nLVxOcAwtpfBstfJOPtEFQNEeSIF12NhzghTzOC9j89gLMaOeRc1BA8N8L73_OLgMelU_u2DCwhcjOl9N8r0oPkJ", "cachupa": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QxZusyPnSTxsRS-9jHqNFseuqQ7uWQPU4M8J9o8iAHSsCmuCD1KG3yQY1jw7sQZ6QwyYmUExsFSNdOSAdjgCFgXbbbqfe4Ys8Bm-Go8m-ITTmNF0uzNi4lgyKhvTaH3kv2TkM7Yg", "pataniscas": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9S2d9fA0inl1QpSvzQbDIG9-luAKDVpYkihDg06eTIRSQkot5AWxULmuDxqRkWBAlAD8vGbhE55tA_r_2LGm0DE4-WomtSi8FvYwEtdv9IDHaaPPsIWsSXh1MkgzthXLyy0deQ", "bacalhau": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RDChmPlIOMMy7rF7by8HaDmpq7JSHtfABYz-ZCCfTAe1CqBcgEmI6xbL0TmE22hOmyJHyNHKbEcLkF5out7lNGMr3kYla6iPjOrMKVUM_oluYA66WUbeoMHfpkT4eur7vl3YVjQA", "sericaia": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9R5ZdasY2wFFVZ5lQ64zrrFssvfOqlYJhuKfm2DZS7kFXmDIW3p9Jh5h9bzBRv3aAuyq53o3RTaGjEFn-5gBNH7gJlm8IMsu7FHtFvZH0tzsWxR-2C_ZCnPdSlPJd9T9B5rkASIs4q1MpE"};
+const AV=["https://lh3.googleusercontent.com/a-/ALV-UjUwPltjmild4n-I_wpVGf0366HtSzYXL9g4LCeKRb56w4l8c6hfMw", "https://lh3.googleusercontent.com/a-/ALV-UjUf6owaSJ7TjFkMiB8CXZoB24LjRau8kWA13fwQ5FqiWE4_0wxE", "https://lh3.googleusercontent.com/a-/ALV-UjXb42dizJSVZXVp_yvfaED5Vix6KJsor8pzbjOvcsDKn9aJ9H98", "https://lh3.googleusercontent.com/a-/ALV-UjUSV8ljqcH2uHn_bN3dZmWiaJRrBFvp0lOAAAfXITX3wc8AcGc", "https://lh3.googleusercontent.com/a-/ALV-UjWpA_RmbCAyUGVNaMJjD58ndVMYUzciTBDAl9zikohG23W9CzgS", "https://lh3.googleusercontent.com/a-/ALV-UjVcMPqyB_JRvwkTx7DQIPCfdxDNjhwIYUuc0UVteyS-5KSt-SA7"];
 const foto=(k,w)=>FOTOS[k]?FOTOS[k]+'=w'+w+'-h'+w+'-k-no':'';
+const avatar=i=>AV[i]?AV[i]+'=s120-c-k-no':'';
 const T={
 pt:{'marca.sub':'antigo Campo Alegre, Porto','nav.carta':'A carta','nav.casa':'A casa','nav.visitas':'Críticas','nav.chegar':'Como chegar','nav.reserva':'Reserva','cta.reservar':'Reservar mesa','cta.ligar':'Ligar','cta.carta':'Ver a carta','hero.h1':'Alentejo, Angola e o Porto na mesma mesa.','hero.sub':'Cozinha de tacho do Sr. Carlos Fortunato, numa sala pequena em Campanhã.','hero.nota':'em 758 críticas no Google','hero.estrela':'A estrela: muamba','rota.h2':'Três cozinhas, uma só casa.','rota.p':'No Compadre cruzam-se o Porto, o Alentejo, Angola e Cabo Verde. Cada paragem tem o seu prato.','rota.porto':'Polvo à lagareiro e pataniscas, à moda do Norte.','rota.aqui':'É aqui, em Campanhã','rota.alentejo':'Carne de porco à alentejana e sericaia cozida no barro.','rota.angola':'A muamba de galinha, a estrela da casa, e o caril. Com uma Cuca bem fresca.','rota.cv':'Cachupa, em lume brando.','carta.h2':'A carta','carta.p':'Escolha um azulejo. O prato está do outro lado.','carta.selo':'Hoje','carta.hoje':'na cozinha','carta.nota':'A carta muda com a estação. Pergunte pelo prato do dia ao reservar.','carta.leve':'Carta para enviar','f.todos':'Todos','f.norte':'Norte','f.alentejo':'Alentejo','f.africa':'Angola e Cabo Verde','f.doces':'Sobremesas','o.norte':'Norte','o.alentejo':'Alentejo','o.africa':'Angola e Cabo Verde','o.doces':'Sobremesa','az.ver':'toque para ver o prato','chef.h2':'O Compadre é o Sr. Carlos.','chef.p':'Cozinheiro e anfitrião. Na cozinha, o Alentejo e Angola. Na sala, a conversa de quem recebe em casa.','chef.e1':'Carlos, na cozinha','chef.e2':'Mane, a filha','chef.e3':'Ritinha, na sala','chef.q':'“Um expert na arte de bem receber.”','chef.c':'Sergio Vasconcelos, cliente, no Google','chef.cap':'Carlos Fortunato, no Compadre.','vis.h2':'Livro de visitas','vis.p':'O que escrevem os clientes, nas línguas em que escreveram.','vis.avaliar':'Deixe a sua avaliação','vis.todas':'Ler todas','vis.trad':'Traduzir','vis.orig':'Ver original','sala.h2':'A sala','sala.p':'Poucas mesas, quadros nas paredes e vinho bem escolhido. Por isso, reserve.','g.1':'A sala laranja','g.2':'Mesa posta para petiscar','g.3':'A janela dos vidros quadrados','g.4':'Vinhos do Douro e do Alentejo','g.5':'Cuca, a cerveja de Angola','g.6':'A garrafeira','g.7':'Mesas junto à parede','bil.h2':'O seu bilhete para jantar','bil.p':'Escolha e valide. A mensagem segue pelo WhatsApp, já escrita.','bil.tel':'Prefere ligar?','bil.rs':'3 minutos a pé','bil.pessoas':'Pessoas','bil.dia':'Dia','bil.hora':'Hora','bil.almoco':'Almoço','bil.jantar':'Jantar','bil.validar':'Validar bilhete','bil.abrir':'Enviar pelo WhatsApp','bil.validado':'Validado','bil.resumo':'Mesa para {n}','bil.quando':'{d}, às {h}','bil.pronta':'A mensagem que vai seguir','bil.hoje':'Hoje','bil.amanha':'Amanhã','ch.h2':'Como chegar','ch.p':'Cerca de 3 minutos a pé da estação de Campanhã.','ch.btn':'Abrir trajeto','ch.tel':'Telefone e WhatsApp','h.seg':'Segunda','h.tersab':'Terça a sábado','h.dom':'Domingo','h.fechado':'Fechado','h.hoje':'hoje','p.aberto':'Aberto','p.fecha':'a cozinha fecha às {h}','p.fechado':'Fechado','p.abreHoje':'abre hoje às {h}','p.abre':'abre {d} às {h}','rod.frase':'Alentejo, Angola e o Porto na mesma mesa, desde Campanhã.','rod.visite':'Visite','rod.siga':'Contactos','rod.lingua':'Língua','rodape':'Página criada por Tavin Digital','toast':'Português'},
 en:{'marca.sub':'formerly Campo Alegre, Porto','nav.carta':'Menu','nav.casa':'The house','nav.visitas':'Reviews','nav.chegar':'Getting here','nav.reserva':'Booking','cta.reservar':'Book a table','cta.ligar':'Call','cta.carta':'See the menu','hero.h1':'Alentejo, Angola and Porto at one table.','hero.sub':'Slow-cooked home food by chef Carlos Fortunato, in a small dining room in Campanhã.','hero.nota':'from 758 Google reviews','hero.estrela':'The star: muamba','rota.h2':'Three kitchens, one house.','rota.p':'At Compadre, Porto, the Alentejo, Angola and Cape Verde meet. Every stop has its dish.','rota.porto':'Roast octopus and salt cod fritters, northern style.','rota.aqui':'Right here, in Campanhã','rota.alentejo':'Alentejo pork with clams, and sericaia baked in clay.','rota.angola':'Chicken muamba, the star of the house, and the curry. With an ice-cold Cuca.','rota.cv':'Cachupa, slow-cooked.','carta.h2':'The menu','carta.p':'Pick a tile. The dish is on the other side.','carta.selo':'Today','carta.hoje':'in the kitchen','carta.nota':'The menu changes with the seasons. Ask for the dish of the day when you book.','carta.leve':'Menu to share','f.todos':'All','f.norte':'Northern Portugal','f.alentejo':'Alentejo','f.africa':'Angola and Cape Verde','f.doces':'Desserts','o.norte':'Northern Portugal','o.alentejo':'Alentejo','o.africa':'Angola and Cape Verde','o.doces':'Dessert','az.ver':'tap to see the dish','chef.h2':'Compadre is Mr. Carlos.','chef.p':'Cook and host. In the kitchen, the Alentejo and Angola. In the room, the warmth of being welcomed at home.','chef.e1':'Carlos, in the kitchen','chef.e2':'Mane, his daughter','chef.e3':'Ritinha, in the room','chef.q':'“An expert in the art of making people welcome.”','chef.c':'Sergio Vasconcelos, guest, on Google','chef.cap':'Carlos Fortunato, at Compadre.','vis.h2':'Guest book','vis.p':'What guests write, in the languages they wrote in.','vis.avaliar':'Leave a review','vis.todas':'Read them all','vis.trad':'Translate','vis.orig':'See original','sala.h2':'The room','sala.p':'Few tables, paintings on the walls and well-chosen wine. So book ahead.','g.1':'The orange room','g.2':'A table set for sharing','g.3':'The window of square panes','g.4':'Wines from the Douro and the Alentejo','g.5':'Cuca, the beer from Angola','g.6':'The wine cellar','g.7':'Tables by the wall','bil.h2':'Your ticket to dinner','bil.p':'Choose and punch it. The message goes out by WhatsApp, already written.','bil.tel':'Rather call?','bil.rs':'3 minutes on foot','bil.pessoas':'Guests','bil.dia':'Day','bil.hora':'Time','bil.almoco':'Lunch','bil.jantar':'Dinner','bil.validar':'Punch my ticket','bil.abrir':'Send on WhatsApp','bil.validado':'Punched','bil.resumo':'Table for {n}','bil.quando':'{d}, at {h}','bil.pronta':'The message that will be sent','bil.hoje':'Today','bil.amanha':'Tomorrow','ch.h2':'Getting here','ch.p':'About 3 minutes on foot from Campanhã station.','ch.btn':'Open route','ch.tel':'Phone and WhatsApp','h.seg':'Monday','h.tersab':'Tuesday to Saturday','h.dom':'Sunday','h.fechado':'Closed','h.hoje':'today','p.aberto':'Open','p.fecha':'kitchen closes at {h}','p.fechado':'Closed','p.abreHoje':'opens today at {h}','p.abre':'opens {d} at {h}','rod.frase':'Alentejo, Angola and Porto at one table, in Campanhã.','rod.visite':'Visit','rod.siga':'Contact','rod.lingua':'Language','rodape':'Website by Tavin Digital','toast':'English'},
 fr:{'marca.sub':'anciennement Campo Alegre, Porto','nav.carta':'La carte','nav.casa':'La maison','nav.visitas':'Avis','nav.chegar':'Venir','nav.reserva':'Réservation','cta.reservar':'Réserver une table','cta.ligar':'Appeler','cta.carta':'Voir la carte','hero.h1':"L'Alentejo, l'Angola et Porto à la même table.",'hero.sub':'La cuisine mijotée du chef Carlos Fortunato, dans une petite salle à Campanhã.','hero.nota':'sur 758 avis Google','hero.estrela':'La vedette : muamba','rota.h2':'Trois cuisines, une seule maison.','rota.p':"Au Compadre se croisent Porto, l'Alentejo, l'Angola et le Cap-Vert. Chaque étape a son plat.",'rota.porto':'Poulpe rôti et beignets de morue, à la mode du Nord.','rota.aqui':"C'est ici, à Campanhã",'rota.alentejo':"Porc aux palourdes de l'Alentejo et sericaia cuite dans l'argile.",'rota.angola':'La muamba de poulet, la vedette de la maison, et le curry. Avec une Cuca bien fraîche.','rota.cv':'La cachupa, mijotée longuement.','carta.h2':'La carte','carta.p':"Choisissez un azulejo. Le plat est de l'autre côté.",'carta.selo':"Aujourd'hui",'carta.hoje':'en cuisine','carta.nota':'La carte change avec les saisons. Demandez le plat du jour en réservant.','carta.leve':'Carte à partager','f.todos':'Tout','f.norte':'Nord du Portugal','f.alentejo':'Alentejo','f.africa':'Angola et Cap-Vert','f.doces':'Desserts','o.norte':'Nord du Portugal','o.alentejo':'Alentejo','o.africa':'Angola et Cap-Vert','o.doces':'Dessert','az.ver':'touchez pour voir le plat','chef.h2':'Le Compadre, c’est M. Carlos.','chef.p':"Cuisinier et hôte. En cuisine, l'Alentejo et l'Angola. En salle, l'accueil de quelqu'un qui reçoit chez lui.",'chef.e1':'Carlos, en cuisine','chef.e2':'Mane, sa fille','chef.e3':'Ritinha, en salle','chef.q':'« Un expert dans l’art de bien recevoir. »','chef.c':'Sergio Vasconcelos, client, sur Google','chef.cap':'Carlos Fortunato, au Compadre.','vis.h2':"Livre d'or",'vis.p':"Ce qu'écrivent les clients, dans leur propre langue.",'vis.avaliar':'Laisser un avis','vis.todas':'Tout lire','vis.trad':'Traduire','vis.orig':"Voir l'original",'sala.h2':'La salle','sala.p':'Peu de tables, des tableaux aux murs et du vin bien choisi. Pensez à réserver.','g.1':'La salle orange','g.2':'Une table à partager','g.3':'La fenêtre aux carreaux','g.4':"Vins du Douro et de l'Alentejo",'g.5':"Cuca, la bière d'Angola",'g.6':'La cave','g.7':'Tables le long du mur','bil.h2':'Votre billet pour le dîner','bil.p':'Choisissez et compostez. Le message part par WhatsApp, déjà rédigé.','bil.tel':'Vous préférez appeler ?','bil.rs':'3 minutes à pied','bil.pessoas':'Personnes','bil.dia':'Jour','bil.hora':'Heure','bil.almoco':'Déjeuner','bil.jantar':'Dîner','bil.validar':'Composter le billet','bil.abrir':'Envoyer par WhatsApp','bil.validado':'Composté','bil.resumo':'Table pour {n}','bil.quando':'{d}, à {h}','bil.pronta':'Le message qui sera envoyé','bil.hoje':"Aujourd'hui",'bil.amanha':'Demain','ch.h2':'Venir','ch.p':'À environ 3 minutes à pied de la gare de Campanhã.','ch.btn':"Ouvrir l'itinéraire",'ch.tel':'Téléphone et WhatsApp','h.seg':'Lundi','h.tersab':'Du mardi au samedi','h.dom':'Dimanche','h.fechado':'Fermé','h.hoje':"aujourd'hui",'p.aberto':'Ouvert','p.fecha':'la cuisine ferme à {h}','p.fechado':'Fermé','p.abreHoje':"ouvre aujourd'hui à {h}",'p.abre':'ouvre {d} à {h}','rod.frase':"L'Alentejo, l'Angola et Porto à la même table, à Campanhã.",'rod.visite':'Visiter','rod.siga':'Contact','rod.lingua':'Langue','rodape':'Site créé par Tavin Digital','toast':'Français'},
 de:{'marca.sub':'früher Campo Alegre, Porto','nav.carta':'Speisekarte','nav.casa':'Das Haus','nav.visitas':'Bewertungen','nav.chegar':'Anfahrt','nav.reserva':'Reservierung','cta.reservar':'Tisch reservieren','cta.ligar':'Anrufen','cta.carta':'Zur Speisekarte','hero.h1':'Alentejo, Angola und Porto an einem Tisch.','hero.sub':'Hausmannskost von Chef Carlos Fortunato, in einem kleinen Lokal in Campanhã.','hero.nota':'aus 758 Google-Bewertungen','hero.estrela':'Der Star: Muamba','rota.h2':'Drei Küchen, ein Haus.','rota.p':'Im Compadre treffen sich Porto, der Alentejo, Angola und Kap Verde. Jede Station hat ihr Gericht.','rota.porto':'Ofen-Oktopus und Stockfisch-Küchlein, nach Art des Nordens.','rota.aqui':'Genau hier, in Campanhã','rota.alentejo':'Schweinefleisch mit Muscheln aus dem Alentejo und Sericaia aus dem Tontopf.','rota.angola':'Hähnchen-Muamba, der Star des Hauses, und das Curry. Mit einer eiskalten Cuca.','rota.cv':'Cachupa, langsam gekocht.','carta.h2':'Speisekarte','carta.p':'Wählen Sie eine Kachel. Das Gericht ist auf der Rückseite.','carta.selo':'Heute','carta.hoje':'in der Küche','carta.nota':'Die Karte wechselt mit der Saison. Fragen Sie bei der Reservierung nach dem Tagesgericht.','carta.leve':'Speisekarte zum Teilen','f.todos':'Alle','f.norte':'Nordportugal','f.alentejo':'Alentejo','f.africa':'Angola und Kap Verde','f.doces':'Desserts','o.norte':'Nordportugal','o.alentejo':'Alentejo','o.africa':'Angola und Kap Verde','o.doces':'Dessert','az.ver':'antippen, um das Gericht zu sehen','chef.h2':'Das Compadre ist Herr Carlos.','chef.p':'Koch und Gastgeber. In der Küche der Alentejo und Angola. Im Gastraum die Herzlichkeit eines Zuhauses.','chef.e1':'Carlos, in der Küche','chef.e2':'Mane, seine Tochter','chef.e3':'Ritinha, im Service','chef.q':'„Ein Meister der Gastfreundschaft.“','chef.c':'Sergio Vasconcelos, Gast, auf Google','chef.cap':'Carlos Fortunato im Compadre.','vis.h2':'Gästebuch','vis.p':'Was Gäste schreiben, in ihrer eigenen Sprache.','vis.avaliar':'Bewertung schreiben','vis.todas':'Alle lesen','vis.trad':'Übersetzen','vis.orig':'Original zeigen','sala.h2':'Der Gastraum','sala.p':'Wenige Tische, Bilder an den Wänden und gut ausgewählter Wein. Deshalb bitte reservieren.','g.1':'Der orange Raum','g.2':'Ein gedeckter Tisch zum Teilen','g.3':'Das Fenster mit den quadratischen Scheiben','g.4':'Weine aus dem Douro und dem Alentejo','g.5':'Cuca, das Bier aus Angola','g.6':'Der Weinkeller','g.7':'Tische an der Wand','bil.h2':'Ihr Ticket zum Abendessen','bil.p':'Auswählen und entwerten. Die Nachricht geht fertig geschrieben per WhatsApp raus.','bil.tel':'Lieber anrufen?','bil.rs':'3 Gehminuten','bil.pessoas':'Personen','bil.dia':'Tag','bil.hora':'Uhrzeit','bil.almoco':'Mittagessen','bil.jantar':'Abendessen','bil.validar':'Ticket entwerten','bil.abrir':'Per WhatsApp senden','bil.validado':'Entwertet','bil.resumo':'Tisch für {n}','bil.quando':'{d}, um {h}','bil.pronta':'Die Nachricht, die gesendet wird','bil.hoje':'Heute','bil.amanha':'Morgen','ch.h2':'Anfahrt','ch.p':'Etwa 3 Gehminuten vom Bahnhof Campanhã.','ch.btn':'Route öffnen','ch.tel':'Telefon und WhatsApp','h.seg':'Montag','h.tersab':'Dienstag bis Samstag','h.dom':'Sonntag','h.fechado':'Geschlossen','h.hoje':'heute','p.aberto':'Geöffnet','p.fecha':'Küche schließt um {h}','p.fechado':'Geschlossen','p.abreHoje':'öffnet heute um {h}','p.abre':'öffnet {d} um {h}','rod.frase':'Alentejo, Angola und Porto an einem Tisch, in Campanhã.','rod.visite':'Besuchen','rod.siga':'Kontakt','rod.lingua':'Sprache','rodape':'Website von Tavin Digital','toast':'Deutsch'}};
+const T2={
+pt:{'carta.p':'Pratos de tacho, do Norte, do Alentejo e de Angola. Toque num prato para ver de perto.','f.ver':'Ver prato','f.pedir':'Reservar e pedir este prato','f.ant':'Anterior','f.seg':'Seguinte','p.aberto':'Aberto agora','p.fechado':'Fechado agora','p.abreAmanha':'abre amanhã às {h}','p.faltam':'faltam {t} para fechar','p.daqui':'abre daqui a {t}','p.lisboa':'Em Lisboa são {h}','v.aberto':'Aberto até às {h}','v.hoje':'Fechado, abre às {h}','v.amanha':'Fechado, abre amanhã','v.dia':'Fechado, abre {d}','hs.sala':'A sala do Compadre','hs.tag':'A casa','chef.b1':'Carlos Fortunato é o compadre que dá nome à casa. Cozinha e recebe, e faz as duas coisas com o mesmo cuidado: passa pelas mesas, conversa e faz cada cliente sentir-se em casa.','chef.b2':'Antes de Campanhã teve outro restaurante, o Campo Alegre, na zona com o mesmo nome. Quando mudou para a Rua do Freixo trouxe o nome consigo, e há quem ainda chame à casa Campo Alegre.','chef.b3':'Na cozinha estão o Alentejo e Angola, lado a lado. Na sala, poucas mesas, quadros nas paredes e livros que os clientes leem e até oferecem.','chef.t1a':'Primeiro','chef.t1b':'Campo Alegre, na zona do Campo Alegre','chef.t2a':'Hoje','chef.t2b':'Compadre, Rua do Freixo, Campanhã','chef.e1':'Carlos, na cozinha e na sala','chef.q1':'“O Sr. Carlos é um expert na arte de bem receber.”','chef.q2':'“O Sr. Carlos é um genio da restauração e, agora com a Mane, sua filha, fazem um duo maravilha.”','chef.qg':'no Google','vis.p':'O que escrevem os clientes no Google, com nome e cara.','m.baixa':'← Baixa do Porto','bil.prato':'Para provar: {p}','u.h':'h','u.m':'min','u.menos':'menos de 1 min'},
+en:{'carta.p':'Slow-cooked dishes from northern Portugal, the Alentejo and Angola. Tap a dish to see it up close.','f.ver':'See dish','f.pedir':'Book and ask for this dish','f.ant':'Previous','f.seg':'Next','p.aberto':'Open now','p.fechado':'Closed now','p.abreAmanha':'opens tomorrow at {h}','p.faltam':'closes in {t}','p.daqui':'opens in {t}','p.lisboa':'Lisbon time {h}','v.aberto':'Open until {h}','v.hoje':'Closed, opens at {h}','v.amanha':'Closed, opens tomorrow','v.dia':'Closed, opens {d}','hs.sala':'The Compadre dining room','hs.tag':'The house','chef.b1':'Carlos Fortunato is the compadre the house is named after. He cooks and he hosts, with the same care for both: he goes from table to table, chats, and makes every guest feel at home.','chef.b2':'Before Campanhã he ran another restaurant, Campo Alegre, in the Porto district of the same name. When he moved to Rua do Freixo he brought the name with him, and some still call the place Campo Alegre.','chef.b3':'In the kitchen, the Alentejo and Angola sit side by side. In the room, a few tables, paintings on the walls and books that guests read and even give as gifts.','chef.t1a':'First','chef.t1b':'Campo Alegre, in the Campo Alegre district','chef.t2a':'Today','chef.t2b':'Compadre, Rua do Freixo, Campanhã','chef.e1':'Carlos, in the kitchen and the room','chef.q1':'“Mr. Carlos is an expert in the art of making people welcome.”','chef.q2':'“Mr. Carlos is a genius of the restaurant trade and, now with Mane, his daughter, they make a wonderful duo.”','chef.qg':'on Google','vis.p':'What guests write on Google, with their names and faces.','m.baixa':'← Porto city centre','bil.prato':'To try: {p}','u.h':'h','u.m':'min','u.menos':'under 1 min'},
+fr:{'carta.p':"Plats mijotés du Nord du Portugal, de l'Alentejo et d'Angola. Touchez un plat pour le voir de près.",'f.ver':'Voir le plat','f.pedir':'Réserver et demander ce plat','f.ant':'Précédent','f.seg':'Suivant','p.aberto':'Ouvert','p.fechado':'Fermé','p.abreAmanha':'ouvre demain à {h}','p.faltam':'ferme dans {t}','p.daqui':'ouvre dans {t}','p.lisboa':'À Lisbonne il est {h}','v.aberto':"Ouvert jusqu'à {h}",'v.hoje':'Fermé, ouvre à {h}','v.amanha':'Fermé, ouvre demain','v.dia':'Fermé, ouvre {d}','hs.sala':'La salle du Compadre','hs.tag':'La maison','chef.b1':"Carlos Fortunato est le compadre qui donne son nom à la maison. Il cuisine et il reçoit, avec le même soin : il passe de table en table, discute et fait que chaque client se sente chez lui.",'chef.b2':"Avant Campanhã, il tenait un autre restaurant, le Campo Alegre, dans le quartier du même nom. En s'installant rue do Freixo, il a emporté le nom, et certains appellent encore la maison Campo Alegre.",'chef.b3':"En cuisine, l'Alentejo et l'Angola côte à côte. En salle, peu de tables, des tableaux aux murs et des livres que les clients lisent et offrent même.",'chef.t1a':"D'abord",'chef.t1b':'Campo Alegre, dans le quartier de Campo Alegre','chef.t2a':"Aujourd'hui",'chef.t2b':'Compadre, rue do Freixo, Campanhã','chef.e1':'Carlos, en cuisine et en salle','chef.q1':'« M. Carlos est un expert dans l’art de bien recevoir. »','chef.q2':'« M. Carlos est un génie de la restauration et, avec Mane, sa fille, ils forment un duo merveilleux. »','chef.qg':'sur Google','vis.p':'Ce que les clients écrivent sur Google, avec leur nom et leur visage.','m.baixa':'← Centre de Porto','bil.prato':'À goûter : {p}','u.h':'h','u.m':'min','u.menos':'moins d’1 min'},
+de:{'carta.p':'Geschmorte Gerichte aus Nordportugal, dem Alentejo und Angola. Tippen Sie auf ein Gericht, um es genauer zu sehen.','f.ver':'Gericht ansehen','f.pedir':'Reservieren und dieses Gericht wünschen','f.ant':'Zurück','f.seg':'Weiter','p.aberto':'Jetzt geöffnet','p.fechado':'Jetzt geschlossen','p.abreAmanha':'öffnet morgen um {h}','p.faltam':'schließt in {t}','p.daqui':'öffnet in {t}','p.lisboa':'In Lissabon ist es {h}','v.aberto':'Geöffnet bis {h}','v.hoje':'Geschlossen, öffnet um {h}','v.amanha':'Geschlossen, öffnet morgen','v.dia':'Geschlossen, öffnet {d}','hs.sala':'Der Gastraum des Compadre','hs.tag':'Das Haus','chef.b1':'Carlos Fortunato ist der Compadre, nach dem das Haus benannt ist. Er kocht und empfängt, beides mit derselben Sorgfalt: Er geht von Tisch zu Tisch, plaudert und gibt jedem Gast das Gefühl, zu Hause zu sein.','chef.b2':'Vor Campanhã führte er ein anderes Restaurant, das Campo Alegre, im gleichnamigen Viertel. Als er in die Rua do Freixo zog, nahm er den Namen mit, und manche nennen das Haus noch heute Campo Alegre.','chef.b3':'In der Küche stehen der Alentejo und Angola Seite an Seite. Im Gastraum wenige Tische, Bilder an den Wänden und Bücher, die Gäste lesen und sogar verschenken.','chef.t1a':'Zuerst','chef.t1b':'Campo Alegre, im Viertel Campo Alegre','chef.t2a':'Heute','chef.t2b':'Compadre, Rua do Freixo, Campanhã','chef.e1':'Carlos, in Küche und Gastraum','chef.q1':'„Herr Carlos ist ein Meister der Gastfreundschaft.“','chef.q2':'„Herr Carlos ist ein Genie der Gastronomie, und mit Mane, seiner Tochter, sind sie ein wunderbares Duo.“','chef.qg':'auf Google','vis.p':'Was Gäste auf Google schreiben, mit Namen und Gesicht.','m.baixa':'← Altstadt von Porto','bil.prato':'Zum Probieren: {p}','u.h':'Std.','u.m':'Min.','u.menos':'unter 1 Min.'}};
+for(const l in T2)Object.assign(T[l],T2[l]);
 const DIAS={pt:['domingo','segunda','terça','quarta','quinta','sexta','sábado'],en:['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'],fr:['dimanche','lundi','mardi','mercredi','jeudi','vendredi','samedi'],de:['Sonntag','Montag','Dienstag','Mittwoch','Donnerstag','Freitag','Samstag']};
 const CURTO={pt:['Dom','Seg','Ter','Qua','Qui','Sex','Sáb'],en:['Sun','Mon','Tue','Wed','Thu','Fri','Sat'],fr:['Dim','Lun','Mar','Mer','Jeu','Ven','Sam'],de:['So','Mo','Di','Mi','Do','Fr','Sa']};
 const LINGUA_PT={en:'inglês',fr:'francês',de:'alemão'};
+const QUANDO={'m7':{pt:'há 7 meses',en:'7 months ago',fr:'il y a 7 mois',de:'vor 7 Monaten'},'a5':{pt:'há 5 anos',en:'5 years ago',fr:'il y a 5 ans',de:'vor 5 Jahren'},'a1':{pt:'há um ano',en:'a year ago',fr:'il y a un an',de:'vor einem Jahr'},'a2':{pt:'há 2 anos',en:'2 years ago',fr:'il y a 2 ans',de:'vor 2 Jahren'},'m3':{pt:'há 3 meses',en:'3 months ago',fr:'il y a 3 mois',de:'vor 3 Monaten'}};
+const GUIA={pt:['Guia local, {n} críticas','{n} críticas'],en:['Local Guide, {n} reviews','{n} reviews'],fr:['Local Guide, {n} avis','{n} avis'],de:['Local Guide, {n} Rezensionen','{n} Rezensionen']};
 const CRITICAS=[
- {l:'pt',a:'Matilde Domingues',s:'Google',t:{pt:'O Restaurante Compadre é um verdadeiro achado! O senhor Carlos, sempre simpático e acolhedor, fez-nos sentir em casa desde o primeiro momento.',en:'Compadre is a real find! Mr. Carlos, always friendly and welcoming, made us feel at home from the very first moment.',fr:'Le Compadre est une vraie trouvaille ! M. Carlos, toujours sympathique et accueillant, nous a fait nous sentir chez nous dès le premier instant.',de:'Das Compadre ist ein echter Glücksfund! Herr Carlos, immer freundlich und herzlich, gab uns vom ersten Moment an das Gefühl, zu Hause zu sein.'}},
- {l:'fr',a:'Lise Ramos',s:'Facebook',t:{fr:'tres bon restaurant, accueil et service au top.',pt:'Restaurante muito bom, receção e serviço de topo.',en:'Very good restaurant, top welcome and service.',de:'Sehr gutes Restaurant, Empfang und Service top.'}},
- {l:'pt',a:'Hélder Verdade Fontes',s:'Google',t:{pt:'Vou ao “sr. Carlos” com bastante regularidade. Nenhum prato desilude, da carne ao peixe, das entradas à sobremesa.',en:'I go to “Mr. Carlos” quite regularly. No dish disappoints, from meat to fish, from starters to dessert.',fr:'Je vais chez « M. Carlos » très régulièrement. Aucun plat ne déçoit, de la viande au poisson, des entrées au dessert.',de:'Ich gehe recht regelmäßig zu „Herrn Carlos“. Kein Gericht enttäuscht, ob Fleisch oder Fisch, von der Vorspeise bis zum Dessert.'}},
- {l:'pt',a:'Thales Zajdsznajder',s:'Google',t:{pt:'Jantar maravilhoso, ambiente acolhedor, serviço extremamente simpático e atencioso, preços justos, definitivamente um lugar para voltar mais vezes!',en:'Wonderful dinner, cosy atmosphere, extremely friendly and attentive service, fair prices, definitely a place to come back to!',fr:'Dîner merveilleux, ambiance chaleureuse, service extrêmement aimable et attentionné, prix justes, un endroit où revenir sans hésiter !',de:'Wunderbares Abendessen, gemütliche Atmosphäre, äußerst freundlicher und aufmerksamer Service, faire Preise, definitiv ein Ort zum Wiederkommen!'}},
- {l:'pt',a:'Nolo Cordeiro',s:'Google',t:{pt:'Muito bem chefiado pelo Sr Carlos Fortunato e com o excelente serviço da Ritinha (…) é um local a não perder.',en:'Very well run by chef Carlos Fortunato, with excellent service from Ritinha (…) a place not to be missed.',fr:'Très bien mené par le chef Carlos Fortunato, avec l’excellent service de Ritinha (…) un lieu à ne pas manquer.',de:'Sehr gut geführt von Chef Carlos Fortunato, mit dem ausgezeichneten Service von Ritinha (…) ein Ort, den man nicht verpassen sollte.'}}];
+ {a:'Sergio Vasconcelos',av:0,q:'m7',n:62,g:1,t:{pt:'A Muamba de galinha é simplesmente deliciosa, mas têm outros pratos para escolher também muitissimo bons. O Sr. Carlos é um expert na arte de bem receber.',en:'The chicken muamba is simply delicious, but there are other very, very good dishes to choose from too. Mr. Carlos is an expert in the art of making people welcome.',fr:'La muamba de poulet est tout simplement délicieuse, mais il y a aussi d’autres plats excellents au choix. M. Carlos est un expert dans l’art de bien recevoir.',de:'Die Hähnchen-Muamba ist einfach köstlich, aber auch die anderen Gerichte sind hervorragend. Herr Carlos ist ein Meister der Gastfreundschaft.'}},
+ {a:'Filipe Abreu Gomes',av:3,q:'a1',n:11,g:1,t:{pt:'Excelente descoberta logo à chegada ao Porto. Conveniente por tão próximo à estação de Campanhã mas sobretudo apetitoso em tudo o que comemos. (…) Recomendo sem dúvida.',en:'A great find right after arriving in Porto. Handy, being so close to Campanhã station, but above all delicious in everything we ate. (…) Definitely recommended.',fr:'Une excellente découverte dès notre arrivée à Porto. Pratique, si proche de la gare de Campanhã, mais surtout délicieux dans tout ce que nous avons mangé. (…) Je recommande sans hésiter.',de:'Eine tolle Entdeckung gleich bei der Ankunft in Porto. Praktisch, so nah am Bahnhof Campanhã, aber vor allem köstlich bei allem, was wir gegessen haben. (…) Absolut empfehlenswert.'}},
+ {a:'Carla Rodrigues',av:2,q:'a5',n:49,g:1,t:{pt:'Há mais de 2anos que sou cliente deste Restaurante. Não passa um único mês em que não coma a moamba de galinha do Compadre. É maravilhosa principalmente para quem gosta de sabores africanos.',en:'I’ve been a customer of this restaurant for over 2 years. Not a single month goes by without me eating Compadre’s chicken moamba. It’s wonderful, especially if you like African flavours.',fr:'Je suis client de ce restaurant depuis plus de 2 ans. Pas un mois ne passe sans que je mange la moamba de poulet du Compadre. Elle est merveilleuse, surtout pour qui aime les saveurs africaines.',de:'Seit über 2 Jahren bin ich Gast in diesem Restaurant. Kein Monat vergeht, ohne dass ich die Hähnchen-Moamba des Compadre esse. Wunderbar, vor allem für alle, die afrikanische Aromen mögen.'}},
+ {a:'Sergio Rodrigues',av:1,q:'a2',n:141,g:1,t:{pt:'É um segredo;-) o Sr. Carlos é um genio da restauração e, agora com a Mane, sua filha, fazem um duo maravilha. (…) Não há hipótese de falhar.',en:'It’s a secret ;-) Mr. Carlos is a genius of the restaurant trade and, now with Mane, his daughter, they make a wonderful duo. (…) You can’t go wrong.',fr:'C’est un secret ;-) M. Carlos est un génie de la restauration et, maintenant avec Mane, sa fille, ils forment un duo merveilleux. (…) Impossible de se tromper.',de:'Ein Geheimtipp ;-) Herr Carlos ist ein Genie der Gastronomie, und jetzt mit Mane, seiner Tochter, sind sie ein wunderbares Duo. (…) Man kann nichts falsch machen.'}},
+ {a:'Sara Ferreira',av:4,q:'m3',n:3,g:0,t:{pt:'Restaurante típico Portugues com mistura Africana, local bem localizado com comida excelente, um atendimento personalizado e bem educado onde podemos nos sentir bem. Quando voltar ao Porto voltarei a este lugar maravilhoso',en:'A typical Portuguese restaurant with an African twist, well located, with excellent food and personal, courteous service where you feel at ease. When I’m back in Porto I’ll return to this wonderful place.',fr:'Restaurant portugais typique avec une touche africaine, bien situé, cuisine excellente, service personnalisé et courtois où l’on se sent bien. Quand je reviendrai à Porto, je reviendrai dans ce lieu merveilleux.',de:'Typisch portugiesisches Restaurant mit afrikanischem Einschlag, gut gelegen, mit ausgezeichnetem Essen und persönlichem, höflichem Service, bei dem man sich wohlfühlt. Wenn ich wieder in Porto bin, komme ich an diesen wunderbaren Ort zurück.'}},
+ {a:'Patrícia Afonso',av:5,q:'a1',n:28,g:1,t:{pt:'Fomos muito bem servidas aqui. Comida deliciosa e ambiente acolhedor! (…) uma pérola escondida no centro da cidade do Porto!',en:'We were very well looked after here. Delicious food and a cosy atmosphere! (…) a hidden gem in the centre of Porto!',fr:'Nous avons été très bien servies ici. Cuisine délicieuse et ambiance chaleureuse ! (…) une perle cachée au centre de Porto !',de:'Wir wurden hier sehr gut bedient. Köstliches Essen und eine gemütliche Atmosphäre! (…) eine versteckte Perle im Zentrum von Porto!'}}];
 const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-let L='pt', cardapio=null, filtro='todos', virados=new Set(), ci=0, trad=false, espreitou=false;
-const st={p:2,d:null,h:null,ok:false};
+let L='pt', cardapio=null, filtro='todos', ci=0, trad=false, folhaIdx=-1, folhaLista=[];
+const st={p:2,d:null,h:null,ok:false,prato:null};
 const t=(k,v)=>{let s=(T[L]&&T[L][k])||T.pt[k]||k; if(v)for(const x in v)s=s.replace('{'+x+'}',v[x]); return s};
 const cap=s=>s.charAt(0).toUpperCase()+s.slice(1);
 function guardar(k,v){try{localStorage.setItem(k,v)}catch(e){}}
 function ler(k){try{return localStorage.getItem(k)}catch(e){return null}}
 function vibrar(p){try{navigator.vibrate&&navigator.vibrate(p)}catch(e){}}
+const nomeP=p=>p?(p.nome[L]||p.nome.pt):'';
+const prato=id=>cardapio&&cardapio.pratos.find(x=>x.id===id);
 
-/* fotos: aparecem suavemente quando carregam */
 function ligarFotos(raiz){(raiz||document).querySelectorAll('.ph>img').forEach(i=>{if(i.dataset.l)return;i.dataset.l=1;const ok=()=>i.classList.add('ok');if(i.complete&&i.naturalWidth)ok();else{i.addEventListener('load',ok);i.addEventListener('error',()=>i.remove())}})}
 
-/* hora de Lisboa */
-function agoraLisboa(){const p=new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/Lisbon',weekday:'short',hour:'2-digit',minute:'2-digit',hour12:false}).formatToParts(new Date());const g=k=>p.find(x=>x.type===k).value;return {wd:['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(g('weekday')),min:(+g('hour')%24)*60+(+g('minute'))}}
+/* ===== hora de Lisboa e estado do restaurante (atualiza a cada segundo) ===== */
+const FMT=new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/Lisbon',weekday:'short',hour:'2-digit',minute:'2-digit',second:'2-digit',hour12:false});
+function agoraLisboa(){const p=FMT.formatToParts(new Date()),g=k=>(p.find(x=>x.type===k)||{}).value;const h=(+g('hour'))%24,m=+g('minute'),s=+g('second');return {wd:['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(g('weekday')),min:h*60+m,sec:s,hh:String(h).padStart(2,'0'),mm:String(m).padStart(2,'0'),ss:String(s).padStart(2,'0')}}
 const TURNOS=d=>d===0?[]:d===1?[[1170,1320]]:[[750,870],[1170,1350]];
 const hm=m=>String(Math.floor(m/60)).padStart(2,'0')+'h'+String(m%60).padStart(2,'0');
-function placa(){const {wd,min}=agoraLisboa(),pl=$('#placa'),tur=TURNOS(wd),at=tur.find(([a,b])=>min>=a&&min<b);
- if(at){pl.classList.remove('fechada');$('#placaT').textContent=t('p.aberto');$('#placaS').textContent=t('p.fecha',{h:hm(at[1])});return}
- pl.classList.add('fechada');$('#placaT').textContent=t('p.fechado');
- const prox=tur.find(([a])=>min<a);if(prox){$('#placaS').textContent=t('p.abreHoje',{h:hm(prox[0])});return}
- for(let k=1;k<8;k++){const d=(wd+k)%7,tt=TURNOS(d);if(tt.length){$('#placaS').textContent=t('p.abre',{d:k===1?t('bil.amanha').toLowerCase():DIAS[L][d],h:hm(tt[0][0])});return}}}
-$('#placa').addEventListener('click',()=>{const pl=$('#placa');pl.style.animation='none';void pl.offsetWidth;pl.style.animation='';vibrar(8)});
+function estado(a){a=a||agoraLisboa();const agora=a.min*60+a.sec;const tur=TURNOS(a.wd);const at=tur.find(([x,y])=>a.min>=x&&a.min<y);
+ if(at)return {aberto:true,fecha:at[1],faltam:at[1]*60-agora};
+ for(let k=0;k<8;k++){const d=(a.wd+k)%7;for(const [x] of TURNOS(d)){if(k>0||x>a.min)return {aberto:false,k,d,abre:x,faltam:(k*1440+x)*60-agora}}}
+ return {aberto:false,k:1,d:(a.wd+1)%7,abre:750,faltam:0}}
+function dur(s){const tm=Math.ceil(s/60);if(tm<1)return t('u.menos');const h=Math.floor(tm/60),m=tm%60;return h?(h+' '+t('u.h')+(m?' '+m+' '+t('u.m'):'')):(m+' '+t('u.m'))}
+let ultimoAberto=null;
+function placa(){try{
+ const a=agoraLisboa(),e=estado(a),pl=$('#placa');
+ if(ultimoAberto!==null&&ultimoAberto!==e.aberto){pl.classList.remove('virar');void pl.offsetWidth;pl.classList.add('virar')}
+ ultimoAberto=e.aberto;pl.classList.toggle('fechada',!e.aberto);$('#vivo').classList.toggle('fechado',!e.aberto);
+ if(e.aberto){$('#placaT').textContent=t('p.aberto');$('#placaS').textContent=t('p.fecha',{h:hm(e.fecha)});$('#placaR').textContent=t('p.faltam',{t:dur(e.faltam)});$('#vivoT').textContent=t('v.aberto',{h:hm(e.fecha)})}
+ else{$('#placaT').textContent=t('p.fechado');
+  $('#placaS').textContent=e.k===0?t('p.abreHoje',{h:hm(e.abre)}):e.k===1?t('p.abreAmanha',{h:hm(e.abre)}):t('p.abre',{d:DIAS[L][e.d],h:hm(e.abre)});
+  $('#placaR').textContent=t('p.daqui',{t:dur(e.faltam)});
+  $('#vivoT').textContent=e.k===0?t('v.hoje',{h:hm(e.abre)}):e.k===1?t('v.amanha'):t('v.dia',{d:DIAS[L][e.d]})}
+ $('#placa').setAttribute('aria-label',$('#placaT').textContent+'. '+$('#placaS').textContent+'. '+t('p.lisboa',{h:a.hh+':'+a.mm}));
+ $('#placa').title=t('p.lisboa',{h:a.hh+':'+a.mm+':'+a.ss});
+}catch(err){}}
+window.__estado=estado;window.__turnos=TURNOS;
+$('#placa').addEventListener('click',()=>{const pl=$('#placa');pl.classList.remove('virar');void pl.offsetWidth;pl.classList.add('virar');vibrar(8)});
 
-/* fita de pratos */
-function fita(){if(!cardapio)return;const it=cardapio.pratos.map((p,i)=>`<span><svg aria-hidden="true"><use href="#${['flor','ondas','estrela'][i%3]}"/></svg>${esc(p.nome[L]||p.nome.pt)}</span>`).join('');$('#fita').innerHTML=it+it}
+/* ===== abertura: fotos em formato de stories ===== */
+const SLIDES=[{f:'sala'},{f:'muamba',p:'muamba'},{f:'polvo',p:'polvo'},{f:'porco-alentejana',p:'porco-alentejana'},{f:'sericaia',p:'sericaia'},{f:'cachupa',p:'cachupa'},{f:'caril',p:'caril'}];
+const DUR=5200;let si=0,timer=null;
+function montarHero(){$('#palco').innerHTML=SLIDES.map((s,i)=>`<div class="sl${i===0?' on':''}"><img src="${foto(s.f,i===0?1400:1100)}" alt="" ${i===0?'fetchpriority="high"':'loading="lazy"'}></div>`).join('');
+ $('#barras').innerHTML=SLIDES.map(()=>'<i><b></b></i>').join('');$('#barras').style.setProperty('--dur',DUR+'ms');
+ $('#mini').innerHTML=SLIDES.map((s,i)=>`<button type="button" data-s="${i}" aria-label="${i+1}"><span class="ph"><img src="${foto(s.f,160)}" alt="" loading="lazy"></span></button>`).join('');ligarFotos($('#mini'))}
+function legenda(){const s=SLIDES[si],p=s.p&&prato(s.p),tx=$('#legTx');tx.classList.add('sai');setTimeout(()=>{$('#legTag').textContent=p?t('o.'+p.cat):t('hs.tag');$('#legNome').textContent=p?nomeP(p):t('hs.sala');tx.classList.remove('sai')},180)}
+function irSlide(n,auto){si=(n+SLIDES.length)%SLIDES.length;$$('#palco .sl').forEach((e,i)=>e.classList.toggle('on',i===si));
+ $$('#barras i').forEach((b,i)=>{b.className=i<si?'feito':'';});const cur=$$('#barras i')[si];if(cur){void cur.offsetWidth;cur.className='agora'}
+ $$('#mini button').forEach((b,i)=>b.setAttribute('aria-current',i===si));legenda();clearTimeout(timer);timer=setTimeout(()=>irSlide(si+1,true),DUR);if(!auto)vibrar(6)}
+$('#hSeg').addEventListener('click',()=>irSlide(si+1));$('#hAnt').addEventListener('click',()=>irSlide(si-1));
+$('#mini').addEventListener('click',e=>{const b=e.target.closest('button');if(b)irSlide(+b.dataset.s)});
+document.addEventListener('visibilitychange',()=>{if(document.hidden)clearTimeout(timer);else{placa();irSlide(si,true)}});
 
-/* idioma */
+/* ===== fita ===== */
+function fita(){if(!cardapio)return;const it=cardapio.pratos.map((p,i)=>`<span><svg aria-hidden="true"><use href="#${['flor','ondas','estrela'][i%3]}"/></svg>${esc(nomeP(p))}</span>`).join('');$('#fita').innerHTML=it+it}
+
+/* ===== idioma ===== */
 function marcarLingua(){$('#langAtual').textContent=L.toUpperCase();$('#flagAtual use').setAttribute('href','#f-'+L);$$('[data-l]').forEach(b=>b.setAttribute('aria-current',b.dataset.l===L))}
-function aplicar(){document.documentElement.lang=L==='pt'?'pt-PT':L;$$('[data-i]').forEach(e=>{e.textContent=t(e.dataset.i)});marcarLingua();placa();desenharCarta();fita();desenharCritica(false);desenharBilhete();marcarHoje()}
-function mudar(l,aviso){if(!T[l])return;L=l;guardar('compadre-lang',l);aplicar();if(aviso){const ts=$('#toast');ts.innerHTML=`<svg class="flag"><use href="#f-${l}"/></svg>${esc(t('toast'))}`;ts.classList.add('vis');clearTimeout(ts._t);ts._t=setTimeout(()=>ts.classList.remove('vis'),2200)}}
+function aplicar(){document.documentElement.lang=L==='pt'?'pt-PT':L;$$('[data-i]').forEach(e=>{e.textContent=t(e.dataset.i)});marcarLingua();placa();desenharCarta();fita();legenda();desenharCritica(false);desenharBilhete();marcarHoje();bolha()}
+function mudar(l,aviso){if(!T[l])return;L=l;guardar('compadre-lang',l);aplicar();if(aviso){const ts=$('#toast');ts.innerHTML=`<svg class="flag" style="border-radius:50%;width:20px;height:20px" preserveAspectRatio="xMidYMid slice"><use href="#f-${l}"/></svg>${esc(t('toast'))}`;ts.classList.add('vis');clearTimeout(ts._t);ts._t=setTimeout(()=>ts.classList.remove('vis'),2200)}}
 $('.lang>button').addEventListener('click',e=>{const w=$('#lang'),a=!w.classList.contains('aberto');w.classList.toggle('aberto',a);e.currentTarget.setAttribute('aria-expanded',a)});
 document.addEventListener('click',e=>{const b=e.target.closest('[data-l]');if(b){$('#lang').classList.remove('aberto');mudar(b.dataset.l,true);return}if(!e.target.closest('#lang'))$('#lang').classList.remove('aberto')});
-document.addEventListener('keydown',e=>{if(e.key==='Escape'){$('#lang').classList.remove('aberto');fecharMenu()}});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'){$('#lang').classList.remove('aberto');fecharMenu();fecharFolha()}});
 
-/* menu do telemóvel */
+/* ===== menu ===== */
 function fecharMenu(){document.body.classList.remove('menu-aberto');$('#menuBtn').setAttribute('aria-expanded','false')}
-$('#menuBtn').addEventListener('click',()=>{const a=!document.body.classList.contains('menu-aberto');document.body.classList.toggle('menu-aberto',a);$('#menuBtn').setAttribute('aria-expanded',a)});
+$('#menuBtn').addEventListener('click',()=>{const a=!document.body.classList.contains('menu-aberto');document.body.classList.toggle('menu-aberto',a);$('#menuBtn').setAttribute('aria-expanded',a);if(a)ligarFotos($('#gaveta'))});
 $$('#gaveta a').forEach(a=>a.addEventListener('click',fecharMenu));
+let navHover=null;
+function bolha(){const b=$('#bolha'),nav=$('#navd');if(!b||!nav.offsetParent)return;const alvo=navHover||nav.querySelector('a.atual');if(!alvo){b.style.opacity=0;return}b.style.opacity=1;b.style.left=alvo.offsetLeft+'px';b.style.width=alvo.offsetWidth+'px'}
+$$('#navd a').forEach(a=>{a.addEventListener('mouseenter',()=>{navHover=a;bolha()});a.addEventListener('mouseleave',()=>{navHover=null;bolha()})});
 
-/* carta */
+/* ===== carta ===== */
 const CATS=['todos','norte','alentejo','africa','doces'];
+const chev='<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>';
 function desenharCarta(){if(!cardapio)return;
  const conta=c=>c==='todos'?cardapio.pratos.length:cardapio.pratos.filter(p=>p.cat===c).length;
  $('#filtros').innerHTML=CATS.map(c=>`<button type="button" data-c="${c}" aria-pressed="${c===filtro}">${esc(t('f.'+c))}<em>${conta(c)}</em></button>`).join('');
- const lst=cardapio.pratos.filter(p=>filtro==='todos'||p.cat===filtro);
- $('#painel').innerHTML=lst.map((p,i)=>{const n=p.nome[L]||p.nome.pt,d=p.desc[L]||p.desc.pt,on=virados.has(p.id);
-  return `<button type="button" class="az${on?' on':''}" style="--i:${i}" data-id="${esc(p.id)}" aria-pressed="${on}" aria-label="${esc(n)}, ${esc(t('az.ver'))}"><span class="in"><span class="f"><svg aria-hidden="true"><use href="#${['flor','ondas','estrela'][i%3]}"/></svg><span class="nm">${esc(n)}<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M4 12a8 8 0 0 1 14-5.3M20 4v4h-4M20 12a8 8 0 0 1-14 5.3M4 20v-4h4"/></svg></span></span><span class="f v"><span class="ph"><img src="${foto(p.foto,600)}" alt="" loading="lazy"></span><span class="tx"><span class="og">${esc(t('o.'+p.cat))}</span><strong>${esc(n)}</strong><em>${esc(d)}</em></span></span></span></button>`}).join('');
- ligarFotos($('#painel'));
- const {wd}=agoraLisboa(),id=cardapio.pratoDoDia[wd],p=cardapio.pratos.find(x=>x.id===id);
- if(p){$('#hoje').hidden=false;$('#hojeDia').textContent=cap(DIAS[L][wd])+' '+t('carta.hoje');$('#hojePrato').textContent=p.nome[L]||p.nome.pt;const im=$('#hojeImg');if(im.getAttribute('src')!==foto(p.foto,200)){im.src=foto(p.foto,200);im.classList.remove('ok');im.dataset.l='';ligarFotos($('#hoje'))}}else $('#hoje').hidden=true}
+ folhaLista=cardapio.pratos.filter(p=>filtro==='todos'||p.cat===filtro);
+ $('#pratos').innerHTML=folhaLista.map((p,i)=>`<button type="button" class="pc" style="--i:${i}" data-id="${esc(p.id)}"><span class="ph"><img src="${foto(p.foto,640)}" alt="${esc(nomeP(p))}" loading="lazy"><span class="az" aria-hidden="true"><svg><use href="#${['flor','ondas','estrela'][i%3]}"/></svg></span><span class="og ${p.cat}">${esc(t('o.'+p.cat))}</span></span><span class="cp"><strong>${esc(nomeP(p))}</strong><span class="d">${esc(p.desc[L]||p.desc.pt)}</span><span class="ver">${esc(t('f.ver'))}${chev}</span></span></button>`).join('');
+ ligarFotos($('#pratos'));
+ const {wd}=agoraLisboa(),p=prato(cardapio.pratoDoDia[wd]);
+ if(p){$('#hoje').hidden=false;$('#hoje').dataset.id=p.id;$('#hojeDia').textContent=cap(DIAS[L][wd])+' '+t('carta.hoje');$('#hojePrato').textContent=nomeP(p);const im=$('#hojeImg'),u=foto(p.foto,240);if(im.getAttribute('src')!==u){im.src=u;im.classList.remove('ok');im.dataset.l='';ligarFotos($('#hoje'))}}else $('#hoje').hidden=true}
 $('#filtros').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;filtro=b.dataset.c;desenharCarta();vibrar(6)});
-$('#painel').addEventListener('click',e=>{const b=e.target.closest('.az');if(!b)return;const id=b.dataset.id;if(virados.has(id))virados.delete(id);else virados.add(id);b.classList.remove('espreita');b.classList.toggle('on');b.setAttribute('aria-pressed',b.classList.contains('on'));vibrar(12)});
-new IntersectionObserver((es,o)=>es.forEach(e=>{if(e.isIntersecting&&!espreitou){const a=$$('#painel .az:not(.on)')[1]||$('#painel .az:not(.on)');if(a){espreitou=true;setTimeout(()=>a.classList.add('espreita'),500);o.disconnect()}}}),{threshold:.35}).observe($('#painel'));
+$('#pratos').addEventListener('click',e=>{const b=e.target.closest('.pc');if(b)abrirFolha(b.dataset.id)});
+$('#hoje').addEventListener('click',()=>{const id=$('#hoje').dataset.id;if(id){if(!folhaLista.find(p=>p.id===id))folhaLista=cardapio.pratos.slice();abrirFolha(id)}});
+function preencherFolha(){const p=folhaLista[folhaIdx];if(!p)return;const im=$('#fImg');im.classList.remove('ok');im.dataset.l='';im.src=foto(p.foto,1200);im.alt=nomeP(p);ligarFotos($('#folha'));$('#fOg').textContent=t('o.'+p.cat);$('#fNome').textContent=nomeP(p);$('#fDesc').textContent=p.desc[L]||p.desc.pt}
+let antesFolha=null;
+function abrirFolha(id){folhaIdx=folhaLista.findIndex(p=>p.id===id);if(folhaIdx<0){folhaLista=cardapio.pratos.slice();folhaIdx=folhaLista.findIndex(p=>p.id===id)}preencherFolha();antesFolha=document.activeElement;$('#folha').classList.add('on');document.documentElement.style.overflow='hidden';setTimeout(()=>$('#fFechar').focus(),60);vibrar(8)}
+function fecharFolha(){if(!$('#folha').classList.contains('on'))return;$('#folha').classList.remove('on');document.documentElement.style.overflow='';if(antesFolha)antesFolha.focus({preventScroll:true})}
+$('#fFechar').addEventListener('click',fecharFolha);
+$('#folha').addEventListener('click',e=>{if(e.target.id==='folha')fecharFolha()});
+$('#fsAnt').addEventListener('click',()=>{folhaIdx=(folhaIdx-1+folhaLista.length)%folhaLista.length;preencherFolha()});
+$('#fsSeg').addEventListener('click',()=>{folhaIdx=(folhaIdx+1)%folhaLista.length;preencherFolha()});
+$('#fPedir').addEventListener('click',()=>{const p=folhaLista[folhaIdx];st.prato=p?p.id:null;st.ok=false;fecharFolha();desenharBilhete();setTimeout(()=>$('#bilhete').scrollIntoView({behavior:'smooth'}),120)});
+(()=>{let y0=null;const c=$('#folha .c');c.addEventListener('touchstart',e=>{if(c.scrollTop<=0)y0=e.touches[0].clientY},{passive:true});c.addEventListener('touchmove',e=>{if(y0===null)return;const dy=e.touches[0].clientY-y0;if(dy>0)c.style.transform=`translateY(${dy}px)`},{passive:true});c.addEventListener('touchend',e=>{if(y0===null)return;const dy=(e.changedTouches[0].clientY-y0);c.style.transform='';y0=null;if(dy>110)fecharFolha()})})();
 
-/* críticas */
+/* ===== críticas ===== */
+function rostoHTML(i,cls){const c=CRITICAS[i];return AV[c.av]!==undefined?`<img class="${cls||''}" src="${avatar(c.av)}" alt="" referrerpolicy="no-referrer" onerror="this.outerHTML='<span class=&quot;ini&quot;>${esc(c.a.charAt(0))}</span>'">`:`<span class="ini">${esc(c.a.charAt(0))}</span>`}
 function desenharCritica(anim){const c=CRITICAS[ci],old=$('#baralho .cartao');if(old)old.remove();
- const tr=trad&&c.l!==L,txt=tr?(c.t[L]||c.t.pt):c.t[c.l],el=document.createElement('article');el.className='cartao'+(anim?' entra':'');
- el.innerHTML=`<div class="cab"><span class="estrelas" aria-label="5/5">★★★★★</span><span class="lg"><svg class="flag"><use href="#f-${tr?L:c.l}"/></svg>${(tr?L:c.l).toUpperCase()}</span></div><blockquote>${esc(txt)}</blockquote><div class="au"><span class="ini" aria-hidden="true">${esc(c.a.charAt(0))}</span><span><b>${esc(c.a)}</b><small>${c.s}</small></span></div>`;
+ const tr=trad&&L!=='pt',txt=tr?c.t[L]:c.t.pt,lg=tr?L:'pt',el=document.createElement('article');el.className='cartao'+(anim?' entra':'');
+ el.innerHTML=`<div class="au">${rostoHTML(ci)}<span><b>${esc(c.a)}</b><small>${esc(GUIA[L][c.g?0:1].replace('{n}',c.n))}</small></span><svg class="gg" aria-hidden="true"><use href="#i-g"/></svg></div><div class="lin"><span><span class="estrelas" aria-label="5/5">★★★★★</span> <span class="q">${esc(QUANDO[c.q][L])}</span></span><span class="lg"><svg class="flag" preserveAspectRatio="xMidYMid slice"><use href="#f-${lg}"/></svg>${lg.toUpperCase()}</span></div><blockquote>${esc(txt)}</blockquote>`;
  $('#baralho').appendChild(el);arrastar(el);
- const tb=$('#trad');tb.hidden=c.l===L;tb.textContent=trad?t('vis.orig'):t('vis.trad');
- $('#pontos').innerHTML=CRITICAS.map((_,i)=>`<i class="${i===ci?'on':''}"></i>`).join('')}
+ const tb=$('#trad');tb.hidden=L==='pt';tb.textContent=trad?t('vis.orig'):t('vis.trad');
+ $('#pontos').innerHTML=CRITICAS.map((x,i)=>`<button type="button" data-c="${i}" aria-current="${i===ci}" aria-label="${esc(x.a)}">${AV[x.av]?`<img src="${avatar(x.av)}" alt="" referrerpolicy="no-referrer">`:`<span>${esc(x.a.charAt(0))}</span>`}</button>`).join('')}
 function passar(d){ci=(ci+d+CRITICAS.length)%CRITICAS.length;trad=false;desenharCritica(true);vibrar(6)}
 $('#seg').addEventListener('click',()=>passar(1));$('#ant').addEventListener('click',()=>passar(-1));
+$('#pontos').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;ci=+b.dataset.c;trad=false;desenharCritica(true)});
 $('#trad').addEventListener('click',()=>{trad=!trad;desenharCritica(false)});
 function arrastar(el){let x0=null,dx=0;el.addEventListener('pointerdown',e=>{x0=e.clientX;el.setPointerCapture(e.pointerId);el.style.transition='none'});
  el.addEventListener('pointermove',e=>{if(x0===null)return;dx=e.clientX-x0;el.style.transform=`translateX(${dx}px) rotate(${dx/18}deg)`});
  const fim=()=>{if(x0===null)return;x0=null;el.style.transition='transform .35s cubic-bezier(.3,1.25,.5,1)';if(Math.abs(dx)>80)passar(dx<0?1:-1);else el.style.transform='';dx=0};
  el.addEventListener('pointerup',fim);el.addEventListener('pointercancel',fim)}
+$('#rostos').innerHTML=[0,3,2,4].map(i=>`<img src="${avatar(CRITICAS[i].av)}" alt="" referrerpolicy="no-referrer" onerror="this.remove()">`).join('');
 
-/* galeria */
+/* ===== galeria ===== */
 const fx=$('#faixa'),passo=d=>fx.scrollBy({left:d*(fx.querySelector('figure').offsetWidth+14),behavior:'smooth'});
 $('#fSeg').addEventListener('click',()=>passo(1));$('#fAnt').addEventListener('click',()=>passo(-1));
 fx.addEventListener('keydown',e=>{if(e.key==='ArrowRight')passo(1);if(e.key==='ArrowLeft')passo(-1)});
 
-/* bilhete */
-function proximosDias(){const {wd,min}=agoraLisboa(),out=[],base=Date.now();for(let k=0;k<8;k++){const d=(wd+k)%7,dia=new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/Lisbon',day:'numeric'}).format(new Date(base+k*864e5));out.push({k,d,dia,fechado:d===0||(k===0&&!TURNOS(d).some(([a,b])=>min<b-60))})}return out}
+/* ===== bilhete ===== */
+function proximosDias(){const a=agoraLisboa(),out=[],base=Date.now();for(let k=0;k<8;k++){const d=(a.wd+k)%7,dia=new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/Lisbon',day:'numeric'}).format(new Date(base+k*864e5));out.push({k,d,dia,fechado:d===0||(k===0&&!TURNOS(d).some(([x,y])=>a.min<y-60))})}return out}
 const HORAS=[[750,780,810],[1170,1200,1230,1260,1290]];
-function nomeDia(sel,l){return sel.k===0?t('bil.hoje'):sel.k===1?t('bil.amanha'):cap(DIAS[l||L][sel.d])+' '+sel.dia}
-function desenharBilhete(){const ds=proximosDias();if(st.d===null||ds[st.d].fechado)st.d=(ds.find(x=>!x.fechado)||ds[0]).k;
+function nomeDia(sel){return sel.k===0?t('bil.hoje'):sel.k===1?t('bil.amanha'):cap(DIAS[L][sel.d])+' '+sel.dia}
+function desenharBilhete(){const ds=proximosDias();if(st.d===null||!ds[st.d]||ds[st.d].fechado)st.d=(ds.find(x=>!x.fechado)||ds[0]).k;
  $('#dias').innerHTML=ds.map(x=>`<button type="button" data-k="${x.k}" aria-pressed="${x.k===st.d}" ${x.fechado?'disabled':''} aria-label="${esc(DIAS[L][x.d])} ${x.dia}"><span>${x.k===0?t('bil.hoje'):CURTO[L][x.d]}</span><b>${x.dia}</b></button>`).join('');
  const sel=ds.find(x=>x.k===st.d),tur=TURNOS(sel.d),{min}=agoraLisboa();
  const ok=h=>tur.some(([a,b])=>h>=a&&h<=b-60)&&!(sel.k===0&&h<=min+30);
  if(st.h===null||!ok(st.h))st.h=HORAS.flat().find(ok)??null;
  $('#horas').innerHTML=HORAS.map((g,gi)=>`<span class="sep">${t(gi?'bil.jantar':'bil.almoco')}</span>`+g.map(h=>`<button type="button" data-h="${h}" aria-pressed="${h===st.h}" ${ok(h)?'':'disabled'}>${hm(h)}</button>`).join('')).join('');
- $('#np').textContent=st.p;
- $('#resumo').innerHTML=`${esc(t('bil.resumo',{n:st.p}))}<small>${esc(t('bil.quando',{d:nomeDia(sel),h:st.h!==null?hm(st.h):'—'}))}</small>`;
+ $('#np').textContent=st.p;const p=st.prato&&prato(st.prato);
+ $('#resumo').innerHTML=`${esc(t('bil.resumo',{n:st.p}))}<small>${esc(t('bil.quando',{d:nomeDia(sel),h:st.h!==null?hm(st.h):'—'}))}</small>${p?`<small style="color:var(--azul);font-weight:700">${esc(t('bil.prato',{p:nomeP(p)}))}</small>`:''}`;
  $('#tk').classList.toggle('ok',st.ok);$('#validarTx').textContent=st.ok?t('bil.abrir'):t('bil.validar');$('#validarIco').hidden=!st.ok;
  $('#validar').classList.toggle('b-ocre',st.ok);$('#validar').classList.toggle('b-azul',!st.ok);
  $('#msg').hidden=!st.ok;$('#msg').textContent=t('bil.pronta')+': “'+mensagem(sel)+'”'}
-function mensagem(sel){const quando=sel.k===0?'hoje':sel.k===1?'amanhã':DIAS.pt[sel.d]+', dia '+sel.dia;let m=`Olá! Gostaria de reservar mesa para ${st.p} ${st.p===1?'pessoa':'pessoas'}, ${quando}, às ${st.h!==null?hm(st.h):'(hora a combinar)'}.`;if(L!=='pt')m+=` (Pedido feito pelo site, o cliente fala ${LINGUA_PT[L]}.)`;return m}
+function mensagem(sel){const quando=sel.k===0?'hoje':sel.k===1?'amanhã':DIAS.pt[sel.d]+', dia '+sel.dia;const p=st.prato&&prato(st.prato);let m=`Olá! Gostaria de reservar mesa para ${st.p} ${st.p===1?'pessoa':'pessoas'}, ${quando}, às ${st.h!==null?hm(st.h):'(hora a combinar)'}.`;if(p)m+=` Gostava de provar: ${p.nome.pt}.`;if(L!=='pt')m+=` (Pedido feito pelo site, o cliente fala ${LINGUA_PT[L]}.)`;return m}
 function pula(){const o=$('#np');o.classList.remove('pula');void o.offsetWidth;o.classList.add('pula')}
 $('#menos').addEventListener('click',()=>{st.p=Math.max(1,st.p-1);st.ok=false;desenharBilhete();pula();vibrar(6)});
 $('#mais').addEventListener('click',()=>{st.p=Math.min(30,st.p+1);st.ok=false;desenharBilhete();pula();vibrar(6)});
@@ -703,28 +905,31 @@ $('#validar').addEventListener('click',()=>{const sel=proximosDias().find(x=>x.k
  if(!st.ok){st.ok=true;desenharBilhete();vibrar([10,40,24]);return}
  location.href='https://wa.me/351914704568?text='+encodeURIComponent(mensagem(sel))});
 
-/* horário de hoje */
+/* ===== horário de hoje ===== */
 function marcarHoje(){const {wd}=agoraLisboa();$$('#horario div').forEach(r=>{const d=r.dataset.d,on=d==='2-6'?(wd>=2&&wd<=6):+d===wd;r.classList.toggle('hj',on);r.querySelector('span').dataset.hoje=t('h.hoje')})}
 
-/* rolagem */
+/* ===== rolagem ===== */
 const linha=$('#linhaRota'),par=$('#paragens'),stops=$$('.paragem'),secs=['carta','chef','visitas','chegar'];
 let pedido=false;
 function rolar(){pedido=false;const r=par.getBoundingClientRect(),vh=innerHeight,p=Math.min(1,Math.max(0,(vh*.7-r.top)/(r.height*.85)));linha.setAttribute('stroke-dashoffset',String(100-p*100));stops.forEach((s,i)=>s.classList.toggle('viva',p>=i/(stops.length-1)-.02));
  $('#topo').classList.toggle('sombra',scrollY>8);$('#fixa').classList.toggle('vis',scrollY>vh*.55&&!document.body.classList.contains('menu-aberto'));
- let atual='';secs.forEach(id=>{const b=document.getElementById(id).getBoundingClientRect();if(b.top<vh*.4&&b.bottom>vh*.4)atual=id});$$('#navd a').forEach(a=>a.classList.toggle('atual',a.getAttribute('href')==='#'+atual))}
+ let atual='';secs.forEach(id=>{const b=document.getElementById(id).getBoundingClientRect();if(b.top<vh*.4&&b.bottom>vh*.4)atual=id});
+ $$('#navd a').forEach(a=>a.classList.toggle('atual',a.getAttribute('href')==='#'+atual));bolha()}
 addEventListener('scroll',()=>{if(!pedido){pedido=true;requestAnimationFrame(rolar)}},{passive:true});addEventListener('resize',rolar);
-const obsRev=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');obsRev.unobserve(e.target)}}),{threshold:.15});$$('.revela').forEach(el=>obsRev.observe(el));
-const obsChef=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){$('#recorte').classList.add('revelado');obsChef.disconnect()}}),{threshold:.45});obsChef.observe($('#recorte'));
+const obsRev=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');obsRev.unobserve(e.target)}}),{threshold:.12});$$('.revela').forEach(el=>obsRev.observe(el));
+const obsChef=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){$('#recorte').classList.add('revelado');obsChef.disconnect()}}),{threshold:.4});obsChef.observe($('#recorte'));
 
-/* arranque */
+/* ===== arranque ===== */
 $('#ano').textContent=new Date().getFullYear();
 const salvo=ler('compadre-lang'),nav=(navigator.language||'pt').slice(0,2).toLowerCase();
 L=salvo&&T[salvo]?salvo:(T[nav]?nav:'en');
-ligarFotos();
-fetch('cardapio.json',{cache:'no-cache'}).then(r=>r.json()).then(j=>{cardapio=j;desenharCarta();fita()}).catch(()=>{});
-aplicar();rolar();setInterval(()=>{placa();marcarHoje()},60000);
+montarHero();ligarFotos();
+fetch('cardapio.json',{cache:'no-cache'}).then(r=>r.json()).then(j=>{cardapio=j;desenharCarta();fita();legenda()}).catch(()=>{});
+aplicar();rolar();irSlide(0,true);
+setInterval(placa,1000);setInterval(()=>{marcarHoje();desenharBilhete()},60000);
 if(!salvo&&L!=='pt')setTimeout(()=>mudar(L,true),700);
 }
+
 </script>
 </body>
 </html>
