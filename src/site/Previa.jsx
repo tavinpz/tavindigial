@@ -91,7 +91,7 @@ export default function Previa() {
     lead.avaliacoes && ['Avaliações', `${lead.avaliacoes} clientes`],
     lead.bairro && ['Bairro', lead.bairro],
     ig && ['Instagram', `@${ig}`],
-    ['Sugestão de endereço', `${slugDominio(nome)}.${pt ? 'pt' : 'com.br'}`],
+    ['Sugestão de endereço', `${slugDominio(nome)}.${pt ? 'pt' : lead.pais === 'US' ? 'com' : 'com.br'}`],
   ].filter(Boolean)
   const slug = nichoSlug(lead.nicho, lead.categoria)
   const n = encodeURIComponent(nome)
