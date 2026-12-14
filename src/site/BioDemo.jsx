@@ -100,7 +100,7 @@ function Classico() {
     ...base,
     ...(g && /^\d([.,]\d)?$/.test(g) ? { nota: g.replace('.', ',') } : {}),
     ...(av && /^\d{1,5}$/.test(av) ? { avaliacoes: av } : {}),
-    ...(bairro ? { bairro: base.bairro && base.bairro.includes(',') ? `${bairro}, ${base.bairro.split(',').pop().trim()}` : bairro } : {}),
+    ...(bairro ? { bairro: !bairro.includes(',') && base.bairro && base.bairro.includes(',') ? `${bairro}, ${base.bairro.split(',').pop().trim()}` : bairro } : {}),
   }
   const nomeLead = (qs.get('n') || '').slice(0, 60).trim()
   const r = qs.get('r') || ''
