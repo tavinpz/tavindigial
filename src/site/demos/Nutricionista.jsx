@@ -56,7 +56,7 @@ export default function Nutricionista() {
             <cite>Renata, 38 · avaliação de exemplo</cite>
           </blockquote>
 
-          <p className="nt-local"><Ico n="mapa" s={16} /> {local('Vila Madalena')}, São Paulo · Seg a sex, 8h às 18h</p>
+          <p className="nt-local"><Ico n="mapa" s={16} /> {local('Vila Madalena')}{local('').includes(',') ? '' : ', São Paulo'} · Seg a sex, 8h às 18h</p>
         </main>
       )}
     </Casca>

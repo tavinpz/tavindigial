@@ -75,7 +75,7 @@ export default function Nail() {
             {GALERIA.map((g, i) => <button key={i} style={{ background: g, '--d': i }} aria-label={`Trabalho ${i + 1}`} onClick={() => demo('abre o seu Instagram com os trabalhos')} />)}
           </section>
 
-          <p className="nl-local"><Ico n="mapa" s={16} /> {local('Tatuapé')}, São Paulo · <Ico n="estrela" s={14} cheio /> {nota('5,0')} no Google</p>
+          <p className="nl-local"><Ico n="mapa" s={16} /> {local('Tatuapé')}{local('').includes(',') ? '' : ', São Paulo'} · <Ico n="estrela" s={14} cheio /> {nota('5,0')} no Google</p>
         </main>
       )}
     </Casca>

@@ -64,7 +64,7 @@ export default function Academia() {
             ))}
           </section>
 
-          <p className="ac-local"><Ico n="mapa" s={16} /> {local('Perdizes')}, São Paulo · Seg a sáb</p>
+          <p className="ac-local"><Ico n="mapa" s={16} /> {local('Perdizes')}{local('').includes(',') ? '' : ', São Paulo'} · Seg a sáb</p>
         </main>
       )}
     </Casca>

@@ -76,7 +76,11 @@ export default function Previa() {
   const q = new URLSearchParams({ n: nome, e: '1' })
   if (lead.nota != null) q.set('g', String(lead.nota))
   if (lead.avaliacoes) q.set('a', String(lead.avaliacoes))
-  if (lead.bairro) q.set('b', lead.bairro)
+  // fora do Brasil vai cidade + país (senão o modelo completa com ", São Paulo")
+  const fora = lead.pais && lead.pais !== 'BR'
+  const pais = { PT: 'Portugal', US: 'EUA' }[lead.pais] || lead.pais
+  if (fora && (lead.cidade || lead.bairro)) q.set('b', `${lead.cidade || lead.bairro}, ${pais}`)
+  else if (lead.bairro) q.set('b', lead.bairro)
   if (modelo === 'restaurante') q.set('t', tipoComida(lead.categoria, lead.nome))
   const pt = lead.pais === 'PT'
   const comida = modelo === 'restaurante' || modelo === 'hamburgueria'
