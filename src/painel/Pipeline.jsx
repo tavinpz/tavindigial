@@ -1,4 +1,5 @@
 import { Suspense, lazy, useEffect, useMemo, useRef, useState } from 'react'
+import { ICONE_REDE, linkRede, IconeRede, handleRede } from './redes'
 import { createPortal } from 'react-dom'
 import { supabase } from '../lib/supabase'
 import { usePainel } from './Painel'
@@ -533,16 +534,6 @@ function SubirVideo({ canal, subir, fechar }) {
 
 // ── Quadro + cabeçalho ──
 // Atalhos para abrir as contas do canal (só aparece a rede que tem @ ou link salvo no Cofre → Canais)
-const linkRede = {
-  instagram: (h) => `https://www.instagram.com/${h.replace(/^@/, '')}/`,
-  youtube: (h) => (/^https?:\/\//.test(h) ? h : `https://www.youtube.com/${h.startsWith('@') ? h : `@${h}`}`),
-  tiktok: (h) => `https://www.tiktok.com/@${h.replace(/^@/, '')}`,
-}
-const ICONE_REDE = {
-  instagram: ['Instagram', <><rect x="3" y="3" width="18" height="18" rx="5" /><circle cx="12" cy="12" r="4.2" /><circle cx="17.4" cy="6.6" r="1.1" className="pl-rede-ponto" /></>],
-  youtube: ['YouTube', <><rect x="2.5" y="5.5" width="19" height="13" rx="4" /><path d="M10.2 9.2v5.6l4.8-2.8z" className="pl-rede-ponto" /></>],
-  tiktok: ['TikTok', <path d="M14 3v11.5a3.5 3.5 0 1 1-3.5-3.5M14 3c.4 2.6 2.2 4.4 5 4.6" />],
-}
 function RedesCanal({ canal }) {
   const redes = ['instagram', 'youtube', 'tiktok'].filter((r) => (canal[r] || '').trim())
   if (!redes.length) return null
@@ -557,7 +548,7 @@ function RedesCanal({ canal }) {
   )
 }
 
-export default function Pipeline({ canal, fases = FASES_PADRAO, itens, mover, programar, subir, abrir, cx, recarregar, marca = false, extra = null, ocupado = '' }) {
+export default function Pipeline({ canal, fases = FASES_PADRAO, itens, mover, programar, subir, abrir, cx, recarregar, marca = false, extra = null, ocupado = '', contas = null, rede = null, setRede = null }) {
   const [verPostados, setVerPostados] = useState(() => lerLS('pl-postados', '0') === '1')
   const [aba, setAba] = useState(null)
   const [janela, setJanela] = useState(null)
@@ -638,6 +629,21 @@ export default function Pipeline({ canal, fases = FASES_PADRAO, itens, mover, pr
         </div>}
       </header>
       {ocupado && <p className="pl-ocupado" role="status">{ocupado}</p>}
+
+      {contas?.length > 1 && setRede && (
+        <div className="pl-contas" role="group" aria-label="Ver por conta">
+          <button type="button" aria-pressed={!rede} className={!rede ? 'on' : ''} onClick={() => setRede(null)}>
+            <span className="pl-contas__nome">Todas as contas</span>
+          </button>
+          {contas.map((c) => (
+            <button key={c.k} type="button" aria-pressed={rede === c.k} className={`pl-contas--${c.k} ${rede === c.k ? 'on' : ''}`} onClick={() => setRede(rede === c.k ? null : c.k)}>
+              <IconeRede campo={c.campo} />
+              <span className="pl-contas__nome">{c.nome}<small>{handleRede(c.handle)}</small></span>
+              {c.falta > 0 && <b title="Para postar nessa conta">{c.falta}</b>}
+            </button>
+          ))}
+        </div>
+      )}
 
       {ambos && (
         <div className="pl-formatos" role="group" aria-label="Filtrar por formato">

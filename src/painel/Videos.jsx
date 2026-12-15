@@ -2,6 +2,7 @@ import { useEffect, useMemo, useState } from 'react'
 import { supabase } from '../lib/supabase'
 import { usePainel } from './Painel'
 import Pipeline, { useConexoes } from './Pipeline'
+import { REDES_CANAL } from './redes'
 import { CANAIS } from './canais'
 import BotoesThata from './ThataConteudo'
 import { TesteAB } from './YouTubeLongo'
@@ -402,9 +403,10 @@ const FASES = [
 // Cartão do quadro a partir de uma linha de `videos`
 const SIGLAS = { yt: 'YT', tt: 'TT', ig: 'IG' }
 const NOMES = { yt: 'YouTube', tt: 'TikTok', ig: 'Instagram' }
-function paraItem(v) {
-  const e = etapa(v)
-  const sts = redesDe(v).map((r) => ({ k: r.k, ...situacao(v, r.k) }))
+// rede: com uma conta escolhida, o cartão segue só aquela rede
+function paraItem(v, rede = null) {
+  const e = etapa(v, rede)
+  const sts = redesDe(v).filter((r) => !rede || r.k === rede).map((r) => ({ k: r.k, ...situacao(v, r.k) }))
   const redes = sts.map((st) => ({
     sigla: SIGLAS[st.k], nome: NOMES[st.k], s: st.s,
     dica: st.s === 'programado' ? `programado${st.quando ? ` para ${fmtCurto(st.quando)}` : ''}${st.auto ? ' (sai sozinho)' : ''}` : st.s === 'postado' ? 'postado' : 'ainda não programado',
@@ -445,7 +447,17 @@ export default function Videos({ canal = 'concrete-atlas', nome = 'Concrete Atla
   useEffect(() => { carregar() }, [versao])
   const [verArq, setVerArq] = useState(false)
   const nArq = (lista || []).filter((v) => v.arquivado_em).length
-  const itens = useMemo(() => (lista || []).filter((v) => !!v.arquivado_em === (verArq && nArq > 0)).map(paraItem), [lista, verArq, nArq])
+  // Contas do canal (YouTube, TikTok, Instagram): escolher uma mostra o quadro só daquela rede
+  const [rede, setRedeEstado] = useState(() => { try { return localStorage.getItem(`vd-rede-${canal}`) || null } catch { return null } })
+  const setRede = (r) => { setRedeEstado(r); try { if (r) localStorage.setItem(`vd-rede-${canal}`, r); else localStorage.removeItem(`vd-rede-${canal}`) } catch { /* sem storage */ } }
+  const vaiPara = (v, k) => redesDe(v).some((r) => r.k === k)
+  const contas = REDES_CANAL.filter((r) => String(info[r.campo] || '').trim()).map((r) => ({
+    ...r, handle: info[r.campo],
+    falta: (lista || []).filter((v) => !v.arquivado_em && arquivoDe(v) && vaiPara(v, r.k) && situacao(v, r.k).s === 'pendente').length,
+  }))
+  const redeAtiva = contas.length > 1 && contas.some((c) => c.k === rede) ? rede : null
+  const itens = useMemo(() => (lista || []).filter((v) => !!v.arquivado_em === (verArq && nArq > 0))
+    .filter((v) => !redeAtiva || vaiPara(v, redeAtiva)).map((v) => paraItem(v, redeAtiva)), [lista, verArq, nArq, redeAtiva])
 
   if (lista === null) return <p className="p-vazio">Carregando…</p>
   const igOk = cx.igOk
@@ -456,14 +468,14 @@ export default function Videos({ canal = 'concrete-atlas', nome = 'Concrete Atla
     anterior: pos > 0 ? () => setAbertoId(ordemLista[pos - 1]) : null,
     proximo: pos >= 0 && pos < ordemLista.length - 1 ? () => setAbertoId(ordemLista[pos + 1]) : null,
   }
-  const paraSubir = lista.filter((v) => v.video_url && !ehPost(v) && !v.arquivado_em && etapa(v) === 'programar')
+  const paraSubir = lista.filter((v) => v.video_url && !ehPost(v) && !v.arquivado_em && (!redeAtiva || vaiPara(v, redeAtiva)) && etapa(v, redeAtiva) === 'programar')
 
   if (aberto) return <Detalhe v={aberto} fechar={() => setAbertoId(null)} recarregar={carregar} igOk={igOk} voltar={nome} mover={mover} vizinhos={vizinhos} />
 
   async function mover(item, alvo) {
     const v = item.bruto
     if (!arquivoDe(v) || alvo === 'producao') return
-    const d = dadosMover(v, alvo, igOk)
+    const d = dadosMover(v, alvo, igOk, redeAtiva)
     if (!Object.keys(d).length) return
     const { error } = await supabase.from('videos').update(d).eq('id', v.id)
     avisar(error ? 'Não salvou' : alvo === 'programado' ? `${num(v)} programado para ${fmtQuando(sugestao(v))}`
@@ -477,7 +489,7 @@ export default function Videos({ canal = 'concrete-atlas', nome = 'Concrete Atla
     for (let k = 0; k < lote.length; k++) {
       const { item, quando } = lote[k]
       progresso?.(k + 1, lote.length)
-      const d = dadosMover(item.bruto, 'programado', igOk, null, quando)
+      const d = dadosMover(item.bruto, 'programado', igOk, redeAtiva, quando)
       if (!Object.keys(d).length) continue
       const { error } = await supabase.from('videos').update(d).eq('id', item.bruto.id)
       if (!error) ok++
@@ -519,7 +531,7 @@ export default function Videos({ canal = 'concrete-atlas', nome = 'Concrete Atla
 
   return (
     <Pipeline canal={info} fases={FASES} itens={itens} mover={mover} programar={programar} subir={subir} abrir={(i) => i && setAbertoId(i.chave)}
-      cx={cx} recarregar={carregar} extra={<>
+      contas={contas} rede={redeAtiva} setRede={setRede} cx={cx} recarregar={carregar} extra={<>
         {paraSubir.length > 0 && <button className="p-btn" onClick={() => baixarVarios(paraSubir, avisar)} title="Baixa os vídeos de Para programar com o título do YouTube no nome do arquivo">Baixar {paraSubir.length} para subir</button>}
         {canal === 'thata' ? <BotoesThata /> : null}
         {nArq > 0 && <button className={`p-btn ${verArq ? 'p-btn--forte' : 'p-btn--fraco'}`} onClick={() => setVerArq(!verArq)} title="Itens arquivados não aparecem no quadro">{verArq ? 'Voltar ao quadro' : `Arquivados (${nArq})`}</button>}

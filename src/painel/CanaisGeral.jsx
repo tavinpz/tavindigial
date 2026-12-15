@@ -1,6 +1,8 @@
 import { useCallback, useEffect, useMemo, useState } from 'react'
 import { supabase } from '../lib/supabase'
 import { usePainel } from './Painel'
+import { CANAIS } from './canais'
+import { REDES_CANAL, linkRede, IconeRede, handleRede } from './redes'
 
 // Central dos canais: como cada canal está, o que fazer hoje e o que está acontecendo, sem abrir um por um.
 const num = (n) => (n == null ? '—' : n >= 1e6 ? `${(n / 1e6).toFixed(1).replace('.', ',')} mi` : n >= 1e3 ? `${(n / 1e3).toFixed(1).replace('.', ',')} mil` : String(n))
@@ -43,6 +45,22 @@ const ATV = { 'produção': P.filme, 'decisão': P.check, 'análise': P.barras, 
 function Logo({ c }) {
   if (c?.logo) return <img className="cc-logo" src={c.logo} alt="" />
   return <span className="cc-logo" style={{ background: c?.cor || '#B9AFC2' }}>{(c?.nome || 'E').slice(0, 1)}</span>
+}
+
+// As contas do canal (YouTube, TikTok, Instagram) num lugar só; cada uma abre a conta na rede
+function Contas({ c, rede }) {
+  const info = CANAIS.find((x) => x.id === c.id) || c
+  const lista = REDES_CANAL.filter((r) => String(info[r.campo] || '').trim())
+  if (!lista.length) return <div className="cc-contas"><span className="cc-conta cc-conta--sem">Sem conta cadastrada</span></div>
+  return (
+    <div className="cc-contas" onClick={(e) => e.stopPropagation()}>
+      {lista.map((r) => (
+        <a key={r.campo} className={`cc-conta cc-conta--${r.k} ${rede === r.campo ? 'on' : ''}`} href={linkRede[r.campo](String(info[r.campo]).trim())} target="_blank" rel="noreferrer" title={`Abrir ${r.nome}`}>
+          <IconeRede campo={r.campo} /><span>{handleRede(info[r.campo])}</span>
+        </a>
+      ))}
+    </div>
+  )
 }
 
 function Spark({ serie, cor }) {
@@ -144,6 +162,8 @@ export default function CanaisGeral() {
   const [tipoAtv, setTipoAtv] = useState('tudo')
   const [abaLado, setAbaLado] = useState('feed')
   const [formato, setFormato] = useState('todos')
+  const [rede, setRedeEstado] = useState(() => { try { return localStorage.getItem('cc-rede') || 'todas' } catch { return 'todas' } })
+  const setRede = (r) => { setRedeEstado(r); try { localStorage.setItem('cc-rede', r) } catch { /* sem storage */ } }
   const [busca, setBusca] = useState('')
   const [ordem, setOrdem] = useState('acao')
   const [modo, setModo] = useState(() => { try { return localStorage.getItem('cc-modo') || 'cards' } catch { return 'cards' } })
@@ -184,11 +204,14 @@ export default function CanaisGeral() {
     fila: (a, b) => (a.fila || 0) - (b.fila || 0),
     nome: (a, b) => a.nome.localeCompare(b.nome),
   }
+  const temRede = (c, campo) => !!String((CANAIS.find((x) => x.id === c.id) || c)[campo] || '').trim()
+  const contRede = Object.fromEntries(REDES_CANAL.map((r) => [r.campo, canais.filter((c) => temRede(c, r.campo)).length]))
   const noAr = (c) => (c.postados > 0 || c.total > 0 || c.ultimo_post ? 1 : 0)
   const q = busca.trim().toLowerCase()
   const visiveis = canais
     .filter((c) => filtro === 'todos' || (filtro === 'acao' ? c.s.ordem < 2 : c.s.txt === filtro))
     .filter((c) => formato === 'todos' || (formato === 'shorts' ? c.tipo !== 'longo' : c.tipo === 'longo'))
+    .filter((c) => rede === 'todas' || temRede(c, rede))
     .filter((c) => !q || c.nome.toLowerCase().includes(q))
     // canais com vídeo no ar sempre em cima; os que ainda não começaram vão para o fim
     .sort((a, b) => (noAr(b) - noAr(a)) || ORD[ordem](a, b))
@@ -236,6 +259,14 @@ export default function CanaisGeral() {
       <div className="cc-grade">
         <div className="cc-col">
           <section>
+            <div className="cc-redes" role="group" aria-label="Filtrar por rede">
+              <button type="button" className={rede === 'todas' ? 'on' : ''} onClick={() => setRede('todas')}>Todas as redes <b>{canais.length}</b></button>
+              {REDES_CANAL.map((r) => (
+                <button key={r.campo} type="button" className={`cc-redes--${r.k} ${rede === r.campo ? 'on' : ''}`} onClick={() => setRede(rede === r.campo ? 'todas' : r.campo)} disabled={!contRede[r.campo]}>
+                  <IconeRede campo={r.campo} />{r.nome} <b>{contRede[r.campo]}</b>
+                </button>
+              ))}
+            </div>
             <div className="cc-barra">
               <div className="cc-filtros">
                 <button type="button" className={filtro === 'todos' ? 'on' : ''} onClick={() => setFiltro('todos')}>Todos <b>{canais.length}</b></button>
@@ -261,7 +292,7 @@ export default function CanaisGeral() {
               </div>
             </div>
 
-            {visiveis.length === 0 && <p className="p-vazio">Nenhum canal nesse filtro. <button type="button" className="cc-link" onClick={() => { setFiltro('todos'); setFormato('todos'); setBusca('') }}>limpar filtros</button></p>}
+            {visiveis.length === 0 && <p className="p-vazio">Nenhum canal nesse filtro. <button type="button" className="cc-link" onClick={() => { setFiltro('todos'); setFormato('todos'); setBusca(''); setRede('todas') }}>limpar filtros</button></p>}
 
             {modo === 'lista' ? (
               <div className="cc-lista">
@@ -270,7 +301,7 @@ export default function CanaisGeral() {
                   return (
                     <div key={c.id} className="cc-linha" style={{ '--c': c.s.cor }} onClick={() => irPara(`canal:${c.id}`)}>
                       <Logo c={c} />
-                      <div className="cc-linha-nome"><strong>{c.nome}</strong><small><i className="cc-dot" />{c.s.txt} · {c.tipo === 'longo' ? 'Longo' : 'Shorts'}</small></div>
+                      <div className="cc-linha-nome"><strong>{c.nome}</strong><small><i className="cc-dot" />{c.s.txt} · {c.tipo === 'longo' ? 'Longo' : 'Shorts'}</small><Contas c={c} rede={rede} /></div>
                       <div className="cc-linha-num"><b className={c.g24 > 0 ? 'sobe' : ''}>{c.g24 > 0 ? '+' : ''}{num(c.g24)}</b><small>24 h</small></div>
                       <div className="cc-linha-num"><b>{num(c.total)}</b><small>total</small></div>
                       <div className="cc-linha-num"><b>{c.fila ? `${c.fila} · ${diaMes(c.fila_ate)}` : 'vazia'}</b><small>fila</small></div>
@@ -294,6 +325,7 @@ export default function CanaisGeral() {
                         <div className="cc-card-nome"><strong>{c.nome}</strong><small>{c.tipo === 'longo' ? 'Longo' : 'Shorts'} · {c.postados} postados</small></div>
                         <span className={`cc-status ${c.s.cls}`}><i />{c.s.txt}</span>
                       </div>
+                      <Contas c={c} rede={rede} />
                       <div className="cc-num">
                         <div><strong className={c.g24 > 0 ? 'sobe' : ''}>{c.g24 > 0 ? '+' : ''}{num(c.g24)}</strong><small>views em 24 h</small></div>
                         <Spark serie={c.serie} cor={c.s.cor} />

@@ -21,7 +21,6 @@ import Mensagens from './Mensagens'
 import Acessos from './Acessos'
 import Radar from './Radar'
 import CanaisGeral from './CanaisGeral'
-import Postagens from './Postagens'
 import '../styles/painel.css'
 
 const Ctx = createContext(null)
@@ -49,11 +48,9 @@ const EXTRAS = [
 const RADAR_ABA = [['radar', 'Radar de oportunidades', Radar, 'M12 12m-9 0a9 9 0 1 0 18 0 9 9 0 1 0-18 0M12 12m-5 0a5 5 0 1 0 10 0 5 5 0 1 0-10 0M12 12l6-6']]
 // Visão geral dos canais: fica no topo do grupo Canais e também no menu fixo
 const GERAL_ABA = ['canais-geral', 'Central dos canais', CanaisGeral, 'M9 11l3 3L22 4M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11']
-// Postagens: o que falta postar em cada conta, de todos os canais, filtrado por rede
-const POSTAGENS_ABA = ['postagens', 'Postagens', Postagens, 'M12 16V4M7 9l5-5 5 5M4 20h16']
 const JOGOS_ABAS = [['jogos', 'Todos os jogos', Jogos, 'M6 11h4M8 9v4M15 12h.01M18 10h.01M17.3 5H6.7a4 4 0 0 0-3.9 3.2L2 14.5a2.5 2.5 0 0 0 4.4 2L8 15h8l1.6 1.5a2.5 2.5 0 0 0 4.4-2l-.8-6.3A4 4 0 0 0 17.3 5Z']]
 // Menu: fixos no topo + um grupo (acordeão) por frente de renda. Frente nova = mais um grupo aqui.
-const TOPO = [...ABAS.filter(([id]) => ['inicio'].includes(id)), GERAL_ABA, POSTAGENS_ABA, ...ABAS.filter(([id]) => ['metricas'].includes(id)), ...RADAR_ABA, ...ABAS.filter(([id]) => ['cofre', 'acessos'].includes(id))]
+const TOPO = [...ABAS.filter(([id]) => ['inicio'].includes(id)), GERAL_ABA, ...ABAS.filter(([id]) => ['metricas'].includes(id)), ...RADAR_ABA, ...ABAS.filter(([id]) => ['cofre', 'acessos'].includes(id))]
 function montarMenu(leitura = false) {
   const canais = abasCanais()
   if (leitura) return { grupos: [{ id: 'canais', nome: 'Canais', canais: true, itens: canais }], todas: canais }
@@ -63,10 +60,10 @@ function montarMenu(leitura = false) {
       { id: 'canais', nome: 'Canais', canais: true, itens: canais, geral: GERAL_ABA },
       { id: 'jogos', nome: 'Jogos', itens: JOGOS_ABAS },
     ],
-    todas: [...ABAS, GERAL_ABA, POSTAGENS_ABA, ...RADAR_ABA, ...canais, ...EXTRAS, ...JOGOS_ABAS],
+    todas: [...ABAS, GERAL_ABA, ...RADAR_ABA, ...canais, ...EXTRAS, ...JOGOS_ABAS],
   }
 }
-const FIXAS = [...ABAS, GERAL_ABA, POSTAGENS_ABA, ...RADAR_ABA, ...EXTRAS, ...JOGOS_ABAS]
+const FIXAS = [...ABAS, GERAL_ABA, ...RADAR_ABA, ...EXTRAS, ...JOGOS_ABAS]
 const ANTIGAS = { conteudo: 'canal:tavin-digital', videos: 'canal:concrete-atlas', leads: 'prospectar' }
 
 const Ico = ({ d }) => (
