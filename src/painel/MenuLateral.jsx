@@ -2,6 +2,7 @@ import { useEffect, useMemo, useRef, useState } from 'react'
 import { createPortal } from 'react-dom'
 import { supabase } from '../lib/supabase'
 import Logo from '../site/Logo'
+import { REDES_CANAL, IconeRede } from './redes'
 
 // Menu lateral organizado por frente de renda: itens fixos no topo e grupos que abrem e fecham (acordeão).
 // Para uma frente nova, é só mandar mais um grupo em `grupos` (Painel.jsx).
@@ -42,7 +43,7 @@ function CartaoViews({ v, pos }) {
     </div>, document.body)
 }
 
-function Item({ id, nome, ico, canal, aba, ir, recolhido, v }) {
+function Item({ id, nome, ico, canal, aba, ir, recolhido, v, redes = false }) {
   const [pos, setPos] = useState(null)
   // quando as views sobem desde a última leitura, o número pisca e mostra quanto entrou
   const antes = useRef(v?.views ?? null)
@@ -63,6 +64,11 @@ function Item({ id, nome, ico, canal, aba, ir, recolhido, v }) {
         onMouseEnter={mostrar} onMouseLeave={() => setPos(null)} onFocus={mostrar} onBlur={() => setPos(null)}
         title={recolhido && !v ? nome : undefined} aria-label={v ? `${nome}, ${n(v.views)} views nas últimas 24 h` : undefined}>
         {canal ? <LogoCanal c={canal} /> : <Ico d={ico} />}<span className="m-txt">{nome}</span>
+        {canal && redes && !recolhido && (
+          <span className="m-redes" aria-hidden="true">
+            {REDES_CANAL.filter((r) => String(canal[r.campo] || '').trim()).map((r) => <i key={r.k} className={`m-redes--${r.k}`}><IconeRede campo={r.campo} /></i>)}
+          </span>
+        )}
         {canal && v && !recolhido && (
           <span className={`m-views ${subiu ? 'm-views--subiu' : ''} ${v.views ? '' : 'm-views--zero'}`} aria-hidden="true">
             <Ico d={OLHO} t={11} />{subiu ? `+${compacto(subiu)}` : compacto(v.views)}
@@ -78,6 +84,20 @@ function Item({ id, nome, ico, canal, aba, ir, recolhido, v }) {
 function Canais({ itens, aba, ir, recolhido, organizar, views = {} }) {
   const [ordem, setOrdem] = useState(() => ler('menu-ordem', []))
   const [busca, setBusca] = useState('')
+  // Rede do menu: Todas | YouTube | TikTok | Instagram. Com uma rede escolhida, só aparecem as contas daquela rede
+  // e o canal abre já com aquela conta selecionada; em Todas, abre com todas as contas.
+  const [rede, setRedeEstado] = useState(() => ler('menu-rede', 'todas'))
+  const setRede = (r) => { setRedeEstado(r); try { localStorage.setItem('menu-rede', JSON.stringify(r)) } catch { /* sem storage */ } }
+  const temRede = (c, campo) => !!String(c?.[campo] || '').trim()
+  const redeSel = REDES_CANAL.find((r) => r.campo === rede)
+  const abrir = (id) => {
+    const cid = id.startsWith('canal:') ? id.slice(6) : null
+    if (cid) {
+      try { if (redeSel) localStorage.setItem(`vd-rede-${cid}`, redeSel.k); else localStorage.removeItem(`vd-rede-${cid}`) } catch { /* sem storage */ }
+      window.dispatchEvent(new CustomEvent('canal-rede', { detail: { canal: cid, rede: redeSel?.k || null } }))
+    }
+    ir(id)
+  }
   const [arrastando, setArrastando] = useState(null)
   const [sobre, setSobre] = useState(null)
   // submenu de cortes: fechado por padrão, abre ao clicar na seta (ou sozinho quando um corte está aberto)
@@ -97,7 +117,11 @@ function Canais({ itens, aba, ir, recolhido, organizar, views = {} }) {
   const ids0 = new Set(itens.map((x) => x[4].id))
   const ehFilho = (c) => c.pai && ids0.has(c.pai)
   const filhosDe = (id) => ordenados.filter((x) => x[4].pai === id)
-  const visiveis = t ? ordenados.filter(([, nome]) => nome.toLowerCase().includes(t)) : ordenados.filter((x) => !ehFilho(x[4]))
+  const plano = !!t || !!redeSel // busca ou rede escolhida: lista solta, sem agrupar cortes
+  const visiveis = ordenados
+    .filter((x) => !redeSel || temRede(x[4], redeSel.campo))
+    .filter(([, nome, , , c]) => (t ? nome.toLowerCase().includes(t) : redeSel || !ehFilho(c)))
+  const contRede = Object.fromEntries(REDES_CANAL.map((r) => [r.campo, itens.filter((x) => temRede(x[4], r.campo)).length]))
   const salvar = (ids) => { setOrdem(ids); guardar('menu-ordem', ids) }
   const ids = () => ordenados.filter((x) => !ehFilho(x[4])).map((x) => x[4].id)
   function mover(id, d) {
@@ -112,17 +136,27 @@ function Canais({ itens, aba, ir, recolhido, organizar, views = {} }) {
   }
   return (
     <>
+      {!recolhido && (
+        <div className="m-rede-filtro" role="group" aria-label="Contas por rede">
+          <button type="button" className={!redeSel ? 'on' : ''} onClick={() => setRede('todas')} title="Todas as contas">Todas</button>
+          {REDES_CANAL.map((r) => (
+            <button key={r.campo} type="button" className={`m-rede-filtro--${r.k} ${rede === r.campo ? 'on' : ''}`} onClick={() => setRede(rede === r.campo ? 'todas' : r.campo)} disabled={!contRede[r.campo]} title={`Só ${r.nome}`} aria-label={`${r.nome}: ${contRede[r.campo]} contas`}>
+              <IconeRede campo={r.campo} /><b>{contRede[r.campo]}</b>
+            </button>
+          ))}
+        </div>
+      )}
       {!recolhido && itens.length > 8 && <input className="m-busca" type="search" value={busca} onChange={(e) => setBusca(e.target.value)} placeholder="Buscar canal" aria-label="Buscar canal" />}
       <ul className="m-lista">
         {visiveis.map(([id, nome, , , c], i) => (
           <li key={id} className={`${arrastando === c.id ? 'm-arrastando' : ''} ${sobre === c.id && arrastando && arrastando !== c.id ? 'm-sobre' : ''}`}
-            draggable={!recolhido && !t}
+            draggable={!recolhido && !plano}
             onDragStart={(e) => { e.dataTransfer.effectAllowed = 'move'; e.dataTransfer.setData('text/plain', c.id); setArrastando(c.id) }}
             onDragEnd={() => { setArrastando(null); setSobre(null) }}
             onDragOver={(e) => { if (arrastando) { e.preventDefault(); if (sobre !== c.id) setSobre(c.id) } }}
             onDrop={(e) => { e.preventDefault(); soltar(c.id); setArrastando(null); setSobre(null) }}>
-            <Item id={id} nome={nome} canal={c} aba={aba} ir={ir} recolhido={recolhido} v={views[c.id]} />
-            {!t && !recolhido && filhosDe(c.id).length > 0 && (() => {
+            <Item id={id} nome={nome} canal={c} aba={aba} ir={abrir} recolhido={recolhido} v={views[c.id]} redes={!redeSel} />
+            {!plano && !recolhido && filhosDe(c.id).length > 0 && (() => {
               const aberto = abertosF[c.id] || filhosDe(c.id).some(([fid]) => fid === aba)
               return (
                 <button type="button" className={`m-cortes-btn ${aberto ? 'on' : ''}`} onClick={() => abrirF(c.id)} aria-expanded={aberto}>
@@ -131,10 +165,10 @@ function Canais({ itens, aba, ir, recolhido, organizar, views = {} }) {
                 </button>
               )
             })()}
-            {!t && filhosDe(c.id).length > 0 && (recolhido || abertosF[c.id] || filhosDe(c.id).some(([fid]) => fid === aba)) && (
+            {!plano && filhosDe(c.id).length > 0 && (recolhido || abertosF[c.id] || filhosDe(c.id).some(([fid]) => fid === aba)) && (
               <ul className="m-filhos" aria-label={`Contas de cortes de ${nome}`}>
                 {filhosDe(c.id).map(([fid, fnome, , , fc]) => (
-                  <li key={fid}><Item id={fid} nome={fnome} canal={fc} aba={aba} ir={ir} recolhido={recolhido} v={views[fc.id]} /></li>
+                  <li key={fid}><Item id={fid} nome={fnome} canal={fc} aba={aba} ir={abrir} recolhido={recolhido} v={views[fc.id]} redes /></li>
                 ))}
               </ul>
             )}
@@ -147,6 +181,7 @@ function Canais({ itens, aba, ir, recolhido, organizar, views = {} }) {
           </li>
         ))}
         {t && visiveis.length === 0 && <li className="m-nada">Nenhum canal com "{busca}"</li>}
+        {!t && redeSel && visiveis.length === 0 && <li className="m-nada">Nenhuma conta de {redeSel.nome} ainda</li>}
       </ul>
       {organizar && !recolhido && <p className="m-dica">Quem tem mais views nas últimas 24 h sobe sozinho. A sua ordem vale para os empates.</p>}
     </>

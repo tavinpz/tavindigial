@@ -433,7 +433,7 @@ function paraItem(v, rede = null) {
 }
 
 export default function Videos({ canal = 'concrete-atlas', nome = 'Concrete Atlas' }) {
-  const { versao, avisar } = usePainel()
+  const { versao, avisar, views } = usePainel()
   const [lista, setLista] = useState(null)
   const [abertoId, setAbertoId] = useState(null)
   const info = CANAIS.find((c) => c.id === canal) || { id: canal, nome, cor: '#888', sigla: nome.slice(0, 2).toUpperCase(), tipo: 'shorts' }
@@ -450,9 +450,16 @@ export default function Videos({ canal = 'concrete-atlas', nome = 'Concrete Atla
   // Contas do canal (YouTube, TikTok, Instagram): escolher uma mostra o quadro só daquela rede
   const [rede, setRedeEstado] = useState(() => { try { return localStorage.getItem(`vd-rede-${canal}`) || null } catch { return null } })
   const setRede = (r) => { setRedeEstado(r); try { if (r) localStorage.setItem(`vd-rede-${canal}`, r); else localStorage.removeItem(`vd-rede-${canal}`) } catch { /* sem storage */ } }
+  // clicou no canal pelo menu (com uma rede escolhida lá, ou em Todas)
+  useEffect(() => {
+    const f = (e) => { if (e.detail?.canal === canal) { setRedeEstado(e.detail.rede); setAbertoId(null) } }
+    window.addEventListener('canal-rede', f)
+    return () => window.removeEventListener('canal-rede', f)
+  }, [canal])
+  const vr = views?.[canal]?.por_rede || {}
   const vaiPara = (v, k) => redesDe(v).some((r) => r.k === k)
   const contas = REDES_CANAL.filter((r) => String(info[r.campo] || '').trim()).map((r) => ({
-    ...r, handle: info[r.campo],
+    ...r, handle: info[r.campo], views24: r.k === 'tt' ? null : vr[r.campo] ?? null,
     falta: (lista || []).filter((v) => !v.arquivado_em && arquivoDe(v) && vaiPara(v, r.k) && situacao(v, r.k).s === 'pendente').length,
   }))
   const redeAtiva = contas.length > 1 && contas.some((c) => c.k === rede) ? rede : null

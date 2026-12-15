@@ -638,7 +638,7 @@ export default function Pipeline({ canal, fases = FASES_PADRAO, itens, mover, pr
           {contas.map((c) => (
             <button key={c.k} type="button" aria-pressed={rede === c.k} className={`pl-contas--${c.k} ${rede === c.k ? 'on' : ''}`} onClick={() => setRede(rede === c.k ? null : c.k)}>
               <IconeRede campo={c.campo} />
-              <span className="pl-contas__nome">{c.nome}<small>{handleRede(c.handle)}</small></span>
+              <span className="pl-contas__nome">{c.nome}<small>{handleRede(c.handle)}{c.views24 != null ? ` · ${Number(c.views24).toLocaleString('pt-BR')} views 24 h` : ''}</small></span>
               {c.falta > 0 && <b title="Para postar nessa conta">{c.falta}</b>}
             </button>
           ))}
