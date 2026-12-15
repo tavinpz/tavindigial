@@ -133,15 +133,18 @@ export default function Postagens() {
   }, [videos, soHoje])
 
   const redesFiltro = REDES.filter((r) => rede === 'todas' || r.k === rede)
-  const canais = CANAIS.filter((c) => c.tipo !== 'marca' && redesFiltro.some((r) => c[r.campo]))
   const porCanal = useMemo(() => {
     const m = {}
     for (const v of visiveis) (m[v.canal] ||= []).push(v)
     return m
   }, [visiveis])
+  const faltaNa = (c, r) => (porCanal[c.id] || []).filter((v) => redesDoVideo(v, c).some((x) => x.k === r.k) && situacao(v, r.k).s === 'falta').length
+  const faltaDo = (c) => redesFiltro.filter((r) => c[r.campo]).reduce((m, r) => m + faltaNa(c, r), 0)
+  // só canais ativos; quem tem mais coisa para postar vem primeiro
+  const canais = CANAIS.filter((c) => c.tipo !== 'marca' && c.ativo !== false && redesFiltro.some((r) => c[r.campo]))
+    .map((c) => [c, faltaDo(c)]).sort((a, b) => b[1] - a[1]).map(([c]) => c)
 
-  const totalFalta = canais.reduce((n, c) => n + redesFiltro.filter((r) => c[r.campo])
-    .reduce((m, r) => m + (porCanal[c.id] || []).filter((v) => redesDoVideo(v, c).some((x) => x.k === r.k) && situacao(v, r.k).s === 'falta').length, 0), 0)
+  const totalFalta = canais.reduce((n, c) => n + faltaDo(c), 0)
 
   const props = { marcar, ocupado, irCanal }
 
@@ -188,7 +191,7 @@ export default function Postagens() {
         ) : (
           <div className="pg-marcas">
             {redesFiltro.map((r) => {
-              const comConta = canais.filter((c) => c[r.campo])
+              const comConta = canais.filter((c) => c[r.campo]).sort((a, b) => faltaNa(b, r) - faltaNa(a, r))
               if (!comConta.length) return null
               return (
                 <article key={r.k} className="pg-marca">
