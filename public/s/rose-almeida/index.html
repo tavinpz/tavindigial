@@ -1,0 +1,432 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Rose Almeida Sobrancelhas, design e micropigmentação na Zona Norte de SP</title>
+<meta name="description" content="Design de sobrancelhas, micropigmentação e remoção na Casa Verde e em Santana. 4,9 no Google em 327 avaliações. Procure a porta pink.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#f0127c">
+<meta property="og:title" content="Rose Almeida Sobrancelhas">
+<meta property="og:description" content="Pode jogar o lápis fora. Design, micropigmentação e remoção na Casa Verde e em Santana.">
+<meta property="og:image" content="https://lh3.googleusercontent.com/gps-cs-s/ALf8eb5EF3IixPt9l0mo30WZhAAvMS-l_ibXnR8DSi2T6UJQo-K7AA0K73RczEJmlZ5YBb6vDVDA1FbbMimU8qlX0xli5fIztcD4t-mhVUNMnhZTXfCvNpALmelD_OxYtfweYQHuJ2SO=w1000">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='12' fill='%23f0127c'/%3E%3Cpath d='M8 29c7-11 18-14 32-9-12-2-21 1-30 11z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://lh3.googleusercontent.com">
+<link rel="preload" href="fonts/gloock.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/onest.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:Gloock;src:url(fonts/gloock.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Onest;src:url(fonts/onest.woff2) format("woff2");font-weight:100 900;font-display:swap}
+:root{
+  --pink:#f0127c;--pink-d:#c20a61;--vinho:#4a0a2c;--ink:#0d0609;--soft:#6d5560;--rosa:#ffe6f1;--line:#f0d5e1;
+  --head:Gloock,"Times New Roman",serif;--body:Onest,system-ui,sans-serif;
+  --pad:22px;--sec:80px;--r:18px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;scroll-padding-top:24px}
+body{font:400 17px/1.55 var(--body);color:var(--ink);background:#fff;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img,svg{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button,input{font:inherit;color:inherit}
+button{background:none;border:0;cursor:pointer;-webkit-tap-highlight-color:transparent}
+:focus-visible{outline:3px solid var(--pink);outline-offset:3px}
+.w{width:min(1140px,100% - 2*var(--pad));margin-inline:auto}
+section{padding:var(--sec) 0}
+h1,h2{font-family:var(--head);font-weight:400;line-height:1.03;letter-spacing:-.015em;text-wrap:balance}
+h2{font-size:clamp(39px,5.6vw,68px)}
+.sub{color:var(--soft);margin-top:16px;max-width:44ch;text-wrap:pretty}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:56px;padding:0 28px;border-radius:999px;font-weight:600;font-size:16.5px;white-space:nowrap;transition:background .2s,transform .12s,color .2s}
+.btn:active{transform:scale(.98)}
+.btn svg{width:21px;height:21px;flex:none}
+.p{background:var(--pink);color:#fff}.p:hover{background:var(--pink-d)}
+.k{background:var(--ink);color:#fff}.k:hover{background:#3a1226}
+.b{border:1.5px solid rgba(255,255,255,.5);color:#fff}.b:hover{background:rgba(255,255,255,.12)}
+.o{border:1.5px solid var(--ink)}.o:hover{background:var(--ink);color:#fff}
+
+/* a porta pink */
+.porta{display:none}
+.abre .porta{display:block;position:fixed;inset:0;z-index:60;perspective:1700px;background:transparent;pointer-events:auto;cursor:pointer}
+.porta .folha{position:absolute;inset:0;background:var(--pink);transform-origin:0 50%;animation:abre 1.35s cubic-bezier(.62,.02,.2,1) 1.15s forwards;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3.2vh;backface-visibility:visible;box-shadow:0 0 80px rgba(0,0,0,.5)}
+.porta .folha::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(74,10,44,.85),rgba(74,10,44,.15));opacity:0;animation:sombra 1.35s ease-in 1.15s forwards}
+.porta .placa{background:#151013;color:#fff;border-radius:6px;padding:14px 22px 13px;text-align:center;box-shadow:0 6px 18px rgba(74,10,44,.35)}
+.porta .placa b{display:block;font:400 23px/1 var(--head);letter-spacing:.03em}
+.porta .placa span{display:block;margin-top:6px;font-size:13.5px;color:#ff9cc9}
+.porta svg{height:min(62vh,560px);width:auto}
+.porta.vai .folha,.porta.vai .folha::after{animation-delay:0s}
+@keyframes abre{to{transform:rotateY(-104deg)}}
+@keyframes sombra{to{opacity:1}}
+
+/* abertura */
+.hero{position:relative;background:var(--ink);color:#fff;padding:0;overflow:hidden;min-height:min(100svh,860px);display:flex;align-items:flex-end}
+.hero .foto{position:absolute;left:0;right:0;top:0;height:74%;overflow:hidden}
+.hero .foto img{width:100%;height:100%;object-fit:cover;object-position:73% 30%}
+.hero .foto::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(13,6,9,.6) 0,rgba(13,6,9,0) 22%,rgba(13,6,9,0) 46%,rgba(13,6,9,.72) 76%,var(--ink) 99%)}
+.topo{position:absolute;inset:0 0 auto;z-index:4}
+.topo .w{display:flex;align-items:center;justify-content:space-between;height:78px}
+.marca{font:400 23px/1 var(--head);letter-spacing:.005em}
+.marca small{display:block;font:500 13px/1 var(--body);margin-top:6px;letter-spacing:0;opacity:.85}
+.topo nav{display:none}
+.topo .ir{font-weight:600;padding:12px 0 12px 12px}
+.hero .tx{position:relative;padding-bottom:36px;z-index:2}
+.hero h1{font-size:clamp(54px,16vw,72px);line-height:.96}
+.hero h1 span{display:block}
+.hero p{margin-top:16px;color:rgba(255,255,255,.86);max-width:33ch}
+.acoes{display:grid;gap:10px;margin-top:24px}
+
+/* prova */
+.prova{background:var(--pink);color:#fff;padding:26px 0}
+.prova a{display:flex;align-items:center;gap:18px}
+.prova strong{font:400 60px/1 var(--head)}
+.prova .t{line-height:1.4;font-weight:500}
+.prova .t span{display:block;font-weight:400}
+
+/* antes e depois */
+.abas{display:flex;gap:4px;margin:28px 0 14px;background:var(--rosa);padding:5px;border-radius:999px}
+.abas button{flex:1;min-height:46px;border-radius:999px;font-weight:600;font-size:15.5px;color:var(--vinho);transition:background .2s,color .2s}
+.abas [aria-selected=true]{background:var(--pink);color:#fff}
+.ad{position:relative;aspect-ratio:1.75;margin-inline:calc(-1*var(--pad));overflow:hidden;background:var(--rosa);touch-action:pan-y;cursor:ew-resize;user-select:none;-webkit-user-select:none;--x:50%}
+.ad .lado{position:absolute;inset:0;overflow:hidden}
+.ad .lado img{position:absolute;max-width:none;pointer-events:none;-webkit-user-drag:none}
+.ad .antes{clip-path:inset(0 calc(100% - var(--x)) 0 0)}
+.ad .fio{position:absolute;inset:0 auto 0 var(--x);width:3px;margin-left:-1.5px;background:var(--pink)}
+.ad .pega{position:absolute;left:var(--x);top:50%;width:54px;height:54px;margin:-27px 0 0 -27px;border-radius:50%;background:var(--pink);color:#fff;display:grid;place-items:center}
+.ad .pega svg{width:24px;height:24px}
+.ad .et{position:absolute;bottom:12px;background:rgba(13,6,9,.76);color:#fff;font-size:14px;font-weight:600;padding:6px 13px;border-radius:999px;transition:opacity .2s}
+.ad .et.a{left:14px}.ad .et.d{right:14px}
+.ad input{position:absolute;width:1px;height:1px;opacity:0;bottom:0;left:50%}
+.ad:has(input:focus-visible){outline:3px solid var(--pink);outline-offset:3px}
+.leg{margin-top:14px;color:var(--soft)}
+
+/* fio a fio */
+.fios{background:var(--rosa);overflow:hidden}
+.fios svg{width:calc(100% + 2*var(--pad));max-width:none;margin:34px calc(-1*var(--pad)) 6px;height:auto;overflow:visible}
+.fios .h{fill:var(--ink);opacity:0;transition:opacity .35s}
+.fios .h.v{opacity:1}
+.fios .m{stroke:var(--pink);stroke-width:1.6;stroke-dasharray:5 5;opacity:0;transition:opacity .5s}
+.fios .m.v{opacity:.9}
+.fios .sub{color:var(--vinho)}
+.fios cite{display:block;font-style:normal;font-weight:600;margin-top:10px}
+
+/* perguntas */
+.pr dl{margin-top:26px}
+.pr dt{font:400 33px/1.1 var(--head);color:var(--pink-d);padding-top:30px}
+.pr dd{padding:12px 0 30px;border-bottom:1px solid var(--line);font-size:19px;line-height:1.5}
+.pr dd:last-child{border:0;padding-bottom:0}
+.pr dd b{display:block;margin-top:10px;font-weight:600;font-size:16px}
+
+/* serviços */
+.serv{background:var(--ink);color:#fff}
+.serv .sub{color:rgba(255,255,255,.75)}
+.lista{list-style:none;margin-top:30px}
+.lista button{display:grid;grid-template-columns:1fr auto;gap:5px 18px;align-items:center;width:100%;text-align:left;padding:22px 0;border-top:1px solid rgba(255,255,255,.2)}
+.lista b{font:400 30px/1.1 var(--head);transition:color .2s}
+.lista span{grid-column:1;color:rgba(255,255,255,.74);font-size:16px}
+.lista svg{grid-column:2;grid-row:1/3;width:26px;height:26px;color:#ff5aa8}
+.lista button:hover b{color:#ff7dbb}
+
+/* rose */
+.rose{padding-top:0}
+.rose .im{position:relative;height:440px;overflow:hidden;margin-inline:calc(-1*var(--pad));background:#efe9e6}
+.rose .im img{position:absolute;top:0;left:0;width:100%;height:118%;max-width:none;object-fit:cover;object-position:66% 0}
+.rose .tx{padding-top:40px}
+.rose .tx p+p{margin-top:14px}
+.rose blockquote{font:400 29px/1.22 var(--head);margin-top:34px;color:var(--pink-d);text-wrap:balance}
+.rose cite{display:block;font-style:normal;margin-top:12px;font-weight:600}
+
+/* marcar */
+.mar{background:var(--rosa)}
+.passo{margin-top:28px}
+.passo h3{font-weight:600;font-size:17px;margin-bottom:12px}
+.ch{display:flex;flex-wrap:wrap;gap:8px}
+.ch button{min-height:48px;padding:0 18px;border-radius:999px;background:#fff;font-weight:500;font-size:16px;transition:background .15s,color .15s}
+.ch [aria-pressed=true]{background:var(--pink);color:#fff}
+.dias{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin:0 calc(-1*var(--pad));padding:0 var(--pad)}
+.dias::-webkit-scrollbar{display:none}
+.dias button{flex:0 0 68px;min-height:82px;border-radius:16px;padding:0;line-height:1.25}
+.dias button span{display:block;font-size:14px;opacity:.8}
+.dias button b{display:block;font:400 28px/1.12 var(--head)}
+.msg{margin-top:28px;background:#fff;border-radius:18px 18px 18px 5px;padding:16px 18px}
+.cheio{width:100%;margin-top:16px}
+
+/* endereços */
+.end .im{border-radius:var(--r);overflow:hidden;aspect-ratio:4/4.7;margin-bottom:30px}
+.end .im img{width:100%;height:100%;object-fit:cover;object-position:40% 60%}
+.lugar{padding:26px 0;border-top:1px solid var(--line)}
+.lugar:first-of-type{margin-top:30px}
+.lugar h3{font:400 32px/1.1 var(--head)}
+.lugar p{margin-top:8px;color:var(--soft)}
+.lugar .estado{display:flex;align-items:center;gap:9px;font-weight:600;color:var(--ink)}
+.estado i{width:9px;height:9px;border-radius:50%;background:#b0392e}.estado.on i{background:#2f9a55}
+.lugar .bts{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.lugar .btn{min-height:50px;padding:0 20px;font-size:16px}
+
+.rod{background:var(--ink);color:rgba(255,255,255,.72);padding:46px 0 calc(112px + env(safe-area-inset-bottom));font-size:16px}
+.rod .marca{color:#fff}
+.rod .lk{display:flex;flex-wrap:wrap;gap:4px 24px;margin:22px 0}
+.rod .lk a{color:#fff;padding:8px 0}
+
+.fixo{position:fixed;z-index:20;left:14px;right:14px;bottom:calc(12px + env(safe-area-inset-bottom));transform:translateY(170%);visibility:hidden;transition:transform .35s cubic-bezier(.2,.7,.2,1),visibility .35s}
+.fixo.on{transform:none;visibility:visible}
+.fixo .btn{width:100%;box-shadow:0 12px 30px -10px rgba(74,10,44,.7)}
+
+@media (min-width:600px) and (max-width:899px){
+  .acoes{grid-template-columns:auto auto;justify-content:start}
+  .ad{margin:0;border-radius:var(--r)}
+  .rose .im{height:600px}
+}
+@media (min-width:900px){
+  :root{--pad:40px;--sec:132px}
+  body{font-size:18px}
+  .topo .w{height:100px}
+  .marca{font-size:28px}.marca small{font-size:14px}
+  .topo nav{display:flex;gap:34px;font-weight:500;font-size:17px}
+  .topo nav a:hover{text-decoration:underline;text-underline-offset:6px}
+  .topo .ir{background:var(--pink);border-radius:999px;padding:13px 26px;font-size:16.5px}.topo .ir:hover{background:var(--pink-d)}
+  .topo .w>*{text-shadow:none}
+  .hero{height:min(100svh,880px);min-height:660px;align-items:center}
+  .hero .foto{left:38%;height:100%}
+  .hero .foto img{object-position:60% 42%}
+  .hero .foto::after{background:linear-gradient(90deg,var(--ink) 0,rgba(13,6,9,.35) 26%,rgba(13,6,9,0) 46%),linear-gradient(180deg,rgba(13,6,9,.62) 0,rgba(13,6,9,0) 20%)}
+  .hero .tx{padding:50px 0 0}
+  .hero h1{font-size:clamp(84px,9vw,134px);line-height:.93}
+  .hero p{font-size:20px;margin-top:26px}
+  .acoes{display:flex;gap:12px;margin-top:36px}
+  .prova{padding:30px 0}.prova a{justify-content:center;gap:26px}.prova strong{font-size:78px}.prova .t{font-size:20px}
+  .res .gr{display:grid;grid-template-columns:.72fr 1.28fr;gap:72px;align-items:center}
+  .ad{margin:0;border-radius:var(--r)}
+  .fios .gr{display:grid;grid-template-columns:1.25fr .75fr;gap:64px;align-items:center}
+  .fios svg{width:100%;margin:0;order:-1}
+  .pr .gr{display:grid;grid-template-columns:.8fr 1.2fr;gap:80px;align-items:start}
+  .pr .fica{position:sticky;top:60px}
+  .pr dl{margin:0}.pr dt{font-size:42px}.pr dt:first-child{padding-top:0}.pr dd{font-size:21px}
+  .serv .gr{display:grid;grid-template-columns:.8fr 1.2fr;gap:80px}
+  .lista{margin:0}.lista b{font-size:40px}.lista button{padding:26px 0}.lista li:first-child button{border:0;padding-top:4px}
+  .rose{padding:0}.rose .gr{display:grid;grid-template-columns:1.1fr .9fr;width:100%;margin:0}
+  .rose .im{height:760px;margin:0}
+  .rose .tx{padding:60px max(40px,calc((100vw - 1140px)/2)) 60px 72px;align-self:center}
+  .rose blockquote{font-size:34px}
+  .mar .gr,.end .gr{display:grid;grid-template-columns:1fr 1fr;gap:88px;align-items:start}
+  .dias{margin:0;padding:0;flex-wrap:wrap}.um{margin-top:0}
+  .end .gr{align-items:center}.end .im{margin:0}
+  .rod{padding:58px 0}.rod .g{display:flex;justify-content:space-between;align-items:center;gap:30px;flex-wrap:wrap}.rod .lk{margin:0}
+  .fixo{display:none}
+  .porta .placa b{font-size:30px}
+}
+.js .rv{opacity:0;transform:translateY(18px);transition:opacity .6s,transform .6s cubic-bezier(.2,.7,.2,1)}
+.js .rv.v{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}.js .rv{opacity:1;transform:none}.abre .porta{display:none}}
+</style>
+<script>(function(d){d.className='js';try{if(!matchMedia('(prefers-reduced-motion:reduce)').matches&&!location.hash)d.className+=' abre'}catch(e){}})(document.documentElement)</script>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.600 15.100L2 22l5-1.300A10 10 0 1 0 12 2zm0 18.200a8.200 8.200 0 0 1-4.200-1.200l-.3-.2-3 .8.8-2.900-.2-.3A8.200 8.200 0 1 1 12 20.200zm4.500-6.100c-.25-.12-1.460-.72-1.690-.8-.23-.09-.39-.12-.56.12-.16.25-.64.8-.78.97-.15.16-.29.18-.54.06a6.700 6.700 0 0 1-3.300-2.900c-.25-.43.25-.4.71-1.330.08-.16.04-.3-.02-.43-.06-.12-.56-1.340-.76-1.840-.2-.48-.4-.41-.56-.42h-.48a.92.92 0 0 0-.66.31 2.800 2.800 0 0 0-.87 2.070 4.850 4.850 0 0 0 1.020 2.580 11.100 11.100 0 0 0 4.260 3.760c1.580.68 2.200.74 3 .62.48-.07 1.460-.6 1.670-1.180.2-.58.2-1.070.15-1.180-.06-.1-.22-.16-.47-.28z"/></symbol>
+  <symbol id="seta" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.700" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+</svg>
+
+<div class="porta" id="porta" aria-hidden="true"><div class="folha">
+  <div class="placa"><b>Rose Almeida</b><span>Sobrancelhas</span></div>
+  <svg viewBox="0 0 260 440" fill="none">
+    <rect x="3" y="3" width="254" height="334" rx="3" fill="#2a0a1a" stroke="#c20a61" stroke-width="6"/>
+    <g stroke="#f0127c" stroke-width="7">
+      <path d="M56 8v324M104 8v324M156 8v324M204 8v324M8 70h244M8 136h244M8 204h244M8 270h244"/>
+    </g>
+    <g stroke="#f0127c" stroke-width="4.500" stroke-linecap="round" id="vol">
+      <path d="M30 14c-14 14-14 34 0 42 12 6 20-6 12-13-6-5-13 1-10 7"/><path d="M230 14c14 14 14 34 0 42-12 6-20-6-12-13 6-5 13 1 10 7"/>
+      <path d="M30 326c-14-14-14-34 0-42 12-6 20 6 12 13-6 5-13-1-10-7"/><path d="M230 326c14-14 14-34 0-42-12-6-20 6-12 13 6 5 13-1 10-7"/>
+      <path d="M30 148c-13 10-13 34 0 44M230 148c13 10 13 34 0 44M130 78c-20 14-20 38 0 50 20-12 20-36 0-50zM130 212c-20 14-20 38 0 50 20-12 20-36 0-50z"/>
+    </g>
+    <rect x="18" y="360" width="224" height="66" rx="3" stroke="#c20a61" stroke-width="4"/>
+    <rect x="240" y="342" width="9" height="30" rx="4.500" fill="#ffd9ea"/>
+  </svg>
+</div></div>
+
+<section class="hero">
+  <header class="topo"><div class="w">
+    <a class="marca" href="#">Rose Almeida<small>Sobrancelhas</small></a>
+    <nav aria-label="Principal"><a href="#resultados">Resultados</a><a href="#servicos">Serviços</a><a href="#rose">A Rose</a><a href="#enderecos">Endereços</a></nav>
+    <a class="ir" href="#marcar">Marcar horário</a>
+  </div></header>
+  <div class="foto"><img src="https://lh3.googleusercontent.com/gps-cs-s/ALf8eb5EF3IixPt9l0mo30WZhAAvMS-l_ibXnR8DSi2T6UJQo-K7AA0K73RczEJmlZ5YBb6vDVDA1FbbMimU8qlX0xli5fIztcD4t-mhVUNMnhZTXfCvNpALmelD_OxYtfweYQHuJ2SO=s1600" alt="Sobrancelha desenhada fio a fio, vista de perto" fetchpriority="high"></div>
+  <div class="w tx">
+    <h1><span>Pode jogar</span> <span>o lápis fora.</span></h1>
+    <p>Design e micropigmentação de sobrancelhas com a Rose Almeida e equipe, na Casa Verde e em Santana.</p>
+    <div class="acoes"><a class="btn p hb" href="#marcar">Marcar meu horário</a><a class="btn b" href="#resultados">Ver antes e depois</a></div>
+  </div>
+</section>
+
+<div class="prova"><div class="w"><a href="https://www.google.com/maps/search/?api=1&query=Rose%20Almeida%20Sobrancelhas&query_place_id=ChIJoduvoMv3zpQRVz0mQrJQ5L8" target="_blank" rel="noopener"><strong>4,9</strong><span class="t">no Google, em 327 avaliações<span>316 delas de 5 estrelas</span></span></a></div></div>
+
+<section class="res" id="resultados"><div class="w gr">
+  <div class="rv"><h2>O mesmo olhar, agora inteiro.</h2><p class="sub">Arraste para comparar. Todas são clientes do estúdio.</p></div>
+  <div class="rv">
+    <div class="abas" role="tablist" aria-label="Escolher resultado"><button role="tab" data-k="falhas">Falhas</button><button role="tab" data-k="ralos">Fios ralos</button><button role="tab" data-k="forma">Formato</button></div>
+    <div class="ad" id="ad">
+      <div class="lado depois"><img alt="Sobrancelha depois do trabalho"></div>
+      <div class="lado antes"><img alt="Sobrancelha antes do trabalho"></div>
+      <div class="fio"></div><div class="pega"><svg viewBox="0 0 24 24"><path d="M9 6l-6 6 6 6M15 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+      <span class="et a">Antes</span><span class="et d">Depois</span>
+      <input type="range" min="0" max="100" value="50" aria-label="Comparar antes e depois">
+    </div>
+    <p class="leg" id="leg" aria-live="polite"></p>
+  </div>
+</div></section>
+
+<section class="fios" id="fios"><div class="w gr">
+  <div><h2>Medida, anotada e desenhada fio a fio.</h2>
+  <svg class="q" id="brow" viewBox="0 0 640 300" role="img" aria-label="Desenho de uma sobrancelha sendo preenchida fio a fio"></svg></div>
+  <div class="rv"><p class="sub">“A sobrancelha é medida, anotada e seguido o protocolo em todas as sessões, muito profissionais.”</p><cite>Michele Santos, no Google</cite></div>
+</div></section>
+
+<section class="pr"><div class="w gr">
+  <div class="fica rv"><h2>O que toda cliente pergunta, quem já fez responde.</h2></div>
+  <dl class="rv">
+    <dt>Vai ficar artificial?</dt><dd>“Minha sobrancelha ficou tão natural que até hoje nenhuma pessoa notou que eu fiz!”<b>Monica Mattedi</b></dd>
+    <dt>Dói?</dt><dd>“Não senti dor, o lugar é extremamente limpo. (…) Joguei os meus lápis de sobrancelha fora e as sombras também.”<b>Aline Revoredo</b></dd>
+    <dt>Dura quanto tempo?</dt><dd>“Muito feliz com o resultado da minha micropigmentação, que já dura 1 ano e meio.”<b>Paloma Carolina Piai</b></dd>
+    <dt>Fiz em outro lugar e me arrependi. E agora?</dt><dd>“Remover o que não se tem como corrigir. (…) O sonho se tornou real e estou amando meu novo olhar.”<b>Nivia Nascimento</b></dd>
+    <dt>Homem também faz?</dt><dd>“Excelente serviço, inclusive para os homens. Limpa sem perder a naturalidade.”<b>Rildo</b></dd>
+  </dl>
+</div></section>
+
+<section class="serv" id="servicos"><div class="w gr">
+  <div class="rv"><h2>Escolha por onde começar.</h2><p class="sub">Toque no serviço e o pedido já vai pronto para o WhatsApp.</p></div>
+  <ul class="lista rv">
+    <li><button data-t="Design de sobrancelhas"><b>Design de sobrancelhas</b><span>O formato certo para o seu rosto, mantido todo mês</span><svg><use href="#seta"/></svg></button></li>
+    <li><button data-t="Micropigmentação"><b>Micropigmentação</b><span>Para falhas, fios ralos e quem cansou do lápis</span><svg><use href="#seta"/></svg></button></li>
+    <li><button data-t="Remoção de micropigmentação"><b>Remoção de micropigmentação</b><span>Clarear ou tirar um trabalho antigo antes de refazer</span><svg><use href="#seta"/></svg></button></li>
+    <li><button data-t="Lash lifting"><b>Lash lifting</b><span>Curvatura nos seus próprios cílios</span><svg><use href="#seta"/></svg></button></li>
+    <li><button data-t="Extensão de cílios"><b>Extensão de cílios</b><span>Mais volume e comprimento</span><svg><use href="#seta"/></svg></button></li>
+  </ul>
+</div></section>
+
+<section class="rose" id="rose"><div class="w gr">
+  <div class="im"><img loading="lazy" src="https://lh3.googleusercontent.com/gps-cs-s/ALf8eb7pKMzbeUFVePyN9l7dy8Dws2dALIMpPTQTGBpcl2hHTToJ1ReTgL44SSDZzmwypqlgIs7WpQTsE_RZISjZ8C7KWULz_pb9QBTIi0eWX8tJ2VlwbtuQ90ZnJUCwWCE8io8U0r7v=s1920" alt="Rose Almeida de uniforme preto com gola pink, em frente à parede de certificados"></div>
+  <div class="tx rv"><h2>Da rua Zilda à porta pink.</h2>
+    <p class="sub">A Rose começou num box na rua Zilda, cresceu em Santana e voltou para a Casa Verde, agora com dois endereços. Ela mesma faz a micropigmentação e a remoção.</p>
+    <p class="sub">No design, a equipe tem nomes que as clientes pedem pelo nome, como a Simone e a Mary.</p>
+    <blockquote>“Há cerca de 17 anos vejo sua dedicação, seu carinho e a excelência com que cuida de cada cliente.”</blockquote><cite>Michele Assis da Silva</cite>
+  </div>
+</div></section>
+
+<section class="mar" id="marcar"><div class="w gr">
+  <div class="rv"><h2>Marque em três toques.</h2><p class="sub" style="color:var(--vinho)">A mensagem sai pronta para o WhatsApp da unidade que você escolher.</p></div>
+  <div class="rv">
+    <div class="passo um"><h3>Em qual endereço?</h3><div class="ch" id="m-u"><button type="button" data-u="cv" aria-pressed="true">Casa Verde</button><button type="button" data-u="st" aria-pressed="false">Santana</button></div></div>
+    <div class="passo"><h3>O que você quer fazer?</h3><div class="ch" id="m-t"></div></div>
+    <div class="passo"><h3>Que dia fica bom?</h3><div class="ch dias" id="m-d"></div></div>
+    <p class="msg" id="m-m" aria-live="polite"></p>
+    <a class="btn p cheio" id="m-ir" target="_blank" rel="noopener"><svg><use href="#wa"/></svg>Enviar pelo WhatsApp</a>
+  </div>
+</div></section>
+
+<section class="end" id="enderecos"><div class="w gr">
+  <div class="im rv"><img loading="lazy" src="https://lh3.googleusercontent.com/gps-cs-s/ALf8eb6tJjaU4eS2xxrMvtHl7wfPm6BaUZnU_X2jkvUwc8izM9wmCBP6feNfF6ymnYN2kGDkCjaVLzGGltrHZXEx2ZkyePLhh7UlgsfH9gQZEyEWXz30o0DD_6ebPgkAtQtyWdlYHMQMaZGr-Uu7=s1400" alt="Fachada do estúdio na Casa Verde, com a porta de ferro pink"></div>
+  <div class="rv"><h2>Procure a porta pink.</h2>
+    <div class="lugar"><h3>Casa Verde</h3><p>Rua Graciano Altieri, 16</p><p>Terça a sexta, 10h às 18h. Sábado, 10h às 17h.</p><p class="estado" id="estado"><i></i><span></span></p>
+      <div class="bts"><a class="btn k" href="https://www.google.com/maps/dir/?api=1&destination=Rose%20Almeida%20Sobrancelhas&destination_place_id=ChIJoduvoMv3zpQRVz0mQrJQ5L8" target="_blank" rel="noopener">Como chegar</a><a class="btn o" href="https://wa.me/5511956004075" target="_blank" rel="noopener">(11) 95600-4075</a></div></div>
+    <div class="lugar"><h3>Santana</h3><p>Rua Alfredo Pujol, 1804</p><p>Horários combinados pelo WhatsApp.</p>
+      <div class="bts"><a class="btn k" href="https://www.google.com/maps/dir/?api=1&destination=Rua%20Alfredo%20Pujol%2C%201804%20-%20Santana%2C%20S%C3%A3o%20Paulo" target="_blank" rel="noopener">Como chegar</a><a class="btn o" href="https://wa.me/5511995024129" target="_blank" rel="noopener">(11) 99502-4129</a></div></div>
+  </div>
+</div></section>
+
+<footer class="rod"><div class="w g">
+  <span class="marca">Rose Almeida<small>Sobrancelhas</small></span>
+  <div class="lk"><a href="https://www.instagram.com/rosealmeidasobrancelhas/" target="_blank" rel="noopener">Instagram</a><a href="https://wa.me/5511956004075" target="_blank" rel="noopener">WhatsApp</a><a href="tel:+551138560570">(11) 3856-0570</a></div>
+  <p>Prévia criada pela Tavin Digital</p>
+</div></footer>
+
+<div class="fixo" id="fixo"><a class="btn p" href="#marcar">Marcar meu horário</a></div>
+
+<script>
+(function(){
+var $=function(s){return document.querySelector(s)},$$=function(s,r){return [].slice.call((r||document).querySelectorAll(s))};
+var calmo=matchMedia('(prefers-reduced-motion:reduce)').matches;
+
+/* porta: abre sozinha, ou no toque */
+var pt=$('#porta');
+if(document.documentElement.classList.contains('abre')){
+ var fim=function(){document.documentElement.classList.remove('abre')};
+ pt.addEventListener('click',function(){pt.classList.add('vai')});
+ $('.folha',pt).addEventListener('animationend',function(e){if(e.animationName==='abre')fim()});
+ setTimeout(fim,4200);
+}
+
+/* antes e depois: recortes [x,y,largura] em fração da foto quadrada */
+var A=1.75,G='https://lh3.googleusercontent.com/gps-cs-s/';
+var F={
+ falhas:{u:'ALf8eb7j-r46djUtdWHGGaYiOVRISuSNp_oj0NFmy6ktpEInY8Ugi1KEhQONXkiTwwvYKZgw84C2UTAj5QJIINmEn7_WXim2VNOSgE8gqm2SmQ_Hk0k9xRFxwrFMvY0xXJIPxwH9h4L0',a:[.169,.04,.8],d:[.098,.5,.875],l:'Onde faltava fio, o desenho foi completado.'},
+ ralos:{u:'ALf8eb5it758brOSrICdwaVdI0r_wWpkPSSYtqAAzKq1FeZgWvdFVWa6SXFXjCN47xhZT6d19RsowoQsUSfDu3BLwiiuR2kv9uH2NHrmld8d4ZYZhnGkM1k7_g0HDsWG4Az4J2CLKmwu',a:[.02,.558,.772],d:[.04,.05,.87],l:'Traços finos entre os fios que ela já tinha.'},
+ forma:{u:'ALf8eb6A6MGx-pB58tnTgKDi6kjz_L2SRjSw1ynQjjz_RV9cdJrRlYuNsuwuktXoB3Fi8aJBHkupXkGuwhaCCGnXx5gZ7syvs8OVDkPUM_bxjm8H40qxCTH2KUOjuohPFMIE8BCRU-Pk',a:[0,0,.872],d:[.043,.502,.79],l:'À esquerda, as marcações da medida. À direita, o resultado.'}};
+var ad=$('#ad'),im=$$('.lado img',ad),rg=$('input',ad),atual='falhas',mexeu=false,demoOn=false;
+function encaixa(){var f=F[atual];im.forEach(function(i,n){var r=n?f.a:f.d,w=100/r[2];i.style.width=w+'%';i.style.height=w*A+'%';i.style.left=-r[0]*w+'%';i.style.top=-r[1]*w*A+'%'})}
+function pos(v){v=Math.max(0,Math.min(100,v));ad.style.setProperty('--x',v+'%');rg.value=v;$('.et.a').style.opacity=v<24?0:1;$('.et.d').style.opacity=v>76?0:1}
+function troca(k){atual=k;im.forEach(function(i){i.src=G+F[k].u+'=s1600'});encaixa();pos(50);$('#leg').textContent=F[k].l;$$('.abas button').forEach(function(b){b.setAttribute('aria-selected',b.dataset.k===k)})}
+$$('.abas button').forEach(function(b){b.onclick=function(){mexeu=true;troca(b.dataset.k)}});
+function ev(e){var r=ad.getBoundingClientRect();pos((e.clientX-r.left)/r.width*100)}
+var baixo=false;
+ad.addEventListener('pointerdown',function(e){baixo=true;mexeu=true;try{ad.setPointerCapture(e.pointerId)}catch(_){}ev(e)});
+ad.addEventListener('pointermove',function(e){if(baixo)ev(e)});
+['pointerup','pointercancel'].forEach(function(n){ad.addEventListener(n,function(){baixo=false})});
+rg.addEventListener('input',function(){mexeu=true;pos(+rg.value)});
+troca('falhas');
+function demo(){if(demoOn||mexeu||calmo)return;demoOn=true;var t0;requestAnimationFrame(function q(t){if(mexeu)return;t0=t0||t;var p=Math.min(1,(t-t0)/2600);pos(50+Math.sin(p*Math.PI*2)*32*(1-p*.3));if(p<1)requestAnimationFrame(q)})}
+
+/* sobrancelha fio a fio, acompanha a rolagem */
+(function(){
+ var sv=$('#brow'),N='http://www.w3.org/2000/svg',s=7,H=[];
+ function rnd(){s=(s*16807)%2147483647;return s/2147483647}
+ function P(t){var q=1-t;return [q*q*q*52+3*q*q*t*200+3*q*t*t*400+t*t*t*604,q*q*q*206+3*q*q*t*118+3*q*t*t*36+t*t*t*172]}
+ function tg(t){var a=P(Math.max(0,t-.01)),b=P(Math.min(1,t+.01));return Math.atan2(b[1]-a[1],b[0]-a[0])}
+ function larg(t){return t<.07?44+t*260:t<.55?62-(t-.07)*16:Math.max(3,54*Math.pow(1-(t-.55)/.47,.85))}
+ [84,262,430,600].forEach(function(m){var l=document.createElementNS(N,'path');l.setAttribute('d','M'+m+' 10V282');l.setAttribute('class','m');sv.appendChild(l)});
+ function fio(t,v){
+  var c=P(t),an=tg(t),w=larg(t),bx=c[0]-Math.sin(an)*w*v,by=c[1]+Math.cos(an)*w*v;
+  var sobe=v>-.08?(1.18-Math.min(1,t*1.5)*.82)*(.55+v*.9):-.16-.2*Math.min(1,t),z=Math.max(0,1-t/.24),ang;sobe+=(1.02-sobe)*z*z*(3-2*z);ang=an-sobe+(rnd()-.5)*(.12+z*.2);
+  var L=(t<.24?32+t*75:t<.6?50:50-(t-.6)*62)*(.75+rnd()*.45),x1=bx+Math.cos(ang)*L,y1=by+Math.sin(ang)*L,k=(v>-.08?-1:1)*L*.09,g=.75+rnd()*.6;
+  var mx=(bx+x1)/2+Math.sin(ang)*-k,my=(by+y1)/2+Math.cos(ang)*k,nx=Math.sin(ang)*g,ny=-Math.cos(ang)*g,f=function(q){return q.toFixed(1)};
+  var p=document.createElementNS(N,'path');
+  p.setAttribute('d','M'+f(bx+nx)+' '+f(by+ny)+'Q'+f(mx+nx)+' '+f(my+ny)+' '+f(x1)+' '+f(y1)+'Q'+f(mx-nx)+' '+f(my-ny)+' '+f(bx-nx)+' '+f(by-ny)+'Z');
+  p.setAttribute('class','h');H.push([t,p])}
+ for(var i=0;i<92;i++)[.46,.2,-.06,-.3,-.5].forEach(function(v,j){var t=i/91*.97+rnd()*.012;if(t<.05&&v<-.2)return;fio(Math.min(.985,t),v+(rnd()-.5)*.16)});
+ H.sort(function(a,b){return a[0]-b[0]});H.forEach(function(h){sv.appendChild(h[1])});
+ var ms=$$('.m',sv),feito=0;
+ function anda(){var r=sv.getBoundingClientRect(),v=innerHeight,p=calmo?1:Math.max(0,Math.min(1,(v*.92-r.top)/(v*.62)));
+  ms.forEach(function(m,i){if(p>.02+i*.04)m.classList.add('v')});
+  var n=Math.round(H.length*Math.max(0,(p-.12)/.88));if(n>feito){for(;feito<n;feito++)H[feito][1].classList.add('v')}}
+ addEventListener('scroll',function(){requestAnimationFrame(anda)},{passive:true});addEventListener('resize',anda);anda();
+})();
+
+/* marcação: só terça a sábado, hora de São Paulo */
+function grupo(el,fn){el.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;$$('button',el).forEach(function(q){q.setAttribute('aria-pressed',q===b)});fn(b)})}
+var sp=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Sao_Paulo'}));
+var U={cv:['5511956004075','na Casa Verde'],st:['5511995024129','em Santana']};
+var T=['Design de sobrancelhas','Micropigmentação','Remoção de micropigmentação','Lash lifting','Extensão de cílios','Ainda não sei'];
+var S=['domingo','segunda','terça','quarta','quinta','sexta','sábado'],M=['janeiro','fevereiro','março','abril','maio','junho','julho','agosto','setembro','outubro','novembro','dezembro'];
+var D=[];for(var i=1;D.length<10;i++){var d=new Date(sp.getFullYear(),sp.getMonth(),sp.getDate()+i),f=(d.getMonth()+1)+'-'+d.getDate();if(d.getDay()>1&&f!=='12-25'&&f!=='1-1')D.push(d)}
+var m={u:'cv',t:T[0],d:D[0]};
+function cap(s){return s[0].toUpperCase()+s.slice(1)}
+$('#m-t').innerHTML=T.map(function(t){return '<button type="button" aria-pressed="'+(t===m.t)+'">'+t+'</button>'}).join('');
+$('#m-d').innerHTML=D.map(function(d,i){return '<button type="button" data-i="'+i+'" aria-pressed="'+!i+'" aria-label="'+S[d.getDay()]+', '+d.getDate()+' de '+M[d.getMonth()]+'"><span>'+cap(S[d.getDay()].slice(0,3))+'</span><b>'+d.getDate()+'</b><span>'+M[d.getMonth()].slice(0,3)+'</span></button>'}).join('');
+function marca(){var q=m.t==='Ainda não sei'?'Queria uma avaliação para saber o que é melhor para mim':'Queria marcar '+m.t.toLowerCase();
+ var t='Oi, Rose! '+q+' '+U[m.u][1]+'. Tem horário '+(m.d.getDay()===6?'no ':'na ')+S[m.d.getDay()]+', dia '+m.d.getDate()+' de '+M[m.d.getMonth()]+'?';
+ $('#m-m').textContent=t;$('#m-ir').href='https://wa.me/'+U[m.u][0]+'?text='+encodeURIComponent(t)}
+grupo($('#m-u'),function(b){m.u=b.dataset.u;marca()});grupo($('#m-t'),function(b){m.t=b.textContent;marca()});grupo($('#m-d'),function(b){m.d=D[+b.dataset.i];marca()});marca();
+$$('[data-t]').forEach(function(b){b.onclick=function(){m.t=b.dataset.t;$$('#m-t button').forEach(function(q){q.setAttribute('aria-pressed',q.textContent===m.t)});marca();$('#marcar').scrollIntoView({behavior:calmo?'auto':'smooth'})}});
+
+/* aberto agora (Casa Verde) */
+var H=[null,null,[10,18],[10,18],[10,18],[10,18],[10,17]],n=sp.getDay(),a=H[n],hh=sp.getHours()+sp.getMinutes()/60,on=a&&hh>=a[0]&&hh<a[1],tx;
+if(on)tx='Aberto agora, até as '+a[1]+'h';else if(a&&hh<a[0])tx='Fechado agora, abre hoje às 10h';else tx='Fechado agora, abre '+(n>=1&&n<=5?'amanhã':'terça')+' às 10h';
+$('#estado').classList.toggle('on',!!on);$('#estado span').textContent=tx;
+
+/* aparecer e botão fixo */
+if('IntersectionObserver' in window){
+ var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('v');io.unobserve(e.target)}})},{rootMargin:'0px 0px -6% 0px'});$$('.rv').forEach(function(q){io.observe(q)});
+ new IntersectionObserver(function(es){if(es[0].isIntersecting)setTimeout(demo,500)},{threshold:.6}).observe(ad);
+ var vis=new Set(),bx=$('#fixo'),i2=new IntersectionObserver(function(es){es.forEach(function(e){e.isIntersecting?vis.add(e.target):vis.delete(e.target)});bx.classList.toggle('on',!vis.size)});
+ ['.hero','#marcar','#enderecos','.rod'].forEach(function(s){i2.observe($(s))});
+}else $$('.rv').forEach(function(q){q.classList.add('v')});
+})();
+</script>
+</body>
+</html>
