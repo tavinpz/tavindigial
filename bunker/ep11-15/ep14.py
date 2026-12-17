@@ -73,6 +73,14 @@ b("drohne", "Tag 2: Das Geräusch", [
  ["Nach zwanzig Minuten wird es leiser. Keiner im Flur atmet laut aus. Wir haben alle Angst, dass es uns hört.", {"c": "escuro", "h": "m", "n": 2}],
 ], tenso=1)
 
+b("kaffee", "Tag 3: Die Kaffeemaschine", [
+ ["Am Morgen von Tag drei passiert etwas Albernes. Herr Brandt stellt seine Kaffeemaschine in den Hof und sagt, er gibt einen aus.", {"c": "duo", "amb": "strasse:tag", "wer": [["opa", 1180, "s", 0.7]], "h": "c"}],
+ ["Es gibt seit zwei Tagen keinen Strom. Er weiß das. Er stellt sie trotzdem hin, mit Untertassen daneben.", {"c": "ben", "h": "c", "amb": "strasse:tag"}],
+ ["Dann kocht der Student Wasser auf dem Campingkocher, und wir machen Kaffee mit einem Sieb und einer alten Socke. Er schmeckt furchtbar.", {"c": "duo", "amb": "strasse:tag", "menge": 7, "mh": "s", "wer": [["junge", 1160, "s", 0.6]], "h": "s"}],
+ ["Elf Leute stehen im Hof und trinken furchtbaren Kaffee. Niemand redet über Raketen.", {"c": "duo", "amb": "strasse:tag", "menge": 9, "mh": "s", "wer": [["kind", 1160, "s", 0.8, 1]], "h": "s"}],
+ ["Mir ist das vorher nie aufgefallen. Angst wird kleiner, wenn man etwas Normales tut. Und zwar zusammen.", {"c": "ben", "h": "n", "amb": "strasse:tag"}],
+])
+
 b("rucksack", "Tag 3: Was in den Rucksack kommt", [
  ["Tag drei. Kein Strom, aber noch Wasser. Und ich packe. Nicht weil wir gehen. Sondern weil man in einer Minute nicht denken kann.", {"c": "obj", "o": "rucksack", "h": "p", "d": 3}],
  ["Ganz nach oben kommt, was man nicht nachkaufen kann. Ausweise, Geburtsurkunden, Versicherung. Einmal auf Papier, einmal als Foto auf dem Handy.", {"c": "obj", "o": "mappe", "h": "p"}],
@@ -152,7 +160,7 @@ b("luege", "Tag 5: Die Nachricht", [
 
 b("morgen", "Tag 6: Wer zurückkommt", [
  ["Tag sechs. Um fünf Uhr früh klopft es. Es ist der Student. Er ist zu Fuß, er ist grau vor Staub, und er trägt das Kind einer fremden Frau auf dem Arm.", {"c": "duo", "amb": "flur:staub", "wer": [["junge", 1140, "p", 0.3, 1], ["kind", 1420, "p"]], "h": "m", "d": 6}],
- ["Die Straße zum Bahnhof war so voll, dass sie gar nicht bis dorthin gekommen sind. Der Stau hat ihnen das Leben gerettet.", {"c": "bahn", "sn": 0, "t": "STAU", "tc": "y"}],
+ ["Die Straße zum Bahnhof war so voll, dass sie gar nicht bis dorthin gekommen sind. Der Stau hat ihnen das Leben gerettet.", {"c": "bahn", "trocken": 1, "t": "STAU", "tc": "y"}],
  ["Nicht alle hatten so viel Glück. Mehr möchte ich dazu nicht erzählen.", {"c": "escuro", "h": "p", "n": 2}],
  ["An diesem Tag hängen wir im Hausflur eine Tafel auf. Nur drei Spalten. Was wissen wir? Woher? Wann gehört?", {"c": "lousa", "it": ["Was?", "Woher?", "Wann?"], "q": [0.55, 0.75, 0.88], "mex": 1, "h": "p"}],
  ["Wer etwas gehört hat, schreibt es hin. Wer keine Quelle hat, schreibt: keine Quelle. Seitdem rennt bei uns keiner mehr los.", {"c": "duo", "amb": "flur", "wer": [["opa", 1140, "n", 0.8, 1], ["junge", 1420, "n"]], "h": "p"}],

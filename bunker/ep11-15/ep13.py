@@ -9,7 +9,7 @@ S = lambda h, **k: {"c": "schnitt", "hoch": h, **k}
 
 b("gancho", "Es hört nicht auf", [
  ["Es schneit. Seit elf Monaten. Und über meinem Dach liegen jetzt acht Meter Schnee.", S(15, schacht=1, d=334, dorf=1)],
- ["Ich sitze in meinem Wohnzimmer. Das Fenster ist schwarz. Und über mir knackt der Balken, der das alles trägt.", {"c": "duo", "amb": "wohn:zu", "h": "m", "n": 1, "kalt": 1, "sfx": [[178, 0.7, -5], [3157, 0.85, -7]]}],
+ ["Ich sitze in meinem Wohnzimmer. Das Fenster ist schwarz. Und über mir knackt der Balken, der das alles trägt.", {"c": "duo", "amb": "wohn:zu", "h": "m", "n": 1, "kalt": 1, "sfx": [[178, 0.7, -5], [3179, 0.85, -7]]}],
  ["Was passiert, wenn ein Schneesturm ein ganzes Jahr lang nicht aufhört? Jeden Tag nur zwanzig Zentimeter. Das klingt fast gemütlich.", {"c": "sky", "ceu": "schnee", "sv": 1.8}],
  ["Ich rechne es dir Tag für Tag vor. Mit echten Zahlen. Und ich sage dir gleich: Das Gefährlichste ist nicht der Schnee.", {"c": "ben", "h": "m", "n": 1}],
  ["Das Gefährlichste ist der Tag, an dem er aufhört.", S(16, schacht=1)],
@@ -18,18 +18,18 @@ b("gancho", "Es hört nicht auf", [
 b("tag1", "Tag 1: Alle freuen sich", [
  ["Tag eins. Der erste Schnee. Tom aus dem Nachbarhaus baut einen Schneemann. Er ist acht und hat heute keine Schule.", {"c": "duo", "amb": "strasse:schnee", "kalt": 1, "mk": 1, "wer": [["junge", 1200, "s", 0.8]], "h": "s", "d": 1}],
  ["Tag drei. Sechzig Zentimeter. Der Schneemann ist weg. Er ist nicht geschmolzen. Er ist zugeschneit.", S(0.5, d=3)],
- ["So etwas hat es wirklich gegeben. Zum Jahreswechsel neunzehnhundertachtundsiebzig begrub ein Schneesturm den Norden Deutschlands. Tagelang. Dörfer waren nur noch mit Panzern und Hubschraubern zu erreichen.", {"c": "sky", "ceu": "schnee", "sv": 2.4, "t": "1978", "tc": "y", "sfx": [[2715, 0.6, -14, 6]]}],
+ ["So etwas hat es wirklich gegeben. Zum Jahreswechsel neunzehnhundertachtundsiebzig begrub ein Schneesturm den Norden Deutschlands. Tagelang. Dörfer waren nur noch mit Panzern und Hubschraubern zu erreichen.", {"c": "sky", "ceu": "schnee", "sv": 2.4, "t": "1978", "tc": "y", "sfx": [[1177, 0.6, -14, 6]]}],
  ["Das waren ein paar Tage. Dann kam die Sonne. In meiner Geschichte kommt sie nicht.", {"c": "ben", "h": "p", "amb": "wohn:schnee", "kalt": 0}],
 ])
 
 b("dach", "Tag 5: Das Dach", [
- ["Tag fünf. Ein Meter Neuschnee. Und nachts höre ich zum ersten Mal dieses Geräusch.", {"c": "duo", "amb": "wohn:schnee", "h": "m", "n": 1, "d": 5, "sfx": [[178, 0.6, -5], [337, 0.85, -7]]}],
+ ["Tag fünf. Ein Meter Neuschnee. Und nachts höre ich zum ersten Mal dieses Geräusch.", {"c": "duo", "amb": "wohn:schnee", "h": "m", "n": 1, "d": 5, "sfx": [[178, 0.6, -5], [2182, 0.85, -7]]}],
  ["Frischer Schnee ist leicht. Ein Kubikmeter wiegt ungefähr hundert Kilogramm. Aber ein Dach ist groß.", {"c": "lousa", "it": ["1 m³ = 100 kg", "Dach: 120 m²", "= 12 Tonnen"], "q": [0.3, 0.7, 0.95], "mex": 1, "h": "p"}],
  ["Zwölf Tonnen. Das sind acht Autos, die auf meinem Dach parken. Und morgen kommen zweieinhalb Tonnen dazu.", {"c": "obj", "o": "zahl", "val": "12 t", "sub": "AUF MEINEM DACH", "h": "m"}],
  ["Viele Häuser in Deutschland sind für ungefähr siebzig bis hundert Kilogramm pro Quadratmeter gebaut. In den Bergen für viel mehr. Ich wohne nicht in den Bergen.", {"c": "lista", "tt": "WAS HÄLT EIN DACH?", "it": ["Flachland|70–100 kg/m²", "Mein Dach heute|100 kg/m²", "-Morgen|120 kg/m²"], "q": [0.2, 0.75, 0.9], "h": "m"}],
  ["Also muss der Schnee herunter. Ich gehe nicht aufs Dach. Ich schiebe ihn mit einem Brett an einer langen Stange von der Leiter aus herunter. Gesichert mit einem Seil.", {"c": "duo", "amb": "strasse:schnee", "kalt": 1, "h": "p", "a": 1, "g": 0.6}],
  ["Immer auf beiden Seiten gleich viel. Wer nur eine Seite räumt, drückt das Haus schief. So brechen die meisten Dächer.", {"c": "lista", "tt": "DACH RÄUMEN", "it": ["+Vom Rand aus", "+Beide Seiten gleich", "-Allein hochklettern"], "q": [0.02, 0.2, 0.6], "h": "n"}],
- ["Gegen Mittag höre ich einen dumpfen Schlag. Die Lagerhalle vom Baumarkt ist weg. Flachdach. Niemand war drin.", {"c": "sky", "ceu": "schnee", "rauch": 1, "rx": 1200, "sfx": [[1686, 0.25, -6], [1562, 0.3, -14, 4]]}],
+ ["Gegen Mittag höre ich einen dumpfen Schlag. Die Lagerhalle vom Baumarkt ist weg. Flachdach. Niemand war drin.", {"c": "sky", "ceu": "schnee", "rauch": 1, "rx": 1200, "sfx": [[1686, 0.25, -6], [1157, 0.3, -14, 4]]}],
 ], tenso=1)
 
 b("strom", "Tag 7: Die Leitung reißt", [
@@ -108,7 +108,7 @@ b("zahn", "Tag 110: Das Zahnfleisch", [
 b("hilfe", "Tag 130: Der geheime Reis", [
  ["Tag hundertdreißig. Das Kurbelradio meldet, dass der Staat seine geheimen Lager öffnet. Und ja, die gibt es wirklich.", {"c": "obj", "o": "kurbel", "glow": 1, "h": "c", "amb": "wohn:zu", "d": 130}],
  ["Deutschland lagert an rund hundertfünfzig Orten Weizen, Roggen, Hafer, Reis, Linsen und Kondensmilch. Die Adressen sind geheim.", {"c": "lista", "tt": "STAATLICHE RESERVE", "it": ["+Weizen, Roggen", "+Reis, Linsen", "+Kondensmilch", "-Adresse: geheim"], "q": [0.25, 0.45, 0.65, 0.85], "h": "n"}],
- ["Das Problem ist nicht das Essen. Das Problem sind die letzten fünf Kilometer. Ein Lastwagen kommt nicht durch. Ein Hubschrauber trägt ein paar Tonnen, aber nur bei gutem Wetter. Und gutes Wetter gibt es nicht.", {"c": "sky", "ceu": "schnee", "sv": 2.2, "sfx": [[2715, 0.5, -16, 6]]}],
+ ["Das Problem ist nicht das Essen. Das Problem sind die letzten fünf Kilometer. Ein Lastwagen kommt nicht durch. Ein Hubschrauber trägt ein paar Tonnen, aber nur bei gutem Wetter. Und gutes Wetter gibt es nicht.", {"c": "sky", "ceu": "schnee", "sv": 2.2, "sfx": [[1177, 0.5, -16, 6]]}],
  ["Einmal hören wir ihn. Ganz leise, irgendwo über uns. Tom rennt zum Rohr und schreit hinein. Das Geräusch wird kleiner. Dann ist es weg.", {"c": "duo", "wer": [["junge", 1180, "m", 1, 1]], "h": "p", "n": 1}],
  ["An diesem Abend male ich unser Haus mit Ruß auf ein Bettlaken. Ganz groß. Falls er wiederkommt.", {"c": "ben", "h": "p", "n": 1, "a": 0.5}],
 ])
@@ -127,7 +127,7 @@ b("laerm", "Tag 165: Das Haus redet", [
  ["Ein kurzes Knacken ist normal. Das ist Holz, das sich bewegt. Schlimm ist ein langes, tiefes Stöhnen, das nicht aufhört.", {"c": "lista", "tt": "DAS HAUS REDET", "it": ["+Kurzes Knacken", "-Langes Stöhnen", "-Tür klemmt plötzlich"], "q": [0.1, 0.6, 0.9], "h": "p"}],
  ["Und das beste Warnzeichen macht gar kein Geräusch. Es sind die Türen. Wenn eine Tür, die gestern noch ging, heute klemmt, drückt das Dach schon auf den Rahmen.", {"c": "ben", "h": "m", "a": 0.8}],
  ["Seitdem öffnet Tom jeden Morgen einmal alle Türen. Er nennt es die Hausvisite. Er horcht sogar mit einem Glas an der Wand.", {"c": "duo", "wer": [["junge", 1160, "s", 0.9]], "h": "s"}],
- ["An diesem Tag klemmt keine. Wir feiern das mit einem Löffel Honig für jeden.", {"c": "duo", "wer": [["junge", 1120, "s"], ["frau", 1400, "s"]], "h": "s"}],
+ ["An diesem Tag klemmt keine. Wir feiern das mit einem Löffel Honig für jeden. Es ist der vorletzte im ganzen Haus. Tom leckt den Löffel so lange ab, bis er sich darin sehen kann.", {"c": "duo", "wer": [["junge", 1120, "s"], ["frau", 1400, "s"]], "h": "s"}],
 ])
 
 b("kopf", "Tag 180: Kein Morgen mehr", [
@@ -153,7 +153,7 @@ b("balken", "Tag 260: Der Balken", [
  ["Aylin versteht es. Alter Schnee wird fest. Er bildet über dem Haus ein Gewölbe, wie eine Brücke aus Stein. Ein Teil der Last geht links und rechts am Haus vorbei.", {"c": "duo", "amb": "wohn:zu", "wer": [["frau", 1180, "n", 0.9, 1]], "h": "c", "n": 1}],
  ["Ein Teil. Nicht alles. In dieser Nacht reißt der Mittelbalken.", {"c": "escuro", "h": "m", "sfx": [[2945, 0.7, -3], [2182, 0.72, -3], [3141, 0.8, -6]]}],
  ["Er ist nicht gebrochen. Aber er hat einen Riss, in den mein Finger passt. Wir haben vielleicht Stunden.", {"c": "ben", "h": "m", "n": 1, "a": 1}],
- ["Wir sägen den Esstisch auseinander. Die Tischbeine, das Bettgestell, die Tür vom Bad. Jede Stütze kommt auf ein breites Brett, damit sie nicht durch den Boden drückt.", {"c": "duo", "wer": [["frau", 1160, "m", 0.8], ["junge", 1430, "p", 0.4]], "h": "m", "g": 0.8, "n": 1, "sfx": [[2182, 0.2, -9], [2182, 0.5, -9], [3157, 0.75, -10]]}],
+ ["Wir sägen den Esstisch auseinander. Die Tischbeine, das Bettgestell, die Tür vom Bad. Jede Stütze kommt auf ein breites Brett, damit sie nicht durch den Boden drückt.", {"c": "duo", "wer": [["frau", 1160, "m", 0.8], ["junge", 1430, "p", 0.4]], "h": "m", "g": 0.8, "n": 1, "sfx": [[2182, 0.2, -9], [2182, 0.5, -9], [3179, 0.75, -10]]}],
  ["Frau Behrens ist dreiundachtzig. Sie hält vier Stunden lang die Taschenlampe. Sie zittert kein einziges Mal.", {"c": "duo", "wer": [["oma", 1180, "n", 0.9]], "h": "p", "n": 1}],
  ["Um fünf Uhr früh stehen neun Stützen im Wohnzimmer. Es sieht aus wie ein Bergwerk. Und es knackt nicht mehr.", {"c": "duo", "amb": "stollen", "wer": [["frau", 1080, "s"], ["junge", 1330, "s"], ["oma", 1580, "s"]], "x": 480, "h": "s"}],
 ], tenso=1)
