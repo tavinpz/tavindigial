@@ -1,0 +1,43 @@
+Eine Atombombe trifft Berlin. Ben steht 12 Kilometer entfernt in seiner Küche und hat 35 Sekunden, bis die Druckwelle da ist. Die ersten 24 Stunden mit echten Zahlen: Warum das Fenster gefährlicher ist als der Blitz, wann der Staub kommt, und warum Autofahren der größte Fehler wäre.
+
+0:00 Der Blitz
+0:30 Sekunde 14: Weg vom Fenster
+1:09 Sekunde 26: Zwei Wände
+1:44 Minute 1: Was gerade passiert ist
+2:25 Minute 2: Bin ich verbrannt?
+3:03 Minute 3: Frau Lindner
+3:43 Minute 6: Das Haus kann noch töten
+4:27 Minute 9: Der Fehler
+5:22 Luft oder Boden?
+5:54 Minute 10: Der Keller
+6:35 Minute 14: Vierhundert Meter
+7:29 Minute 20: Den Staub loswerden
+8:11 Stunde 1: Der richtige Platz
+8:51 Stunde 2: Die Frage nach dem Jod
+9:24 Stunde 4: Am Gitter
+10:18 Stunde 5: Warum nichts mehr geht
+10:56 Stunde 7: Die Zahl, die fällt
+11:43 Stunde 10: Durst
+12:26 Stunde 12: Worüber keiner redet
+13:02 Stunde 14: Die Nacht
+13:40 Stunde 18: Was hättest du getan?
+13:56 Stunde 20: Das Gerücht
+14:35 Stunde 22: Die Rechnung
+15:03 Stunde 24: Die Nachricht
+
+Deine Schwester ist 8 Kilometer weit weg, du hast 9 Minuten: Fährst du los? Schreib es in die Kommentare.
+
+Zahlen aus dem Video:
+- Schall: rund 340 m/s, also etwa 3 Sekunden pro Kilometer. 12 km sind rund 35 Sekunden.
+- Druck: 1 kT erzeugt 7 kPa bis etwa 2,1 km (SSK 2024). Hochgerechnet auf 100 kT sind es rund 9,7 km, in 12 km noch etwa 5 kPa, also rund 500 kg pro Quadratmeter.
+- Fenster können viele Kilometer außerhalb der zerstörten Zone brechen. Blendung ist am Tag bis über 16 km möglich (FEMA, Planning Guidance, 3. Auflage).
+- Fallout: Zuggeschwindigkeit im Median etwa 40 km/h (SSK 2024). Schutzfaktor von Gebäuden: 3 bis 100 (SSK 2024).
+- Aufenthalt in Gebäuden: etwa 48 Stunden empfohlen. Keine Jodblockade bei Nuklearwaffen (SSK 2024).
+- 7-10-Regel: Jedes Mal, wenn sich die Zeit versiebenfacht, sinkt die Dosisleistung auf ein Zehntel.
+- Äußere Kleidung ablegen entfernt bis zu 90 % des radioaktiven Staubs (US CDC).
+- Tscheljabinsk 2013: rund 1.500 Verletzte, die meisten durch Glas.
+- Die Werte im Video (100 kT, 1.000 mSv/h in Stunde 1, Schutzfaktor 100) sind ein durchgerechnetes Beispiel, keine Prognose.
+
+Die Geschichte ist erfunden und dient der Unterhaltung. Sie ersetzt keine Beratung. Im echten Notfall gelten die Warnungen der Behörden (NINA, Radio, Cell Broadcast).
+
+#Atombombe #Berlin #Überleben
