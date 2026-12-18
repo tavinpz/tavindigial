@@ -29,5 +29,204 @@
     { "id": "sericaia", "cat": "doces", "foto": "sericaia",
       "nome": { "pt": "Sericaia com gelado de baunilha", "en": "Sericaia with vanilla ice cream", "fr": "Sericaia et glace vanille", "de": "Sericaia mit Vanilleeis" },
       "desc": { "pt": "O doce alentejano de ovos e canela, cozido em barro.", "en": "The Alentejo egg and cinnamon pudding, baked in clay.", "fr": "Le flan soufflé à la cannelle de l'Alentejo, cuit dans l'argile.", "de": "Die Eier-Zimt-Süßspeise aus dem Alentejo, im Tontopf gebacken." } }
-  ]
+  ],
+  "vinhos": {
+    "_como_editar": "periodo: 'semana' ou 'mes' (muda o título dos vinhos em destaque). destaque.pratos: ids dos pratos da semana (os mesmos ids de pratos). destaque.branco e destaque.tinto: o vinho em destaque. harmonia: o vinho sugerido para cada prato icónico. garrafeira: a carta de vinhos; cat pode ser verde, branco, tinto, rose ou porto. Sem preços.",
+    "periodo": "mes",
+    "destaque": {
+      "pratos": [
+        "porco-alentejana",
+        "bacalhau",
+        "caril"
+      ],
+      "branco": {
+        "nome": "Alvarinho",
+        "regiao": "Vinho Verde, Monção e Melgaço",
+        "nota": {
+          "pt": "Fresco e aromático. Vai muito bem com o caril e com o peixe.",
+          "en": "Fresh and aromatic. Lovely with the curry and with fish.",
+          "fr": "Frais et aromatique. Parfait avec le curry et le poisson.",
+          "de": "Frisch und aromatisch. Passt wunderbar zum Curry und zu Fisch."
+        }
+      },
+      "tinto": {
+        "nome": "Touriga Nacional",
+        "regiao": "Douro",
+        "nota": {
+          "pt": "Encorpado e macio. Para a carne de porco e o bacalhau.",
+          "en": "Full-bodied and smooth. For the pork and the salt cod.",
+          "fr": "Charpenté et souple. Pour le porc et la morue.",
+          "de": "Kräftig und weich. Zum Schweinefleisch und zum Bacalhau."
+        }
+      }
+    },
+    "harmonia": [
+      {
+        "prato": "muamba",
+        "vinho": {
+          "pt": "Branco do Alentejo, com corpo, ou um rosé fresco",
+          "en": "A full-bodied Alentejo white, or a crisp rosé",
+          "fr": "Un blanc de l'Alentejo charpenté, ou un rosé frais",
+          "de": "Ein kräftiger Weißwein aus dem Alentejo oder ein frischer Rosé"
+        }
+      },
+      {
+        "prato": "porco-alentejana",
+        "vinho": {
+          "pt": "Tinto alentejano, macio",
+          "en": "A smooth Alentejo red",
+          "fr": "Un rouge de l'Alentejo, souple",
+          "de": "Ein weicher Rotwein aus dem Alentejo"
+        }
+      },
+      {
+        "prato": "caril",
+        "vinho": {
+          "pt": "Alvarinho, fresco e aromático",
+          "en": "Alvarinho, fresh and aromatic",
+          "fr": "Alvarinho, frais et aromatique",
+          "de": "Alvarinho, frisch und aromatisch"
+        }
+      },
+      {
+        "prato": "polvo",
+        "vinho": {
+          "pt": "Branco do Douro ou do Dão",
+          "en": "A white from the Douro or the Dão",
+          "fr": "Un blanc du Douro ou du Dão",
+          "de": "Ein Weißwein aus dem Douro oder dem Dão"
+        }
+      },
+      {
+        "prato": "bacalhau",
+        "vinho": {
+          "pt": "Tinto do Douro ou da Bairrada",
+          "en": "A red from the Douro or Bairrada",
+          "fr": "Un rouge du Douro ou de la Bairrada",
+          "de": "Ein Rotwein aus dem Douro oder der Bairrada"
+        }
+      },
+      {
+        "prato": "sericaia",
+        "vinho": {
+          "pt": "Porto Tawny ou Moscatel de Setúbal",
+          "en": "Tawny Port or Moscatel de Setúbal",
+          "fr": "Porto Tawny ou Moscatel de Setúbal",
+          "de": "Tawny Port oder Moscatel de Setúbal"
+        }
+      }
+    ],
+    "garrafeira": [
+      {
+        "cat": "verde",
+        "nome": "Alvarinho",
+        "regiao": "Monção e Melgaço",
+        "nota": {
+          "pt": "Fresco, cítrico e aromático.",
+          "en": "Fresh, citrusy and aromatic.",
+          "fr": "Frais, agrumes et aromatique.",
+          "de": "Frisch, zitrusartig und aromatisch."
+        }
+      },
+      {
+        "cat": "verde",
+        "nome": "Loureiro",
+        "regiao": "Vinho Verde, Ribeira do Lima",
+        "nota": {
+          "pt": "Leve e floral, bom para começar.",
+          "en": "Light and floral, a good start.",
+          "fr": "Léger et floral, idéal pour commencer.",
+          "de": "Leicht und blumig, ideal zum Auftakt."
+        }
+      },
+      {
+        "cat": "branco",
+        "nome": "Antão Vaz",
+        "regiao": "Alentejo",
+        "nota": {
+          "pt": "Com corpo e fruta madura.",
+          "en": "Rounded, with ripe fruit.",
+          "fr": "Ample, aux fruits mûrs.",
+          "de": "Vollmundig, mit reifer Frucht."
+        }
+      },
+      {
+        "cat": "branco",
+        "nome": "Encruzado",
+        "regiao": "Dão",
+        "nota": {
+          "pt": "Elegante e mineral.",
+          "en": "Elegant and mineral.",
+          "fr": "Élégant et minéral.",
+          "de": "Elegant und mineralisch."
+        }
+      },
+      {
+        "cat": "tinto",
+        "nome": "Touriga Nacional",
+        "regiao": "Douro",
+        "nota": {
+          "pt": "Encorpado, fruta escura.",
+          "en": "Full-bodied, dark fruit.",
+          "fr": "Charpenté, fruits noirs.",
+          "de": "Kräftig, dunkle Früchte."
+        }
+      },
+      {
+        "cat": "tinto",
+        "nome": "Aragonez e Trincadeira",
+        "regiao": "Alentejo",
+        "nota": {
+          "pt": "Macio e quente, para a carne.",
+          "en": "Smooth and warm, for meat.",
+          "fr": "Souple et chaleureux, pour la viande.",
+          "de": "Weich und warm, zu Fleisch."
+        }
+      },
+      {
+        "cat": "tinto",
+        "nome": "Baga",
+        "regiao": "Bairrada",
+        "nota": {
+          "pt": "Fresco e firme, ótimo com assados.",
+          "en": "Fresh and firm, great with roasts.",
+          "fr": "Frais et ferme, parfait avec les rôtis.",
+          "de": "Frisch und fest, ideal zu Braten."
+        }
+      },
+      {
+        "cat": "rose",
+        "nome": "Rosé",
+        "regiao": "Douro",
+        "nota": {
+          "pt": "Seco e fresco.",
+          "en": "Dry and fresh.",
+          "fr": "Sec et frais.",
+          "de": "Trocken und frisch."
+        }
+      },
+      {
+        "cat": "porto",
+        "nome": "Porto Tawny 10 anos",
+        "regiao": "Douro",
+        "nota": {
+          "pt": "Frutos secos e caramelo. Com a sericaia.",
+          "en": "Nuts and caramel. With the sericaia.",
+          "fr": "Fruits secs et caramel. Avec la sericaia.",
+          "de": "Nüsse und Karamell. Zur Sericaia."
+        }
+      },
+      {
+        "cat": "porto",
+        "nome": "Moscatel de Setúbal",
+        "regiao": "Península de Setúbal",
+        "nota": {
+          "pt": "Doce, com notas de laranja.",
+          "en": "Sweet, with orange notes.",
+          "fr": "Doux, aux notes d'orange.",
+          "de": "Süß, mit Orangennoten."
+        }
+      }
+    ]
+  }
 }
