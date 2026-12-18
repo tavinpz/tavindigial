@@ -31,7 +31,7 @@
       "desc": { "pt": "O doce alentejano de ovos e canela, cozido em barro.", "en": "The Alentejo egg and cinnamon pudding, baked in clay.", "fr": "Le flan soufflé à la cannelle de l'Alentejo, cuit dans l'argile.", "de": "Die Eier-Zimt-Süßspeise aus dem Alentejo, im Tontopf gebacken." } }
   ],
   "vinhos": {
-    "_como_editar": "periodo: 'semana' ou 'mes' (muda o título dos vinhos em destaque). destaque.pratos: ids dos pratos da semana (os mesmos ids de pratos). destaque.branco e destaque.tinto: o vinho em destaque. harmonia: o vinho sugerido para cada prato icónico. garrafeira: a carta de vinhos; cat pode ser verde, branco, tinto, rose ou porto. Sem preços.",
+    "_como_editar": "periodo: 'semana' ou 'mes'. destaque.pratos: ids dos pratos da semana. destaque.branco e destaque.tinto: vinhos em destaque. harmonia: vinho sugerido para cada prato. garrafeira: carta de vinhos do Sr. Carlos (cat: branco, rose, tinto, espumante, porto, meia; grupo: verdes, douro, alentejo, outras; det: detalhe). Sem preços.",
     "periodo": "mes",
     "destaque": {
       "pratos": [
@@ -41,7 +41,7 @@
       ],
       "branco": {
         "nome": "Alvarinho",
-        "regiao": "Vinho Verde, Monção e Melgaço",
+        "regiao": "Vinhos Verdes",
         "nota": {
           "pt": "Fresco e aromático. Vai muito bem com o caril e com o peixe.",
           "en": "Fresh and aromatic. Lovely with the curry and with fish.",
@@ -50,13 +50,13 @@
         }
       },
       "tinto": {
-        "nome": "Touriga Nacional",
-        "regiao": "Douro",
+        "nome": "Papa-Figos",
+        "regiao": "Douro, Casa Ferreirinha",
         "nota": {
-          "pt": "Encorpado e macio. Para a carne de porco e o bacalhau.",
-          "en": "Full-bodied and smooth. For the pork and the salt cod.",
-          "fr": "Charpenté et souple. Pour le porc et la morue.",
-          "de": "Kräftig und weich. Zum Schweinefleisch und zum Bacalhau."
+          "pt": "Um tinto do Douro para a carne de porco e o bacalhau.",
+          "en": "A Douro red for the pork and the salt cod.",
+          "fr": "Un rouge du Douro pour le porc et la morue.",
+          "de": "Ein Rotwein aus dem Douro zum Schweinefleisch und zum Bacalhau."
         }
       }
     },
@@ -64,169 +64,757 @@
       {
         "prato": "muamba",
         "vinho": {
-          "pt": "Branco do Alentejo, com corpo, ou um rosé fresco",
-          "en": "A full-bodied Alentejo white, or a crisp rosé",
-          "fr": "Un blanc de l'Alentejo charpenté, ou un rosé frais",
-          "de": "Ein kräftiger Weißwein aus dem Alentejo oder ein frischer Rosé"
+          "pt": "Um branco do Alentejo ou um rosé",
+          "en": "An Alentejo white or a rosé",
+          "fr": "Un blanc de l'Alentejo ou un rosé",
+          "de": "Ein Weißwein aus dem Alentejo oder ein Rosé"
         }
       },
       {
         "prato": "porco-alentejana",
         "vinho": {
-          "pt": "Tinto alentejano, macio",
-          "en": "A smooth Alentejo red",
-          "fr": "Un rouge de l'Alentejo, souple",
-          "de": "Ein weicher Rotwein aus dem Alentejo"
+          "pt": "Um tinto do Alentejo",
+          "en": "An Alentejo red",
+          "fr": "Un rouge de l'Alentejo",
+          "de": "Ein Rotwein aus dem Alentejo"
         }
       },
       {
         "prato": "caril",
         "vinho": {
-          "pt": "Alvarinho, fresco e aromático",
-          "en": "Alvarinho, fresh and aromatic",
-          "fr": "Alvarinho, frais et aromatique",
-          "de": "Alvarinho, frisch und aromatisch"
+          "pt": "Um Alvarinho, dos Vinhos Verdes",
+          "en": "An Alvarinho from the Vinho Verde region",
+          "fr": "Un Alvarinho de la région des Vinhos Verdes",
+          "de": "Ein Alvarinho aus der Vinho-Verde-Region"
         }
       },
       {
         "prato": "polvo",
         "vinho": {
-          "pt": "Branco do Douro ou do Dão",
-          "en": "A white from the Douro or the Dão",
-          "fr": "Un blanc du Douro ou du Dão",
-          "de": "Ein Weißwein aus dem Douro oder dem Dão"
+          "pt": "Um branco do Douro",
+          "en": "A Douro white",
+          "fr": "Un blanc du Douro",
+          "de": "Ein Weißwein aus dem Douro"
         }
       },
       {
         "prato": "bacalhau",
         "vinho": {
-          "pt": "Tinto do Douro ou da Bairrada",
-          "en": "A red from the Douro or Bairrada",
-          "fr": "Un rouge du Douro ou de la Bairrada",
-          "de": "Ein Rotwein aus dem Douro oder der Bairrada"
+          "pt": "Um tinto do Douro",
+          "en": "A Douro red",
+          "fr": "Un rouge du Douro",
+          "de": "Ein Rotwein aus dem Douro"
         }
       },
       {
         "prato": "sericaia",
         "vinho": {
-          "pt": "Porto Tawny ou Moscatel de Setúbal",
-          "en": "Tawny Port or Moscatel de Setúbal",
-          "fr": "Porto Tawny ou Moscatel de Setúbal",
-          "de": "Tawny Port oder Moscatel de Setúbal"
+          "pt": "Um Porto Tawny ou um Moscatel",
+          "en": "A Tawny Port or a Moscatel",
+          "fr": "Un Porto Tawny ou un Moscatel",
+          "de": "Ein Tawny Port oder ein Moscatel"
         }
       }
     ],
     "garrafeira": [
       {
-        "cat": "verde",
-        "nome": "Alvarinho",
-        "regiao": "Monção e Melgaço",
-        "nota": {
-          "pt": "Fresco, cítrico e aromático.",
-          "en": "Fresh, citrusy and aromatic.",
-          "fr": "Frais, agrumes et aromatique.",
-          "de": "Frisch, zitrusartig und aromatisch."
-        }
+        "cat": "branco",
+        "nome": "Casa de Santa Eulália, Plainas",
+        "grupo": "verdes"
       },
       {
-        "cat": "verde",
-        "nome": "Loureiro",
-        "regiao": "Vinho Verde, Ribeira do Lima",
-        "nota": {
-          "pt": "Leve e floral, bom para começar.",
-          "en": "Light and floral, a good start.",
-          "fr": "Léger et floral, idéal pour commencer.",
-          "de": "Leicht und blumig, ideal zum Auftakt."
+        "cat": "branco",
+        "nome": "Quinta da Aveleda",
+        "grupo": "verdes",
+        "det": "Loureiro e Alvarinho"
+      },
+      {
+        "cat": "branco",
+        "nome": "Muralhas",
+        "grupo": "verdes"
+      },
+      {
+        "cat": "branco",
+        "nome": "Alvarinho",
+        "grupo": "verdes"
+      },
+      {
+        "cat": "branco",
+        "nome": "Quinta de Santa Eulália Sauvignon Blanc",
+        "grupo": "verdes"
+      },
+      {
+        "cat": "branco",
+        "nome": "Muros de Vinha, Quinta do Portal",
+        "grupo": "douro"
+      },
+      {
+        "cat": "branco",
+        "nome": "Côtto Sommelier Edition",
+        "grupo": "douro"
+      },
+      {
+        "cat": "branco",
+        "nome": "Burmester",
+        "grupo": "douro"
+      },
+      {
+        "cat": "branco",
+        "nome": "Piano Moscatel Galego 2024",
+        "grupo": "douro",
+        "det": {
+          "pt": "enólogo Carlos Alonso",
+          "en": "winemaker Carlos Alonso",
+          "fr": "œnologue Carlos Alonso",
+          "de": "Önologe Carlos Alonso"
         }
       },
       {
         "cat": "branco",
-        "nome": "Antão Vaz",
-        "regiao": "Alentejo",
-        "nota": {
-          "pt": "Com corpo e fruta madura.",
-          "en": "Rounded, with ripe fruit.",
-          "fr": "Ample, aux fruits mûrs.",
-          "de": "Vollmundig, mit reifer Frucht."
+        "nome": "Symington, Bom Malandro",
+        "grupo": "douro"
+      },
+      {
+        "cat": "branco",
+        "nome": "Quinta de São Luiz",
+        "grupo": "douro",
+        "det": "Kopke"
+      },
+      {
+        "cat": "branco",
+        "nome": "Bulas, Quinta da Costa de Baixo, Sabrosa",
+        "grupo": "douro"
+      },
+      {
+        "cat": "branco",
+        "nome": "Quinta de Sobreiró de Cima",
+        "grupo": "douro",
+        "det": "Reserva"
+      },
+      {
+        "cat": "branco",
+        "nome": "Quinta de Sobreiró Castro Sarmento",
+        "grupo": "douro",
+        "det": {
+          "pt": "Blanc de Noirs, branco de uvas tintas, Tinta Roriz",
+          "en": "Blanc de Noirs, white from red grapes, Tinta Roriz",
+          "fr": "Blanc de Noirs, blanc de raisins rouges, Tinta Roriz",
+          "de": "Blanc de Noirs, Weißwein aus roten Trauben, Tinta Roriz"
         }
+      },
+      {
+        "cat": "branco",
+        "nome": "Papa-Figos",
+        "grupo": "douro"
+      },
+      {
+        "cat": "branco",
+        "nome": "Quinta do Vallado",
+        "grupo": "douro"
+      },
+      {
+        "cat": "branco",
+        "nome": "Quinta dos Aciprestes",
+        "grupo": "douro"
+      },
+      {
+        "cat": "branco",
+        "nome": "Duas Quintas",
+        "grupo": "douro"
+      },
+      {
+        "cat": "branco",
+        "nome": "Tiago Cabaço Premium",
+        "grupo": "alentejo"
+      },
+      {
+        "cat": "branco",
+        "nome": "EA Eugénio de Almeida",
+        "grupo": "alentejo"
+      },
+      {
+        "cat": "branco",
+        "nome": "D. Martinho",
+        "grupo": "alentejo",
+        "det": "Quinta do Carmo"
+      },
+      {
+        "cat": "branco",
+        "nome": "Quinta do Carmo",
+        "grupo": "alentejo"
+      },
+      {
+        "cat": "branco",
+        "nome": "Pêra-Manca",
+        "grupo": "alentejo"
+      },
+      {
+        "cat": "branco",
+        "nome": "BSE, José Maria da Fonseca",
+        "grupo": "outras",
+        "det": "Setúbal"
+      },
+      {
+        "cat": "branco",
+        "nome": "João Pires",
+        "grupo": "outras",
+        "det": "Setúbal"
+      },
+      {
+        "cat": "branco",
+        "nome": "Pinhal da Torre, Alqueve Tradicional",
+        "grupo": "outras"
       },
       {
         "cat": "branco",
         "nome": "Encruzado",
-        "regiao": "Dão",
-        "nota": {
-          "pt": "Elegante e mineral.",
-          "en": "Elegant and mineral.",
-          "fr": "Élégant et minéral.",
-          "de": "Elegant und mineralisch."
+        "grupo": "outras"
+      },
+      {
+        "cat": "branco",
+        "nome": "Luís Pato Colheita Selecionada, Vinhas Velhas",
+        "grupo": "outras"
+      },
+      {
+        "cat": "branco",
+        "nome": "Bucellas Arinto",
+        "grupo": "outras",
+        "det": "Caves Velhas"
+      },
+      {
+        "cat": "branco",
+        "nome": "Dona Sancha",
+        "grupo": "outras",
+        "det": {
+          "pt": "Dão, sub-região de Silgueiros, branco ou tinto",
+          "en": "Dão, Silgueiros sub-region, white or red",
+          "fr": "Dão, sous-région de Silgueiros, blanc ou rouge",
+          "de": "Dão, Unterregion Silgueiros, weiß oder rot"
         }
       },
       {
-        "cat": "tinto",
-        "nome": "Touriga Nacional",
-        "regiao": "Douro",
-        "nota": {
-          "pt": "Encorpado, fruta escura.",
-          "en": "Full-bodied, dark fruit.",
-          "fr": "Charpenté, fruits noirs.",
-          "de": "Kräftig, dunkle Früchte."
-        }
-      },
-      {
-        "cat": "tinto",
-        "nome": "Aragonez e Trincadeira",
-        "regiao": "Alentejo",
-        "nota": {
-          "pt": "Macio e quente, para a carne.",
-          "en": "Smooth and warm, for meat.",
-          "fr": "Souple et chaleureux, pour la viande.",
-          "de": "Weich und warm, zu Fleisch."
-        }
-      },
-      {
-        "cat": "tinto",
-        "nome": "Baga",
-        "regiao": "Bairrada",
-        "nota": {
-          "pt": "Fresco e firme, ótimo com assados.",
-          "en": "Fresh and firm, great with roasts.",
-          "fr": "Frais et ferme, parfait avec les rôtis.",
-          "de": "Frisch und fest, ideal zu Braten."
-        }
+        "cat": "branco",
+        "nome": "Quinta da Bacalhôa Chardonnay",
+        "grupo": "outras"
       },
       {
         "cat": "rose",
-        "nome": "Rosé",
-        "regiao": "Douro",
-        "nota": {
-          "pt": "Seco e fresco.",
-          "en": "Dry and fresh.",
-          "fr": "Sec et frais.",
-          "de": "Trocken und frisch."
+        "nome": "Mateus"
+      },
+      {
+        "cat": "rose",
+        "nome": "Muralhas"
+      },
+      {
+        "cat": "rose",
+        "nome": "Quinta do Carmo"
+      },
+      {
+        "cat": "tinto",
+        "nome": "Muros de Vinha, Quinta do Portal",
+        "grupo": "douro"
+      },
+      {
+        "cat": "tinto",
+        "nome": "Vila Real Reserva",
+        "grupo": "douro"
+      },
+      {
+        "cat": "tinto",
+        "nome": "Burmester",
+        "grupo": "douro"
+      },
+      {
+        "cat": "tinto",
+        "nome": "Symington, Bom Malandro",
+        "grupo": "douro"
+      },
+      {
+        "cat": "tinto",
+        "nome": "Bulas, Quinta da Costa de Baixo, Sabrosa",
+        "grupo": "douro"
+      },
+      {
+        "cat": "tinto",
+        "nome": "Quinta de São Luiz",
+        "grupo": "douro",
+        "det": "Kopke"
+      },
+      {
+        "cat": "tinto",
+        "nome": "Côtto Sommelier Edition",
+        "grupo": "douro"
+      },
+      {
+        "cat": "tinto",
+        "nome": "Quinta do Cardo Superior 2021",
+        "grupo": "douro"
+      },
+      {
+        "cat": "tinto",
+        "nome": "Quinta dos Quatro Ventos Superior",
+        "grupo": "douro"
+      },
+      {
+        "cat": "tinto",
+        "nome": "Quinta do Sobreiró",
+        "grupo": "douro"
+      },
+      {
+        "cat": "tinto",
+        "nome": "Papa-Figos",
+        "grupo": "douro",
+        "det": "Casa Ferreirinha"
+      },
+      {
+        "cat": "tinto",
+        "nome": "Côtto Colheita 2024",
+        "grupo": "douro"
+      },
+      {
+        "cat": "tinto",
+        "nome": "Quinta do Vallado",
+        "grupo": "douro"
+      },
+      {
+        "cat": "tinto",
+        "nome": "Vilela Seca Reserva 2021",
+        "grupo": "douro",
+        "det": "Tinta Roriz, Touriga Nacional e Touriga Franca"
+      },
+      {
+        "cat": "tinto",
+        "nome": "Quinta dos Aciprestes",
+        "grupo": "douro"
+      },
+      {
+        "cat": "tinto",
+        "nome": "Cabeça de Burro",
+        "grupo": "douro"
+      },
+      {
+        "cat": "tinto",
+        "nome": "Maria Mansa, Quinta do Noval",
+        "grupo": "douro"
+      },
+      {
+        "cat": "tinto",
+        "nome": "Vilela Seca Vinhas Velhas",
+        "grupo": "douro",
+        "det": {
+          "pt": "várias castas ancestrais de Trás-os-Montes",
+          "en": "several ancestral grape varieties from Trás-os-Montes",
+          "fr": "plusieurs cépages ancestraux de Trás-os-Montes",
+          "de": "mehrere alte Rebsorten aus Trás-os-Montes"
+        }
+      },
+      {
+        "cat": "tinto",
+        "nome": "Vinha Grande",
+        "grupo": "douro",
+        "det": "Casa Ferreirinha"
+      },
+      {
+        "cat": "tinto",
+        "nome": "Quinta de Valpradinhos",
+        "grupo": "douro"
+      },
+      {
+        "cat": "tinto",
+        "nome": "Duas Quintas",
+        "grupo": "douro"
+      },
+      {
+        "cat": "tinto",
+        "nome": "Tiago Cabaço .com Premium",
+        "grupo": "alentejo",
+        "det": "Estremoz"
+      },
+      {
+        "cat": "tinto",
+        "nome": "Sossego",
+        "grupo": "alentejo",
+        "det": "Herdade do Peso"
+      },
+      {
+        "cat": "tinto",
+        "nome": "D. Martinho",
+        "grupo": "alentejo",
+        "det": "Quinta do Carmo"
+      },
+      {
+        "cat": "tinto",
+        "nome": "Adega Marel DOC",
+        "grupo": "alentejo"
+      },
+      {
+        "cat": "tinto",
+        "nome": "Alabastro Reserva",
+        "grupo": "alentejo"
+      },
+      {
+        "cat": "tinto",
+        "nome": "Coalheiros Colheita 2023",
+        "grupo": "alentejo"
+      },
+      {
+        "cat": "tinto",
+        "nome": "Trinca Bolotas",
+        "grupo": "alentejo",
+        "det": "Herdade do Peso"
+      },
+      {
+        "cat": "tinto",
+        "nome": "Esporão",
+        "grupo": "alentejo"
+      },
+      {
+        "cat": "tinto",
+        "nome": "Família Margaça Vinha do Furo e Colheita",
+        "grupo": "alentejo"
+      },
+      {
+        "cat": "tinto",
+        "nome": "Dona Maria 2019",
+        "grupo": "alentejo"
+      },
+      {
+        "cat": "tinto",
+        "nome": "Família Margaça Cabernet Sauvignon",
+        "grupo": "alentejo"
+      },
+      {
+        "cat": "tinto",
+        "nome": "Suavis",
+        "grupo": "alentejo",
+        "det": "Alicante Bouschet ou Syrah"
+      },
+      {
+        "cat": "tinto",
+        "nome": "Quinta do Carmo",
+        "grupo": "alentejo"
+      },
+      {
+        "cat": "tinto",
+        "nome": "Conde d'Ervideira",
+        "grupo": "alentejo"
+      },
+      {
+        "cat": "tinto",
+        "nome": "Monte da Pesseguina",
+        "grupo": "alentejo"
+      },
+      {
+        "cat": "tinto",
+        "nome": "Dez Tostões 2024",
+        "grupo": "alentejo"
+      },
+      {
+        "cat": "tinto",
+        "nome": "Foral de Évora 2018",
+        "grupo": "alentejo"
+      },
+      {
+        "cat": "tinto",
+        "nome": "Cartuxa Colheita 2019",
+        "grupo": "alentejo"
+      },
+      {
+        "cat": "tinto",
+        "nome": "Pêra-Manca 2005",
+        "grupo": "alentejo",
+        "det": {
+          "pt": "sob consulta",
+          "en": "on request",
+          "fr": "sur demande",
+          "de": "auf Anfrage"
+        }
+      },
+      {
+        "cat": "tinto",
+        "nome": "Serras de Azeitão",
+        "grupo": "outras",
+        "det": "Aragonez e Alicante Bouschet"
+      },
+      {
+        "cat": "tinto",
+        "nome": "Pinhal da Torre, Alqueve Tradicional",
+        "grupo": "outras"
+      },
+      {
+        "cat": "tinto",
+        "nome": "Ciconia Reserva 2024",
+        "grupo": "outras",
+        "det": "Alentejo"
+      },
+      {
+        "cat": "tinto",
+        "nome": "Palmeirim d'Inglaterra",
+        "grupo": "outras",
+        "det": "Trás-os-Montes"
+      },
+      {
+        "cat": "tinto",
+        "nome": "Quinta Dom Vicente Reserva 2021",
+        "grupo": "outras"
+      },
+      {
+        "cat": "tinto",
+        "nome": "Periquita Reserva 2020",
+        "grupo": "outras",
+        "det": "Península de Setúbal"
+      },
+      {
+        "cat": "tinto",
+        "nome": "Barrocal",
+        "grupo": "outras",
+        "det": "Vinho Regional do Algarve"
+      },
+      {
+        "cat": "tinto",
+        "nome": "Villa Alvor",
+        "grupo": "outras",
+        "det": "Vinho Regional do Algarve"
+      },
+      {
+        "cat": "tinto",
+        "nome": "Cabeça de Toiro Reserva Edição Especial",
+        "grupo": "outras",
+        "det": "Ribatejo"
+      },
+      {
+        "cat": "tinto",
+        "nome": "Casa de Santar Colheita Selecionada",
+        "grupo": "outras",
+        "det": "Dão"
+      },
+      {
+        "cat": "tinto",
+        "nome": "Vinha da Valentina Reserva Signature 2022",
+        "grupo": "outras",
+        "det": "Casa Ermelinda Freitas, Península de Setúbal"
+      },
+      {
+        "cat": "tinto",
+        "nome": "Quinta Nova de Nossa Senhora do Carmo Reserva Terroir 2023",
+        "grupo": "outras"
+      },
+      {
+        "cat": "tinto",
+        "nome": "Quinta dos Termos Talhão da Serra Reserva 22",
+        "grupo": "outras",
+        "det": "Beira Interior"
+      },
+      {
+        "cat": "tinto",
+        "nome": "Quinta da Barca Touriga Francesa Grande Reserva 2023",
+        "grupo": "outras"
+      },
+      {
+        "cat": "tinto",
+        "nome": "Quinta das Baceladas Bairrada 98",
+        "grupo": "outras"
+      },
+      {
+        "cat": "tinto",
+        "nome": "Quinta do Pinto Touriga Nacional Reserva 2016",
+        "grupo": "outras",
+        "det": {
+          "pt": "zona Oeste",
+          "en": "Oeste area",
+          "fr": "zone Oeste",
+          "de": "Region Oeste"
+        }
+      },
+      {
+        "cat": "espumante",
+        "nome": "Quinta da Pedreira",
+        "det": {
+          "pt": "espumante bruto, Bairrada",
+          "en": "brut sparkling, Bairrada",
+          "fr": "mousseux brut, Bairrada",
+          "de": "Schaumwein brut, Bairrada"
+        }
+      },
+      {
+        "cat": "espumante",
+        "nome": "São Domingos",
+        "det": {
+          "pt": "espumante meio seco ou bruto",
+          "en": "sparkling, medium dry or brut",
+          "fr": "mousseux demi-sec ou brut",
+          "de": "Schaumwein halbtrocken oder brut"
+        }
+      },
+      {
+        "cat": "espumante",
+        "nome": "Raposeira",
+        "det": {
+          "pt": "espumante meio seco ou bruto",
+          "en": "sparkling, medium dry or brut",
+          "fr": "mousseux demi-sec ou brut",
+          "de": "Schaumwein halbtrocken oder brut"
+        }
+      },
+      {
+        "cat": "espumante",
+        "nome": "Janisson & Fils",
+        "det": "Champagne Rosé"
+      },
+      {
+        "cat": "espumante",
+        "nome": "Moët & Chandon Dom Pérignon",
+        "det": "Champagne"
+      },
+      {
+        "cat": "espumante",
+        "nome": {
+          "pt": "Espumante em garrafa de ¼",
+          "en": "Sparkling wine, ¼ bottle",
+          "fr": "Mousseux en quart de bouteille",
+          "de": "Schaumwein, Viertelflasche"
+        },
+        "det": {
+          "pt": "meio seco ou bruto",
+          "en": "medium dry or brut",
+          "fr": "demi-sec ou brut",
+          "de": "halbtrocken oder brut"
         }
       },
       {
         "cat": "porto",
-        "nome": "Porto Tawny 10 anos",
-        "regiao": "Douro",
-        "nota": {
-          "pt": "Frutos secos e caramelo. Com a sericaia.",
-          "en": "Nuts and caramel. With the sericaia.",
-          "fr": "Fruits secs et caramel. Avec la sericaia.",
-          "de": "Nüsse und Karamell. Zur Sericaia."
+        "nome": {
+          "pt": "Vinho do Porto",
+          "en": "Port wine",
+          "fr": "Vin de Porto",
+          "de": "Portwein"
+        },
+        "det": "Ruby, Tawny ou Branco"
+      },
+      {
+        "cat": "porto",
+        "nome": {
+          "pt": "Vinho do Porto 10 anos",
+          "en": "10 year old Port",
+          "fr": "Porto 10 ans",
+          "de": "10 Jahre alter Portwein"
         }
       },
       {
         "cat": "porto",
-        "nome": "Moscatel de Setúbal",
-        "regiao": "Península de Setúbal",
-        "nota": {
-          "pt": "Doce, com notas de laranja.",
-          "en": "Sweet, with orange notes.",
-          "fr": "Doux, aux notes d'orange.",
-          "de": "Süß, mit Orangennoten."
+        "nome": {
+          "pt": "Vinho do Porto LBV",
+          "en": "LBV Port",
+          "fr": "Porto LBV",
+          "de": "LBV-Portwein"
+        },
+        "det": "Late Bottled Vintage"
+      },
+      {
+        "cat": "porto",
+        "nome": "Moscatel"
+      },
+      {
+        "cat": "meia",
+        "nome": "Vinho Verde Quinta da Aveleda",
+        "det": "Alvarinho e Loureiro"
+      },
+      {
+        "cat": "meia",
+        "nome": "Vinho Verde Muralhas"
+      },
+      {
+        "cat": "meia",
+        "nome": "Mateus Rosé"
+      },
+      {
+        "cat": "meia",
+        "nome": "Esteva"
+      },
+      {
+        "cat": "meia",
+        "nome": "EA Eugénio de Almeida",
+        "det": {
+          "pt": "Alentejo, tinto e branco",
+          "en": "Alentejo, red and white",
+          "fr": "Alentejo, rouge et blanc",
+          "de": "Alentejo, rot und weiß"
+        }
+      },
+      {
+        "cat": "meia",
+        "nome": "Tiago Cabaço",
+        "det": {
+          "pt": "Alentejo, branco ou tinto",
+          "en": "Alentejo, white or red",
+          "fr": "Alentejo, blanc ou rouge",
+          "de": "Alentejo, weiß oder rot"
+        }
+      },
+      {
+        "cat": "meia",
+        "nome": "Planalto"
+      },
+      {
+        "cat": "meia",
+        "nome": "Assobio",
+        "det": "Douro"
+      },
+      {
+        "cat": "meia",
+        "nome": "Papa-Figos",
+        "det": {
+          "pt": "Douro, tinto",
+          "en": "Douro, red",
+          "fr": "Douro, rouge",
+          "de": "Douro, rot"
+        }
+      },
+      {
+        "cat": "meia",
+        "nome": "Quinta do Vallado",
+        "det": {
+          "pt": "Douro, tinto",
+          "en": "Douro, red",
+          "fr": "Douro, rouge",
+          "de": "Douro, rot"
+        }
+      },
+      {
+        "cat": "meia",
+        "nome": "Tiago Cabaço Vinhas Velhas 2022",
+        "det": {
+          "pt": "branco ou tinto",
+          "en": "white or red",
+          "fr": "blanc ou rouge",
+          "de": "weiß oder rot"
+        }
+      },
+      {
+        "cat": "meia",
+        "nome": "Duas Quintas",
+        "det": {
+          "pt": "Douro, tinto",
+          "en": "Douro, red",
+          "fr": "Douro, rouge",
+          "de": "Douro, rot"
         }
       }
-    ]
+    ],
+    "copo": true,
+    "notas": {
+      "tinto.outras": {
+        "pt": "Destas regiões, alguns vinhos podem ter apenas uma garrafa.",
+        "en": "From these regions, some wines may be down to a single bottle.",
+        "fr": "Pour ces régions, certains vins n'existent parfois qu'en une seule bouteille.",
+        "de": "Aus diesen Regionen gibt es manche Weine nur noch in einer Flasche."
+      },
+      "tinto.douro": {
+        "pt": "Barca Velha 91, Bons Ares 96 e outras preciosidades, sob consulta.",
+        "en": "Barca Velha 91, Bons Ares 96 and other treasures, on request.",
+        "fr": "Barca Velha 91, Bons Ares 96 et d'autres trésors, sur demande.",
+        "de": "Barca Velha 91, Bons Ares 96 und weitere Raritäten auf Anfrage."
+      }
+    }
   }
 }
