@@ -472,7 +472,7 @@ section p{line-height:1.6}
       <span class="og" id="fOg"></span>
       <h3 id="fNome"></h3>
       <p id="fDesc"></p>
-      <div class="ac"><button type="button" class="btn b-azul" id="fPedir" data-i="f.pedir">Reservar e pedir este prato</button></div>
+      <div class="ac"><button type="button" class="btn b-azul" id="fPedir" data-i="f.pedir">Pedir mesa com este prato</button></div>
       <div class="nav"><button type="button" id="fsAnt" data-i="f.ant">Anterior</button><button type="button" id="fsSeg" data-i="f.seg">Seguinte</button></div>
     </div>
   </div>
@@ -637,15 +637,17 @@ section p{line-height:1.6}
 .resumo-r{margin-top:24px;padding:16px 18px;border-radius:16px;background:var(--cal);font:400 20px/1.3 var(--serif);color:var(--fundo)}
 .resumo-r small{display:block;margin-top:4px;font:500 14px var(--sans);color:var(--suave)}
 .ficha .go{width:100%;margin-top:16px;white-space:nowrap;padding:0 16px;font-size:15px}
-.ficha .nota-r{margin:12px 0 0;font-size:14px;color:var(--suave);text-align:center}
+.ficha .nota-r{display:flex;align-items:flex-start;justify-content:center;gap:8px;margin:14px auto 0;max-width:38ch;font-size:14.5px;line-height:1.45;font-weight:500;color:var(--fundo);text-align:left}
+.ficha .nota-r svg{flex:none;margin-top:1px;color:var(--ocre2)}
+.resumo-r .pend{display:inline-block;margin-left:8px;vertical-align:3px;font:700 12px/1 var(--sans);color:#7A5205;background:#F6E6BC;border-radius:999px;padding:5px 9px}
 @media(max-width:959px){.res-foto{display:none}.res>.revela{order:2}.res-tel{margin-top:0}.dias{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-inline:-20px;padding:2px 20px}.dias::-webkit-scrollbar{display:none}}
 @media(min-width:960px){.res{grid-template-columns:.95fr 1.05fr;gap:64px}.ficha{padding:32px 32px 28px}.dias{gap:6px}}
 </style>
 <section class="bilhete" id="bilhete" aria-labelledby="t7">
   <div class="wrap">
     <div class="cab revela" style="max-width:640px;margin-bottom:34px">
-      <h2 id="t7" data-i="res.h2">Reservar mesa</h2>
-      <p class="lead" data-i="res.p">Escolha o dia, a hora e quantas pessoas vêm. O pedido segue pelo WhatsApp, já escrito, e o Compadre responde a confirmar.</p>
+      <h2 id="t7" data-i="res.h2">Pedir mesa</h2>
+      <p class="lead" data-i="res.p">Escolha o dia, a hora e quantas pessoas vêm. O pedido segue pelo WhatsApp, já escrito, e o Compadre responde a dizer se há mesa.</p>
     </div>
     <div class="res">
       <div class="revela">
@@ -657,8 +659,8 @@ section p{line-height:1.6}
         <div class="bloco"><span class="q" data-i="res.dia">Que dia?</span><div class="dias" id="dias"></div></div>
         <div class="bloco"><span class="q" data-i="res.hora">A que horas?</span><div class="horas" id="horas"></div></div>
         <div class="resumo-r" id="resumo" aria-live="polite"></div>
-        <button class="btn b-azul go" type="button" id="validar"><svg width="20" height="20" aria-hidden="true"><use href="#i-wa"/></svg><span data-i="res.btn">Pedir reserva pelo WhatsApp</span></button>
-        <p class="nota-r" data-i="res.nota">A mesa só fica reservada depois da resposta do Compadre.</p>
+        <button class="btn b-azul go" type="button" id="validar"><svg width="20" height="20" aria-hidden="true"><use href="#i-wa"/></svg><span data-i="res.btn">Enviar pedido pelo WhatsApp</span></button>
+        <p class="nota-r"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7.5V12l3 2"/></svg><span data-i="res.nota">A sala é pequena: a mesa só fica reservada quando o Compadre confirmar.</span></p>
       </div>
     </div>
   </div>
@@ -815,6 +817,8 @@ de:{"res.h2":"Tisch reservieren","res.p":"Wählen Sie Tag, Uhrzeit und Personenz
 for(const l in T2)Object.assign(T[l],T2[l]);
 const T3={"pt":{"nav.vinhos":"Os vinhos","v.h2":"Os vinhos","v.p":"Em Portugal, uma boa refeição pede um bom vinho. A garrafeira da casa e o vinho certo para cada prato.","v.selo":"Sugestões do Sr. Carlos","v.pratos":"Pratos da semana","v.vsemana":"Vinhos da semana","v.vmes":"Vinhos do mês","v.branco":"Branco","v.tinto":"Tinto","v.harm.h":"O vinho para cada prato","v.harm.p":"Sugestões da casa para os pratos mais pedidos. Toque num prato para o ver.","v.garr.h":"A garrafeira","v.garr.nota":"Pergunte à mesa pelos vinhos que temos hoje.","v.cat.todos":"Todos","v.cat.verde":"Verdes","v.cat.branco":"Brancos","v.cat.tinto":"Tintos","v.cat.rose":"Rosés","v.mais":"Ver toda a garrafeira","v.cat.porto":"Porto e Moscatel"},"en":{"nav.vinhos":"Wine","v.h2":"The wine","v.p":"In Portugal, a good meal calls for a good wine. The house cellar and the right wine for each dish.","v.selo":"Mr. Carlos's picks","v.pratos":"Dishes of the week","v.vsemana":"Wines of the week","v.vmes":"Wines of the month","v.branco":"White","v.tinto":"Red","v.harm.h":"The wine for each dish","v.harm.p":"The house suggestions for our most-ordered dishes. Tap a dish to see it.","v.garr.h":"The wine list","v.garr.nota":"Ask at the table which wines we have today.","v.cat.todos":"All","v.cat.verde":"Vinho Verde","v.cat.branco":"Whites","v.cat.tinto":"Reds","v.cat.rose":"Rosé","v.mais":"See the full wine list","v.cat.porto":"Port and Moscatel"},"fr":{"nav.vinhos":"Les vins","v.h2":"Les vins","v.p":"Au Portugal, un bon repas appelle un bon vin. La cave de la maison et le bon vin pour chaque plat.","v.selo":"Les suggestions de M. Carlos","v.pratos":"Plats de la semaine","v.vsemana":"Vins de la semaine","v.vmes":"Vins du mois","v.branco":"Blanc","v.tinto":"Rouge","v.harm.h":"Le vin pour chaque plat","v.harm.p":"Les suggestions de la maison pour les plats les plus demandés. Touchez un plat pour le voir.","v.garr.h":"La carte des vins","v.garr.nota":"Demandez à table les vins du jour.","v.cat.todos":"Tous","v.cat.verde":"Vinho Verde","v.cat.branco":"Blancs","v.cat.tinto":"Rouges","v.cat.rose":"Rosés","v.mais":"Voir toute la carte des vins","v.cat.porto":"Porto et Moscatel"},"de":{"nav.vinhos":"Weine","v.h2":"Die Weine","v.p":"In Portugal gehört zu einem guten Essen ein guter Wein. Der Weinkeller des Hauses und der passende Wein zu jedem Gericht.","v.selo":"Empfehlungen von Herrn Carlos","v.pratos":"Gerichte der Woche","v.vsemana":"Weine der Woche","v.vmes":"Weine des Monats","v.branco":"Weiß","v.tinto":"Rot","v.harm.h":"Der Wein zu jedem Gericht","v.harm.p":"Die Empfehlungen des Hauses zu den beliebtesten Gerichten. Tippen Sie auf ein Gericht.","v.garr.h":"Die Weinkarte","v.garr.nota":"Fragen Sie am Tisch nach den Weinen des Tages.","v.cat.todos":"Alle","v.cat.verde":"Vinho Verde","v.cat.branco":"Weißweine","v.cat.tinto":"Rotweine","v.cat.rose":"Rosé","v.mais":"Ganze Weinkarte ansehen","v.cat.porto":"Portwein und Moscatel"}};
 for(const l in T3)Object.assign(T[l],T3[l]);
+const T4={"pt":{"res.h2":"Pedir mesa","res.p":"Escolha o dia, a hora e quantas pessoas vêm. O pedido segue pelo WhatsApp, já escrito, e o Compadre responde a dizer se há mesa.","res.btn":"Enviar pedido pelo WhatsApp","res.nota":"A sala é pequena: a mesa só fica reservada quando o Compadre confirmar.","res.estado":"Por confirmar","f.pedir":"Pedir mesa com este prato"},"en":{"res.h2":"Request a table","res.p":"Choose the day, the time and how many of you are coming. Your request goes by WhatsApp, already written, and Compadre replies to let you know if there is a table.","res.btn":"Send request on WhatsApp","res.nota":"The dining room is small: your table is only booked once Compadre confirms.","res.estado":"Awaiting confirmation","f.pedir":"Request a table with this dish"},"fr":{"res.h2":"Demander une table","res.p":"Choisissez le jour, l'heure et le nombre de personnes. La demande part par WhatsApp, déjà écrite, et le Compadre vous répond pour dire s'il y a une table.","res.btn":"Envoyer la demande par WhatsApp","res.nota":"La salle est petite : la table n'est réservée qu'après la confirmation du Compadre.","res.estado":"En attente de confirmation","f.pedir":"Demander une table avec ce plat"},"de":{"res.h2":"Tisch anfragen","res.p":"Wählen Sie Tag, Uhrzeit und Personenzahl. Die Anfrage geht fertig formuliert per WhatsApp raus, und das Compadre antwortet, ob ein Tisch frei ist.","res.btn":"Anfrage per WhatsApp senden","res.nota":"Das Lokal ist klein: Der Tisch ist erst reserviert, wenn das Compadre bestätigt.","res.estado":"Wartet auf Bestätigung","f.pedir":"Tisch mit diesem Gericht anfragen"}};
+for(const l in T4)Object.assign(T[l],T4[l]);
 const DIAS={pt:['domingo','segunda','terça','quarta','quinta','sexta','sábado'],en:['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'],fr:['dimanche','lundi','mardi','mercredi','jeudi','vendredi','samedi'],de:['Sonntag','Montag','Dienstag','Mittwoch','Donnerstag','Freitag','Samstag']};
 const CURTO={pt:['Dom','Seg','Ter','Qua','Qui','Sex','Sáb'],en:['Sun','Mon','Tue','Wed','Thu','Fri','Sat'],fr:['Dim','Lun','Mar','Mer','Jeu','Ven','Sam'],de:['So','Mo','Di','Mi','Do','Fr','Sa']};
 const LINGUA_PT={en:'inglês',fr:'francês',de:'alemão'};
@@ -994,8 +998,8 @@ function desenharBilhete(){const ds=proximosDias();if(!ds.length)return;if(st.d=
  const todas=sel.hs.flat();if(st.h===null||!todas.includes(st.h))st.h=todas.find(h=>h>=1170)??todas[0];
  $('#horas').innerHTML=sel.hs.map((g,gi)=>g.length?`<span class="sep">${t(gi?'bil.jantar':'bil.almoco')}</span>`+g.map(h=>`<button type="button" data-h="${h}" aria-pressed="${h===st.h}">${hm(h)}</button>`).join(''):'').join('');
  $('#np').textContent=st.p;$('#menos').disabled=st.p<=1;const p=st.prato&&prato(st.prato);
- $('#resumo').innerHTML=`${esc(t('bil.resumo',{n:st.p}))}<small>${esc(t('bil.quando',{d:nomeDia(sel),h:hm(st.h)}))}</small>${p?`<small style="color:var(--azul);font-weight:700">${esc(t('bil.prato',{p:nomeP(p)}))}</small>`:''}`}
-function mensagem(sel){const quando=sel.k===0?'hoje':sel.k===1?'amanhã':DIAS.pt[sel.d]+', dia '+sel.dia;const p=st.prato&&prato(st.prato);const hl=agoraLisboa().min,cump=hl<720?'bom dia':hl<1200?'boa tarde':'boa noite';let m=`Olá, ${cump}! Gostava de reservar mesa para ${st.p} ${st.p===1?'pessoa':'pessoas'}, ${quando}, às ${hm(st.h)}.`;if(p)m+=` Se possível, queríamos provar ${p.nome.pt}.`;if(L!=='pt')m+=` (Pedido feito pelo site, o cliente fala ${LINGUA_PT[L]}.)`;return m+' Obrigado.'}
+ $('#resumo').innerHTML=`${esc(t('bil.resumo',{n:st.p}))}<span class="pend">${esc(t('res.estado'))}</span><small>${esc(t('bil.quando',{d:nomeDia(sel),h:hm(st.h)}))}</small>${p?`<small style="color:var(--azul);font-weight:700">${esc(t('bil.prato',{p:nomeP(p)}))}</small>`:''}`}
+function mensagem(sel){const quando=sel.k===0?'hoje':sel.k===1?'amanhã':DIAS.pt[sel.d]+', dia '+sel.dia;const p=st.prato&&prato(st.prato);const hl=agoraLisboa().min,cump=hl<720?'bom dia':hl<1200?'boa tarde':'boa noite';let m=`Olá, ${cump}! Gostava de pedir mesa para ${st.p} ${st.p===1?'pessoa':'pessoas'}, ${quando}, às ${hm(st.h)}.`;if(p)m+=` Se possível, queríamos provar ${p.nome.pt}.`;if(L!=='pt')m+=` (Pedido feito pelo site, o cliente fala ${LINGUA_PT[L]}.)`;return m+' Fico a aguardar a vossa confirmação. Obrigado.'}
 $('#menos').addEventListener('click',()=>{st.p=Math.max(1,st.p-1);desenharBilhete();vibrar(6)});
 $('#mais').addEventListener('click',()=>{st.p=Math.min(30,st.p+1);desenharBilhete();vibrar(6)});
 $('#dias').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;st.d=+b.dataset.k;desenharBilhete();vibrar(6)});
