@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Números da Clara</title><link rel="icon" href="/clara/a/icon.png">
+<style>
+@font-face{font-family:Rozha;src:url(/clara/a/rozha.woff2) format("woff2");font-display:swap}
+*{box-sizing:border-box;margin:0}body{font:16px/1.5 system-ui,sans-serif;color:#2a1712;background:#fffef9}.w{width:min(1040px,100% - 36px);margin:auto}
+header{background:#c2371f;color:#fbf1dc;padding:26px 0}header .w{display:flex;flex-wrap:wrap;gap:16px 28px;align-items:center;justify-content:space-between}h1{font:400 34px/1.05 Rozha,serif}h2{font:400 26px/1.1 Rozha,serif;margin-bottom:16px}
+.f{display:flex;gap:6px}.f button{font:600 16px system-ui;min-height:44px;padding:8px 16px;border:0;border-radius:8px;background:#a82c17;color:#fbf1dc;cursor:pointer}.f button[aria-pressed=true]{background:#f0b43a;color:#2a1712}:focus-visible{outline:3px solid #1f7672;outline-offset:2px}
+section{padding:38px 0 0}.big{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}.big b{display:block;font:400 50px/1 Rozha,serif;color:#2a1712}.big span{color:#6b5048}
+.fn{display:grid;gap:12px}.fn div{display:grid;grid-template-columns:250px 1fr 118px;gap:14px;align-items:center}.fn i{display:block;height:22px;background:#1f7672;border-radius:0 4px 4px 0}.fn em{font-style:normal;color:#6b5048}
+.g{display:flex;align-items:flex-end;gap:2px;height:170px;border-bottom:1px solid #cdbda9}.g div{flex:1;height:100%;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;font-size:14px;min-width:0}.g i{display:block;width:100%;max-width:46px;background:#1f7672;border-radius:4px 4px 0 0}.g div:hover i,.g div:focus i{background:#134f4c}.gx{display:flex;gap:2px;font-size:13px;color:#6b5048}.gx span{flex:1;text-align:center;min-width:0;white-space:nowrap;overflow:visible}
+.tt{min-height:24px;color:#6b5048;margin-bottom:8px}.d{display:grid;grid-template-columns:1.25fr 1fr;gap:40px}table{width:100%;border-collapse:collapse}th{text-align:left;font-weight:600;color:#6b5048;font-size:14.5px}td,th{padding:8px 10px 8px 0;border-bottom:1px solid #e9dcc6;vertical-align:top}.n{text-align:right;font-variant-numeric:tabular-nums}.sc{overflow-x:auto}
+.obs{background:#fbf1dc;border-radius:10px;padding:18px 20px;margin:38px 0 60px}.obs p+p{margin-top:8px}.obs a{color:#a82c17;font-weight:600}#ul td,#ul th{white-space:nowrap;padding-right:22px}#msg{padding:40px 0;font-size:18px}
+@media(max-width:720px){.big{grid-template-columns:1fr 1fr}.fn div{grid-template-columns:1fr auto;gap:4px 12px}.fn i{grid-column:1/-1;grid-row:2}.d{grid-template-columns:1fr}}
+</style></head><body><header><div class="w"><h1>Números da Clara</h1><div class="f"><button data-d="1">Hoje</button><button data-d="7">7 dias</button><button data-d="30">30 dias</button></div></div></header>
+<main class="w"><p id="msg">Carregando.</p><div id="c" hidden>
+<section class="big" id="big"></section>
+<section><h2>Até onde as pessoas vão</h2><div class="fn" id="fn"></div></section>
+<section id="sd"><h2>Visitas por dia</h2><p class="tt" id="tt"></p><div class="g" id="g"></div><div class="gx" id="gx"></div></section>
+<section class="d"><div><h2>De onde vieram</h2><table id="or"></table></div><div><h2>Países</h2><table id="pa"></table></div></section>
+<section><h2>Aparelhos</h2><table id="ap"></table></section>
+<section><h2>Últimas visitas</h2><div class="sc"><table id="ul"></table></div></section>
+<div class="obs"><p><b>Venda de verdade é na Kiwify.</b> Lá ficam o valor, o nome e o e-mail de quem comprou: <a href="https://dashboard.kiwify.com/sales">abrir as vendas</a>.</p><p>Aqui ninguém é identificado: você vê o país, o aparelho e até onde a pessoa foi. Suas visitas neste aparelho não contam.</p></div></div></main>
+<script>
+(function(){var $=function(i){return document.getElementById(i)},k='',dias=7;
+try{var h=new URLSearchParams(location.hash.slice(1)).get('k');if(h){localStorage.setItem('clara_k',h);history.replaceState(null,'',location.pathname)}k=h||localStorage.getItem('clara_k')||''}catch(e){}
+function t(tag,x,c){var e=document.createElement(tag);if(x!=null)e.textContent=x;if(c)e.className=c;return e}
+function pc(a,b){return b?(100*a/b).toLocaleString('pt-BR',{maximumFractionDigits:1})+'%':'sem dado'}
+var OR={'youtube gc001':'YouTube, vídeo 1','youtube gc002':'YouTube, vídeo 2','direto':'Sem origem (link direto)','youtube.com':'YouTube, sem marcação'},rp;try{rp=new Intl.DisplayNames(['pt-BR'],{type:'region'})}catch(e){}
+function pais(x){if(x==='??'||x==='XX')return 'Não identificado';try{return rp.of(x)}catch(e){return x}}
+function tab(el,cab,ls){el.replaceChildren();var tr=t('tr');cab.forEach(function(c,i){tr.append(t('th',c,i&&cab.num?'n':''))});el.append(tr);ls.forEach(function(l){var r=t('tr');l.forEach(function(c,i){r.append(t('td',c,i&&cab.num?'n':''))});el.append(r)});if(!ls.length){var v=t('tr'),q=t('td','Nada ainda.');q.colSpan=cab.length;v.append(q);el.append(v)}}
+function dm(d){return d.slice(8)+'/'+d.slice(5,7)}
+function fez(x){return x.a12?'Aceitou as 12 mantas':x.a4?'Aceitou as 4 mantas':x.v12?'Passou do pagamento':x.comprar?'Clicou em comprar':x.oferta?'Viu o preço no fim':x.amostra?'Abriu uma amostra':'Só entrou'}
+function mostra(r){$('msg').hidden=true;$('c').hidden=false;
+var b=$('big');b.replaceChildren();[[r.visitas,'visitas'],[r.pessoas,'pessoas'],[r.comprar,'cliques em comprar'],[pc(r.comprar,r.visitas),'das visitas clicam']].forEach(function(x){var d=t('div');d.append(t('b',x[0]),t('span',x[1]));b.append(d)});
+var f=$('fn');f.replaceChildren();[['Entraram na página',r.visitas],['Abriram uma amostra',r.amostra],['Chegaram à oferta',r.oferta],['Clicaram em comprar',r.comprar],['Passaram do pagamento',r.v12],['Aceitaram as 12 mantas',r.a12],['Aceitaram as 4 mantas',r.a4]].forEach(function(x){var d=t('div'),i=t('i'),e=t('em');i.style.width=(r.visitas?Math.min(100,100*x[1]/r.visitas):0)+'%';e.textContent=x[1]+(r.visitas?' ('+pc(x[1],r.visitas)+')':'');d.append(t('span',x[0]),i,e);f.append(d)});
+$('sd').hidden=r.dias===1;var g=$('g'),gx=$('gx'),mx=Math.max.apply(0,r.porDia.map(function(d){return d.visitas}).concat(1));g.replaceChildren();gx.replaceChildren();$('tt').textContent='Toque numa barra para ver o dia.';
+r.porDia.forEach(function(d,n){var c=t('div'),i=t('i');i.style.height=(d.visitas?Math.max(2,82*d.visitas/mx):0)+'%';c.tabIndex=0;var x=dm(d.dia)+': '+d.visitas+' visitas, '+d.comprar+' cliques em comprar';c.setAttribute('aria-label',x);['mouseenter','focus','click'].forEach(function(e){c.addEventListener(e,function(){$('tt').textContent=x})});if(r.dias<=7||(d.visitas===mx&&d.visitas))c.append(t('span',d.visitas));c.append(i);g.append(c);gx.append(t('span',r.dias<=7||n%7===1?dm(d.dia):''))});
+var cb=['Origem','Visitas','Comprar'];cb.num=1;tab($('or'),cb,r.origens.map(function(x){return[OR[x.nome]||x.nome,x.visitas,x.comprar]}));cb=['País','Visitas','Comprar'];cb.num=1;tab($('pa'),cb,r.paises.map(function(x){return[pais(x.nome),x.visitas,x.comprar]}));cb=['Aparelho','Visitas','Comprar'];cb.num=1;tab($('ap'),cb,r.aparelhos.map(function(x){return[x.nome,x.visitas,x.comprar]}));
+tab($('ul'),['Quando','O que fez','País','Aparelho','Origem'],r.ultimas.map(function(x){return[new Date(x.ts).toLocaleString('pt-BR',{timeZone:'America/Sao_Paulo',day:'2-digit',month:'2-digit',hour:'2-digit',minute:'2-digit'}),fez(x),pais(x.pais),x.aparelho,OR[x.origem]||x.origem]}))}
+function erro(x){$('c').hidden=true;$('msg').hidden=false;$('msg').textContent=x}
+function ler(){document.querySelectorAll('.f button').forEach(function(b){b.setAttribute('aria-pressed',String(+b.dataset.d===dias))});
+if(!k)return erro('Abra pelo link completo que o Claude te mandou. Ele guarda o acesso neste aparelho.');
+fetch('/clara/api/numeros?dias='+dias,{headers:{'x-chave':k}}).then(function(r){if(r.status===401)return erro('Este acesso não vale. Abra de novo pelo link completo.');if(!r.ok)throw 0;return r.json().then(function(j){try{localStorage.setItem('clara_dono','1')}catch(e){}mostra(j)})}).catch(function(){erro('Não consegui carregar agora. Recarregue a página em um minuto.')})}
+document.querySelectorAll('.f button').forEach(function(b){b.addEventListener('click',function(){dias=+b.dataset.d;ler()})});ler();setInterval(function(){if(!document.hidden)ler()},60000)})()
+</script></body></html>
