@@ -195,6 +195,11 @@ h1{font:800 41px/.98 var(--titulo);letter-spacing:-.028em;margin-top:30px;text-w
 .tem li{position:relative;padding-left:30px;font-size:16.5px;line-height:1.38}
 .tem svg{position:absolute;left:0;top:2px;width:20px;height:20px;color:var(--ok);stroke-width:2.6}
 .tem b{font-weight:800}
+.guias{display:flex;margin:20px 0 4px;padding-left:5px}
+.guias img{width:76px;height:auto;border-radius:6px;background:#fff;box-shadow:0 0 0 1px var(--linha),0 12px 18px -10px rgba(6,44,71,.5)}
+.guias img:nth-child(1){transform:rotate(-5deg)}
+.guias img:nth-child(2){position:relative;z-index:1;margin-left:-12px;transform:translateY(-5px)}
+.guias img:nth-child(3){margin-left:-12px;transform:rotate(5deg)}
 .plano.destaque{box-shadow:0 0 0 3px var(--sol),0 30px 50px -30px rgba(2,20,40,.8)}
 .etiqueta{position:absolute;top:-14px;left:22px;padding:7px 13px;border-radius:999px;background:var(--sol);color:var(--tinta);font:800 13px/1 var(--corpo)}
 .pag{margin-top:24px;font-size:15px;line-height:1.5;color:#DDF1FB;text-align:center;max-width:36em;margin-left:auto;margin-right:auto;text-wrap:balance}
@@ -451,6 +456,7 @@ h1{font:800 41px/.98 var(--titulo);letter-spacing:-.028em;margin-top:30px;text-w
         <h3>App e 3 guias para imprimir</h3>
         <p class="preco" aria-label="27 reais e 90 centavos"><span>R$</span>27<sup>,90</sup></p>
         <p class="uma">pagamento único, R$ 10 a mais pelos 3 guias</p>
+        <div class="guias"><img src="img/guia-1.webp" width="264" height="373" loading="lazy" alt="Primeira página do guia Rotina de 10 minutos por semana."><img src="img/guia-2.webp" width="264" height="373" loading="lazy" alt="Primeira página do guia Lista de compras."><img src="img/guia-3.webp" width="264" height="373" loading="lazy" alt="Primeira página do guia Filtro e bomba sem mistério."></div>
         <ul class="tem">
           <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><b>Tudo do app</b></li>
           <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Rotina de 10 minutos por semana, para a água não desandar</li>
