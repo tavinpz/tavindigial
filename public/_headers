@@ -12,8 +12,26 @@
 # Arquivos com hash no nome nunca mudam
 /assets/*
   Cache-Control: public, max-age=31536000, immutable
-# Piscina no Ponto: páginas sempre frescas; o app e a entrega ficam fora de busca
-/piscina/*
+# Piscina no Ponto: páginas sempre frescas, fotos e fontes guardadas por um dia; o app fica fora de busca
+/piscina/
   Cache-Control: no-cache
+/piscina/index.html
+  Cache-Control: no-cache
+/piscina/termos.html
+  Cache-Control: no-cache
+/piscina/img/*
+  Cache-Control: public, max-age=86400
+/piscina/f/*
+  Cache-Control: public, max-age=2592000
+/piscina/app-q7x2/
+  Cache-Control: no-cache
+/piscina/app-q7x2/index.html
+  Cache-Control: no-cache
+/piscina/app-q7x2/sw.js
+  Cache-Control: no-cache
+/piscina/app-q7x2/manifest.webmanifest
+  Cache-Control: no-cache
+/piscina/app-q7x2/img/*
+  Cache-Control: public, max-age=86400
 /piscina/app-q7x2/*
   X-Robots-Tag: noindex, nofollow

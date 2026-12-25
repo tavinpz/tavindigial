@@ -1,6 +1,6 @@
 /* Piscina no Ponto: rede primeiro, cópia guardada se estiver sem internet */
-var CACHE = 'pnp-v1';
-var BASE = ['./', './manifest.webmanifest', './icone-192.png', './icone-180.png'];
+var CACHE = 'pnp-v2';
+var BASE = ['./', './manifest.webmanifest', './icone-192.png', './icone-180.png', './img/luz.webp', './img/agua-limpa.webp', './img/agua-verde.webp', './img/agua-turva.webp', './img/agua-amarela.webp', './img/agua-espuma.webp', './img/agua-borda.webp', './img/agua-limo.webp'];
 self.addEventListener('install', function (e) {
   e.waitUntil(caches.open(CACHE).then(function (c) { return c.addAll(BASE); }).then(function () { return self.skipWaiting(); }));
 });
@@ -13,5 +13,5 @@ self.addEventListener('fetch', function (e) {
   e.respondWith(fetch(r).then(function (resp) {
     if (resp && resp.ok) { var copia = resp.clone(); caches.open(CACHE).then(function (c) { c.put(r, copia); }); }
     return resp;
-  }).catch(function () { return caches.match(r, {ignoreSearch: true}).then(function (m) { return m || caches.match('./'); }); }));
+  }).catch(function () { return caches.match(r, {ignoreSearch: true}).then(function (m) { return m || (r.mode === 'navigate' ? caches.match('./') : Response.error()); }); }));
 });
