@@ -9,8 +9,8 @@
 <link rel="canonical" href="https://tavindigital.online/piscina/">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pt_BR">
-<meta property="og:title" content="Água verde? Saiba o que colocar, quanto e em que ordem.">
-<meta property="og:description" content="Toque em como está a água, informe o tamanho da piscina e veja o passo a passo com a dose de cada produto.">
+<meta property="og:title" content="Jogou cloro e a água continua verde? Quase nunca é falta de cloro.">
+<meta property="og:description" content="É o pH travando o cloro. O app mostra o que colocar, quanto e em que ordem para a sua piscina. Pagamento único, garantia de 7 dias.">
 <meta property="og:url" content="https://tavindigital.online/piscina/">
 <meta property="og:image" content="https://tavindigital.online/piscina/img/capa.jpg">
 <meta name="twitter:card" content="summary_large_image">
@@ -18,6 +18,7 @@
 <link rel="preload" href="f/bric.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="f/fig.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="img/luz.webp" as="image" type="image/webp">
+<script>document.documentElement.className='js'</script>
 <style>
 @font-face{font-family:"Bricolage Grotesque";font-style:normal;font-weight:600 800;font-display:swap;src:url(f/bric.woff2) format("woff2")}
 @font-face{font-family:"Figtree";font-style:normal;font-weight:400 800;font-display:swap;src:url(f/fig.woff2) format("woff2")}
@@ -305,10 +306,192 @@ h1{font:800 41px/.98 var(--titulo);letter-spacing:-.028em;margin-top:30px;text-w
 @media (min-width:1100px){ h1{font-size:68px} .topo-g{gap:72px} .topo-f{--w:330px} }
 @media (min-width:1280px){ .bilhete{left:auto;right:calc(var(--w)*-.34);top:calc(var(--w)*1.3);transform:rotate(3deg)} }
 @media (prefers-reduced-motion:reduce){ html{scroll-behavior:auto} .agua i{animation:none} *{transition:none!important} }
+
+/* ===== versão 3: carta de vendas ===== */
+h1{font-size:35px;line-height:1.01}
+.topo-f{margin-top:62px}
+h3{text-wrap:balance}
+
+/* demonstração no celular do topo */
+.demo img + img{position:absolute;left:calc(var(--w)*.034);top:calc(var(--w)*.034);width:calc(100% - var(--w)*.068);opacity:0;transition:opacity .55s}
+.demo img.on{opacity:1}
+.toque{position:absolute;z-index:3;left:var(--x,27%);top:var(--y,35%);width:calc(var(--w)*.17);height:calc(var(--w)*.17);margin:calc(var(--w)*-.085) 0 0 calc(var(--w)*-.085);border-radius:50%;background:rgba(255,255,255,.5);box-shadow:0 0 0 2px rgba(255,255,255,.95),0 6px 16px rgba(3,26,48,.4);opacity:0;pointer-events:none}
+.toque.go{animation:toque .95s ease-out}
+@keyframes toque{0%{opacity:0;transform:scale(1.6)}25%{opacity:1;transform:scale(1)}55%{opacity:1;transform:scale(.8)}100%{opacity:0;transform:scale(1.3)}}
+.passo-d{position:absolute;z-index:4;left:50%;top:-46px;transform:translateX(-50%);display:flex;align-items:center;gap:8px;padding:6px 14px 6px 6px;border-radius:999px;background:rgba(4,40,72,.62);border:1px solid rgba(255,255,255,.3);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);color:#fff;font:700 13.5px/1 var(--corpo);white-space:nowrap}
+.passo-d b{display:grid;place-items:center;width:22px;height:22px;border-radius:50%;background:var(--sol);color:var(--tinta);font:800 12.5px/1 var(--corpo)}
+.bilhete{--rot:-3deg;transform:rotate(var(--rot))}
+.demo-on .bilhete{opacity:0;transform:rotate(var(--rot)) translateY(12px) scale(.92);transition:opacity .35s,transform .45s cubic-bezier(.2,.9,.3,1.4)}
+.demo-on .bilhete.on{opacity:1;transform:rotate(var(--rot))}
+
+/* carta */
+.carta h2{max-width:13em}
+.letra{margin-top:26px;display:grid;gap:18px;font-size:19px;line-height:1.6;max-width:33em;text-wrap:pretty}
+.letra mark{background:linear-gradient(180deg,transparent 56%,#FFE08A 56%);color:inherit;font-weight:800;padding:0 2px}
+.vem{margin-top:26px;display:grid;gap:10px;max-width:33em}
+.vem li{position:relative;padding:15px 16px 15px 54px;border-radius:18px;background:var(--fundo);font:700 17px/1.38 var(--corpo)}
+.vem li::before{content:"";position:absolute;left:15px;top:14px;width:26px;height:26px;border-radius:50%;background:var(--piscina) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23fff' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 5v14M6 13l6 6 6-6'/%3E%3C/svg%3E") center/14px no-repeat}
+
+/* mecanismo */
+.tom .ordem{background:#fff;box-shadow:0 0 0 1px var(--linha)}
+.tom .medida .tubo{background:#D9E6EE}
+.js [data-vis] .tubo i{width:0!important;transition:width 1.2s cubic-bezier(.2,.8,.2,1)}
+.js [data-vis].vis .tubo i{width:var(--v)!important}
+.h3s{margin-top:44px;font:800 22px/1.12 var(--titulo);letter-spacing:-.018em}
+.tres{margin-top:16px;display:grid;gap:10px}
+.tres li{padding:16px 18px;border-radius:18px;background:#fff;box-shadow:0 0 0 1px var(--linha)}
+.tres b{display:block;font:800 17px/1.25 var(--corpo)}
+.tres span{display:block;margin-top:3px;font-size:15.5px;line-height:1.4;color:var(--tinta-2)}
+.fontes{margin-top:16px;font-size:13.5px;line-height:1.45;color:#6F8A9B}
+
+/* tudo o que você recebe */
+.item{margin-top:30px;border-radius:30px;background:var(--fundo);overflow:hidden}
+.item-v{position:relative;isolation:isolate;height:330px;overflow:hidden;display:flex;justify-content:center;align-items:flex-start;padding-top:30px;--w:232px;background:linear-gradient(170deg,#06518C,#0A86CC 70%,#2BB5E7)}
+.item-v::before{content:"";position:absolute;inset:0;z-index:-1;background:url(img/luz.webp) 30% 20%/460px;opacity:.5;mix-blend-mode:soft-light}
+.item-v .fone{box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.2),inset 0 0 0 3.5px #05080B,0 34px 40px -22px rgba(3,26,48,.7)}
+.item-t{padding:24px 20px 26px}
+.tag{display:inline-block;padding:6px 11px;border-radius:999px;background:#fff;box-shadow:0 0 0 1px var(--linha);font:800 12.5px/1 var(--corpo);color:var(--piscina-2)}
+.tag.sol{background:var(--sol);box-shadow:none;color:var(--tinta)}
+.item h3{margin-top:12px;font:800 24px/1.1 var(--titulo);letter-spacing:-.02em}
+.item .nuvem{margin-top:18px}
+.fasc{margin-top:20px;display:grid;gap:13px}
+.fasc li{position:relative;padding-left:33px;font-size:16.5px;line-height:1.42}
+.fasc li::before,.resumo li::before,.pq li::before,.opcoes li::before{content:"";position:absolute;left:0;top:1px;width:22px;height:22px;border-radius:50%;background:var(--ok) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23fff' stroke-width='3.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5'/%3E%3C/svg%3E") center/13px no-repeat}
+.fasc em{display:inline-block;margin-left:2px;padding:4px 8px;border-radius:999px;background:#fff;box-shadow:0 0 0 1px var(--linha);font:700 12px/1 var(--corpo);color:var(--piscina-2);white-space:nowrap;vertical-align:1px}
+.item .mais{margin-top:22px;grid-template-columns:minmax(0,1fr);gap:10px}
+.item .mais li{display:grid;grid-template-columns:42px 1fr;column-gap:13px;align-items:center;padding:13px 15px}
+.item .mais .ic{grid-row:1/3}
+.item .mais b{margin-top:0;align-self:end}
+.item .mais span{margin-top:2px;align-self:start}
+.item-v.papeis{height:296px;padding:0;display:grid;place-items:center;background:linear-gradient(170deg,#FFF6DA,#FFE08A)}
+.item-v.papeis::before{display:none}
+.papeis img{grid-area:1/1;width:134px;height:auto;border-radius:8px;background:#fff;box-shadow:0 0 0 1px rgba(6,44,71,.08),0 24px 30px -16px rgba(80,54,0,.6);transition:transform .9s cubic-bezier(.2,.8,.2,1)}
+.papeis img:nth-child(1){transform:translate(-84px,8px) rotate(-9deg)}
+.papeis img:nth-child(2){z-index:1;transform:translateY(-8px)}
+.papeis img:nth-child(3){transform:translate(84px,8px) rotate(9deg)}
+.js .papeis[data-vis]:not(.vis) img{transform:translateY(26px) scale(.96)}
+.mais-um{display:flex;align-items:center;gap:14px;margin-top:22px;padding:13px 15px;border-radius:18px;background:#fff;box-shadow:0 0 0 1px var(--linha);font-size:15px;line-height:1.42;color:var(--tinta-2)}
+.mais-um img{flex:none;width:86px;height:auto;border-radius:6px;box-shadow:0 0 0 1px var(--linha),0 8px 14px -8px rgba(6,44,71,.45);transform:rotate(-3deg)}
+.mais-um b{color:var(--tinta)}
+.serve.centro{margin:30px auto 0;max-width:36em}
+
+/* régua de preço */
+.regua{margin:30px auto 0;max-width:560px;display:grid;gap:17px;text-align:left}
+.regua li{display:grid;grid-template-columns:1fr auto;gap:8px 12px;align-items:baseline}
+.r-n{font:700 15px/1.2 var(--corpo);color:#DDF1FB}
+.r-v{font:800 15.5px/1.2 var(--corpo);white-space:nowrap}
+.r-b{grid-column:1/-1;height:14px;border-radius:999px;background:rgba(255,255,255,.13);overflow:hidden}
+.r-b i{display:block;height:100%;width:var(--l);min-width:26px;border-radius:999px;background:rgba(255,255,255,.6)}
+.regua .nos .r-n{color:#fff;font-weight:800}
+.regua .nos .r-v{color:var(--sol)}
+.regua .nos .r-b i{background:var(--sol)}
+.js .regua[data-vis] .r-b i{width:0;min-width:0;transition:width 1.1s cubic-bezier(.2,.8,.2,1),min-width 1.1s}
+.js .regua[data-vis].vis .r-b i{width:var(--l);min-width:26px}
+.js .regua[data-vis].vis li:nth-child(2) .r-b i{transition-delay:.15s}
+.js .regua[data-vis].vis li:nth-child(3) .r-b i{transition-delay:.3s}
+.regua-f{margin:14px auto 0;max-width:560px;font-size:12.5px;line-height:1.45;color:#A9CBE0;text-align:left}
+.planos .cartoes{margin-top:40px}
+
+/* celular pequeno ao lado dos guias, nos planos */
+.guias{align-items:flex-end}
+.fone.mini{--w:62px;flex:none;margin-right:16px;box-shadow:inset 0 0 0 1px rgba(255,255,255,.2),inset 0 0 0 2px #05080B,0 14px 18px -10px rgba(6,44,71,.6)}
+.guias .fone.mini img{width:100%;border-radius:calc(var(--w)*.14);box-shadow:none;transform:none;margin:0}
+.guias.so{margin-bottom:0}
+
+/* garantia em destaque */
+.garantia.forte{background:linear-gradient(170deg,#F1FBF5,#E0F5EA);box-shadow:inset 0 0 0 2px #BCE5CE;padding:30px 22px 26px}
+.garantia.forte h2{font-size:28px}
+.garantia.forte .pior{margin-top:16px;padding:15px 17px;border-radius:16px;background:#fff;box-shadow:0 0 0 1px #BCE5CE;color:var(--tinta);font:800 17px/1.4 var(--corpo)}
+.garantia.forte .cta{margin-top:20px}
+
+/* para quem é */
+.pq{margin-top:30px;display:grid;gap:14px}
+.pq > div{padding:24px 20px 26px;border-radius:24px;background:#fff;box-shadow:var(--sombra)}
+.pq h3{font:800 21px/1.15 var(--titulo);letter-spacing:-.015em}
+.pq ul{margin-top:16px;display:grid;gap:13px}
+.pq li{position:relative;padding-left:33px;font-size:16.5px;line-height:1.42}
+.pq .nao{background:transparent;box-shadow:inset 0 0 0 1.5px #CBDCE6}
+.pq .nao li::before,.opcoes li::before{background:#8FA6B5 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23fff' stroke-width='3.6' stroke-linecap='round'%3E%3Cpath d='M6.5 6.5l11 11M17.5 6.5l-11 11'/%3E%3C/svg%3E") center/11px no-repeat}
+
+/* plano B */
+.planob{background:#031E36;color:#fff;padding:72px 0}
+.planob h2{color:#fff}
+.planob .sub{color:#BFD8E8}
+.virada{margin-top:20px;padding:13px 16px;border-radius:16px;background:rgba(255,200,58,.13);box-shadow:inset 0 0 0 1px rgba(255,200,58,.35);color:#FFE39A;font:700 16px/1.4 var(--corpo)}
+.opcoes{margin-top:26px;display:grid;gap:10px}
+.opcoes li{position:relative;padding:17px 18px 17px 56px;border-radius:20px;background:rgba(255,255,255,.06);box-shadow:inset 0 0 0 1px rgba(255,255,255,.1)}
+.opcoes li::before{left:18px;top:17px;background-color:rgba(255,255,255,.22)}
+.opcoes b{display:block;font:800 17.5px/1.25 var(--corpo)}
+.opcoes span{display:block;margin-top:3px;font-size:15.5px;line-height:1.42;color:#A9C6D9}
+.opcoes .sim{background:#fff;color:var(--tinta);box-shadow:0 0 0 3px var(--sol),0 30px 50px -30px rgba(0,0,0,.9);padding-bottom:18px}
+.opcoes .sim::before{background:var(--ok) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23fff' stroke-width='3.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5'/%3E%3C/svg%3E") center/13px no-repeat}
+.opcoes .sim span{color:var(--tinta-2)}
+.opcoes .sim .cta{margin:15px 0 0 -38px;width:calc(100% + 38px)}
+.imagine{margin-top:40px;font:500 20px/1.52 var(--corpo);color:#E3F3FB;max-width:31em;text-wrap:pretty}
+
+/* resumo */
+.resumo{padding:30px 22px 24px;border-radius:30px;background:var(--fundo)}
+.resumo h2{font-size:28px}
+.resumo ul{margin-top:22px;display:grid;gap:13px}
+.resumo li{position:relative;padding-left:33px;font-size:16.5px;line-height:1.4;font-weight:600}
+.resumo .botoes{margin-top:26px;display:grid;gap:12px}
+.resumo .cta.claro{box-shadow:inset 0 0 0 2px #C4D8E4}
+
+.sem-fixo .fixo.on{transform:translateY(160%);visibility:hidden}
+
+@media (max-width:359px){
+  h1{font-size:31px}
+  .passo-d{font-size:12.5px}
+  .letra{font-size:18px}
+  .item h3{font-size:22px}
+  .papeis img{width:112px}
+  .papeis img:nth-child(1){transform:translate(-70px,8px) rotate(-9deg)}
+  .papeis img:nth-child(3){transform:translate(70px,8px) rotate(9deg)}
+  .r-n{font-size:13.5px} .r-v{font-size:14px}
+  .mais-um img{width:70px}
+}
+@media (min-width:760px){
+  h1{font-size:48px;margin-top:0}
+  .topo-f{margin-top:0}
+  .passo-d{top:-50px;font-size:14.5px}
+  .letra{font-size:21px;gap:22px}
+  .vem li{font-size:18.5px;padding:17px 18px 17px 58px}
+  .vem li::before{top:16px}
+  .tres{grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+  .h3s{margin-top:56px;font-size:26px}
+  .item{margin-top:36px;display:grid;grid-template-columns:minmax(0,.86fr) minmax(0,1.14fr)}
+  .item-v{height:auto;min-height:660px;padding-top:46px;--w:270px}
+  .item.inv .item-v{order:2}
+  .item-t{padding:44px 42px 44px;align-self:center}
+  .item h3{font-size:31px}
+  .fasc li{font-size:17.5px}
+  .item-v.papeis{height:auto;min-height:420px}
+  .papeis img{width:168px}
+  .papeis img:nth-child(1){transform:translate(-104px,10px) rotate(-9deg)}
+  .papeis img:nth-child(3){transform:translate(104px,10px) rotate(9deg)}
+  .regua{margin-top:40px;gap:20px}
+  .r-n{font-size:17px} .r-v{font-size:17.5px}
+  .planos .cartoes{margin-top:56px}
+  .garantia.forte{padding:44px 46px}
+  .garantia.forte h2{font-size:34px}
+  .garantia.forte .cta{width:auto;display:inline-flex;padding:14px 34px}
+  .pq{grid-template-columns:1fr 1fr;gap:20px;margin-top:44px}
+  .pq > div{padding:32px 30px 34px}
+  .planob{padding:112px 0}
+  .opcoes{grid-template-columns:1fr 1fr;gap:14px;margin-top:36px}
+  .opcoes .sim .cta{width:auto;display:inline-flex;margin-left:0;padding:12px 26px;white-space:nowrap;font-size:17px}
+  .imagine{font-size:24px;margin-top:56px}
+  .resumo{padding:46px 46px 40px}
+  .resumo h2{font-size:34px}
+  .resumo ul{grid-template-columns:1fr 1fr;gap:14px 30px}
+  .resumo .botoes{grid-template-columns:1fr 1fr;gap:16px}
+}
+@media (min-width:1100px){ h1{font-size:58px} }
+@media (min-width:1280px){ .bilhete{--rot:3deg} }
+@media (prefers-reduced-motion:reduce){ .toque{display:none} .js [data-vis] .tubo i{width:var(--v)!important} .js .regua[data-vis] .r-b i{width:var(--l);min-width:14px} .js .papeis[data-vis]:not(.vis) img{transform:none} }
 </style>
 </head>
 <body>
-
 <header class="topo">
   <div class="agua" id="agua-topo" aria-hidden="true"><i></i></div>
   <div class="cont">
@@ -318,8 +501,8 @@ h1{font:800 41px/.98 var(--titulo);letter-spacing:-.028em;margin-top:30px;text-w
     </nav>
     <div class="topo-g" id="topo">
       <div>
-        <h1>Água verde? Saiba o que colocar, quanto e em que ordem.</h1>
-        <p class="lide">Você toca em como está a água, informa o tamanho da piscina e recebe o passo a passo com a dose de cada produto. No celular, em 1 minuto.</p>
+        <h1>Jogou cloro e a água continua verde? Quase nunca é falta de cloro.</h1>
+        <p class="lide">É o pH travando o cloro. O app Piscina no Ponto mostra o que colocar, quanto e em que ordem para a sua piscina. No celular, em 1 minuto, sem gastar produto à toa.</p>
         <a class="cta" id="cta-topo" href="#planos">Quero o app por R$ 17,90</a>
         <ul class="selos">
           <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" stroke-width="2.8"/></svg>Pagamento único</li>
@@ -327,7 +510,13 @@ h1{font:800 41px/.98 var(--titulo);letter-spacing:-.028em;margin-top:30px;text-w
         </ul>
       </div>
       <div class="topo-f">
-        <div class="fone"><img src="img/tela-inicio.webp" width="600" height="1298" alt="Tela inicial do app: Como está a água? Com fotos de água verde, turva, amarelada, com espuma, borda engordurada e limo." fetchpriority="high"></div>
+        <p class="passo-d" id="demo-leg" aria-hidden="true"><b>1</b>Toque em como está a água</p>
+        <div class="fone demo" id="demo">
+          <img src="img/tela-inicio.webp" width="600" height="1298" alt="Tela inicial do app: Como está a água? Com fotos de água verde, turva, amarelada, com espuma, borda engordurada e limo." fetchpriority="high">
+          <img src="img/tela-piscina.webp" width="600" height="1298" alt="" loading="lazy">
+          <img src="img/tela-passos.webp" width="600" height="1298" alt="" loading="lazy">
+          <i class="toque" aria-hidden="true"></i>
+        </div>
         <div class="bilhete" aria-hidden="true"><small>Cloro para a sua piscina</small><b>320 a 450 g</b><span>calculado para 31.850 litros</span></div>
       </div>
     </div>
@@ -335,38 +524,63 @@ h1{font:800 41px/.98 var(--titulo);letter-spacing:-.028em;margin-top:30px;text-w
 </header>
 
 <main>
-<section class="secao">
+
+<section class="secao carta">
   <div class="cont estreito">
-    <h2>Por que jogar mais cloro quase nunca resolve</h2>
-    <p class="sub">Na maioria das vezes não falta cloro. O que está errado é o pH. Com ele alto, quase todo o cloro que você joga fica sem força: você gasta e a água continua igual.</p>
-    <div class="barras">
+    <h2>Você fez tudo o que mandaram. E a água não mudou.</h2>
+    <div class="letra">
+      <p>Na sexta a água amanheceu esverdeada. Você jogou cloro. No sábado, mais cloro. O vizinho mandou dar um choque. Na loja saiu mais um algicida e um clarificante. O vídeo que você achou era de uma piscina de outro tamanho.</p>
+      <p>No domingo a água continuava verde, e a criançada ficou olhando a piscina de fora.</p>
+      <p><mark>Você não errou por descuido.</mark> Faltou uma informação que o rótulo não dá, que nem sempre contam na loja e que quase nenhum vídeo explica.</p>
+      <p>Ela cabe em três linhas, e você vê agora:</p>
+    </div>
+    <ul class="vem">
+      <li>O número que mostra por que mais cloro quase nunca muda nada.</li>
+      <li>A ordem de três produtos que quase todo mundo inverte.</li>
+      <li>A dose para o tamanho da sua piscina, calculada aqui mesmo, de graça.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="secao tom" id="porque">
+  <div class="cont estreito">
+    <h2>O cloro que você joga está travado</h2>
+    <p class="sub">Não é a marca nem a quantidade. É o pH. Quanto mais alto ele está, menos cloro trabalha: você gasta produto e a água continua igual.</p>
+    <div class="barras" data-vis>
       <div class="medida">
-        <span class="ph">pH 7,4</span><span class="pct">57%</span>
-        <div class="tubo"><i style="width:57%"></i></div>
+        <span class="ph">pH 7,4</span><span class="pct" data-n="57">57%</span>
+        <div class="tubo"><i style="--v:57%;width:57%"></i></div>
         <p class="txt">Mais da metade do cloro trabalhando.</p>
       </div>
       <div class="medida ruim">
-        <span class="ph">pH 8,0</span><span class="pct">25%</span>
-        <div class="tubo"><i style="width:25%"></i></div>
+        <span class="ph">pH 8,0</span><span class="pct" data-n="25">25%</span>
+        <div class="tubo"><i style="--v:25%;width:25%"></i></div>
         <p class="txt">Só um quarto do cloro trabalhando.</p>
       </div>
     </div>
     <p class="nota">Parte do cloro livre que está na forma que desinfeta, a 25 °C, em água sem estabilizante.</p>
     <div class="ordem">
-      <h3>A ordem que funciona</h3>
+      <h3>A ordem que destrava</h3>
       <ol>
         <li><b>Alcalinidade</b><span>Ela segura o pH no lugar.</span></li>
         <li><b>pH</b><span>Com ele certo, o cloro trabalha.</span></li>
         <li><b>Cloro</b><span>Por último, na dose do tamanho da piscina.</span></li>
       </ol>
     </div>
+    <h3 class="h3s">Por que quase ninguém faz nessa ordem</h3>
+    <ul class="tres">
+      <li><b>O rótulo dá a dose por 1.000 litros.</b><span>A conta para a sua piscina fica com você.</span></li>
+      <li><b>A loja vende o produto.</b><span>A ordem de aplicar não vem na sacola.</span></li>
+      <li><b>O vídeo é de outra piscina.</b><span>Outro tamanho, outro revestimento, outro filtro.</span></li>
+    </ul>
     <p class="fecho">O app faz essa conta para a sua piscina e entrega a ordem pronta.</p>
+    <p class="fontes">Doses de referência tiradas dos rótulos de cinco fabricantes vendidos no Brasil (hth, Genco, Hidroazul, Hidroall e iGUi), conferidos em dezembro de 2026, e das orientações do CDC sobre cloro e pH.</p>
   </div>
 </section>
 
-<section class="secao tom">
+<section class="secao">
   <div class="cont centro">
-    <h2>Três toques e você sabe o que fazer</h2>
+    <h2>Três toques e o celular faz a conta por você</h2>
     <p class="sub">Estas são as telas de verdade. Abre no navegador do celular, sem instalar nada.</p>
     <ol class="trilho" id="trilho">
       <li><div class="fone"><img src="img/tela-inicio.webp" width="600" height="1298" loading="lazy" alt="Tela do app com as fotos de cada tipo de água."></div><h3>Toque em como está a água</h3><p>Verde, turva, amarelada, com espuma. São 13 situações.</p></li>
@@ -377,10 +591,10 @@ h1{font:800 41px/.98 var(--titulo);letter-spacing:-.028em;margin-top:30px;text-w
   </div>
 </section>
 
-<section class="secao" id="teste">
+<section class="secao tom" id="teste">
   <div class="cont centro">
-    <h2>Teste agora, sem pagar nada</h2>
-    <p class="sub">É a mesma conta que o app faz. Escolha o tamanho da piscina e como está a água.</p>
+    <h2>Não precisa acreditar. Faça a conta da sua piscina agora.</h2>
+    <p class="sub">É a mesma conta que o app faz, de graça. Escolha o tamanho e como está a água.</p>
     <div class="caixa">
       <p class="rot" id="r-tam">Tamanho da piscina</p>
       <div class="tamanhos" id="tamanhos" role="group" aria-labelledby="r-tam">
@@ -402,53 +616,107 @@ h1{font:800 41px/.98 var(--titulo);letter-spacing:-.028em;margin-top:30px;text-w
   </div>
 </section>
 
-<section class="secao tom">
-  <div class="cont duas-col">
-    <div>
-      <h2>O que você resolve com ele</h2>
-      <p class="sub">Você escolhe pela cor da água ou pelo que aconteceu. Cada situação tem o seu caminho.</p>
-      <ul class="nuvem">
-        <li><img src="img/mini-verde.webp" width="38" height="38" loading="lazy" alt="">Água verde</li>
-        <li><img src="img/mini-turva.webp" width="38" height="38" loading="lazy" alt="">Turva ou leitosa</li>
-        <li><img src="img/mini-amarela.webp" width="38" height="38" loading="lazy" alt="">Amarelada ou marrom</li>
-        <li><img src="img/mini-espuma.webp" width="38" height="38" loading="lazy" alt="">Com espuma</li>
-        <li><img src="img/mini-borda.webp" width="38" height="38" loading="lazy" alt="">Borda engordurada</li>
-        <li><img src="img/mini-limo.webp" width="38" height="38" loading="lazy" alt="">Limo ou manchas</li>
-        <li><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8h10.5a2.75 2.75 0 1 0-2.6-3.6"/><path d="M3 12h15.5a2.75 2.75 0 1 1-2.6 3.6"/><path d="M3 16h7"/></svg></span>Cheiro forte de cloro</li>
-        <li><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 15.5a4.5 4.5 0 1 1 1.2-8.84A5.5 5.5 0 0 1 19 8.5a3.5 3.5 0 0 1-1 7"/><path d="M9 18.5l-.8 2M13 17.5l-.8 2M17 18.5l-.8 2"/></svg></span>Choveu forte</li>
-        <li><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="3"/><path d="M3.5 10h17M8 3v4M16 3v4M9.5 14v3M14.5 14v3"/></svg></span>Piscina parada</li>
-        <li><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 7l6 6 3.5-3.5 7.5 7.5"/><path d="M15 17h5.5v-5.5"/></svg></span>Cloro que some</li>
-        <li><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 20V4M8 4L4.5 7.5M8 4l3.5 3.5M16 4v16M16 20l-3.5-3.5M16 20l3.5-3.5"/></svg></span>pH que não para</li>
-        <li><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c.4-3.4 2.9-5.5 6-5.5s5.6 2.1 6 5.5"/><circle cx="17.2" cy="9" r="2.5"/><path d="M17.5 14.6c2 .5 3.2 2.2 3.5 4.9"/></svg></span>Dia de festa</li>
-        <li><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="8" rx="8.5" ry="3.5"/><path d="M3.5 8v7.5c0 1.9 3.8 3.5 8.5 3.5s8.5-1.6 8.5-3.5V8"/></svg></span>Piscina de plástico</li>
-      </ul>
-      <ul class="mais">
-        <li><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="3"/><path d="M8.5 7.5h7M8.5 12h.01M12 12h.01M15.5 12h.01M8.5 16h.01M12 16h.01M15.5 16h.01" stroke-width="2.4"/></svg></span><b>Calculadora de doses</b><span>Você digita a medição e recebe gramas e mililitros.</span></li>
-        <li><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="2.5" width="6" height="19" rx="1.5"/><path d="M9 7.5h6M9 11.5h6M9 15.5h6"/></svg></span><b>Teste de 1 minuto</b><span>Como medir antes de comprar ou jogar produto.</span></li>
-        <li><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7.5 3v5.5c0 4.6-3.1 8-7.5 9.5-4.4-1.5-7.5-4.9-7.5-9.5V6z"/><path d="M8.8 12l2.3 2.3 4.2-4.4"/></svg></span><b>Regras de segurança</b><span>O que nunca misturar e quando liberar a água.</span></li>
-        <li><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6.5" y="2.5" width="11" height="19" rx="3"/><path d="M10.5 18h3"/></svg></span><b>Abre sem internet</b><span>Depois da primeira vez, funciona na beira da piscina.</span></li>
-      </ul>
-      <p class="serve"><b>Serve para a sua piscina:</b> alvenaria, vinil, fibra e plástico de armação ou inflável. Com filtro de areia, bombinha de cartucho ou sem filtro.</p>
+<section class="secao" id="recebe">
+  <div class="cont">
+    <div class="centro">
+      <h2>Tudo o que entra no seu celular hoje</h2>
+      <p class="sub">Você paga uma vez e fica com tudo. Sem mensalidade e sem instalar nada.</p>
     </div>
-    <div class="fone vitrine"><img src="img/tela-doses.webp" width="600" height="1298" loading="lazy" alt="Tela do app com a calculadora de doses de alcalinidade e pH."></div>
+
+    <article class="item">
+      <div class="item-v"><div class="fone"><img src="img/tela-passos.webp" width="600" height="1298" loading="lazy" alt="Tela do app com o passo a passo da água verde."></div></div>
+      <div class="item-t">
+        <p class="tag">No app</p>
+        <h3>13 situações, cada uma com o passo a passo e a dose</h3>
+        <ul class="nuvem">
+          <li><img src="img/mini-verde.webp" width="38" height="38" loading="lazy" alt="">Água verde</li>
+          <li><img src="img/mini-turva.webp" width="38" height="38" loading="lazy" alt="">Turva ou leitosa</li>
+          <li><img src="img/mini-amarela.webp" width="38" height="38" loading="lazy" alt="">Amarelada ou marrom</li>
+          <li><img src="img/mini-espuma.webp" width="38" height="38" loading="lazy" alt="">Com espuma</li>
+          <li><img src="img/mini-borda.webp" width="38" height="38" loading="lazy" alt="">Borda engordurada</li>
+          <li><img src="img/mini-limo.webp" width="38" height="38" loading="lazy" alt="">Limo ou manchas</li>
+          <li><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8h10.5a2.75 2.75 0 1 0-2.6-3.6"/><path d="M3 12h15.5a2.75 2.75 0 1 1-2.6 3.6"/><path d="M3 16h7"/></svg></span>Cheiro forte de cloro</li>
+          <li><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 15.5a4.5 4.5 0 1 1 1.2-8.84A5.5 5.5 0 0 1 19 8.5a3.5 3.5 0 0 1-1 7"/><path d="M9 18.5l-.8 2M13 17.5l-.8 2M17 18.5l-.8 2"/></svg></span>Choveu forte</li>
+          <li><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="3"/><path d="M3.5 10h17M8 3v4M16 3v4M9.5 14v3M14.5 14v3"/></svg></span>Piscina parada</li>
+          <li><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 7l6 6 3.5-3.5 7.5 7.5"/><path d="M15 17h5.5v-5.5"/></svg></span>Cloro que some</li>
+          <li><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 20V4M8 4L4.5 7.5M8 4l3.5 3.5M16 4v16M16 20l-3.5-3.5M16 20l3.5-3.5"/></svg></span>pH que não para</li>
+          <li><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c.4-3.4 2.9-5.5 6-5.5s5.6 2.1 6 5.5"/><circle cx="17.2" cy="9" r="2.5"/><path d="M17.5 14.6c2 .5 3.2 2.2 3.5 4.9"/></svg></span>Dia de festa</li>
+          <li><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="8" rx="8.5" ry="3.5"/><path d="M3.5 8v7.5c0 1.9 3.8 3.5 8.5 3.5s8.5-1.6 8.5-3.5V8"/></svg></span>Piscina de plástico</li>
+        </ul>
+        <ul class="fasc">
+          <li>O que acertar antes de abrir o saco de cloro quando a água está verde. <em>ficha Água verde</em></li>
+          <li>Por que dar choque de cloro em água amarelada é o pior erro, e o teste do balde que mostra se é metal. <em>ficha Amarelada</em></li>
+          <li>A hora em que o filtro precisa ficar desligado. Ligar cedo demais devolve a sujeira para a piscina. <em>ficha Turva</em></li>
+          <li>Espuma que não sai: o produto que você precisa parar de usar por duas ou três semanas. <em>ficha Espuma</em></li>
+          <li>Piscina de plástico sem trocar a água toda semana: 7 hábitos, da capa à bacia na entrada. <em>ficha Plástico</em></li>
+        </ul>
+      </div>
+    </article>
+
+    <article class="item inv">
+      <div class="item-v"><div class="fone"><img src="img/tela-doses.webp" width="600" height="1298" loading="lazy" alt="Tela do app com a calculadora de doses de alcalinidade e pH."></div></div>
+      <div class="item-t">
+        <p class="tag">No app</p>
+        <h3>Calculadora de doses para o volume da sua piscina</h3>
+        <ul class="fasc">
+          <li>Você digita a medição da fita e recebe a dose em gramas e mililitros.</li>
+          <li>Não sabe quantos litros tem a piscina? O app calcula pelas medidas.</li>
+          <li>pH que não para no lugar: o número que você mede antes dele.</li>
+          <li>O cloro some rápido? O que mudar na rotina para ele durar mais no sol.</li>
+        </ul>
+        <ul class="mais">
+          <li><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="2.5" width="6" height="19" rx="1.5"/><path d="M9 7.5h6M9 11.5h6M9 15.5h6"/></svg></span><b>Teste de 1 minuto</b><span>Como medir antes de comprar ou jogar produto.</span></li>
+          <li><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7.5 3v5.5c0 4.6-3.1 8-7.5 9.5-4.4-1.5-7.5-4.9-7.5-9.5V6z"/><path d="M8.8 12l2.3 2.3 4.2-4.4"/></svg></span><b>Regras de segurança</b><span>O que nunca misturar e quando liberar a água.</span></li>
+          <li><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6.5" y="2.5" width="11" height="19" rx="3"/><path d="M10.5 18h3"/></svg></span><b>Abre sem internet</b><span>Depois da primeira vez, funciona na beira da piscina.</span></li>
+        </ul>
+      </div>
+    </article>
+
+    <article class="item bonus">
+      <div class="item-v papeis" data-vis>
+        <img src="img/guia-1.webp" width="264" height="373" loading="lazy" alt="Primeira página do guia Rotina de 10 minutos por semana.">
+        <img src="img/guia-2.webp" width="264" height="373" loading="lazy" alt="Primeira página do guia Lista de compras.">
+        <img src="img/guia-3.webp" width="264" height="373" loading="lazy" alt="Primeira página do guia Filtro e bomba sem mistério.">
+      </div>
+      <div class="item-t">
+        <p class="tag sol">Bônus do plano completo</p>
+        <h3>3 guias para imprimir e deixar na casa de máquinas</h3>
+        <ul class="fasc">
+          <li><b>Rotina de 10 minutos por semana.</b> O que fazer em cada dia para a água não desandar.</li>
+          <li><b>Lista de compras.</b> O que levar e o que deixar na prateleira da loja.</li>
+          <li><b>Filtro e bomba sem mistério.</b> Cada posição da válvula e quando usar.</li>
+        </ul>
+        <p class="mais-um"><img src="img/guia-cal.webp" width="264" height="186" loading="lazy" alt="Página de janeiro do Calendário do verão 2027."><span>No pagamento você ainda pode incluir o <b>Calendário do verão 2027</b> por R$ 9,90: o que fazer em cada dia de janeiro a março, com espaço para anotar pH e cloro.</span></p>
+      </div>
+    </article>
+
+    <p class="serve centro"><b>Serve para a sua piscina:</b> alvenaria, vinil, fibra e plástico de armação ou inflável. Com filtro de areia, bombinha de cartucho ou sem filtro.</p>
   </div>
 </section>
 
 <section class="planos" id="planos">
   <div class="agua parada funda" aria-hidden="true"><i></i></div>
   <div class="cont centro">
-    <h2>Quanto custa</h2>
-    <p class="sub">Menos que um frasco de algicida. Você paga uma vez, sem mensalidade.</p>
+    <h2>Custa menos que um frasco de algicida</h2>
+    <p class="sub">Você paga uma vez. Sem mensalidade.</p>
+    <ul class="regua" data-vis>
+      <li><span class="r-n">Piscineiro no verão</span><span class="r-v">R$ 350 a R$ 600 por mês</span><span class="r-b"><i style="--l:100%"></i></span></li>
+      <li><span class="r-n">Um frasco de algicida de choque</span><span class="r-v">R$ 28 a R$ 48</span><span class="r-b"><i style="--l:8%"></i></span></li>
+      <li class="nos"><span class="r-n">Piscina no Ponto</span><span class="r-v">R$ 17,90, uma vez só</span><span class="r-b"><i style="--l:3%"></i></span></li>
+    </ul>
+    <p class="regua-f">Manutenção: faixa do verão de 2026 publicada pela Revista Oeste, somando limpeza, produtos e mão de obra. Algicida: preços de dezembro de 2026 em grandes lojas online. Os valores mudam conforme a cidade.</p>
     <div class="cartoes" style="text-align:left">
       <article class="plano">
         <h3>Só o app</h3>
         <p class="preco" aria-label="17 reais e 90 centavos"><span>R$</span>17<sup>,90</sup></p>
         <p class="uma">pagamento único</p>
+        <div class="guias so"><span class="fone mini"><img src="img/tela-inicio.webp" width="600" height="1298" loading="lazy" alt="O app aberto no celular."></span></div>
         <ul class="tem">
           <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>As 13 situações com passo a passo</li>
           <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Calculadora de doses para a sua piscina</li>
           <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Rotina da piscina de plástico</li>
           <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Teste de 1 minuto e regras de segurança</li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Garantia de 7 dias</li>
         </ul>
         <a class="cta claro comprar" data-plano="basico" href="https://pay.kiwify.com.br/J1oBQ3g">Quero só o app</a>
       </article>
@@ -457,12 +725,13 @@ h1{font:800 41px/.98 var(--titulo);letter-spacing:-.028em;margin-top:30px;text-w
         <h3>App e 3 guias para imprimir</h3>
         <p class="preco" aria-label="27 reais e 90 centavos"><span>R$</span>27<sup>,90</sup></p>
         <p class="uma">pagamento único, R$ 10 a mais pelos 3 guias</p>
-        <div class="guias"><img src="img/guia-1.webp" width="264" height="373" loading="lazy" alt="Primeira página do guia Rotina de 10 minutos por semana."><img src="img/guia-2.webp" width="264" height="373" loading="lazy" alt="Primeira página do guia Lista de compras."><img src="img/guia-3.webp" width="264" height="373" loading="lazy" alt="Primeira página do guia Filtro e bomba sem mistério."></div>
+        <div class="guias"><span class="fone mini"><img src="img/tela-inicio.webp" width="600" height="1298" loading="lazy" alt="O app aberto no celular."></span><img src="img/guia-1.webp" width="264" height="373" loading="lazy" alt="Primeira página do guia Rotina de 10 minutos por semana."><img src="img/guia-2.webp" width="264" height="373" loading="lazy" alt="Primeira página do guia Lista de compras."><img src="img/guia-3.webp" width="264" height="373" loading="lazy" alt="Primeira página do guia Filtro e bomba sem mistério."></div>
         <ul class="tem">
           <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><b>Tudo do app</b></li>
           <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Rotina de 10 minutos por semana, para a água não desandar</li>
           <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Lista de compras: o que levar e o que deixar na loja</li>
           <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Filtro e bomba sem mistério, posição por posição da válvula</li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Garantia de 7 dias</li>
         </ul>
         <a class="cta comprar" data-plano="completo" href="https://pay.kiwify.com.br/K54ljeB">Quero o completo</a>
       </article>
@@ -471,36 +740,99 @@ h1{font:800 41px/.98 var(--titulo);letter-spacing:-.028em;margin-top:30px;text-w
   </div>
 </section>
 
-<section class="secao">
+<section class="secao" id="garantia">
   <div class="cont estreito">
-    <div class="garantia">
+    <div class="garantia forte">
       <div class="selo7" aria-hidden="true"><b>7</b><span>dias</span></div>
       <div>
-        <h2>Use por 7 dias. Se não servir, o dinheiro volta.</h2>
-        <p>Abra o app, faça na sua piscina e veja se ajuda. Se não ajudar, peça o reembolso em até 7 dias pela própria Kiwify e receba todo o valor de volta.</p>
+        <h2>Use por 7 dias. Se a piscina não ficar no ponto, o dinheiro volta inteiro.</h2>
+        <p>Abra o app, faça o passo a passo na sua piscina e veja a água mudar. Se por qualquer motivo você achar que não valeu, peça o reembolso em até 7 dias pela própria Kiwify e receba 100% do valor de volta.</p>
+        <p class="pior">O pior que pode acontecer: você usa o app por uma semana e não paga nada.</p>
+        <a class="cta" href="#planos">Quero testar por 7 dias</a>
       </div>
     </div>
-    <div class="claro-l">
-      <h3>Para deixar claro</h3>
+  </div>
+</section>
+
+<section class="secao tom">
+  <div class="cont estreito">
+    <h2>Para quem é. E para quem não é.</h2>
+    <div class="pq">
+      <div>
+        <h3>É para você se</h3>
+        <ul>
+          <li>Você mesmo cuida da piscina: alvenaria, vinil, fibra ou plástico.</li>
+          <li>Já gastou com produto que não resolveu e não quer repetir.</li>
+          <li>Quer saber a dose certa sem depender de palpite.</li>
+          <li>Tem piscineiro, mas precisa resolver o fim de semana, a chuva e o dia de festa sem esperar por ele.</li>
+        </ul>
+      </div>
+      <div class="nao">
+        <h3>Não é para você se</h3>
+        <ul>
+          <li>Procura alguém para limpar a piscina. É um app de consulta: ninguém vai até a sua casa.</li>
+          <li>Não quer medir a água nem com uma fita teste simples. Sem medir, é chute.</li>
+          <li>Espera água azul em uma hora. Água muito verde pode levar dois ou três dias.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="planob" id="planob">
+  <div class="cont estreito">
+    <h2>E se não for o app, qual é o plano?</h2>
+    <p class="sub">Em dia de calor a alga se multiplica rápido. Cada dia a mais pede mais produto e mais trabalho.</p>
+    <p class="virada" id="virada" hidden></p>
+    <ul class="opcoes">
+      <li><b>Continuar jogando cloro e torcer.</b><span>Mais produto gasto e mais um fim de semana perdido.</span></li>
+      <li><b>Chamar um piscineiro.</b><span>De R$ 350 a R$ 600 por mês no verão.</span></li>
+      <li><b>Esvaziar e encher de novo.</b><span>Milhares de litros na conta de água, e a água volta a ficar verde se a rotina for a mesma.</span></li>
+      <li class="sim" data-sem-fixo><b>Abrir o app agora.</b><span>R$ 17,90, uma vez. Em 1 minuto você sabe o que colocar, quanto e em que ordem.</span><a class="cta" href="#planos">Quero o app por R$ 17,90</a></li>
+    </ul>
+    <p class="imagine">Imagine o próximo sábado. Você levanta a capa e a água está azul, do jeito que estava no dia em que a piscina ficou pronta. A criançada pula antes do café. E você não gastou a semana testando produto.</p>
+  </div>
+</section>
+
+<section class="secao" id="resumo">
+  <div class="cont estreito">
+    <div class="resumo" data-sem-fixo>
+      <h2>Resumindo o que você leva</h2>
       <ul>
-        <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5.5M12 7.6v.2" stroke-width="2.3"/></svg>É um app de consulta. Não é serviço de limpeza: ninguém vai até a sua casa.</li>
-        <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5.5M12 7.6v.2" stroke-width="2.3"/></svg>Você vai precisar dos produtos e de uma fita teste simples. O app ensina a usar.</li>
-        <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5.5M12 7.6v.2" stroke-width="2.3"/></svg>Água muito verde pode levar dois ou três dias. O app mostra o caminho e o que fazer se ela não responder.</li>
+        <li>App com as 13 situações e o passo a passo de cada uma</li>
+        <li>Calculadora de doses para o volume da sua piscina</li>
+        <li>Teste de 1 minuto e regras de segurança</li>
+        <li>Rotina da piscina de plástico</li>
+        <li>Funciona sem internet, no iPhone e no Android</li>
+        <li>Acesso no seu e-mail assim que o pagamento é aprovado</li>
+        <li>Garantia de 7 dias, com 100% do valor de volta</li>
+        <li>No completo: 3 guias para imprimir</li>
       </ul>
+      <div class="botoes">
+        <a class="cta claro comprar" data-plano="basico" href="https://pay.kiwify.com.br/J1oBQ3g">Só o app, R$ 17,90</a>
+        <a class="cta comprar" data-plano="completo" href="https://pay.kiwify.com.br/K54ljeB">Completo, R$ 27,90</a>
+      </div>
     </div>
   </div>
 </section>
 
 <section class="secao tom">
   <div class="cont centro">
-    <h2>Dúvidas</h2>
+    <h2>Talvez você esteja se perguntando</h2>
     <div class="faq">
+      <details><summary>Já joguei cloro e não adiantou. Por que o app resolveria?</summary><p>Porque quase nunca é falta de cloro. Com o pH alto, o cloro que você joga quase não trabalha. O app começa pelo que trava o cloro e só depois manda aplicar, na dose do tamanho da sua piscina.</p></details>
+      <details><summary>Não entendo nada de química. Vou conseguir?</summary><p>Vai. Você toca em como está a água, informa o tamanho e segue um passo de cada vez. As doses aparecem em gramas e mililitros, do jeito que está no rótulo.</p></details>
+      <details><summary>Preciso ter kit de teste?</summary><p>Para tratar sem chute, sim. Uma fita teste simples resolve, e o app ensina a usar.</p></details>
+      <details><summary>Serve para a minha piscina?</summary><p>Serve para alvenaria, vinil, fibra e plástico de armação ou inflável, com filtro de areia, bombinha de cartucho ou sem filtro. A piscina de plástico tem uma rotina própria.</p></details>
+      <details><summary>E se o meu produto for de outra marca?</summary><p>O app mostra a faixa de referência tirada dos rótulos de fabricantes vendidos no Brasil e sempre manda conferir o rótulo do seu produto. Se o rótulo der outra dose, vale o rótulo.</p></details>
+      <details><summary>Tenho piscineiro. Serve para mim?</summary><p>Serve para os dias em que ele não vem: depois da chuva, da festa ou no feriado. E você passa a entender o que está sendo colocado na sua água.</p></details>
+      <details><summary>Quanto tempo até a água voltar?</summary><p>Depende de como ela está. Água muito verde pode levar dois ou três dias. O app mostra cada passo e o que fazer se a água não responder.</p></details>
       <details><summary>Como eu recebo?</summary><p>Assim que o pagamento é aprovado, a Kiwify envia o acesso para o seu e-mail. Você abre o app no navegador do celular e pode deixar o ícone na tela inicial.</p></details>
       <details><summary>Preciso instalar alguma coisa?</summary><p>Não. Ele abre no navegador, no iPhone e no Android, e funciona sem internet depois da primeira vez.</p></details>
-      <details><summary>Serve para piscina de plástico?</summary><p>Serve. Tem uma rotina própria para piscina de armação e inflável, com ou sem bombinha.</p></details>
-      <details><summary>Preciso ter kit de teste?</summary><p>Para tratar sem chute, sim. Uma fita teste simples resolve, e o app ensina a usar.</p></details>
-      <details><summary>De onde vêm as doses?</summary><p>De rótulos de fabricantes de produtos de piscina vendidos no Brasil e das orientações do CDC sobre cloro e pH. O app mostra a faixa de referência e sempre manda conferir o rótulo do seu produto.</p></details>
       <details><summary>É mensalidade?</summary><p>Não. O pagamento é único.</p></details>
+      <details><summary>É seguro pagar?</summary><p>O pagamento é feito na Kiwify, por Pix ou cartão. Os dados do seu cartão ficam com ela, não com a gente.</p></details>
+      <details><summary>E se eu não gostar?</summary><p>Você tem 7 dias. Peça o reembolso pela própria Kiwify ou escreva para <a href="mailto:tavinhub@gmail.com">tavinhub@gmail.com</a> e receba 100% do valor de volta.</p></details>
+      <details><summary>De onde vêm as doses?</summary><p>Dos rótulos de fabricantes de produtos de piscina vendidos no Brasil e das orientações do CDC sobre cloro e pH. O app mostra a faixa de referência e sempre manda conferir o rótulo do seu produto.</p></details>
       <details><summary>E se eu tiver dúvida?</summary><p>Escreva para <a href="mailto:tavinhub@gmail.com">tavinhub@gmail.com</a>. Respondemos dúvidas sobre o acesso e sobre o app.</p></details>
     </div>
   </div>
@@ -509,8 +841,8 @@ h1{font:800 41px/.98 var(--titulo);letter-spacing:-.028em;margin-top:30px;text-w
 <section class="fim">
   <div class="agua parada" aria-hidden="true"><i></i></div>
   <div class="cont">
-    <h2>Sua piscina no ponto, sem chute.</h2>
-    <p class="sub">Em 1 minuto você sabe o que colocar, quanto e em que ordem.</p>
+    <h2>Sábado que vem, a água pode estar azul.</h2>
+    <p class="sub">Você já sabe por que o cloro não funcionou. Agora é só seguir a ordem certa, com a dose da sua piscina.</p>
     <a class="cta" href="#planos">Quero o app por R$ 17,90</a>
     <ul class="selos" style="justify-content:center">
       <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" stroke-width="2.8"/></svg>Pagamento único</li>
@@ -518,12 +850,14 @@ h1{font:800 41px/.98 var(--titulo);letter-spacing:-.028em;margin-top:30px;text-w
     </ul>
   </div>
 </section>
+
 </main>
 
 <footer class="rodape">
   <div class="cont">
     <p>Piscina no Ponto é um produto digital da Tavin Digital, São Paulo, SP. Contato: <a href="mailto:tavinhub@gmail.com">tavinhub@gmail.com</a></p>
     <p><a href="termos.html">Termos de uso e privacidade</a></p>
+    <p>As marcas citadas pertencem aos seus donos. O app não tem ligação com elas.</p>
     <p>Este site não faz parte do Facebook nem da Meta e não é endossado por eles.</p>
   </div>
 </footer>
@@ -536,7 +870,6 @@ h1{font:800 41px/.98 var(--titulo);letter-spacing:-.028em;margin-top:30px;text-w
   <span>Usamos cookies para medir os anúncios. <a href="termos.html#cookies">Saiba mais</a></span>
   <button type="button" id="ok-cookies">Entendi</button>
 </div>
-
 <script>
 (function(){
 'use strict';
@@ -602,6 +935,82 @@ if ('IntersectionObserver' in window){
 if (PIXEL){
   !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
   fbq('init', PIXEL); fbq('track', 'PageView'); fbq('track', 'ViewContent', {content_name:'Piscina no Ponto'});
+}
+})();
+</script>
+<script>
+(function(){
+'use strict';
+var d = document;
+function $(id){ return d.getElementById(id); }
+function todos(sel){ return [].slice.call(d.querySelectorAll(sel)); }
+var reduz = !!(window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches);
+function evento(nome, dados){ try{ if (window.fbq) fbq('trackCustom', nome, dados||{}); }catch(e){} }
+
+/* ---- números que sobem quando o bloco entra na tela ---- */
+function conta(raiz){
+  if (reduz) return;
+  [].forEach.call(raiz.querySelectorAll('[data-n]'), function(el){
+    var alvo = +el.getAttribute('data-n'), t0 = null;
+    function f(t){ if (!t0) t0 = t; var p = Math.min(1, (t - t0) / 1100); el.textContent = Math.round(alvo * (1 - Math.pow(1 - p, 3))) + '%'; if (p < 1) requestAnimationFrame(f); }
+    requestAnimationFrame(f);
+  });
+}
+if ('IntersectionObserver' in window){
+  var io = new IntersectionObserver(function(es){ es.forEach(function(en){ if (en.isIntersecting){ en.target.classList.add('vis'); conta(en.target); io.unobserve(en.target); } }); }, {threshold:.35});
+  todos('[data-vis]').forEach(function(el){ io.observe(el); });
+  /* a barra fixa some onde já existe botão de compra na tela */
+  var zonas = todos('[data-sem-fixo]');
+  var io2 = new IntersectionObserver(function(es){ es.forEach(function(en){ en.target._v = en.isIntersecting; }); d.body.classList.toggle('sem-fixo', zonas.some(function(z){ return z._v; })); });
+  zonas.forEach(function(z){ io2.observe(z); });
+  /* marca no pixel quem chegou aos planos */
+  var pl = $('planos'), viu = false;
+  if (pl){ var io3 = new IntersectionObserver(function(es){ if (es[0].isIntersecting && !viu){ viu = true; evento('ViuPlanos'); io3.disconnect(); } }, {threshold:.25}); io3.observe(pl); }
+} else {
+  todos('[data-vis]').forEach(function(el){ el.classList.add('vis'); });
+}
+
+/* ---- demonstração no celular do topo: três telas em sequência ---- */
+var demo = $('demo');
+if (demo && !reduz){
+  var imgs = demo.querySelectorAll('img'), toque = demo.querySelector('.toque'), leg = $('demo-leg'), bil = d.querySelector('.bilhete'), pai = demo.parentNode;
+  var passos = [
+    {t:'Toque em como está a água', x:'27%', y:'35%', ms:2700},
+    {t:'Informe o tamanho', x:'50%', y:'88%', ms:2700},
+    {t:'Siga o passo a passo', ms:4400}
+  ];
+  var i = 0, timer = null, timer2 = null, ativo = true;
+  [].forEach.call(imgs, function(im){ im.loading = 'eager'; });
+  pai.classList.add('demo-on');
+  var vai = function(){
+    var p = passos[i];
+    [].forEach.call(imgs, function(im, j){ im.classList.toggle('on', j === i); });
+    leg.innerHTML = '<b>' + (i + 1) + '</b>' + p.t;
+    bil.classList.toggle('on', i === 2);
+    toque.classList.remove('go');
+    clearTimeout(timer2);
+    if (p.x){ toque.style.setProperty('--x', p.x); toque.style.setProperty('--y', p.y); timer2 = setTimeout(function(){ void toque.offsetWidth; toque.classList.add('go'); }, p.ms - 1050); }
+    timer = setTimeout(function(){ i = (i + 1) % passos.length; if (ativo) vai(); }, p.ms);
+  };
+  vai();
+  if ('IntersectionObserver' in window){
+    new IntersectionObserver(function(es){ var v = es[0].isIntersecting; if (v && !ativo){ ativo = true; vai(); } else if (!v && ativo){ ativo = false; clearTimeout(timer); clearTimeout(timer2); } }).observe(demo);
+  }
+}
+
+/* ---- prazo de verdade: dias até a virada, pela data do aparelho ---- */
+var v = $('virada');
+if (v){
+  var hoje = new Date(), mes = hoje.getMonth(), dia = hoje.getDate(), txt = '';
+  if (mes === 11){
+    var faltam = 31 - dia;
+    if (faltam >= 3) txt = 'Faltam ' + faltam + ' dias para a virada. Água muito verde pode levar dois ou três dias para voltar: começando hoje, dá tempo.';
+    else if (faltam >= 1) txt = (faltam === 1 ? 'Falta 1 dia' : 'Faltam 2 dias') + ' para a virada. Comece hoje e entre no ano com a água em tratamento, não parada no verde.';
+    else txt = 'O verão está só começando. Cada fim de semana de água verde é um fim de semana a menos de piscina.';
+  } else if (mes <= 2){
+    txt = 'O verão vai até março. Cada fim de semana de água verde é um fim de semana a menos de piscina.';
+  }
+  if (txt){ v.textContent = txt; v.hidden = false; }
 }
 })();
 </script>
