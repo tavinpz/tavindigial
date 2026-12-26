@@ -308,7 +308,7 @@ h1{font:800 41px/.98 var(--titulo);letter-spacing:-.028em;margin-top:30px;text-w
 @media (prefers-reduced-motion:reduce){ html{scroll-behavior:auto} .agua i{animation:none} *{transition:none!important} }
 
 /* ===== versão 3: carta de vendas ===== */
-h1{font-size:35px;line-height:1.01}
+h1{font-size:42px;line-height:.98}
 .topo-f{margin-top:62px}
 h3{text-wrap:balance}
 
@@ -324,7 +324,32 @@ h3{text-wrap:balance}
 .demo-on .bilhete{opacity:0;transform:rotate(var(--rot)) translateY(12px) scale(.92);transition:opacity .35s,transform .45s cubic-bezier(.2,.9,.3,1.4)}
 .demo-on .bilhete.on{opacity:1;transform:rotate(var(--rot))}
 
+/* a água do topo abre verde e clareia */
+#agua-topo b{position:absolute;inset:0;background:linear-gradient(180deg,#0C3B2B 0%,#1E6A3B 45%,#6FA63C 100%);opacity:0;animation:limpa 3.4s .45s cubic-bezier(.4,0,.2,1) both;pointer-events:none}
+@keyframes limpa{0%{opacity:.94}100%{opacity:0}}
+
 /* carta */
+.saud{font:800 27px/1.12 var(--titulo);letter-spacing:-.02em;max-width:15em}
+.letra.fim-l{margin-top:26px;font-weight:800}
+.letra.meio{margin-top:30px}
+.letra b{font-weight:800}
+.franco{margin:34px auto 0;max-width:640px;padding:22px 20px 24px;border-radius:24px;background:#fff;box-shadow:0 0 0 1px var(--linha);text-align:left}
+.franco h3{font:800 20px/1.15 var(--titulo);letter-spacing:-.015em}
+.franco p{margin-top:10px;font-size:16px;line-height:1.5;color:var(--tinta-2)}
+.franco ul{margin-top:14px;display:grid;gap:10px}
+.franco li{position:relative;padding-left:30px;font-size:16px;line-height:1.4;font-weight:600}
+.franco li::before{content:"";position:absolute;left:0;top:1px;width:20px;height:20px;border-radius:50%;background:var(--piscina) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23fff' stroke-width='3.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5'/%3E%3C/svg%3E") center/12px no-repeat}
+.conta-b{margin-top:16px;font:800 16px/1.35 var(--corpo)}
+.paga{margin:22px auto 0;max-width:560px;padding:14px 16px;border-radius:16px;background:rgba(255,200,58,.14);box-shadow:inset 0 0 0 1px rgba(255,200,58,.4);color:#FFE9A8;font:800 16.5px/1.4 var(--corpo);text-align:left}
+.h3p{margin-top:52px;font:800 28px/1.08 var(--titulo);letter-spacing:-.022em;color:#fff}
+.planos .cartoes{margin-top:26px}
+.regua-f a{color:#CFE4F1}
+.garantia.forte .porque{margin-top:12px;font-size:15.5px}
+.imagine h3{font:800 25px/1.1 var(--titulo);letter-spacing:-.02em;color:#fff}
+.imagine p{margin-top:14px}
+.ps{margin:34px auto 0;max-width:34em;padding:16px 18px;border-radius:18px;background:rgba(4,40,72,.5);border:1px solid rgba(255,255,255,.22);font-size:15.5px;line-height:1.5;color:#E3F3FB;text-align:left}
+.ps a{color:#fff}
+
 .carta h2{max-width:13em}
 .letra{margin-top:26px;display:grid;gap:18px;font-size:19px;line-height:1.6;max-width:33em;text-wrap:pretty}
 .letra mark{background:linear-gradient(180deg,transparent 56%,#FFE08A 56%);color:inherit;font-weight:800;padding:0 2px}
@@ -390,7 +415,6 @@ h3{text-wrap:balance}
 .js .regua[data-vis].vis li:nth-child(2) .r-b i{transition-delay:.15s}
 .js .regua[data-vis].vis li:nth-child(3) .r-b i{transition-delay:.3s}
 .regua-f{margin:14px auto 0;max-width:560px;font-size:12.5px;line-height:1.45;color:#A9CBE0;text-align:left}
-.planos .cartoes{margin-top:40px}
 
 /* celular pequeno ao lado dos guias, nos planos */
 .guias{align-items:flex-end}
@@ -427,7 +451,7 @@ h3{text-wrap:balance}
 .opcoes .sim::before{background:var(--ok) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23fff' stroke-width='3.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5'/%3E%3C/svg%3E") center/13px no-repeat}
 .opcoes .sim span{color:var(--tinta-2)}
 .opcoes .sim .cta{margin:15px 0 0 -38px;width:calc(100% + 38px)}
-.imagine{margin-top:40px;font:500 20px/1.52 var(--corpo);color:#E3F3FB;max-width:31em;text-wrap:pretty}
+.imagine{margin-top:44px;font:500 19px/1.55 var(--corpo);color:#E3F3FB;max-width:31em;text-wrap:pretty}
 
 /* resumo */
 .resumo{padding:30px 22px 24px;border-radius:30px;background:var(--fundo)}
@@ -440,7 +464,7 @@ h3{text-wrap:balance}
 .sem-fixo .fixo.on{transform:translateY(160%);visibility:hidden}
 
 @media (max-width:359px){
-  h1{font-size:31px}
+  h1{font-size:36px}
   .passo-d{font-size:12.5px}
   .letra{font-size:18px}
   .item h3{font-size:22px}
@@ -451,7 +475,7 @@ h3{text-wrap:balance}
   .mais-um img{width:70px}
 }
 @media (min-width:760px){
-  h1{font-size:48px;margin-top:0}
+  h1{font-size:56px;margin-top:0}
   .topo-f{margin-top:0}
   .passo-d{top:-50px;font-size:14.5px}
   .letra{font-size:21px;gap:22px}
@@ -471,7 +495,11 @@ h3{text-wrap:balance}
   .papeis img:nth-child(3){transform:translate(104px,10px) rotate(9deg)}
   .regua{margin-top:40px;gap:20px}
   .r-n{font-size:17px} .r-v{font-size:17.5px}
-  .planos .cartoes{margin-top:56px}
+  .h3p{font-size:38px;margin-top:72px}
+  .planos .cartoes{margin-top:36px}
+  .saud{font-size:36px}
+  .franco{padding:30px 32px 32px;margin-top:44px}
+  .imagine h3{font-size:32px}
   .garantia.forte{padding:44px 46px}
   .garantia.forte h2{font-size:34px}
   .garantia.forte .cta{width:auto;display:inline-flex;padding:14px 34px}
@@ -480,20 +508,20 @@ h3{text-wrap:balance}
   .planob{padding:112px 0}
   .opcoes{grid-template-columns:1fr 1fr;gap:14px;margin-top:36px}
   .opcoes .sim .cta{width:auto;display:inline-flex;margin-left:0;padding:12px 26px;white-space:nowrap;font-size:17px}
-  .imagine{font-size:24px;margin-top:56px}
+  .imagine{font-size:22px;margin-top:64px}
   .resumo{padding:46px 46px 40px}
   .resumo h2{font-size:34px}
   .resumo ul{grid-template-columns:1fr 1fr;gap:14px 30px}
   .resumo .botoes{grid-template-columns:1fr 1fr;gap:16px}
 }
-@media (min-width:1100px){ h1{font-size:58px} }
+@media (min-width:1100px){ h1{font-size:72px} }
 @media (min-width:1280px){ .bilhete{--rot:3deg} }
-@media (prefers-reduced-motion:reduce){ .toque{display:none} .js [data-vis] .tubo i{width:var(--v)!important} .js .regua[data-vis] .r-b i{width:var(--l);min-width:14px} .js .papeis[data-vis]:not(.vis) img{transform:none} }
+@media (prefers-reduced-motion:reduce){ #agua-topo b{display:none} .toque{display:none} .js [data-vis] .tubo i{width:var(--v)!important} .js .regua[data-vis] .r-b i{width:var(--l);min-width:14px} .js .papeis[data-vis]:not(.vis) img{transform:none} }
 </style>
 </head>
 <body>
 <header class="topo">
-  <div class="agua" id="agua-topo" aria-hidden="true"><i></i></div>
+  <div class="agua" id="agua-topo" aria-hidden="true"><i></i><b></b></div>
   <div class="cont">
     <nav class="barra" aria-label="Topo">
       <a class="marca" href="#topo" aria-label="Piscina no Ponto"><svg viewBox="0 0 100 100" aria-hidden="true"><defs><linearGradient id="mg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2EC0F2"/><stop offset="1" stop-color="#0A6FC2"/></linearGradient></defs><rect width="100" height="100" rx="28" fill="url(#mg)"/><path d="M16 60c9-10 19-10 28 0s19 10 28 0c5-5 8-6 12-5" fill="none" stroke="#fff" stroke-width="10" stroke-linecap="round"/><path d="M16 80c9-10 19-10 28 0s19 10 28 0c5-5 8-6 12-5" fill="none" stroke="#fff" stroke-width="10" stroke-linecap="round" opacity=".5"/><circle cx="70" cy="30" r="12" fill="#FFC83A"/></svg>Piscina no Ponto</a>
@@ -501,8 +529,8 @@ h3{text-wrap:balance}
     </nav>
     <div class="topo-g" id="topo">
       <div>
-        <h1>Jogou cloro e a água continua verde? Quase nunca é falta de cloro.</h1>
-        <p class="lide">É o pH travando o cloro. O app Piscina no Ponto mostra o que colocar, quanto e em que ordem para a sua piscina. No celular, em 1 minuto, sem gastar produto à toa.</p>
+        <h1>Pare de jogar cloro na água verde.</h1>
+        <p class="lide">Se você já jogou e ela continua verde, quase nunca é falta de cloro: é o pH tirando a força dele. Veja o que colocar antes, quanto e em que ordem, com a dose calculada para os litros da sua piscina.</p>
         <a class="cta" id="cta-topo" href="#planos">Quero o app por R$ 17,90</a>
         <ul class="selos">
           <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" stroke-width="2.8"/></svg>Pagamento único</li>
@@ -527,25 +555,28 @@ h3{text-wrap:balance}
 
 <section class="secao carta">
   <div class="cont estreito">
-    <h2>Você fez tudo o que mandaram. E a água não mudou.</h2>
+    <h2 class="saud">Para você, que olhou a piscina hoje e desanimou,</h2>
     <div class="letra">
-      <p>Na sexta a água amanheceu esverdeada. Você jogou cloro. No sábado, mais cloro. O vizinho mandou dar um choque. Na loja saiu mais um algicida e um clarificante. O vídeo que você achou era de uma piscina de outro tamanho.</p>
-      <p>No domingo a água continuava verde, e a criançada ficou olhando a piscina de fora.</p>
-      <p><mark>Você não errou por descuido.</mark> Faltou uma informação que o rótulo não dá, que nem sempre contam na loja e que quase nenhum vídeo explica.</p>
-      <p>Ela cabe em três linhas, e você vê agora:</p>
+      <p>Você fez o que todo mundo faz. A água esverdeou, você jogou cloro. Não mudou, jogou mais. Passou na loja e voltou com um frasco que o vendedor garantiu que resolvia. Assistiu a três vídeos, e cada um mandava fazer uma coisa diferente.</p>
+      <p>E a água continua lá. Verde, com o fim de semana chegando.</p>
+      <p><mark>O problema não é você, nem a sua piscina.</mark> É que ninguém te contou a ordem.</p>
+      <p>Os produtos de piscina dependem uns dos outros. Na ordem errada, um tira a força do outro, e você paga duas vezes: no produto que não fez efeito e no que vai ter que comprar de novo.</p>
+      <p>Nesta página você vai ver:</p>
     </div>
     <ul class="vem">
-      <li>O número que mostra por que mais cloro quase nunca muda nada.</li>
-      <li>A ordem de três produtos que quase todo mundo inverte.</li>
-      <li>A dose para o tamanho da sua piscina, calculada aqui mesmo, de graça.</li>
+      <li>Por que o cloro que você jogou pode estar trabalhando com só um quarto da força, e o número que decide isso.</li>
+      <li>A ordem de três passos que faz cada produto render.</li>
+      <li>Um teste grátis, aqui mesmo, que calcula a dose para os litros da sua piscina.</li>
+      <li>O caso em que dar choque de cloro deixa a água mais escura e ainda pode manchar.</li>
     </ul>
+    <p class="letra fim-l">Você não precisa entender de química. Precisa saber o que fazer primeiro.</p>
   </div>
 </section>
 
 <section class="secao tom" id="porque">
   <div class="cont estreito">
-    <h2>O cloro que você joga está travado</h2>
-    <p class="sub">Não é a marca nem a quantidade. É o pH. Quanto mais alto ele está, menos cloro trabalha: você gasta produto e a água continua igual.</p>
+    <h2>O cloro que você jogou está lá. Só não está trabalhando.</h2>
+    <p class="sub">O cloro só desinfeta com força em uma das formas que ele assume na água. Quanto dessa forma existe depende de um número: o pH.</p>
     <div class="barras" data-vis>
       <div class="medida">
         <span class="ph">pH 7,4</span><span class="pct" data-n="57">57%</span>
@@ -559,8 +590,12 @@ h3{text-wrap:balance}
       </div>
     </div>
     <p class="nota">Parte do cloro livre que está na forma que desinfeta, a 25 °C, em água sem estabilizante.</p>
+    <div class="letra meio">
+      <p><b>É por isso que dobrar a dose não resolve.</b> Com o pH em 8,0, mesmo colocando o dobro de cloro você ainda fica atrás de quem acertou o pH e usou a dose normal.</p>
+      <p>E o pH não fica no lugar sozinho. Quem segura o pH é a alcalinidade. Por isso a ordem importa tanto.</p>
+    </div>
     <div class="ordem">
-      <h3>A ordem que destrava</h3>
+      <h3>A ordem que faz o cloro render</h3>
       <ol>
         <li><b>Alcalinidade</b><span>Ela segura o pH no lugar.</span></li>
         <li><b>pH</b><span>Com ele certo, o cloro trabalha.</span></li>
@@ -573,7 +608,7 @@ h3{text-wrap:balance}
       <li><b>A loja vende o produto.</b><span>A ordem de aplicar não vem na sacola.</span></li>
       <li><b>O vídeo é de outra piscina.</b><span>Outro tamanho, outro revestimento, outro filtro.</span></li>
     </ul>
-    <p class="fecho">O app faz essa conta para a sua piscina e entrega a ordem pronta.</p>
+    <p class="fecho">Parece simples, e é. O difícil é a conta: quantos gramas de cada produto para a sua piscina, e o que muda quando a água não é só verde. Foi para isso que fizemos o Piscina no Ponto.</p>
     <p class="fontes">Doses de referência tiradas dos rótulos de cinco fabricantes vendidos no Brasil (hth, Genco, Hidroazul, Hidroall e iGUi), conferidos em dezembro de 2026, e das orientações do CDC sobre cloro e pH.</p>
   </div>
 </section>
@@ -593,8 +628,8 @@ h3{text-wrap:balance}
 
 <section class="secao tom" id="teste">
   <div class="cont centro">
-    <h2>Não precisa acreditar. Faça a conta da sua piscina agora.</h2>
-    <p class="sub">É a mesma conta que o app faz, de graça. Escolha o tamanho e como está a água.</p>
+    <h2>Não acredite na nossa palavra. Faça a conta da sua piscina agora.</h2>
+    <p class="sub">É a mesma conta que o app faz, e aqui ela é grátis. Escolha o tamanho e como está a água.</p>
     <div class="caixa">
       <p class="rot" id="r-tam">Tamanho da piscina</p>
       <div class="tamanhos" id="tamanhos" role="group" aria-labelledby="r-tam">
@@ -612,6 +647,16 @@ h3{text-wrap:balance}
       </div>
       <div class="saida" id="saida" aria-live="polite"></div>
       <a class="cta" href="#planos">Quero o passo a passo</a>
+    </div>
+    <div class="franco">
+      <h3>Por que você não vê depoimentos aqui</h3>
+      <p>O Piscina no Ponto foi lançado em dezembro de 2026. Ainda não temos depoimentos de clientes, e não vamos inventar nenhum. O que dá para mostrar hoje é o que você mesmo consegue conferir:</p>
+      <ul>
+        <li>O teste acima, com a conta de verdade para a sua piscina.</li>
+        <li>As telas do app, como elas são.</li>
+        <li>A origem das doses: rótulos de fabricantes vendidos no Brasil e orientações do CDC.</li>
+        <li>7 dias para usar na sua piscina e pedir o dinheiro de volta.</li>
+      </ul>
     </div>
   </div>
 </section>
@@ -686,6 +731,7 @@ h3{text-wrap:balance}
           <li><b>Lista de compras.</b> O que levar e o que deixar na prateleira da loja.</li>
           <li><b>Filtro e bomba sem mistério.</b> Cada posição da válvula e quando usar.</li>
         </ul>
+        <p class="conta-b">Os 3 guias entram por R$ 10 a mais. Dá R$ 3,33 por guia.</p>
         <p class="mais-um"><img src="img/guia-cal.webp" width="264" height="186" loading="lazy" alt="Página de janeiro do Calendário do verão 2027."><span>No pagamento você ainda pode incluir o <b>Calendário do verão 2027</b> por R$ 9,90: o que fazer em cada dia de janeiro a março, com espaço para anotar pH e cloro.</span></p>
       </div>
     </article>
@@ -697,19 +743,22 @@ h3{text-wrap:balance}
 <section class="planos" id="planos">
   <div class="agua parada funda" aria-hidden="true"><i></i></div>
   <div class="cont centro">
-    <h2>Custa menos que um frasco de algicida</h2>
-    <p class="sub">Você paga uma vez. Sem mensalidade.</p>
+    <h2>Quanto custa continuar no chute</h2>
+    <p class="sub">Antes de ver o preço, compare com o que a água verde já custa.</p>
     <ul class="regua" data-vis>
-      <li><span class="r-n">Piscineiro no verão</span><span class="r-v">R$ 350 a R$ 600 por mês</span><span class="r-b"><i style="--l:100%"></i></span></li>
+      <li><span class="r-n">Piscineiro por mês, no verão</span><span class="r-v">R$ 350 a R$ 600</span><span class="r-b"><i style="--l:100%"></i></span></li>
+      <li><span class="r-n">Uma visita avulsa de piscineiro</span><span class="r-v">R$ 100 a R$ 200</span><span class="r-b"><i style="--l:33%"></i></span></li>
       <li><span class="r-n">Um frasco de algicida de choque</span><span class="r-v">R$ 28 a R$ 48</span><span class="r-b"><i style="--l:8%"></i></span></li>
       <li class="nos"><span class="r-n">Piscina no Ponto</span><span class="r-v">R$ 17,90, uma vez só</span><span class="r-b"><i style="--l:3%"></i></span></li>
     </ul>
-    <p class="regua-f">Manutenção: faixa do verão de 2026 publicada pela Revista Oeste, somando limpeza, produtos e mão de obra. Algicida: preços de dezembro de 2026 em grandes lojas online. Os valores mudam conforme a cidade.</p>
+    <p class="regua-f">Piscineiro: visita avulsa em piscinas de até 40 m² e pacote mensal médio, valores para o verão de 2026 publicados pela <a href="https://revistaoeste.com/oestegeral/?p=50755" target="_blank" rel="noopener">Revista Oeste</a>. Algicida: preços de dezembro de 2026 em grandes lojas online. Mudam conforme a cidade.</p>
+    <p class="paga">Se o app evitar uma única visita de piscineiro, ele já se pagou mais de cinco vezes.</p>
+    <h3 class="h3p">Escolha o seu plano</h3>
     <div class="cartoes" style="text-align:left">
       <article class="plano">
         <h3>Só o app</h3>
         <p class="preco" aria-label="17 reais e 90 centavos"><span>R$</span>17<sup>,90</sup></p>
-        <p class="uma">pagamento único</p>
+        <p class="uma">pagamento único, R$ 1,38 por situação</p>
         <div class="guias so"><span class="fone mini"><img src="img/tela-inicio.webp" width="600" height="1298" loading="lazy" alt="O app aberto no celular."></span></div>
         <ul class="tem">
           <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>As 13 situações com passo a passo</li>
@@ -745,9 +794,10 @@ h3{text-wrap:balance}
     <div class="garantia forte">
       <div class="selo7" aria-hidden="true"><b>7</b><span>dias</span></div>
       <div>
-        <h2>Use por 7 dias. Se a piscina não ficar no ponto, o dinheiro volta inteiro.</h2>
-        <p>Abra o app, faça o passo a passo na sua piscina e veja a água mudar. Se por qualquer motivo você achar que não valeu, peça o reembolso em até 7 dias pela própria Kiwify e receba 100% do valor de volta.</p>
-        <p class="pior">O pior que pode acontecer: você usa o app por uma semana e não paga nada.</p>
+        <h2>Use na sua piscina por 7 dias. O risco fica com a gente.</h2>
+        <p>Abra o app, faça o tratamento e veja a água mudar. Se em 7 dias você achar que não valeu, por qualquer motivo, peça o reembolso pela própria Kiwify e receba 100% do valor de volta. Não precisa explicar nada.</p>
+        <p class="pior">O pior que pode acontecer é você ter usado o app sem pagar.</p>
+        <p class="porque">A gente oferece isso porque a conta é de verdade, e você mesmo testou um pedaço dela ali em cima.</p>
         <a class="cta" href="#planos">Quero testar por 7 dias</a>
       </div>
     </div>
@@ -781,16 +831,20 @@ h3{text-wrap:balance}
 
 <section class="planob" id="planob">
   <div class="cont estreito">
-    <h2>E se não for o app, qual é o plano?</h2>
-    <p class="sub">Em dia de calor a alga se multiplica rápido. Cada dia a mais pede mais produto e mais trabalho.</p>
+    <h2>Qual é o seu plano B?</h2>
+    <p class="sub">Se você não levar o Piscina no Ponto hoje, o que vai fazer com a água que está aí fora? Em dia de calor a alga se multiplica rápido, e cada dia a mais pede mais produto.</p>
     <p class="virada" id="virada" hidden></p>
     <ul class="opcoes">
-      <li><b>Continuar jogando cloro e torcer.</b><span>Mais produto gasto e mais um fim de semana perdido.</span></li>
-      <li><b>Chamar um piscineiro.</b><span>De R$ 350 a R$ 600 por mês no verão.</span></li>
+      <li><b>Jogar mais um pouco de cloro e torcer.</b><span>Ou assistir a mais um vídeo que diz o contrário do anterior.</span></li>
+      <li><b>Chamar um piscineiro.</b><span>De R$ 100 a R$ 200 por visita, ou de R$ 350 a R$ 600 por mês.</span></li>
       <li><b>Esvaziar e encher de novo.</b><span>Milhares de litros na conta de água, e a água volta a ficar verde se a rotina for a mesma.</span></li>
       <li class="sim" data-sem-fixo><b>Abrir o app agora.</b><span>R$ 17,90, uma vez. Em 1 minuto você sabe o que colocar, quanto e em que ordem.</span><a class="cta" href="#planos">Quero o app por R$ 17,90</a></li>
     </ul>
-    <p class="imagine">Imagine o próximo sábado. Você levanta a capa e a água está azul, do jeito que estava no dia em que a piscina ficou pronta. A criançada pula antes do café. E você não gastou a semana testando produto.</p>
+    <div class="imagine">
+      <h3>Imagine o próximo sábado</h3>
+      <p>Você acorda, olha pela janela e dá para ver o fundo da piscina. As crianças entram antes do almoço. Ninguém reclama de olho ardendo.</p>
+      <p>E no dia em que a água der sinal de mudar, você não vai para a loja no escuro. Abre o celular, toca na cor e segue os passos.</p>
+    </div>
   </div>
 </section>
 
@@ -820,19 +874,21 @@ h3{text-wrap:balance}
   <div class="cont centro">
     <h2>Talvez você esteja se perguntando</h2>
     <div class="faq">
-      <details><summary>Já joguei cloro e não adiantou. Por que o app resolveria?</summary><p>Porque quase nunca é falta de cloro. Com o pH alto, o cloro que você joga quase não trabalha. O app começa pelo que trava o cloro e só depois manda aplicar, na dose do tamanho da sua piscina.</p></details>
-      <details><summary>Não entendo nada de química. Vou conseguir?</summary><p>Vai. Você toca em como está a água, informa o tamanho e segue um passo de cada vez. As doses aparecem em gramas e mililitros, do jeito que está no rótulo.</p></details>
+      <details><summary>Já existe calculadora de piscina grátis. Por que pagar?</summary><p>Existem, e algumas são boas. Elas pedem que você já saiba medir e já saiba o que está errado. O Piscina no Ponto começa antes: você toca em como a água está e recebe os passos na ordem, com a dose para os seus litros. Faça o teste grátis nesta página e compare.</p></details>
+      <details><summary>Eu acho isso no YouTube de graça, não?</summary><p>Acha. O problema é que cada vídeo fala a dose de uma piscina que não é a sua, e a ordem muda de um canal para outro. Aqui a conta é feita para o seu volume, e cada situação tem um único caminho.</p></details>
+      <details><summary>Já joguei cloro e não adiantou. Por que o app resolveria?</summary><p>Porque quase nunca é falta de cloro. Com o pH alto, o cloro que você joga trabalha com uma fração da força. O app começa pelo que tira a força do cloro e só depois manda aplicar, na dose do tamanho da sua piscina.</p></details>
+      <details><summary>Não entendo nada de química. Vou conseguir?</summary><p>Vai. Você não precisa saber o que é alcalinidade. O app diz o que medir, o que colocar e quanto, um passo de cada vez.</p></details>
+      <details><summary>Vou ter que comprar um monte de coisa?</summary><p>Não. Ele trabalha com os produtos comuns de qualquer loja de piscina e com uma fita teste simples. No plano completo, a lista de compras mostra o que levar e o que deixar na loja.</p></details>
       <details><summary>Preciso ter kit de teste?</summary><p>Para tratar sem chute, sim. Uma fita teste simples resolve, e o app ensina a usar.</p></details>
       <details><summary>Serve para a minha piscina?</summary><p>Serve para alvenaria, vinil, fibra e plástico de armação ou inflável, com filtro de areia, bombinha de cartucho ou sem filtro. A piscina de plástico tem uma rotina própria.</p></details>
-      <details><summary>E se o meu produto for de outra marca?</summary><p>O app mostra a faixa de referência tirada dos rótulos de fabricantes vendidos no Brasil e sempre manda conferir o rótulo do seu produto. Se o rótulo der outra dose, vale o rótulo.</p></details>
+      <details><summary>Funciona com a marca de produto que eu já tenho?</summary><p>Funciona. O app mostra a faixa de referência de cada produto e manda conferir o rótulo do seu, porque a concentração muda de uma marca para outra.</p></details>
       <details><summary>Tenho piscineiro. Serve para mim?</summary><p>Serve para os dias em que ele não vem: depois da chuva, da festa ou no feriado. E você passa a entender o que está sendo colocado na sua água.</p></details>
-      <details><summary>Quanto tempo até a água voltar?</summary><p>Depende de como ela está. Água muito verde pode levar dois ou três dias. O app mostra cada passo e o que fazer se a água não responder.</p></details>
+      <details><summary>Em quanto tempo a água clareia?</summary><p>Depende de como ela está. Água muito verde pode levar dois ou três dias, com mais de um choque. O app mostra o caminho e o que fazer se ela não responder.</p></details>
       <details><summary>Como eu recebo?</summary><p>Assim que o pagamento é aprovado, a Kiwify envia o acesso para o seu e-mail. Você abre o app no navegador do celular e pode deixar o ícone na tela inicial.</p></details>
       <details><summary>Preciso instalar alguma coisa?</summary><p>Não. Ele abre no navegador, no iPhone e no Android, e funciona sem internet depois da primeira vez.</p></details>
       <details><summary>É mensalidade?</summary><p>Não. O pagamento é único.</p></details>
       <details><summary>É seguro pagar?</summary><p>O pagamento é feito na Kiwify, por Pix ou cartão. Os dados do seu cartão ficam com ela, não com a gente.</p></details>
-      <details><summary>E se eu não gostar?</summary><p>Você tem 7 dias. Peça o reembolso pela própria Kiwify ou escreva para <a href="mailto:tavinhub@gmail.com">tavinhub@gmail.com</a> e receba 100% do valor de volta.</p></details>
-      <details><summary>De onde vêm as doses?</summary><p>Dos rótulos de fabricantes de produtos de piscina vendidos no Brasil e das orientações do CDC sobre cloro e pH. O app mostra a faixa de referência e sempre manda conferir o rótulo do seu produto.</p></details>
+      <details><summary>E se não servir para mim?</summary><p>Você tem 7 dias. Peça o reembolso pela própria Kiwify ou escreva para <a href="mailto:tavinhub@gmail.com">tavinhub@gmail.com</a> e receba 100% do valor de volta.</p></details>
       <details><summary>E se eu tiver dúvida?</summary><p>Escreva para <a href="mailto:tavinhub@gmail.com">tavinhub@gmail.com</a>. Respondemos dúvidas sobre o acesso e sobre o app.</p></details>
     </div>
   </div>
@@ -848,6 +904,7 @@ h3{text-wrap:balance}
       <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" stroke-width="2.8"/></svg>Pagamento único</li>
       <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" stroke-width="2.8"/></svg>Garantia de 7 dias</li>
     </ul>
+    <p class="ps"><b>P.S.</b> Pulou direto para o fim? O resumo é este: R$ 17,90 uma vez, acesso no seu e-mail assim que o pagamento é aprovado e 7 dias para pedir o dinheiro de volta. E a conta da sua piscina você faz de graça <a href="#teste">no teste desta página</a>.</p>
   </div>
 </section>
 
