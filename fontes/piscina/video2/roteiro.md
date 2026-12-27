@@ -7,7 +7,7 @@ Referência a superar: os anúncios em animação 2D do App da Piscina Cristalin
 - 3 ganchos alternativos, que trocam só os 3 primeiros segundos. São 4 anúncios para testar com a mesma edição.
 - 1 corte de 15 s.
 
-Você gera 11 clipes com os prompts abaixo. Eu faço os gráficos, a tela do app, as legendas, o cartão final e a montagem.
+Você gera 12 clipes com os prompts abaixo. Eu faço os gráficos, a tela do app, as legendas, o cartão final e a montagem.
 
 ## Personagens (iguais em todos os clipes)
 - **Beto**, o dono da piscina. Homem brasileiro, 48 anos, pele morena, cabelo curto grisalho, barba por fazer, camiseta cinza clara. Quintal de casa brasileira: piscina de azulejo de 6 por 3 m, muro branco, churrasqueira de tijolo, plantas em vaso. Grava no próprio celular, no fim da tarde. Indignado e bem-humorado.
