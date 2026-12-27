@@ -212,3 +212,5 @@ h3{text-wrap:balance}
 @media (min-width:1100px){ h1{font-size:72px} }
 @media (min-width:1280px){ .bilhete{--rot:3deg} }
 @media (prefers-reduced-motion:reduce){ #agua-topo b{display:none} .toque{display:none} .js [data-vis] .tubo i{width:var(--v)!important} .js .regua[data-vis] .r-b i{width:var(--l);min-width:14px} .js .papeis[data-vis]:not(.vis) img{transform:none} }
+
+@media (max-width:759px){.item.inv .item-v{display:none}}
