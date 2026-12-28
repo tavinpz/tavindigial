@@ -4,7 +4,7 @@ import { supabase } from '../lib/supabase'
 import Logo from '../site/Logo'
 import { REDES_CANAL, IconeRede } from './redes'
 
-// Menu lateral organizado por frente de renda: itens fixos no topo e grupos que abrem e fecham (acordeão).
+// Menu lateral organizado por frente de renda: itens fixos no topo e grupos que abrem e fecham (clique no título), sempre na mesma ordem.
 // Para uma frente nova, é só mandar mais um grupo em `grupos` (Painel.jsx).
 // Canais: arrastar para mudar a ordem (ou "Organizar" → setas) e buscar quando tiver muitos.
 // "Recolher menu" deixa só os ícones. Ordem, grupos abertos e menu recolhido ficam no banco (painel_prefs).
@@ -189,20 +189,21 @@ function Canais({ itens, aba, ir, recolhido, organizar, views = {} }) {
 }
 
 export default function MenuLateral({ topo, grupos, aba, ir, aoVivo, recolhido, setRecolhido, sair, views }) {
-  const [abertos, setAbertos] = useState(() => ler('menu-grupos', Object.fromEntries(grupos.map((g) => [g.id, true]))))
+  // Grupos começam fechados (o grupo da página aberta mostra só ela). O que você abrir fica aberto.
+  const [abertos, setAbertos] = useState(() => ler('menu-grupos-v2', {}))
   const [organizar, setOrganizar] = useState(false)
 
   useEffect(() => {
-    supabase.from('painel_prefs').select('chave,valor').in('chave', ['menu-grupos', 'menu-recolhido']).then(({ data }) => {
+    supabase.from('painel_prefs').select('chave,valor').in('chave', ['menu-grupos-v2', 'menu-recolhido']).then(({ data }) => {
       for (const r of data || []) {
-        if (r.chave === 'menu-grupos' && r.valor && typeof r.valor === 'object') setAbertos(r.valor)
+        if (r.chave === 'menu-grupos-v2' && r.valor && typeof r.valor === 'object') setAbertos(r.valor)
         if (r.chave === 'menu-recolhido') setRecolhido(!!r.valor)
       }
     })
   }, [])
 
-  const aberto = (g) => abertos[g.id] !== false
-  const alternar = (g) => { const v = { ...abertos, [g.id]: !aberto(g) }; setAbertos(v); guardar('menu-grupos', v); if (g.canais) setOrganizar(false) }
+  const aberto = (g) => abertos[g.id] === true
+  const alternar = (g) => { const v = { ...abertos, [g.id]: !aberto(g) }; setAbertos(v); guardar('menu-grupos-v2', v); if (g.canais) setOrganizar(false) }
   const alternarMenu = () => { const v = !recolhido; setRecolhido(v); guardar('menu-recolhido', v); setOrganizar(false) }
 
   return (
@@ -219,7 +220,8 @@ export default function MenuLateral({ topo, grupos, aba, ir, aoVivo, recolhido, 
 
         {grupos.map((g) => {
           const ab = aberto(g)
-          const temAtivo = g.itens.some(([id]) => id === aba)
+          const todos = [...(g.fixos || []), ...g.itens]
+          const temAtivo = todos.some(([id]) => id === aba)
           return (
             <section key={g.id} className={`m-grupo ${ab ? 'on' : ''}`}>
               <div className="m-grupo-cab">
@@ -234,9 +236,9 @@ export default function MenuLateral({ topo, grupos, aba, ir, aoVivo, recolhido, 
               </div>
               {(ab || recolhido)
                 ? (g.canais
-                  ? <>{g.geral && <div className="m-lista"><Item id={g.geral[0]} nome={g.geral[1]} ico={g.geral[3]} aba={aba} ir={ir} recolhido={recolhido} /></div>}<Canais itens={g.itens} aba={aba} ir={ir} recolhido={recolhido} organizar={organizar} views={views} /></>
+                  ? <>{g.fixos?.length > 0 && <div className="m-lista">{g.fixos.map(([id, nome, , ico]) => <Item key={id} id={id} nome={nome} ico={ico} aba={aba} ir={ir} recolhido={recolhido} />)}</div>}<Canais itens={g.itens} aba={aba} ir={ir} recolhido={recolhido} organizar={organizar} views={views} /></>
                   : <div className="m-lista">{g.itens.map(([id, nome, , ico, canal]) => <Item key={id} id={id} nome={nome} ico={ico} canal={canal} aba={aba} ir={ir} recolhido={recolhido} />)}</div>)
-                : temAtivo && (() => { const x = g.itens.find(([id]) => id === aba); return <div className="m-lista"><Item id={x[0]} nome={x[1]} ico={x[3]} canal={x[4]} aba={aba} ir={ir} recolhido={recolhido} /></div> })()}
+                : temAtivo && (() => { const x = todos.find(([id]) => id === aba); return <div className="m-lista"><Item id={x[0]} nome={x[1]} ico={x[3]} canal={x[4]} aba={aba} ir={ir} recolhido={recolhido} /></div> })()}
             </section>
           )
         })}

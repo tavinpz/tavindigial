@@ -1,0 +1,47 @@
+-- Low ticket: carga inicial (Piscina no Ponto e Galeria dos Pequenos). Pode rodar de novo sem duplicar.
+insert into public.lt_ofertas (id,nome,status,pagina_url,planos,pixel_id,meta_filtro,verba_dia,notas,ordem) values ('piscina-no-ponto','Piscina no Ponto','montando','https://tavindigital.online/piscina/','[{"nome": "Básico", "preco": 17.9, "checkout": "https://pay.kiwify.com.br/J1oBQ3g"}, {"nome": "Completo", "preco": 27.9, "checkout": "https://pay.kiwify.com.br/K54ljeB"}]'::jsonb,'1196264592984187',null,50,'Pendências: aprovar a página no celular, subir a campanha na BM Tavin Digital e ligar o bloco de depoimentos quando houver compradores reais. Suporte: tavinhub@gmail.com.',0) on conflict (id) do nothing;
+insert into public.lt_ofertas (id,nome,status,pagina_url,planos,pixel_id,meta_filtro,verba_dia,notas,ordem) values ('galeria-dos-pequenos','Galeria dos Pequenos','ideia',null,'[]'::jsonb,null,null,null,'Oferta de colorir. Nome da página escolhido em 24/12.',1) on conflict (id) do nothing;
+insert into public.lt_itens (oferta,tipo,titulo,status,link,detalhe,dados,data,ordem)
+select * from (values
+  ('piscina-no-ponto','pagina','Página de vendas','no_ar','https://tavindigital.online/piscina/','Carta de vendas com teste grátis ao vivo, 2 planos e garantia de 7 dias.','{}'::jsonb,null,0),
+  ('piscina-no-ponto','pagina','App (produto entregue)','no_ar','https://tavindigital.online/piscina/app-q7x2/','Diagnóstico da água e doses. É o endereço que o comprador recebe.','{}'::jsonb,null,1),
+  ('piscina-no-ponto','pagina','Termos','no_ar','https://tavindigital.online/piscina/termos.html',null,'{}'::jsonb,null,2),
+  ('piscina-no-ponto','pagina','Checkout básico (Kiwify)','no_ar','https://pay.kiwify.com.br/J1oBQ3g','R$ 17,90, só o app.','{}'::jsonb,null,3),
+  ('piscina-no-ponto','pagina','Checkout completo (Kiwify)','no_ar','https://pay.kiwify.com.br/K54ljeB','R$ 27,90, app e 3 guias.','{}'::jsonb,null,4),
+  ('piscina-no-ponto','entregavel','App Piscina no Ponto','pronto','https://tavindigital.online/piscina/app-q7x2/','13 situações da água e a dose de cada produto para o tamanho da piscina. Entra nos dois planos.','{}'::jsonb,null,0),
+  ('piscina-no-ponto','entregavel','Guia: Filtro e bomba sem mistério','pronto',null,'Para imprimir. Só no plano completo.','{}'::jsonb,null,1),
+  ('piscina-no-ponto','entregavel','Guia: Lista de compras','pronto',null,'Para imprimir. Só no plano completo.','{}'::jsonb,null,2),
+  ('piscina-no-ponto','entregavel','Guia: Rotina de 10 minutos por semana','pronto',null,'Para imprimir. Só no plano completo.','{}'::jsonb,null,3),
+  ('piscina-no-ponto','anuncio','Pare de jogar cloro','reprovado',null,'Estilo descartado em 27/12 (imagem com título).','{"formato": "Imagem 4x5 e 9x16"}'::jsonb,null,0),
+  ('piscina-no-ponto','anuncio','O cloro está lá, só não está trabalhando','reprovado',null,'Estilo descartado em 27/12 (imagem com título).','{"formato": "Imagem 4x5 e 9x16"}'::jsonb,null,1),
+  ('piscina-no-ponto','anuncio','Quanto de cloro vai na sua piscina','reprovado',null,'Estilo descartado em 27/12 (imagem com título).','{"formato": "Imagem 4x5 e 9x16"}'::jsonb,null,2),
+  ('piscina-no-ponto','anuncio','Como está a sua água hoje','reprovado',null,'Estilo descartado em 27/12 (imagem com título).','{"formato": "Imagem 4x5 e 9x16"}'::jsonb,null,3),
+  ('piscina-no-ponto','anuncio','Piscina de plástico sem trocar a água toda semana','reprovado',null,'Estilo descartado em 27/12 (imagem com título).','{"formato": "Imagem 4x5 e 9x16"}'::jsonb,null,4),
+  ('piscina-no-ponto','anuncio','Quanto custa não saber','reprovado',null,'Estilo descartado em 27/12 (imagem com título).','{"formato": "Imagem 4x5 e 9x16"}'::jsonb,null,5),
+  ('piscina-no-ponto','anuncio','Vídeo V1, texto animado','reprovado',null,'Estilo descartado em 27/12 (texto animado sobre água).','{"formato": "Vídeo, 15 s"}'::jsonb,null,6),
+  ('piscina-no-ponto','anuncio','Vídeo V2, texto animado','reprovado',null,'Estilo descartado em 27/12 (texto animado sobre água).','{"formato": "Vídeo, 11 s"}'::jsonb,null,7),
+  ('piscina-no-ponto','anuncio','Apresentadora virtual','reprovado',null,'Voz reprovada em 27/12. Saiu da página.','{"formato": "Vídeo, 12 s"}'::jsonb,null,8),
+  ('piscina-no-ponto','anuncio','Beto e Lívia, principal','producao',null,'Gente gerada por IA, tela real do app e gráfico. Você gera os 12 clipes e a montagem sai em código.','{"formato": "Vídeo 9x16, 30 s"}'::jsonb,null,9),
+  ('piscina-no-ponto','anuncio','Beto e Lívia, gancho G2','producao',null,'Abre com o pote de cloro parado no ar em cima da água verde.','{"formato": "Vídeo 9x16, 30 s"}'::jsonb,null,10),
+  ('piscina-no-ponto','anuncio','Beto e Lívia, gancho G3','producao',null,'Abre com a Lívia: por que você joga cloro e a água continua verde?','{"formato": "Vídeo 9x16, 30 s"}'::jsonb,null,11),
+  ('piscina-no-ponto','anuncio','Beto e Lívia, gancho G4','producao',null,'Abre com o Beto e três frascos na mão.','{"formato": "Vídeo 9x16, 30 s"}'::jsonb,null,12),
+  ('piscina-no-ponto','anuncio','Beto e Lívia, corte curto','producao',null,null,'{"formato": "Vídeo 9x16, 15 s"}'::jsonb,null,13),
+  ('piscina-no-ponto','anuncio','Anúncio 2D narrado','producao',null,'Cenas em 2D alinhadas com a locução. Fontes no repositório desde 28/12.','{"formato": "Vídeo"}'::jsonb,null,14),
+  ('piscina-no-ponto','versao','Fontes dos anúncios com pessoas (dublagem dos clipes e montagem)','feito','https://github.com/tavinpz/tavindigial/commit/cbd940f',null,'{"commit": "cbd940f"}'::jsonb,'2026-12-28'::date,0),
+  ('piscina-no-ponto','versao','Fontes do anúncio 2D narrado (v3): cenas, alinhamento com a locução e montagem','feito','https://github.com/tavinpz/tavindigial/commit/49bb335',null,'{"commit": "49bb335"}'::jsonb,'2026-12-28'::date,1),
+  ('piscina-no-ponto','versao','Tira o vídeo de 12 s da página (voz reprovada pelo Gustavo)','feito','https://github.com/tavinpz/tavindigial/commit/a237ebb',null,'{"commit": "a237ebb"}'::jsonb,'2026-12-27'::date,2),
+  ('piscina-no-ponto','versao','Vídeo de 12 s com a apresentadora virtual na página e fontes do anúncio de 15 s','feito','https://github.com/tavinpz/tavindigial/commit/6f924fa',null,'{"commit": "6f924fa"}'::jsonb,'2026-12-27'::date,3),
+  ('piscina-no-ponto','versao','Página 100% na estrutura (fascinações, tentativas, prova do rótulo, 13 fichas, conversa de objeções, resumo com kit, dois caminhos)','feito','https://github.com/tavinpz/tavindigial/commit/7d72e45',null,'{"commit": "7d72e45"}'::jsonb,'2026-12-27'::date,4),
+  ('piscina-no-ponto','versao','Roteiro do vídeo: são 12 clipes','feito','https://github.com/tavinpz/tavindigial/commit/7e3f0e5',null,'{"commit": "7e3f0e5"}'::jsonb,'2026-12-27'::date,5),
+  ('piscina-no-ponto','versao','Carta de vendas enxugada (1.829 palavras, 9 dúvidas) e fontes do vídeo novo','feito','https://github.com/tavinpz/tavindigial/commit/042ddd3',null,'{"commit": "042ddd3"}'::jsonb,'2026-12-27'::date,6),
+  ('piscina-no-ponto','versao','Fontes da página e dos criativos (fora do site publicado)','feito','https://github.com/tavinpz/tavindigial/commit/3380a23',null,'{"commit": "3380a23"}'::jsonb,'2026-12-26'::date,7),
+  ('piscina-no-ponto','versao','Teste grátis logo após o topo, botão do topo leva ao teste, Ordem do Ponto, página mais curta','feito','https://github.com/tavinpz/tavindigial/commit/501ec5e',null,'{"commit": "501ec5e"}'::jsonb,'2026-12-26'::date,8),
+  ('piscina-no-ponto','versao','Carta de vendas com demonstração animada, régua de preço, garantia em destaque e texto unificado','feito','https://github.com/tavinpz/tavindigial/commit/d8f3659',null,'{"commit": "d8f3659"}'::jsonb,'2026-12-26'::date,9),
+  ('piscina-no-ponto','versao','Página de vendas em formato de carta (mecanismo, prova ao vivo, oferta, garantia, plano B)','feito','https://github.com/tavinpz/tavindigial/commit/182b8e6',null,'{"commit": "182b8e6"}'::jsonb,'2026-12-26'::date,10),
+  ('piscina-no-ponto','versao','Cartão da dose ao lado do celular em telas largas','feito','https://github.com/tavinpz/tavindigial/commit/7c40a07',null,'{"commit": "7c40a07"}'::jsonb,'2026-12-25'::date,11),
+  ('piscina-no-ponto','versao','Prévia dos guias no plano completo e ajustes para telas pequenas','feito','https://github.com/tavinpz/tavindigial/commit/f9b0630',null,'{"commit": "f9b0630"}'::jsonb,'2026-12-25'::date,12),
+  ('piscina-no-ponto','versao','Novo visual da página de vendas e do app','feito','https://github.com/tavinpz/tavindigial/commit/b7ba2b3',null,'{"commit": "b7ba2b3"}'::jsonb,'2026-12-25'::date,13),
+  ('piscina-no-ponto','versao','Página de vendas em /piscina','feito','https://github.com/tavinpz/tavindigial/commit/5314d11',null,'{"commit": "5314d11"}'::jsonb,'2026-12-25'::date,14),
+  ('piscina-no-ponto','versao','App de diagnóstico e doses em /piscina/app-q7x2','feito','https://github.com/tavinpz/tavindigial/commit/a3e91a7',null,'{"commit": "a3e91a7"}'::jsonb,'2026-12-25'::date,15)
+) as v(oferta,tipo,titulo,status,link,detalhe,dados,data,ordem)
+where not exists (select 1 from public.lt_itens where oferta = 'piscina-no-ponto');
