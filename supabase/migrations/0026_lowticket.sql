@@ -83,3 +83,22 @@ begin
     execute format('create policy dono on public.%I for all using (public.is_admin()) with check (public.is_admin())', t);
   end loop;
 end $$;
+
+-- Frentes: o mapa geral do Ecoom. Uma linha por forma de renda, agrupada por setor, com status, prova e próximo passo.
+create table if not exists public.frentes (
+  id text primary key check (id ~ '^[a-z0-9-]+$'),
+  setor text not null check (setor in ('conteudo', 'ofertas', 'servicos', 'afiliados', 'trafego')),
+  nome text not null,
+  como_ganha text,
+  status text not null default 'fila' check (status in ('rendendo', 'rodando', 'montando', 'fila', 'travada', 'pausada', 'descartada')),
+  prova text,
+  fonte text,
+  proximo text,
+  aba text,                                       -- id da aba do painel que abre essa frente
+  prioridade int not null default 50,             -- menor = mais importante
+  criado_em timestamptz not null default now(),
+  atualizado_em timestamptz not null default now()
+);
+alter table public.frentes enable row level security;
+drop policy if exists dono on public.frentes;
+create policy dono on public.frentes for all using (public.is_admin()) with check (public.is_admin());
