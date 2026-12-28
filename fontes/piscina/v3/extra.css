@@ -338,3 +338,27 @@ h3{text-wrap:balance}
   .js .tentou b::after,.js .chat p,.js .kit:not(.vis) .g{transform:none;opacity:1;transition:none}
   .js .pote mark{background-size:100% 100%}
 }
+
+/* antes e depois ilustrativo, logo abaixo do topo */
+.pares-s{padding:54px 0 46px}
+.pares-s h2{max-width:11em}
+.pares-s .sub{max-width:30em}
+.pares{list-style:none;margin:24px calc(var(--lado) * -1) 0 0;padding:3px var(--lado) 14px 1px;display:grid;grid-auto-flow:column;grid-auto-columns:min(82vw,320px);gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
+.pares::-webkit-scrollbar{display:none}
+.pares li{scroll-snap-align:start;display:flex;flex-direction:column;border-radius:22px;background:#fff;box-shadow:0 0 0 1px var(--linha),0 20px 38px -26px rgba(6,44,71,.45);overflow:hidden}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:3px}
+.duo figure{position:relative;margin:0;background:var(--raso)}
+.duo img{display:block;width:100%;height:auto;aspect-ratio:3/4;object-fit:cover}
+.duo figcaption{position:absolute;left:8px;top:8px;padding:5px 10px 6px;border-radius:20px;background:rgba(6,44,71,.8);color:#fff;font:800 12.5px/1 var(--corpo)}
+.duo figure+figure figcaption{background:var(--piscina)}
+.duo small{position:absolute;left:8px;bottom:7px;padding:3px 7px 4px;border-radius:6px;background:rgba(6,44,71,.55);color:rgba(255,255,255,.92);font:600 10.5px/1 var(--corpo)}
+.pares b{padding:15px 16px 0;font:800 19px/1.15 var(--titulo);letter-spacing:-.015em}
+.pares p{padding:6px 16px 14px;font-size:15px;line-height:1.42;color:var(--tinta-2)}
+.par-ver{margin:auto 16px 16px;align-self:flex-start;min-height:44px;padding:10px 16px;border:0;border-radius:14px;background:var(--raso);color:var(--piscina-2);font:800 15px/1.1 var(--corpo);cursor:pointer}
+.par-ver:focus-visible{outline:3px solid var(--piscina);outline-offset:2px}
+.nota-il{margin-top:8px;max-width:36em;font-size:13.5px;line-height:1.45;color:var(--tinta-2)}
+@media(min-width:760px){
+  .pares-s{padding:72px 0 56px}
+  .pares{margin-right:0;padding:0;grid-auto-flow:row;grid-template-columns:repeat(4,minmax(0,1fr));overflow:visible}
+  .nota-il{margin-top:18px}
+}

@@ -83,3 +83,13 @@ if (v){
   var t = document.getElementById('fichas'), b = document.querySelector('.passo-f i');
   if (t && b){ t.addEventListener('scroll', function(){ var m = t.scrollWidth - t.clientWidth; b.style.setProperty('--p', m > 0 ? (t.scrollLeft / m).toFixed(3) : 0); }, {passive:true}); }
 })();
+
+/* antes e depois: o botão escolhe a água no teste grátis e leva até ele */
+document.querySelectorAll('.par-ver').forEach(function (b) {
+  b.addEventListener('click', function () {
+    var alvo = document.querySelector('#aguas button[data-a="' + b.dataset.agua + '"]');
+    if (alvo) alvo.click();
+    var t = document.getElementById('teste');
+    if (t) t.scrollIntoView({ behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' });
+  });
+});
