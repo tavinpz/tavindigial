@@ -1,0 +1,1498 @@
+{
+ "_como_editar": "ementa = a carta completa (secções, grupos e pratos; o nome fica sempre em português e as outras línguas levam a tradução por baixo). pratos = as fichas com fotografia (a chave 'id' liga a ficha ao prato da ementa). Depois de editar, embutir de novo na linha 'cardapio=' do index.html.",
+ "pratoDoDia": {},
+ "pratos": [
+  {
+   "id": "muamba",
+   "cat": "africa",
+   "foto": "muamba",
+   "nome": {
+    "pt": "Muamba de galinha",
+    "en": "Angolan chicken muamba",
+    "fr": "Muamba de poulet à l'angolaise",
+    "de": "Angolanische Hähnchen-Muamba"
+   },
+   "desc": {
+    "pt": "Galinha estufada com quiabos, abóbora e piri-piri, à maneira de Angola.",
+    "en": "Chicken stewed with okra, pumpkin and piri-piri, the Angolan way.",
+    "fr": "Poulet mijoté au gombo, à la courge et au piri-piri, à l'angolaise.",
+    "de": "Hähnchen, mit Okra, Kürbis und Piri-Piri geschmort, nach angolanischer Art."
+   }
+  },
+  {
+   "id": "polvo",
+   "cat": "norte",
+   "foto": "polvo",
+   "nome": {
+    "pt": "Polvo à Lagareiro",
+    "en": "Octopus à Lagareiro",
+    "fr": "Poulpe à Lagareiro",
+    "de": "Oktopus à Lagareiro"
+   },
+   "desc": {
+    "pt": "Polvo grelhado com batata a murro, azeite e ervas.",
+    "en": "Grilled octopus with smashed baked potatoes, olive oil and herbs.",
+    "fr": "Poulpe grillé, pommes de terre au four écrasées, huile d'olive et herbes.",
+    "de": "Gegrillter Oktopus mit Ofen-Quetschkartoffeln, Olivenöl und Kräutern."
+   }
+  },
+  {
+   "id": "caril-frango",
+   "cat": "africa",
+   "foto": "caril-frango",
+   "nome": {
+    "pt": "Caril de frango à Angolana",
+    "en": "Angolan chicken curry",
+    "fr": "Curry de poulet à l'angolaise",
+    "de": "Angolanisches Hähnchencurry"
+   },
+   "desc": {
+    "pt": "Com ou sem osso, servido com funje, pirão ou arroz.",
+    "en": "On or off the bone, served with funje, pirão or rice.",
+    "fr": "Avec ou sans os, servi avec funje, pirão ou riz.",
+    "de": "Mit oder ohne Knochen, dazu Funje, Pirão oder Reis."
+   }
+  },
+  {
+   "id": "bacalhau-braga",
+   "cat": "norte",
+   "foto": "bacalhau-braga",
+   "nome": {
+    "pt": "Bacalhau à Braga",
+    "en": "Salt cod à Braga",
+    "fr": "Morue à Braga",
+    "de": "Kabeljau à Braga"
+   },
+   "desc": {
+    "pt": "Bacalhau frito em azeite, com cebolada de tomate e pimento e batata às rodelas.",
+    "en": "Salt cod fried in olive oil, with tomato, pepper and onion sauce and sliced fried potatoes.",
+    "fr": "Morue frite à l'huile d'olive, sauce tomate, poivron et oignon, pommes de terre en rondelles.",
+    "de": "In Olivenöl gebratener Kabeljau mit Tomaten-Paprika-Zwiebel-Sauce und Kartoffelscheiben."
+   }
+  },
+  {
+   "id": "porco-alentejana",
+   "cat": "alentejo",
+   "foto": "porco-alentejana",
+   "nome": {
+    "pt": "Carne de porco à Alentejana",
+    "en": "Alentejo pork with clams",
+    "fr": "Porc aux palourdes de l'Alentejo",
+    "de": "Schweinefleisch mit Muscheln nach Alentejo-Art"
+   },
+   "desc": {
+    "pt": "Carne de porco com amêijoas, ervas e batata.",
+    "en": "Pork with clams, herbs and potatoes.",
+    "fr": "Porc aux palourdes, herbes et pommes de terre.",
+    "de": "Schweinefleisch mit Venusmuscheln, Kräutern und Kartoffeln."
+   }
+  },
+  {
+   "id": "favas",
+   "cat": "alentejo",
+   "foto": "favas",
+   "nome": {
+    "pt": "Favas estufadas com entrecosto de porco Ibérico",
+    "en": "Stewed broad beans with Iberian pork ribs",
+    "fr": "Fèves mijotées aux travers de porc ibérique",
+    "de": "Geschmorte Saubohnen mit iberischen Rippchen"
+   },
+   "desc": {
+    "pt": "Prato de tacho do Cantinho do Alentejo, estufado devagar.",
+    "en": "A slow-cooked pot dish from our Alentejo corner.",
+    "fr": "Un plat mijoté longuement, de notre coin de l'Alentejo.",
+    "de": "Ein langsam geschmortes Topfgericht aus unserer Alentejo-Ecke."
+   }
+  },
+  {
+   "id": "massada",
+   "cat": "alentejo",
+   "foto": "massada",
+   "nome": {
+    "pt": "Massada de peixe e camarão",
+    "en": "Pasta stew with fish and shrimp",
+    "fr": "Ragoût de pâtes au poisson et aux crevettes",
+    "de": "Nudeleintopf mit Fisch und Garnelen"
+   },
+   "desc": {
+    "pt": "Massa em caldo de peixe, com camarão, servida no tacho.",
+    "en": "Pasta in fish broth with shrimp, served in the pot.",
+    "fr": "Pâtes au bouillon de poisson et crevettes, servies dans la marmite.",
+    "de": "Nudeln in Fischbrühe mit Garnelen, im Topf serviert."
+   }
+  },
+  {
+   "id": "robalo",
+   "cat": "norte",
+   "foto": "robalo",
+   "nome": {
+    "pt": "Robalo ou dourada grelhado",
+    "en": "Grilled sea bass or bream",
+    "fr": "Bar ou dorade grillé",
+    "de": "Gegrillter Wolfsbarsch oder Dorade"
+   },
+   "desc": {
+    "pt": "Com batata a murro e legumes.",
+    "en": "With smashed baked potatoes and vegetables.",
+    "fr": "Avec pommes de terre au four écrasées et légumes.",
+    "de": "Mit Ofen-Quetschkartoffeln und Gemüse."
+   }
+  },
+  {
+   "id": "salmao",
+   "cat": "norte",
+   "foto": "salmao",
+   "nome": {
+    "pt": "Lombinho de salmão",
+    "en": "Grilled salmon loin",
+    "fr": "Pavé de saumon grillé",
+    "de": "Gegrilltes Lachsfilet"
+   },
+   "desc": {
+    "pt": "Grelhado, com batata a murro e legumes.",
+    "en": "Grilled, with smashed baked potatoes and vegetables.",
+    "fr": "Grillé, avec pommes de terre au four écrasées et légumes.",
+    "de": "Gegrillt, mit Ofen-Quetschkartoffeln und Gemüse."
+   }
+  },
+  {
+   "id": "porco-castanhas",
+   "cat": "norte",
+   "foto": "porco-castanhas",
+   "nome": {
+    "pt": "Carne de porco com castanhas",
+    "en": "Pork with chestnuts",
+    "fr": "Porc aux châtaignes",
+    "de": "Schweinefleisch mit Kastanien"
+   },
+   "desc": {
+    "pt": "Uma das recomendações da casa.",
+    "en": "One of the house recommendations.",
+    "fr": "L'une des suggestions de la maison.",
+    "de": "Eine der Empfehlungen des Hauses."
+   }
+  },
+  {
+   "id": "cogumelos",
+   "cat": "entradas",
+   "foto": "cogumelos",
+   "nome": {
+    "pt": "Cogumelos salteados",
+    "en": "Sautéed mushrooms",
+    "fr": "Champignons sautés",
+    "de": "Sautierte Pilze"
+   },
+   "desc": {
+    "pt": "Salteados em azeite e ervas finas. Para começar.",
+    "en": "Sautéed in olive oil with fine herbs. To start.",
+    "fr": "Sautés à l'huile d'olive et aux fines herbes. Pour commencer.",
+    "de": "In Olivenöl mit feinen Kräutern sautiert. Zum Auftakt."
+   }
+  },
+  {
+   "id": "pasteis",
+   "cat": "entradas",
+   "foto": "pasteis",
+   "nome": {
+    "pt": "Pastéis de bacalhau",
+    "en": "Salt cod fritters",
+    "fr": "Croquettes de morue",
+    "de": "Kabeljau-Kroketten"
+   },
+   "desc": {
+    "pt": "Servidos à unidade, para abrir o apetite.",
+    "en": "Served by the piece, to whet the appetite.",
+    "fr": "Servies à l'unité, pour ouvrir l'appétit.",
+    "de": "Stückweise serviert, als Appetitanreger."
+   }
+  }
+ ],
+ "ementa": [
+  {
+   "id": "rec",
+   "t": {
+    "pt": "As nossas recomendações",
+    "en": "Our recommendations",
+    "fr": "Nos suggestions",
+    "de": "Unsere Empfehlungen"
+   },
+   "grupos": [
+    {
+     "itens": [
+      {
+       "pt": "Cogumelos salteados em azeite e ervas finas (entrada)",
+       "en": "Mushrooms sautéed in olive oil with fine herbs (starter)",
+       "fr": "Champignons sautés à l'huile d'olive et aux fines herbes (entrée)",
+       "de": "In Olivenöl sautierte Pilze mit feinen Kräutern (Vorspeise)",
+       "id": "cogumelos"
+      },
+      {
+       "pt": "Caldo verde",
+       "en": "Traditional Portuguese green cabbage soup",
+       "fr": "Soupe portugaise traditionnelle au chou vert",
+       "de": "Traditionelle portugiesische Grünkohlsuppe"
+      },
+      {
+       "pt": "Pataniscas de bacalhau com arroz de feijão",
+       "en": "Salt cod fritters with bean rice",
+       "fr": "Beignets de morue avec riz aux haricots",
+       "de": "Kabeljau-Küchlein mit Bohnenreis"
+      },
+      {
+       "pt": "Bacalhau à Braz",
+       "en": "Shredded salt cod with thin crisp potatoes and egg",
+       "fr": "Morue effilochée aux pommes paille et à l'œuf",
+       "de": "Zerpflückter Kabeljau mit feinen Strohkartoffeln und Ei"
+      },
+      {
+       "pt": "Arroz de pescada com camarão e coentros",
+       "en": "Hake rice with shrimp and coriander",
+       "fr": "Riz au merlu, crevettes et coriandre",
+       "de": "Seehecht-Reis mit Garnelen und Koriander"
+      },
+      {
+       "pt": "Caril de lulas à Angolana",
+       "en": "Angolan squid curry",
+       "fr": "Curry de calamars à l'angolaise",
+       "de": "Tintenfisch-Curry nach angolanischer Art"
+      },
+      {
+       "pt": "Feijoada de chocos",
+       "en": "Cuttlefish and white bean stew",
+       "fr": "Ragoût de seiches aux haricots blancs",
+       "de": "Eintopf mit Sepia und weißen Bohnen"
+      },
+      {
+       "pt": "Arroz de vitela à antiga Portuense",
+       "en": "Stewed veal with coriander rice and fine herbs, old Porto style",
+       "fr": "Veau mijoté au riz à la coriandre et aux fines herbes, à l'ancienne mode de Porto",
+       "de": "Geschmortes Kalbfleisch mit Koriander-Kräuter-Reis nach alter Porto-Art"
+      },
+      {
+       "pt": "Feijoada de pernil fumado",
+       "en": "Bean stew with smoked pork knuckle",
+       "fr": "Ragoût de haricots au jarret de porc fumé",
+       "de": "Bohneneintopf mit geräucherter Schweinshaxe"
+      },
+      {
+       "pt": "Carne de porco com castanhas",
+       "en": "Pork with chestnuts",
+       "fr": "Porc aux châtaignes",
+       "de": "Schweinefleisch mit Kastanien",
+       "id": "porco-castanhas"
+      },
+      {
+       "pt": "Bochechas de porco Ibérico estufadas, com arroz branco ou puré",
+       "en": "Braised Iberian pork cheeks with white rice or mashed potato",
+       "fr": "Joues de porc ibérique braisées, riz blanc ou purée",
+       "de": "Geschmorte iberische Schweinebäckchen mit weißem Reis oder Püree"
+      },
+      {
+       "pt": "Favas estufadas com entrecosto de porco Ibérico",
+       "en": "Stewed broad beans with Iberian pork spare ribs",
+       "fr": "Fèves mijotées aux travers de porc ibérique",
+       "de": "Geschmorte Saubohnen mit Rippchen vom iberischen Schwein",
+       "id": "favas"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "entradas",
+   "t": {
+    "pt": "Entradas",
+    "en": "Starters",
+    "fr": "Entrées",
+    "de": "Vorspeisen"
+   },
+   "grupos": [
+    {
+     "itens": [
+      {
+       "pt": "Pastel de bacalhau ou chamuça (pedido mínimo: 2 unidades)",
+       "en": "Salt cod fritter or samosa (minimum order: 2)",
+       "fr": "Croquette de morue ou samoussa (commande minimum : 2)",
+       "de": "Kabeljau-Krokette oder Samosa (Mindestbestellung: 2 Stück)",
+       "id": "pasteis"
+      },
+      {
+       "pt": "Rissóis de camarão ou de cogumelos (pedido mínimo: 2 unidades)",
+       "en": "Shrimp or mushroom rissoles (minimum order: 2)",
+       "fr": "Rissoles aux crevettes ou aux champignons (commande minimum : 2)",
+       "de": "Teigtaschen mit Garnelen oder Pilzen (Mindestbestellung: 2 Stück)"
+      },
+      {
+       "pt": "Queijo de cabra cortado em cubos, conservado em azeite e orégãos",
+       "en": "Goat's cheese cubes preserved in olive oil and oregano",
+       "fr": "Fromage de chèvre en dés, conservé dans l'huile d'olive et l'origan",
+       "de": "Ziegenkäsewürfel, in Olivenöl und Oregano eingelegt"
+      },
+      {
+       "pt": "Queijinho regional",
+       "en": "Small regional cheese",
+       "fr": "Petit fromage régional",
+       "de": "Kleiner regionaler Käse"
+      },
+      {
+       "pt": "Queijo chèvre com mel e nozes",
+       "en": "Goat's cheese with honey and walnuts",
+       "fr": "Fromage de chèvre au miel et aux noix",
+       "de": "Ziegenkäse mit Honig und Walnüssen"
+      },
+      {
+       "pt": "Pratinho de presunto nacional",
+       "en": "Small plate of Portuguese cured ham",
+       "fr": "Petite assiette de jambon cru portugais",
+       "de": "Kleiner Teller portugiesischer Rohschinken"
+      },
+      {
+       "pt": "Entrada mista de queijo e presunto",
+       "en": "Mixed starter of cheese and cured ham",
+       "fr": "Entrée mixte de fromage et jambon cru",
+       "de": "Gemischte Vorspeise mit Käse und Rohschinken"
+      },
+      {
+       "pt": "Tábua de queijo, presunto e enchidos",
+       "en": "Board of cheese, cured ham and smoked sausages",
+       "fr": "Planche de fromage, jambon cru et charcuteries",
+       "de": "Brett mit Käse, Rohschinken und Würsten"
+      },
+      {
+       "pt": "Saladinha de bacalhau desfiado (cru) com cebola, salsa e azeite",
+       "en": "Salad of shredded raw salt cod with onion, parsley and olive oil",
+       "fr": "Salade de morue crue effilochée, oignon, persil et huile d'olive",
+       "de": "Salat aus rohem, zerpflücktem Kabeljau mit Zwiebel, Petersilie und Olivenöl"
+      },
+      {
+       "pt": "Entrada especial de alheira de caça, pataniscas e presunto",
+       "en": "Special starter of game alheira sausage, salt cod fritters and cured ham",
+       "fr": "Entrée spéciale : alheira de gibier, beignets de morue et jambon cru",
+       "de": "Besondere Vorspeise: Wild-Alheira, Kabeljau-Küchlein und Rohschinken"
+      },
+      {
+       "pt": "Salada de polvo",
+       "en": "Octopus salad (boiled octopus, raw onion, parsley and olive oil)",
+       "fr": "Salade de poulpe (poulpe cuit, oignon cru, persil et huile d'olive)",
+       "de": "Oktopussalat (gekochter Oktopus, rohe Zwiebel, Petersilie und Olivenöl)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "peixes-carnes",
+   "t": {
+    "pt": "Peixes e carnes",
+    "en": "Fish and meat",
+    "fr": "Poissons et viandes",
+    "de": "Fisch und Fleisch"
+   },
+   "grupos": [
+    {
+     "itens": [
+      {
+       "pt": "Lombinho de salmão com batata a murro e legumes",
+       "en": "Grilled salmon loin with smashed baked potatoes and vegetables",
+       "fr": "Pavé de saumon grillé, pommes de terre au four écrasées et légumes",
+       "de": "Gegrilltes Lachsfilet mit Ofen-Quetschkartoffeln und Gemüse",
+       "id": "salmao"
+      },
+      {
+       "pt": "Filetes de pescada com arroz de tomate",
+       "en": "Hake fillets with tomato rice",
+       "fr": "Filets de merlu au riz à la tomate",
+       "de": "Seehechtfilets mit Tomatenreis"
+      },
+      {
+       "pt": "Robalo ou dourada grelhado com batata a murro e legumes",
+       "en": "Grilled sea bass or gilthead bream with smashed baked potatoes and vegetables",
+       "fr": "Bar ou dorade grillé, pommes de terre au four écrasées et légumes",
+       "de": "Gegrillter Wolfsbarsch oder Dorade mit Ofen-Quetschkartoffeln und Gemüse",
+       "id": "robalo"
+      },
+      {
+       "pt": "Bacalhau à Braga",
+       "en": "Salt cod fried in olive oil, with tomato, pepper and onion sauce and sliced fried potatoes",
+       "fr": "Morue frite à l'huile d'olive, sauce tomate, poivron et oignon, pommes de terre en rondelles",
+       "de": "In Olivenöl gebratener Kabeljau mit Tomaten-Paprika-Zwiebel-Sauce und Kartoffelscheiben",
+       "id": "bacalhau-braga"
+      },
+      {
+       "pt": "Bacalhau à Lagareiro",
+       "en": "Grilled salt cod with baked potatoes, onion, pepper and olive oil",
+       "fr": "Morue grillée, pommes de terre au four, oignon, poivron et huile d'olive",
+       "de": "Gegrillter Kabeljau mit Ofenkartoffeln, Zwiebel, Paprika und Olivenöl",
+       "conf": 1
+      },
+      {
+       "pt": "Polvo à Lagareiro",
+       "en": "Grilled octopus with roasted potatoes, olive oil and herbs",
+       "fr": "Poulpe grillé, pommes de terre rôties, huile d'olive et herbes",
+       "de": "Gegrillter Oktopus mit Ofenkartoffeln, Olivenöl und Kräutern",
+       "id": "polvo",
+       "conf": 1
+      },
+      {
+       "pt": "Rodovalho grelhado com batata a murro e verdura",
+       "en": "Grilled turbot with smashed baked potatoes and greens",
+       "fr": "Turbot grillé, pommes de terre au four écrasées et légumes verts",
+       "de": "Gegrillter Steinbutt mit Ofen-Quetschkartoffeln und Gemüse",
+       "conf": 1
+      },
+      {
+       "pt": "Arroz de camarão com filetes de pescada",
+       "en": "Shrimp rice with hake fillets",
+       "fr": "Riz aux crevettes et filets de merlu",
+       "de": "Garnelenreis mit Seehechtfilets"
+      },
+      {
+       "pt": "Bifinhos de peru com cogumelos",
+       "en": "Turkey steaks with mushrooms",
+       "fr": "Petits steaks de dinde aux champignons",
+       "de": "Kleine Putensteaks mit Pilzen"
+      },
+      {
+       "pt": "Alheira de caça com batata a murro e legumes",
+       "en": "Game alheira sausage with smashed baked potatoes and vegetables",
+       "fr": "Alheira de gibier, pommes de terre au four écrasées et légumes",
+       "de": "Wild-Alheira mit Ofen-Quetschkartoffeln und Gemüse"
+      },
+      {
+       "pt": "Escalopes de vitela com molho de vinho do Porto",
+       "en": "Veal escalopes with Port wine sauce",
+       "fr": "Escalopes de veau, sauce au porto",
+       "de": "Kalbsschnitzel mit Portweinsauce"
+      },
+      {
+       "pt": "Bife (da vazia) com molho de pimenta, de mostarda ou de café",
+       "en": "Sirloin steak with pepper, mustard or coffee sauce",
+       "fr": "Faux-filet, sauce au poivre, à la moutarde ou au café",
+       "de": "Rumpsteak mit Pfeffer-, Senf- oder Kaffeesauce"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "alentejo",
+   "t": {
+    "pt": "Cantinho do Alentejo",
+    "en": "A corner of the Alentejo",
+    "fr": "Le coin de l'Alentejo",
+    "de": "Die Alentejo-Ecke"
+   },
+   "grupos": [
+    {
+     "itens": [
+      {
+       "pt": "Gaspacho",
+       "en": "Chilled gazpacho, Alentejo style",
+       "fr": "Gaspacho froid, à la mode de l'Alentejo",
+       "de": "Kalte Gazpacho nach Alentejo-Art"
+      },
+      {
+       "pt": "Sopa de tomate à Alentejana (com ovo escalfado)",
+       "en": "Tomato soup with peppers, onion and a poached egg",
+       "fr": "Soupe de tomate, poivron, oignon et œuf poché",
+       "de": "Tomatensuppe mit Paprika, Zwiebeln und pochiertem Ei"
+      },
+      {
+       "pt": "Canja de bacalhau (com ovo escalfado e coentros)",
+       "en": "Salt cod broth with olive oil, coriander and a poached egg",
+       "fr": "Bouillon de morue à l'huile d'olive, coriandre et œuf poché",
+       "de": "Kabeljaubrühe mit Olivenöl, Koriander und pochiertem Ei"
+      },
+      {
+       "pt": "Caldeta (sopa) de cação",
+       "en": "Dogfish soup with coriander and olive oil",
+       "fr": "Soupe de roussette à la coriandre et à l'huile d'olive",
+       "de": "Dornhaisuppe mit Koriander und Olivenöl"
+      }
+     ],
+     "t": {
+      "pt": "Sopas",
+      "en": "Soups",
+      "fr": "Soupes",
+      "de": "Suppen"
+     }
+    },
+    {
+     "itens": [
+      {
+       "pt": "Arroz de bacalhau com ovo escalfado e (muitos) coentros",
+       "en": "Salt cod rice with a poached egg and (plenty of) coriander",
+       "fr": "Riz à la morue, œuf poché et (beaucoup de) coriandre",
+       "de": "Kabeljaureis mit pochiertem Ei und (viel) Koriander"
+      },
+      {
+       "pt": "Massada de bacalhau à Alentejana",
+       "en": "Alentejo-style pasta stew with salt cod",
+       "fr": "Ragoût de pâtes à la morue, à la mode de l'Alentejo",
+       "de": "Nudeleintopf mit Kabeljau nach Alentejo-Art"
+      },
+      {
+       "pt": "Feijoada de bacalhau à Alentejana",
+       "en": "Salt cod and bean stew with clams",
+       "fr": "Ragoût de morue aux haricots et aux palourdes",
+       "de": "Kabeljau-Bohnen-Eintopf mit Venusmuscheln"
+      },
+      {
+       "pt": "Bacalhau que nunca chega (tipo bacalhau à Braz, mas com presunto)",
+       "en": "\"The cod there is never enough of\": like bacalhau à Braz, but with cured ham",
+       "fr": "« La morue qui ne suffit jamais » : comme la morue à Braz, mais avec du jambon cru",
+       "de": "„Der Kabeljau, der nie reicht“: wie Bacalhau à Braz, aber mit Rohschinken"
+      },
+      {
+       "pt": "Cação estufado de coentrada",
+       "en": "Dogfish stewed in coriander sauce",
+       "fr": "Roussette mijotée à la coriandre",
+       "de": "Dornhai, in Koriandersauce geschmort"
+      },
+      {
+       "pt": "Massada de peixe e camarão",
+       "en": "Pasta stew with fish and shrimp",
+       "fr": "Ragoût de pâtes au poisson et aux crevettes",
+       "de": "Nudeleintopf mit Fisch und Garnelen",
+       "id": "massada"
+      },
+      {
+       "pt": "Açorda de bacalhau (com pão alentejano fatiado)",
+       "en": "Salt cod açorda, a bread stew made with sliced Alentejo bread",
+       "fr": "Açorda de morue, une panade au pain de l'Alentejo tranché",
+       "de": "Açorda mit Kabeljau, ein Brot-Eintopf mit geschnittenem Alentejo-Brot"
+      }
+     ],
+     "t": {
+      "pt": "Peixes",
+      "en": "Fish",
+      "fr": "Poissons",
+      "de": "Fisch"
+     }
+    },
+    {
+     "itens": [
+      {
+       "pt": "Carne de porco com amêijoas (carne de porco à Alentejana)",
+       "en": "Pork with clams, herbs and potatoes, Alentejo style",
+       "fr": "Porc aux palourdes, herbes et pommes de terre, à la mode de l'Alentejo",
+       "de": "Schweinefleisch mit Venusmuscheln, Kräutern und Kartoffeln nach Alentejo-Art",
+       "id": "porco-alentejana"
+      },
+      {
+       "pt": "Bochechas de porco Ibérico estufadas com arroz branco",
+       "en": "Braised Iberian pork cheeks with white rice",
+       "fr": "Joues de porc ibérique braisées, riz blanc",
+       "de": "Geschmorte iberische Schweinebäckchen mit weißem Reis"
+      },
+      {
+       "pt": "Entrecosto de porco preto com migas",
+       "en": "Black pork spare ribs with migas (Alentejo fried bread)",
+       "fr": "Travers de porc noir avec migas (pain frit de l'Alentejo)",
+       "de": "Rippchen vom schwarzen Schwein mit Migas (gebratenes Brot nach Alentejo-Art)"
+      },
+      {
+       "pt": "Favas estufadas com entrecosto de porco Ibérico",
+       "en": "Stewed broad beans with Iberian pork spare ribs",
+       "fr": "Fèves mijotées aux travers de porc ibérique",
+       "de": "Geschmorte Saubohnen mit Rippchen vom iberischen Schwein",
+       "id": "favas"
+      },
+      {
+       "pt": "Pezinhos de porco de coentrada (quando há)",
+       "en": "Pig's trotters in coriander sauce (when available)",
+       "fr": "Pieds de porc à la coriandre (selon arrivage)",
+       "de": "Schweinsfüße in Koriandersauce (wenn verfügbar)"
+      },
+      {
+       "pt": "Secretos de porco Ibérico com migas",
+       "en": "Iberian pork \"secretos\" (a tender grilled cut) with migas",
+       "fr": "« Secretos » de porc ibérique (pièce tendre grillée) avec migas",
+       "de": "„Secretos“ vom iberischen Schwein (zartes Grillstück) mit Migas"
+      },
+      {
+       "pt": "Costeletinhas de borrego com migas ou batata a murro e legumes",
+       "en": "Lamb cutlets with migas, or with smashed baked potatoes and vegetables",
+       "fr": "Côtelettes d'agneau avec migas, ou pommes de terre au four écrasées et légumes",
+       "de": "Lammkoteletts mit Migas oder mit Ofen-Quetschkartoffeln und Gemüse"
+      },
+      {
+       "pt": "Ensopado de borrego",
+       "en": "Lamb stew with tomato, peppers and onion",
+       "fr": "Agneau mijoté aux tomates, poivrons et oignons",
+       "de": "Lammeintopf mit Tomaten, Paprika und Zwiebeln",
+       "conf": 1
+      }
+     ],
+     "t": {
+      "pt": "Carne",
+      "en": "Meat",
+      "fr": "Viandes",
+      "de": "Fleisch"
+     }
+    }
+   ]
+  },
+  {
+   "id": "angola",
+   "t": {
+    "pt": "Cantinho de Angola",
+    "en": "A corner of Angola",
+    "fr": "Le coin de l'Angola",
+    "de": "Die Angola-Ecke"
+   },
+   "grupos": [
+    {
+     "itens": [
+      {
+       "pt": "Camarão frito com dendém e jindungo (entrada)",
+       "en": "Shrimp fried in palm oil with jindungo chilli (starter)",
+       "fr": "Crevettes frites à l'huile de palme et au piment jindungo (entrée)",
+       "de": "In Palmöl gebratene Garnelen mit Jindungo-Chili (Vorspeise)"
+      },
+      {
+       "pt": "Feijão de óleo de palma e funje",
+       "en": "Beans in palm oil with funje (cassava porridge)",
+       "fr": "Haricots à l'huile de palme et funje (pâte de manioc)",
+       "de": "Bohnen in Palmöl mit Funje (Maniokbrei)"
+      },
+      {
+       "pt": "Caril de lulas à Angolana",
+       "en": "Angolan squid curry",
+       "fr": "Curry de calamars à l'angolaise",
+       "de": "Tintenfisch-Curry nach angolanischer Art"
+      },
+      {
+       "pt": "Muamba de peixe e camarão com funje ou pirão",
+       "en": "Fish and shrimp muamba with okra and courgette, served with funje or pirão",
+       "fr": "Muamba de poisson et crevettes, gombo et courgette, avec funje ou pirão",
+       "de": "Muamba mit Fisch und Garnelen, Okra und Zucchini, dazu Funje oder Pirão"
+      },
+      {
+       "pt": "Calulu de peixe e camarão com funje ou pirão",
+       "en": "Calulu, an Angolan stew of fish and shrimp, with funje or pirão",
+       "fr": "Calulu, ragoût angolais de poisson et crevettes, avec funje ou pirão",
+       "de": "Calulu, angolanischer Eintopf mit Fisch und Garnelen, dazu Funje oder Pirão"
+      },
+      {
+       "pt": "Caril de camarão com funje, pirão ou arroz branco",
+       "en": "Shrimp curry with coconut milk, served with funje, pirão or white rice",
+       "fr": "Curry de crevettes au lait de coco, avec funje, pirão ou riz blanc",
+       "de": "Garnelencurry mit Kokosmilch, dazu Funje, Pirão oder weißer Reis"
+      },
+      {
+       "pt": "Arroz de caril e camarão à Angolana",
+       "en": "Angolan-style curry rice with shrimp",
+       "fr": "Riz au curry et aux crevettes à l'angolaise",
+       "de": "Curryreis mit Garnelen nach angolanischer Art"
+      },
+      {
+       "pt": "Caril de frango (com ou sem osso) com funje, pirão ou arroz",
+       "en": "Angolan chicken curry (on or off the bone) with funje, pirão or rice",
+       "fr": "Curry de poulet à l'angolaise (avec ou sans os), avec funje, pirão ou riz",
+       "de": "Angolanisches Hähnchencurry (mit oder ohne Knochen), dazu Funje, Pirão oder Reis",
+       "id": "caril-frango"
+      },
+      {
+       "pt": "Muamba de galinha",
+       "en": "Chicken stewed with okra, pumpkin and piri-piri, the Angolan way",
+       "fr": "Poulet mijoté au gombo, à la courge et au piri-piri, à l'angolaise",
+       "de": "Hähnchen, mit Okra, Kürbis und Piri-Piri geschmort, nach angolanischer Art",
+       "id": "muamba"
+      },
+      {
+       "pt": "Caril de borrego com grão e cogumelos",
+       "en": "Lamb curry with chickpeas and mushrooms",
+       "fr": "Curry d'agneau aux pois chiches et aux champignons",
+       "de": "Lammcurry mit Kichererbsen und Pilzen"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "couvert": {
+  "pt": "Couvert sobre a mesa, apenas cobrado se consumido: cesto de pão, azeite biológico em creme de vinagre balsâmico e azeitonas temperadas com azeite e orégãos.",
+  "en": "Couvert on the table, only charged if consumed: bread basket, organic olive oil in balsamic vinegar cream, and olives seasoned with olive oil and oregano.",
+  "fr": "Couvert sur la table, facturé uniquement s'il est consommé : panier de pain, huile d'olive bio à la crème de vinaigre balsamique et olives assaisonnées à l'huile d'olive et à l'origan.",
+  "de": "Couvert auf dem Tisch, wird nur bei Verzehr berechnet: Brotkorb, Bio-Olivenöl mit Balsamico-Creme und Oliven mit Olivenöl und Oregano."
+ },
+ "vinhos": {
+  "_como_editar": "periodo: 'semana' ou 'mes'. destaque.pratos: ids dos pratos da semana. destaque.branco e destaque.tinto: vinhos em destaque. harmonia: vinho sugerido para cada prato. garrafeira: carta de vinhos do Sr. Carlos (cat: branco, rose, tinto, espumante, porto, meia; grupo: verdes, douro, alentejo, outras; det: detalhe). Sem preços.",
+  "periodo": "mes",
+  "destaque": {
+   "pratos": [
+    "porco-castanhas",
+    "favas",
+    "cogumelos"
+   ],
+   "branco": {
+    "nome": "Alvarinho",
+    "regiao": "Vinhos Verdes",
+    "nota": {
+     "pt": "Fresco e aromático. Vai muito bem com o caril e com o peixe.",
+     "en": "Fresh and aromatic. Lovely with the curry and with fish.",
+     "fr": "Frais et aromatique. Parfait avec le curry et le poisson.",
+     "de": "Frisch und aromatisch. Passt wunderbar zum Curry und zu Fisch."
+    }
+   },
+   "tinto": {
+    "nome": "Papa-Figos",
+    "regiao": "Douro, Casa Ferreirinha",
+    "nota": {
+     "pt": "Um tinto do Douro para a carne de porco e o bacalhau.",
+     "en": "A Douro red for the pork and the salt cod.",
+     "fr": "Un rouge du Douro pour le porc et la morue.",
+     "de": "Ein Rotwein aus dem Douro zum Schweinefleisch und zum Bacalhau."
+    }
+   }
+  },
+  "harmonia": [
+   {
+    "prato": "muamba",
+    "vinho": {
+     "pt": "Um branco do Alentejo ou um rosé",
+     "en": "An Alentejo white or a rosé",
+     "fr": "Un blanc de l'Alentejo ou un rosé",
+     "de": "Ein Weißwein aus dem Alentejo oder ein Rosé"
+    }
+   },
+   {
+    "prato": "porco-alentejana",
+    "vinho": {
+     "pt": "Um tinto do Alentejo",
+     "en": "An Alentejo red",
+     "fr": "Un rouge de l'Alentejo",
+     "de": "Ein Rotwein aus dem Alentejo"
+    }
+   },
+   {
+    "prato": "caril-frango",
+    "vinho": {
+     "pt": "Um Alvarinho, dos Vinhos Verdes",
+     "en": "An Alvarinho from the Vinho Verde region",
+     "fr": "Un Alvarinho de la région des Vinhos Verdes",
+     "de": "Ein Alvarinho aus der Vinho-Verde-Region"
+    }
+   },
+   {
+    "prato": "polvo",
+    "vinho": {
+     "pt": "Um branco do Douro",
+     "en": "A Douro white",
+     "fr": "Un blanc du Douro",
+     "de": "Ein Weißwein aus dem Douro"
+    }
+   },
+   {
+    "prato": "bacalhau-braga",
+    "vinho": {
+     "pt": "Um tinto do Douro",
+     "en": "A Douro red",
+     "fr": "Un rouge du Douro",
+     "de": "Ein Rotwein aus dem Douro"
+    }
+   }
+  ],
+  "garrafeira": [
+   {
+    "cat": "branco",
+    "nome": "Casa de Santa Eulália, Plainas",
+    "grupo": "verdes"
+   },
+   {
+    "cat": "branco",
+    "nome": "Quinta da Aveleda",
+    "grupo": "verdes",
+    "det": "Loureiro e Alvarinho"
+   },
+   {
+    "cat": "branco",
+    "nome": "Muralhas",
+    "grupo": "verdes"
+   },
+   {
+    "cat": "branco",
+    "nome": "Alvarinho",
+    "grupo": "verdes"
+   },
+   {
+    "cat": "branco",
+    "nome": "Quinta de Santa Eulália Sauvignon Blanc",
+    "grupo": "verdes"
+   },
+   {
+    "cat": "branco",
+    "nome": "Muros de Vinha, Quinta do Portal",
+    "grupo": "douro"
+   },
+   {
+    "cat": "branco",
+    "nome": "Côtto Sommelier Edition",
+    "grupo": "douro"
+   },
+   {
+    "cat": "branco",
+    "nome": "Burmester",
+    "grupo": "douro"
+   },
+   {
+    "cat": "branco",
+    "nome": "Piano Moscatel Galego 2024",
+    "grupo": "douro",
+    "det": {
+     "pt": "enólogo Carlos Alonso",
+     "en": "winemaker Carlos Alonso",
+     "fr": "œnologue Carlos Alonso",
+     "de": "Önologe Carlos Alonso"
+    }
+   },
+   {
+    "cat": "branco",
+    "nome": "Symington, Bom Malandro",
+    "grupo": "douro"
+   },
+   {
+    "cat": "branco",
+    "nome": "Quinta de São Luiz",
+    "grupo": "douro",
+    "det": "Kopke"
+   },
+   {
+    "cat": "branco",
+    "nome": "Bulas, Quinta da Costa de Baixo, Sabrosa",
+    "grupo": "douro"
+   },
+   {
+    "cat": "branco",
+    "nome": "Quinta de Sobreiró de Cima",
+    "grupo": "douro",
+    "det": "Reserva"
+   },
+   {
+    "cat": "branco",
+    "nome": "Quinta de Sobreiró Castro Sarmento",
+    "grupo": "douro",
+    "det": {
+     "pt": "Blanc de Noirs, branco de uvas tintas, Tinta Roriz",
+     "en": "Blanc de Noirs, white from red grapes, Tinta Roriz",
+     "fr": "Blanc de Noirs, blanc de raisins rouges, Tinta Roriz",
+     "de": "Blanc de Noirs, Weißwein aus roten Trauben, Tinta Roriz"
+    }
+   },
+   {
+    "cat": "branco",
+    "nome": "Papa-Figos",
+    "grupo": "douro"
+   },
+   {
+    "cat": "branco",
+    "nome": "Quinta do Vallado",
+    "grupo": "douro"
+   },
+   {
+    "cat": "branco",
+    "nome": "Quinta dos Aciprestes",
+    "grupo": "douro"
+   },
+   {
+    "cat": "branco",
+    "nome": "Duas Quintas",
+    "grupo": "douro"
+   },
+   {
+    "cat": "branco",
+    "nome": "Tiago Cabaço Premium",
+    "grupo": "alentejo"
+   },
+   {
+    "cat": "branco",
+    "nome": "EA Eugénio de Almeida",
+    "grupo": "alentejo"
+   },
+   {
+    "cat": "branco",
+    "nome": "D. Martinho",
+    "grupo": "alentejo",
+    "det": "Quinta do Carmo"
+   },
+   {
+    "cat": "branco",
+    "nome": "Quinta do Carmo",
+    "grupo": "alentejo"
+   },
+   {
+    "cat": "branco",
+    "nome": "Pêra-Manca",
+    "grupo": "alentejo"
+   },
+   {
+    "cat": "branco",
+    "nome": "BSE, José Maria da Fonseca",
+    "grupo": "outras",
+    "det": "Setúbal"
+   },
+   {
+    "cat": "branco",
+    "nome": "João Pires",
+    "grupo": "outras",
+    "det": "Setúbal"
+   },
+   {
+    "cat": "branco",
+    "nome": "Pinhal da Torre, Alqueve Tradicional",
+    "grupo": "outras"
+   },
+   {
+    "cat": "branco",
+    "nome": "Encruzado",
+    "grupo": "outras"
+   },
+   {
+    "cat": "branco",
+    "nome": "Luís Pato Colheita Selecionada, Vinhas Velhas",
+    "grupo": "outras"
+   },
+   {
+    "cat": "branco",
+    "nome": "Bucellas Arinto",
+    "grupo": "outras",
+    "det": "Caves Velhas"
+   },
+   {
+    "cat": "branco",
+    "nome": "Dona Sancha",
+    "grupo": "outras",
+    "det": {
+     "pt": "Dão, sub-região de Silgueiros, branco ou tinto",
+     "en": "Dão, Silgueiros sub-region, white or red",
+     "fr": "Dão, sous-région de Silgueiros, blanc ou rouge",
+     "de": "Dão, Unterregion Silgueiros, weiß oder rot"
+    }
+   },
+   {
+    "cat": "branco",
+    "nome": "Quinta da Bacalhôa Chardonnay",
+    "grupo": "outras"
+   },
+   {
+    "cat": "rose",
+    "nome": "Mateus"
+   },
+   {
+    "cat": "rose",
+    "nome": "Muralhas"
+   },
+   {
+    "cat": "rose",
+    "nome": "Quinta do Carmo"
+   },
+   {
+    "cat": "tinto",
+    "nome": "Muros de Vinha, Quinta do Portal",
+    "grupo": "douro"
+   },
+   {
+    "cat": "tinto",
+    "nome": "Vila Real Reserva",
+    "grupo": "douro"
+   },
+   {
+    "cat": "tinto",
+    "nome": "Burmester",
+    "grupo": "douro"
+   },
+   {
+    "cat": "tinto",
+    "nome": "Symington, Bom Malandro",
+    "grupo": "douro"
+   },
+   {
+    "cat": "tinto",
+    "nome": "Bulas, Quinta da Costa de Baixo, Sabrosa",
+    "grupo": "douro"
+   },
+   {
+    "cat": "tinto",
+    "nome": "Quinta de São Luiz",
+    "grupo": "douro",
+    "det": "Kopke"
+   },
+   {
+    "cat": "tinto",
+    "nome": "Côtto Sommelier Edition",
+    "grupo": "douro"
+   },
+   {
+    "cat": "tinto",
+    "nome": "Quinta do Cardo Superior 2021",
+    "grupo": "douro"
+   },
+   {
+    "cat": "tinto",
+    "nome": "Quinta dos Quatro Ventos Superior",
+    "grupo": "douro"
+   },
+   {
+    "cat": "tinto",
+    "nome": "Quinta Sobreiró",
+    "grupo": "douro"
+   },
+   {
+    "cat": "tinto",
+    "nome": "Papa-Figos",
+    "grupo": "douro",
+    "det": "Casa Ferreirinha"
+   },
+   {
+    "cat": "tinto",
+    "nome": "Côtto Colheita 2024",
+    "grupo": "douro"
+   },
+   {
+    "cat": "tinto",
+    "nome": "Quinta do Vallado",
+    "grupo": "douro"
+   },
+   {
+    "cat": "tinto",
+    "nome": "Vilela Seca Reserva 2021",
+    "grupo": "douro",
+    "det": "Tinta Roriz, Touriga Nacional e Touriga Franca"
+   },
+   {
+    "cat": "tinto",
+    "nome": "Quinta dos Aciprestes",
+    "grupo": "douro"
+   },
+   {
+    "cat": "tinto",
+    "nome": "Cabeça de Burro",
+    "grupo": "douro"
+   },
+   {
+    "cat": "tinto",
+    "nome": "Maria Mansa, Quinta do Noval",
+    "grupo": "douro"
+   },
+   {
+    "cat": "tinto",
+    "nome": "Vilela Seca Vinhas Velhas",
+    "grupo": "douro",
+    "det": {
+     "pt": "várias castas ancestrais de Trás-os-Montes",
+     "en": "several ancestral grape varieties from Trás-os-Montes",
+     "fr": "plusieurs cépages ancestraux de Trás-os-Montes",
+     "de": "mehrere alte Rebsorten aus Trás-os-Montes"
+    }
+   },
+   {
+    "cat": "tinto",
+    "nome": "Vinha Grande",
+    "grupo": "douro",
+    "det": "Casa Ferreirinha"
+   },
+   {
+    "cat": "tinto",
+    "nome": "Quinta de Valpradinhos",
+    "grupo": "douro"
+   },
+   {
+    "cat": "tinto",
+    "nome": "Duas Quintas",
+    "grupo": "douro"
+   },
+   {
+    "cat": "tinto",
+    "nome": "Tiago Cabaço .com Premium",
+    "grupo": "alentejo",
+    "det": "Estremoz"
+   },
+   {
+    "cat": "tinto",
+    "nome": "Sossego",
+    "grupo": "alentejo",
+    "det": "Herdade do Peso"
+   },
+   {
+    "cat": "tinto",
+    "nome": "D. Martinho",
+    "grupo": "alentejo",
+    "det": "Quinta do Carmo"
+   },
+   {
+    "cat": "tinto",
+    "nome": "Adega Marel DOC",
+    "grupo": "alentejo"
+   },
+   {
+    "cat": "tinto",
+    "nome": "Alabastro Reserva",
+    "grupo": "alentejo"
+   },
+   {
+    "cat": "tinto",
+    "nome": "Coalheiros Colheita 2023",
+    "grupo": "alentejo"
+   },
+   {
+    "cat": "tinto",
+    "nome": "Trinca Bolotas",
+    "grupo": "alentejo",
+    "det": "Herdade do Peso"
+   },
+   {
+    "cat": "tinto",
+    "nome": "Esporão",
+    "grupo": "alentejo"
+   },
+   {
+    "cat": "tinto",
+    "nome": "Família Margaça Vinha do Furo e Colheita",
+    "grupo": "alentejo"
+   },
+   {
+    "cat": "tinto",
+    "nome": "Dona Maria 2019",
+    "grupo": "alentejo"
+   },
+   {
+    "cat": "tinto",
+    "nome": "Família Margaça Cabernet Sauvignon",
+    "grupo": "alentejo"
+   },
+   {
+    "cat": "tinto",
+    "nome": "Suavis",
+    "grupo": "alentejo",
+    "det": "Alicante Bouschet ou Syrah"
+   },
+   {
+    "cat": "tinto",
+    "nome": "Quinta do Carmo",
+    "grupo": "alentejo"
+   },
+   {
+    "cat": "tinto",
+    "nome": "Conde d'Ervideira",
+    "grupo": "alentejo"
+   },
+   {
+    "cat": "tinto",
+    "nome": "Monte da Pesseguina",
+    "grupo": "alentejo"
+   },
+   {
+    "cat": "tinto",
+    "nome": "Dez Tostões 2024",
+    "grupo": "alentejo"
+   },
+   {
+    "cat": "tinto",
+    "nome": "Foral de Évora 2018",
+    "grupo": "alentejo"
+   },
+   {
+    "cat": "tinto",
+    "nome": "Cartuxa Colheita 2019",
+    "grupo": "alentejo"
+   },
+   {
+    "cat": "tinto",
+    "nome": "Pêra-Manca 2005",
+    "grupo": "alentejo",
+    "det": {
+     "pt": "sob consulta",
+     "en": "on request",
+     "fr": "sur demande",
+     "de": "auf Anfrage"
+    }
+   },
+   {
+    "cat": "tinto",
+    "nome": "Serras de Azeitão",
+    "grupo": "outras",
+    "det": "Aragonez e Alicante Bouschet"
+   },
+   {
+    "cat": "tinto",
+    "nome": "Pinhal da Torre, Alqueve Tradicional",
+    "grupo": "outras"
+   },
+   {
+    "cat": "tinto",
+    "nome": "Ciconia Reserva 2024",
+    "grupo": "outras",
+    "det": "Alentejo"
+   },
+   {
+    "cat": "tinto",
+    "nome": "Palmeirim d'Inglaterra",
+    "grupo": "outras",
+    "det": "Trás-os-Montes"
+   },
+   {
+    "cat": "tinto",
+    "nome": "Quinta Dom Vicente Reserva 2021",
+    "grupo": "outras"
+   },
+   {
+    "cat": "tinto",
+    "nome": "Periquita Reserva 2020",
+    "grupo": "outras",
+    "det": "Península de Setúbal"
+   },
+   {
+    "cat": "tinto",
+    "nome": "Barrocal",
+    "grupo": "outras",
+    "det": "Vinho Regional do Algarve"
+   },
+   {
+    "cat": "tinto",
+    "nome": "Villa Alvor",
+    "grupo": "outras",
+    "det": "Vinho Regional do Algarve"
+   },
+   {
+    "cat": "tinto",
+    "nome": "Cabeça de Toiro Reserva Edição Especial",
+    "grupo": "outras",
+    "det": "Ribatejo"
+   },
+   {
+    "cat": "tinto",
+    "nome": "Casa de Santar Colheita Selecionada",
+    "grupo": "outras",
+    "det": "Dão"
+   },
+   {
+    "cat": "tinto",
+    "nome": "Vinha da Valentina Reserva Signature 2022",
+    "grupo": "outras",
+    "det": "Casa Ermelinda Freitas, Península de Setúbal"
+   },
+   {
+    "cat": "tinto",
+    "nome": "Quinta Nova de Nossa Senhora do Carmo Reserva Terroir 2023",
+    "grupo": "outras"
+   },
+   {
+    "cat": "tinto",
+    "nome": "Quinta dos Termos Talhão da Serra Reserva 22",
+    "grupo": "outras",
+    "det": "Beira Interior"
+   },
+   {
+    "cat": "tinto",
+    "nome": "Quinta da Barca Touriga Francesa Grande Reserva 2023",
+    "grupo": "outras"
+   },
+   {
+    "cat": "tinto",
+    "nome": "Quinta das Baceladas Bairrada 98",
+    "grupo": "outras"
+   },
+   {
+    "cat": "tinto",
+    "nome": "Quinta do Pinto Touriga Nacional Reserva 2016",
+    "grupo": "outras",
+    "det": {
+     "pt": "zona Oeste",
+     "en": "Oeste area",
+     "fr": "zone Oeste",
+     "de": "Region Oeste"
+    }
+   },
+   {
+    "cat": "espumante",
+    "nome": "Quinta da Pedreira",
+    "det": {
+     "pt": "espumante bruto, Bairrada",
+     "en": "brut sparkling, Bairrada",
+     "fr": "mousseux brut, Bairrada",
+     "de": "Schaumwein brut, Bairrada"
+    }
+   },
+   {
+    "cat": "espumante",
+    "nome": "São Domingos",
+    "det": {
+     "pt": "espumante meio seco ou bruto",
+     "en": "sparkling, medium dry or brut",
+     "fr": "mousseux demi-sec ou brut",
+     "de": "Schaumwein halbtrocken oder brut"
+    }
+   },
+   {
+    "cat": "espumante",
+    "nome": "Raposeira",
+    "det": {
+     "pt": "espumante meio seco ou bruto",
+     "en": "sparkling, medium dry or brut",
+     "fr": "mousseux demi-sec ou brut",
+     "de": "Schaumwein halbtrocken oder brut"
+    }
+   },
+   {
+    "cat": "espumante",
+    "nome": "Janisson & Fils",
+    "det": "Champagne Rosé"
+   },
+   {
+    "cat": "espumante",
+    "nome": "Moët & Chandon Dom Pérignon",
+    "det": "Champagne"
+   },
+   {
+    "cat": "espumante",
+    "nome": {
+     "pt": "Espumante em garrafa de ¼",
+     "en": "Sparkling wine, ¼ bottle",
+     "fr": "Mousseux en quart de bouteille",
+     "de": "Schaumwein, Viertelflasche"
+    },
+    "det": {
+     "pt": "meio seco ou bruto",
+     "en": "medium dry or brut",
+     "fr": "demi-sec ou brut",
+     "de": "halbtrocken oder brut"
+    }
+   },
+   {
+    "cat": "porto",
+    "nome": {
+     "pt": "Vinho do Porto",
+     "en": "Port wine",
+     "fr": "Vin de Porto",
+     "de": "Portwein"
+    },
+    "det": "Ruby, Tawny ou Branco"
+   },
+   {
+    "cat": "porto",
+    "nome": {
+     "pt": "Vinho do Porto 10 anos",
+     "en": "10 year old Port",
+     "fr": "Porto 10 ans",
+     "de": "10 Jahre alter Portwein"
+    }
+   },
+   {
+    "cat": "porto",
+    "nome": {
+     "pt": "Vinho do Porto LBV",
+     "en": "LBV Port",
+     "fr": "Porto LBV",
+     "de": "LBV-Portwein"
+    },
+    "det": "Late Bottled Vintage"
+   },
+   {
+    "cat": "porto",
+    "nome": "Moscatel"
+   },
+   {
+    "cat": "meia",
+    "nome": "Vinho Verde Quinta da Aveleda",
+    "det": "Alvarinho e Loureiro"
+   },
+   {
+    "cat": "meia",
+    "nome": "Vinho Verde Muralhas"
+   },
+   {
+    "cat": "meia",
+    "nome": "Mateus Rosé"
+   },
+   {
+    "cat": "meia",
+    "nome": "Esteva"
+   },
+   {
+    "cat": "meia",
+    "nome": "EA Eugénio de Almeida",
+    "det": {
+     "pt": "Alentejo, tinto e branco",
+     "en": "Alentejo, red and white",
+     "fr": "Alentejo, rouge et blanc",
+     "de": "Alentejo, rot und weiß"
+    }
+   },
+   {
+    "cat": "meia",
+    "nome": "Tiago Cabaço",
+    "det": {
+     "pt": "Alentejo, branco ou tinto",
+     "en": "Alentejo, white or red",
+     "fr": "Alentejo, blanc ou rouge",
+     "de": "Alentejo, weiß oder rot"
+    }
+   },
+   {
+    "cat": "meia",
+    "nome": "Planalto"
+   },
+   {
+    "cat": "meia",
+    "nome": "Assobio",
+    "det": "Douro"
+   },
+   {
+    "cat": "meia",
+    "nome": "Papa-Figos",
+    "det": {
+     "pt": "Douro, tinto",
+     "en": "Douro, red",
+     "fr": "Douro, rouge",
+     "de": "Douro, rot"
+    }
+   },
+   {
+    "cat": "meia",
+    "nome": "Quinta do Vallado",
+    "det": {
+     "pt": "Douro, tinto",
+     "en": "Douro, red",
+     "fr": "Douro, rouge",
+     "de": "Douro, rot"
+    }
+   },
+   {
+    "cat": "meia",
+    "nome": "Tiago Cabaço Vinhas Velhas 2022",
+    "det": {
+     "pt": "branco ou tinto",
+     "en": "white or red",
+     "fr": "blanc ou rouge",
+     "de": "weiß oder rot"
+    }
+   },
+   {
+    "cat": "meia",
+    "nome": "Duas Quintas",
+    "det": {
+     "pt": "Douro, tinto",
+     "en": "Douro, red",
+     "fr": "Douro, rouge",
+     "de": "Douro, rot"
+    }
+   }
+  ],
+  "copo": true,
+  "notas": {
+   "tinto.outras": {
+    "pt": "Destas regiões, alguns vinhos podem ter apenas uma garrafa.",
+    "en": "From these regions, some wines may be down to a single bottle.",
+    "fr": "Pour ces régions, certains vins n'existent parfois qu'en une seule bouteille.",
+    "de": "Aus diesen Regionen gibt es manche Weine nur noch in einer Flasche."
+   },
+   "tinto.douro": {
+    "pt": "Barca Velha 91, Bons Ares 96 e outras preciosidades, sob consulta.",
+    "en": "Barca Velha 91, Bons Ares 96 and other treasures, on request.",
+    "fr": "Barca Velha 91, Bons Ares 96 et d'autres trésors, sur demande.",
+    "de": "Barca Velha 91, Bons Ares 96 und weitere Raritäten auf Anfrage."
+   }
+  }
+ }
+}
