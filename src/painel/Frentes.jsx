@@ -2,15 +2,13 @@ import { useCallback, useEffect, useMemo, useState } from 'react'
 import { supabase } from '../lib/supabase'
 import { usePainel } from './Painel'
 
-// Frentes: o mapa geral do Ecoom. Toda forma de renda numa tela só, por setor,
+// Frentes: o mapa geral do Ecoom. Toda forma de renda numa tela só, por frente (as mesmas do menu),
 // com status, de onde vem o dinheiro, a prova que justifica e o próximo passo.
-const SETORES = [
-  ['conteudo', 'Conteúdo', 'Ganha com anúncio da plataforma ou com a audiência'],
-  ['ofertas', 'Ofertas', 'Produto próprio vendido direto'],
-  ['servicos', 'Serviços', 'Venda para empresas'],
-  ['afiliados', 'Afiliados', 'Comissão sobre produto dos outros'],
-  ['trafego', 'Tráfego', 'Compra visita e ganha na diferença'],
-]
+// As frentes seguem os grupos do menu. Setor novo (Blogs e outros) aparece sozinho quando uma frente é criada nele.
+const NOMES = { sites: 'Sites (WhatsApp)', lowticket: 'Low ticket', canais: 'Canais', jogos: 'Jogos', blogs: 'Blogs', afiliados: 'Afiliados', outras: 'Outras ideias' }
+const BASE = ['sites', 'lowticket', 'canais', 'jogos']
+const nomeSetor = (id) => NOMES[id] || id.charAt(0).toUpperCase() + id.slice(1).replace(/-/g, ' ')
+const slug = (t) => t.trim().toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')
 const STATUS = { rendendo: 'Já deu dinheiro', rodando: 'Rodando', montando: 'Montando', fila: 'Na fila', travada: 'Travada', pausada: 'Pausada', descartada: 'Descartada' }
 const ORDEM = Object.keys(STATUS)
 const FILTROS = [['ativas', 'Ativas', ['rendendo', 'rodando', 'montando']], ['fila', 'Na fila', ['fila']], ['paradas', 'Paradas', ['travada', 'pausada']], ['descartadas', 'Descartadas', ['descartada']]]
@@ -58,9 +56,9 @@ export default function Frentes() {
   }
   async function criar(e) {
     e.preventDefault()
-    const id = nova.nome.trim().toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')
-    if (!id) return
-    const { error } = await supabase.from('frentes').insert({ id, nome: nova.nome.trim(), setor: nova.setor, como_ganha: nova.como_ganha?.trim() || null, proximo: nova.proximo?.trim() || null, status: 'fila' })
+    const id = slug(nova.nome), setor = slug(nova.setor)
+    if (!id || !setor) return
+    const { error } = await supabase.from('frentes').insert({ id, nome: nova.nome.trim(), setor, como_ganha: nova.como_ganha?.trim() || null, proximo: nova.proximo?.trim() || null, status: 'fila' })
     if (error) avisar('Não criou (já existe uma com esse nome?)', 5000); else { setNova(null); carregar() }
   }
   const alternar = (k) => {
@@ -72,6 +70,7 @@ export default function Frentes() {
     return (frentes || []).filter((f) => estados.includes(f.status)).sort((a, b) => ORDEM.indexOf(a.status) - ORDEM.indexOf(b.status) || a.prioridade - b.prioridade)
   }, [frentes, filtro])
   const agora = useMemo(() => (frentes || []).filter((f) => ['rendendo', 'rodando', 'montando', 'travada'].includes(f.status) && f.proximo).slice(0, 5), [frentes])
+  const setores = useMemo(() => [...BASE, ...[...new Set((frentes || []).map((f) => f.setor))].filter((x) => !BASE.includes(x)).sort((a, b) => (a === 'outras') - (b === 'outras') || a.localeCompare(b))], [frentes])
   const conta = (estados) => (frentes || []).filter((f) => estados.includes(f.status)).length
 
   if (!frentes) return <p className="p-vazio">Carregando…</p>
@@ -92,12 +91,12 @@ export default function Frentes() {
         </div>
       )}
 
-      {SETORES.map(([id, nome, desc]) => {
+      {setores.map((id) => {
         const lista = visiveis.filter((f) => f.setor === id)
         if (!lista.length) return null
         return (
           <article key={id} className="jg-card">
-            <header className="fr-setor"><h2>{nome}</h2><span>{desc}</span></header>
+            <header className="fr-setor"><h2>{nomeSetor(id)}</h2><span>{lista.length} {lista.length === 1 ? 'frente' : 'frentes'}{BASE.includes(id) ? '' : ', ainda sem área no menu'}</span></header>
             <ul className="fr-lista">{lista.map((f) => <Linha key={f.id} f={f} salvar={salvar} irPara={irPara} />)}</ul>
           </article>
         )
@@ -107,12 +106,12 @@ export default function Frentes() {
       {nova ? (
         <form className="lt-form" onSubmit={criar}>
           <label className="p-campo">Nome<input value={nova.nome} onChange={(e) => setNova({ ...nova, nome: e.target.value })} required autoFocus /></label>
-          <label className="p-campo">Setor<select value={nova.setor} onChange={(e) => setNova({ ...nova, setor: e.target.value })}>{SETORES.map(([k, n]) => <option key={k} value={k}>{n}</option>)}</select></label>
+          <label className="p-campo">Frente<input list="fr-setores" value={nova.setor} onChange={(e) => setNova({ ...nova, setor: e.target.value })} placeholder="Ex.: blogs" required /><datalist id="fr-setores">{setores.map((k) => <option key={k} value={k}>{nomeSetor(k)}</option>)}</datalist></label>
           <label className="p-campo">Como ganha<input value={nova.como_ganha || ''} onChange={(e) => setNova({ ...nova, como_ganha: e.target.value })} /></label>
           <label className="p-campo">Próximo passo<input value={nova.proximo || ''} onChange={(e) => setNova({ ...nova, proximo: e.target.value })} /></label>
           <div className="lt-form-botoes"><button className="p-btn p-btn--forte">Salvar</button><button type="button" className="p-btn p-btn--fraco" onClick={() => setNova(null)}>Cancelar</button></div>
         </form>
-      ) : <div><button type="button" className="p-btn" onClick={() => setNova({ nome: '', setor: 'conteudo' })}>Nova frente</button></div>}
+      ) : <div><button type="button" className="p-btn" onClick={() => setNova({ nome: '', setor: '' })}>Nova frente</button></div>}
     </section>
   )
 }
