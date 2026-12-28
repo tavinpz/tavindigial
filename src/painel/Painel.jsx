@@ -55,7 +55,7 @@ const JOGOS_ABAS = [['jogos', 'Todos os jogos', Jogos, 'M6 11h4M8 9v4M15 12h.01M
 const FRENTES_ABA = ['frentes', 'Frentes', Frentes, 'M3 3h7v7H3zM14 3h7v7h-7zM14 14h7v7h-7zM3 14h7v7H3z']
 // Low ticket: uma oferta por vez (anúncios, páginas, versões, custos e números do Meta)
 const LT_ABAS = [['lowticket', 'Ofertas', LowTicket, 'M20.6 13.4 13.4 20.6a2 2 0 0 1-2.8 0L2 12V2h10l8.6 8.6a2 2 0 0 1 0 2.8zM7 7h.01']]
-// Menu: Início e Frentes fixos no topo + um grupo por frente (abre, fecha e muda de posição). Frente nova = mais um grupo aqui.
+// Menu: Início e Frentes fixos no topo + um grupo por frente, em ordem fixa (abre e fecha). Frente nova = mais um grupo aqui.
 const TOPO = [...ABAS.filter(([id]) => ['inicio'].includes(id)), FRENTES_ABA]
 function montarMenu(leitura = false) {
   const canais = abasCanais()

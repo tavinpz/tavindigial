@@ -2162,9 +2162,5 @@ a.crm-btn { text-decoration: none; display: inline-flex; align-items: center; }
   .fr-proximo { grid-template-columns: 1fr; gap: 4px; }
 }
 
-/* Menu: setas para subir e descer cada grupo (aparecem ao passar o mouse; no toque ficam sempre visíveis) */
-.m-setas--grupo { display: none; }
-.m-grupo-cab:hover .m-setas--grupo, .m-grupo-cab:focus-within .m-setas--grupo { display: flex; }
-.m-setas--grupo button { width: 20px; height: 22px; }
+/* Menu: título do grupo numa linha só */
 .m-grupo-btn .m-txt { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; min-width: 0; }
-@media (hover: none) { .m-setas--grupo { display: flex; opacity: .6; } }

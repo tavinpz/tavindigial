@@ -4,7 +4,7 @@ import { supabase } from '../lib/supabase'
 import Logo from '../site/Logo'
 import { REDES_CANAL, IconeRede } from './redes'
 
-// Menu lateral organizado por frente de renda: itens fixos no topo e grupos que abrem, fecham e sobem ou descem (setas no título).
+// Menu lateral organizado por frente de renda: itens fixos no topo e grupos que abrem e fecham (clique no título), sempre na mesma ordem.
 // Para uma frente nova, é só mandar mais um grupo em `grupos` (Painel.jsx).
 // Canais: arrastar para mudar a ordem (ou "Organizar" → setas) e buscar quando tiver muitos.
 // "Recolher menu" deixa só os ícones. Ordem, grupos abertos e menu recolhido ficam no banco (painel_prefs).
@@ -191,14 +191,12 @@ function Canais({ itens, aba, ir, recolhido, organizar, views = {} }) {
 export default function MenuLateral({ topo, grupos, aba, ir, aoVivo, recolhido, setRecolhido, sair, views }) {
   // Grupos começam fechados (o grupo da página aberta mostra só ela). O que você abrir fica aberto.
   const [abertos, setAbertos] = useState(() => ler('menu-grupos-v2', {}))
-  const [ordemG, setOrdemG] = useState(() => ler('menu-grupos-ordem', []))
   const [organizar, setOrganizar] = useState(false)
 
   useEffect(() => {
-    supabase.from('painel_prefs').select('chave,valor').in('chave', ['menu-grupos-v2', 'menu-grupos-ordem', 'menu-recolhido']).then(({ data }) => {
+    supabase.from('painel_prefs').select('chave,valor').in('chave', ['menu-grupos-v2', 'menu-recolhido']).then(({ data }) => {
       for (const r of data || []) {
         if (r.chave === 'menu-grupos-v2' && r.valor && typeof r.valor === 'object') setAbertos(r.valor)
-        if (r.chave === 'menu-grupos-ordem' && Array.isArray(r.valor)) setOrdemG(r.valor)
         if (r.chave === 'menu-recolhido') setRecolhido(!!r.valor)
       }
     })
@@ -206,14 +204,6 @@ export default function MenuLateral({ topo, grupos, aba, ir, aoVivo, recolhido, 
 
   const aberto = (g) => abertos[g.id] === true
   const alternar = (g) => { const v = { ...abertos, [g.id]: !aberto(g) }; setAbertos(v); guardar('menu-grupos-v2', v); if (g.canais) setOrganizar(false) }
-  // ordem dos grupos: a sua (setas) vale; grupo novo entra no fim
-  const pos = (id) => { const i = ordemG.indexOf(id); return i < 0 ? 1000 + grupos.findIndex((g) => g.id === id) : i }
-  const ordenados = [...grupos].sort((a, b) => pos(a.id) - pos(b.id))
-  const moverGrupo = (id, d) => {
-    const l = ordenados.map((g) => g.id), i = l.indexOf(id), j = i + d
-    if (j < 0 || j >= l.length) return
-    ;[l[i], l[j]] = [l[j], l[i]]; setOrdemG(l); guardar('menu-grupos-ordem', l)
-  }
   const alternarMenu = () => { const v = !recolhido; setRecolhido(v); guardar('menu-recolhido', v); setOrganizar(false) }
 
   return (
@@ -228,7 +218,7 @@ export default function MenuLateral({ topo, grupos, aba, ir, aoVivo, recolhido, 
       <nav className="m-nav" aria-label="Seções do painel">
         {topo.map(([id, nome, , ico]) => <Item key={id} id={id} nome={nome} ico={ico} aba={aba} ir={ir} recolhido={recolhido} />)}
 
-        {ordenados.map((g, gi) => {
+        {grupos.map((g) => {
           const ab = aberto(g)
           const todos = [...(g.fixos || []), ...g.itens]
           const temAtivo = todos.some(([id]) => id === aba)
@@ -242,12 +232,6 @@ export default function MenuLateral({ topo, grupos, aba, ir, aoVivo, recolhido, 
                 </button>
                 {g.canais && ab && !recolhido && (
                   <button type="button" className={`m-organizar ${organizar ? 'on' : ''}`} onClick={() => setOrganizar(!organizar)}>{organizar ? 'Pronto' : 'Organizar'}</button>
-                )}
-                {!recolhido && ordenados.length > 1 && (
-                  <span className="m-setas m-setas--grupo">
-                    <button type="button" onClick={() => moverGrupo(g.id, -1)} disabled={gi === 0} aria-label={`Subir ${g.nome}`} title="Subir"><Ico d="m6 15 6-6 6 6" t={12} /></button>
-                    <button type="button" onClick={() => moverGrupo(g.id, 1)} disabled={gi === ordenados.length - 1} aria-label={`Descer ${g.nome}`} title="Descer"><Ico d="m6 9 6 6 6-6" t={12} /></button>
-                  </span>
                 )}
               </div>
               {(ab || recolhido)
