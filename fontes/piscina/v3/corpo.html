@@ -1,10 +1,8 @@
 <body>
 <header class="topo">
   <div class="agua" id="agua-topo" aria-hidden="true"><i></i><b></b></div>
+  <div class="bolhas" data-n="16" aria-hidden="true"></div>
   <div class="cont">
-    <nav class="barra" aria-label="Topo">
-      <a class="marca" href="#topo" aria-label="Piscina no Ponto">{{svg:Piscina no Ponto</a>}}Piscina no Ponto</a>
-    </nav>
     <div class="topo-g" id="topo">
       <div class="topo-t">
         <p class="chamada">Piscina verde mesmo com cloro?</p>
@@ -13,6 +11,11 @@
         <a class="cta" id="cta-topo" href="#recebe">Ver o app por dentro</a>
         <a class="teste-l" href="#teste">ou faça o teste grátis da sua piscina</a>
       </div>
+      <div class="palco">
+        <div class="fotos">
+        <figure class="foto antes"><img src="img/topo-a.webp" width="420" height="560" alt="Ilustração: piscina de azulejo com a água verde" fetchpriority="high" style="background:#838974"><figcaption>Antes</figcaption><small>ilustração</small></figure>
+        <figure class="foto depois"><img src="img/topo-d.webp" width="420" height="560" alt="Ilustração: a mesma piscina com a água azul" style="background:#76939a"><figcaption>Depois</figcaption><small>ilustração</small></figure>
+        </div>
       <div class="topo-f">
         <p class="passo-d" id="demo-leg" aria-hidden="true"><b>1</b>Toque em como está a água</p>
         <div class="fone demo" id="demo">
@@ -23,8 +26,10 @@
         </div>
         <div class="bilhete" aria-hidden="true"><small>Cloro para a sua piscina</small><b>320 a 450 g</b><span>calculado para 31.850 litros</span></div>
       </div>
+      </div>
     </div>
   </div>
+  <div class="ondas" aria-hidden="true"><i></i><i></i><i></i></div>
 </header>
 
 <main>
@@ -45,8 +50,8 @@
     <ul class="pares">
       <li>
         <div class="duo">
-          <figure><img src="img/par-verde-a.webp" width="540" height="720" alt="Ilustração: piscina de fibra com a água verde escura"><figcaption>Antes</figcaption><small>ilustração</small></figure>
-          <figure><img src="img/par-verde-d.webp" width="540" height="720" alt="Ilustração: a piscina de fibra com a água limpa"><figcaption>Depois</figcaption><small>ilustração</small></figure>
+          <figure><img src="img/ad-verde-a.webp" width="400" height="533" loading="lazy" decoding="async" style="background:#546558" alt="Ilustração: piscina de fibra com a água verde escura"><figcaption>Antes</figcaption><small>ilustração</small></figure>
+          <figure><img src="img/ad-verde-d.webp" width="400" height="533" loading="lazy" decoding="async" style="background:#6c96a0" alt="Ilustração: a piscina de fibra com a água limpa"><figcaption>Depois</figcaption><small>ilustração</small></figure>
         </div>
         <b>Água verde</b>
         <p>Primeiro a alcalinidade e o pH, depois o cloro de choque e o algicida. Muito verde pode levar de 2 a 3 dias.</p>
@@ -54,8 +59,8 @@
       </li>
       <li>
         <div class="duo">
-          <figure><img src="img/par-turva-a.webp" width="540" height="720" loading="lazy" alt="Ilustração: piscina com a água leitosa"><figcaption>Antes</figcaption><small>ilustração</small></figure>
-          <figure><img src="img/par-turva-d.webp" width="540" height="720" loading="lazy" alt="Ilustração: a piscina com a água azul e o fundo aparecendo"><figcaption>Depois</figcaption><small>ilustração</small></figure>
+          <figure><img src="img/ad-turva-a.webp" width="400" height="533" loading="lazy" decoding="async" style="background:#a4a296" alt="Ilustração: piscina com a água leitosa"><figcaption>Antes</figcaption><small>ilustração</small></figure>
+          <figure><img src="img/ad-turva-d.webp" width="400" height="533" loading="lazy" decoding="async" style="background:#7197a3" alt="Ilustração: a piscina com a água azul e o fundo aparecendo"><figcaption>Depois</figcaption><small>ilustração</small></figure>
         </div>
         <b>Turva ou leitosa</b>
         <p>Clarificante ou sulfato de alumínio para decantar. O filtro tem hora certa para ficar desligado.</p>
@@ -63,8 +68,8 @@
       </li>
       <li>
         <div class="duo">
-          <figure><img src="img/par-amarela-a.webp" width="540" height="720" loading="lazy" alt="Ilustração: piscina com a água verde-amarelada"><figcaption>Antes</figcaption><small>ilustração</small></figure>
-          <figure><img src="img/par-amarela-d.webp" width="540" height="720" loading="lazy" alt="Ilustração: a piscina com a água clara"><figcaption>Depois</figcaption><small>ilustração</small></figure>
+          <figure><img src="img/ad-amarela-a.webp" width="400" height="533" loading="lazy" decoding="async" style="background:#8a846e" alt="Ilustração: piscina com a água verde-amarelada"><figcaption>Antes</figcaption><small>ilustração</small></figure>
+          <figure><img src="img/ad-amarela-d.webp" width="400" height="533" loading="lazy" decoding="async" style="background:#788f8f" alt="Ilustração: a piscina com a água clara"><figcaption>Depois</figcaption><small>ilustração</small></figure>
         </div>
         <b>Amarelada</b>
         <p>Costuma ser metal. Choque de cloro escurece mais e pode manchar: o caminho é decantar.</p>
@@ -72,8 +77,8 @@
       </li>
       <li>
         <div class="duo">
-          <figure><img src="img/par-escura-a.webp" width="540" height="720" loading="lazy" alt="Ilustração: piscina de azulejo com a água verde escura"><figcaption>Antes</figcaption><small>ilustração</small></figure>
-          <figure><img src="img/par-escura-d.webp" width="540" height="720" loading="lazy" alt="Ilustração: a piscina de azulejo com a água azul"><figcaption>Depois</figcaption><small>ilustração</small></figure>
+          <figure><img src="img/ad-escura-a.webp" width="400" height="533" loading="lazy" decoding="async" style="background:#7b786c" alt="Ilustração: piscina de azulejo com a água verde escura"><figcaption>Antes</figcaption><small>ilustração</small></figure>
+          <figure><img src="img/ad-escura-d.webp" width="400" height="533" loading="lazy" decoding="async" style="background:#7d8994" alt="Ilustração: a piscina de azulejo com a água azul"><figcaption>Depois</figcaption><small>ilustração</small></figure>
         </div>
         <b>Verde escura, o fundo sumiu</b>
         <p>A ordem é a mesma, a dose é maior. O app calcula pelo tamanho da sua piscina.</p>
@@ -288,50 +293,50 @@
     <ul class="galeria">
       <li>
         <div class="duo">
-          <figure><img src="img/par-verde-a.webp" width="540" height="720" loading="lazy" alt="Ilustração: piscina de fibra com a água verde"><figcaption>Antes</figcaption><small>ilustração</small></figure>
-          <figure><img src="img/par-verde-d.webp" width="540" height="720" loading="lazy" alt="Ilustração: a piscina de fibra com a água limpa"><figcaption>Depois</figcaption><small>ilustração</small></figure>
+          <figure><img src="img/ad-verde-a.webp" width="400" height="533" loading="lazy" decoding="async" style="background:#546558" alt="Ilustração: piscina de fibra com a água verde"><figcaption>Antes</figcaption><small>ilustração</small></figure>
+          <figure><img src="img/ad-verde-d.webp" width="400" height="533" loading="lazy" decoding="async" style="background:#6c96a0" alt="Ilustração: a piscina de fibra com a água limpa"><figcaption>Depois</figcaption><small>ilustração</small></figure>
         </div>
         <span>Fibra, água verde</span>
       </li>
       <li>
         <div class="duo">
-          <figure><img src="img/par-casa-a.webp" width="540" height="720" loading="lazy" alt="Ilustração: piscina de azulejo com a água verde"><figcaption>Antes</figcaption><small>ilustração</small></figure>
-          <figure><img src="img/par-casa-d.webp" width="540" height="720" loading="lazy" alt="Ilustração: a piscina de azulejo com a água azul"><figcaption>Depois</figcaption><small>ilustração</small></figure>
+          <figure><img src="img/ad-casa-a.webp" width="400" height="533" loading="lazy" decoding="async" style="background:#838974" alt="Ilustração: piscina de azulejo com a água verde"><figcaption>Antes</figcaption><small>ilustração</small></figure>
+          <figure><img src="img/ad-casa-d.webp" width="400" height="533" loading="lazy" decoding="async" style="background:#76939a" alt="Ilustração: a piscina de azulejo com a água azul"><figcaption>Depois</figcaption><small>ilustração</small></figure>
         </div>
         <span>Azulejo, verde depois da chuva</span>
       </li>
       <li>
         <div class="duo">
-          <figure><img src="img/par-turva-a.webp" width="540" height="720" loading="lazy" alt="Ilustração: piscina com a água leitosa"><figcaption>Antes</figcaption><small>ilustração</small></figure>
-          <figure><img src="img/par-turva-d.webp" width="540" height="720" loading="lazy" alt="Ilustração: a piscina com o fundo aparecendo"><figcaption>Depois</figcaption><small>ilustração</small></figure>
+          <figure><img src="img/ad-turva-a.webp" width="400" height="533" loading="lazy" decoding="async" style="background:#a4a296" alt="Ilustração: piscina com a água leitosa"><figcaption>Antes</figcaption><small>ilustração</small></figure>
+          <figure><img src="img/ad-turva-d.webp" width="400" height="533" loading="lazy" decoding="async" style="background:#7197a3" alt="Ilustração: a piscina com o fundo aparecendo"><figcaption>Depois</figcaption><small>ilustração</small></figure>
         </div>
         <span>Água leitosa</span>
       </li>
       <li>
         <div class="duo">
-          <figure><img src="img/par-escura-a.webp" width="540" height="720" loading="lazy" alt="Ilustração: piscina com a água verde escura"><figcaption>Antes</figcaption><small>ilustração</small></figure>
-          <figure><img src="img/par-escura-d.webp" width="540" height="720" loading="lazy" alt="Ilustração: a piscina com a água azul"><figcaption>Depois</figcaption><small>ilustração</small></figure>
+          <figure><img src="img/ad-escura-a.webp" width="400" height="533" loading="lazy" decoding="async" style="background:#7b786c" alt="Ilustração: piscina com a água verde escura"><figcaption>Antes</figcaption><small>ilustração</small></figure>
+          <figure><img src="img/ad-escura-d.webp" width="400" height="533" loading="lazy" decoding="async" style="background:#7d8994" alt="Ilustração: a piscina com a água azul"><figcaption>Depois</figcaption><small>ilustração</small></figure>
         </div>
         <span>Verde escura, sem ver o fundo</span>
       </li>
       <li>
         <div class="duo">
-          <figure><img src="img/par-amarela-a.webp" width="540" height="720" loading="lazy" alt="Ilustração: piscina com a água verde-amarelada"><figcaption>Antes</figcaption><small>ilustração</small></figure>
-          <figure><img src="img/par-amarela-d.webp" width="540" height="720" loading="lazy" alt="Ilustração: a piscina com a água clara"><figcaption>Depois</figcaption><small>ilustração</small></figure>
+          <figure><img src="img/ad-amarela-a.webp" width="400" height="533" loading="lazy" decoding="async" style="background:#8a846e" alt="Ilustração: piscina com a água verde-amarelada"><figcaption>Antes</figcaption><small>ilustração</small></figure>
+          <figure><img src="img/ad-amarela-d.webp" width="400" height="533" loading="lazy" decoding="async" style="background:#788f8f" alt="Ilustração: a piscina com a água clara"><figcaption>Depois</figcaption><small>ilustração</small></figure>
         </div>
         <span>Amarelada</span>
       </li>
       <li>
         <div class="duo">
-          <figure><img src="img/par-clara-a.webp" width="540" height="720" loading="lazy" alt="Ilustração: piscina com a água esverdeada e turva"><figcaption>Antes</figcaption><small>ilustração</small></figure>
-          <figure><img src="img/par-clara-d.webp" width="540" height="720" loading="lazy" alt="Ilustração: a piscina com a água clara"><figcaption>Depois</figcaption><small>ilustração</small></figure>
+          <figure><img src="img/ad-clara-a.webp" width="400" height="533" loading="lazy" decoding="async" style="background:#889f8b" alt="Ilustração: piscina com a água esverdeada e turva"><figcaption>Antes</figcaption><small>ilustração</small></figure>
+          <figure><img src="img/ad-clara-d.webp" width="400" height="533" loading="lazy" decoding="async" style="background:#7eadbc" alt="Ilustração: a piscina com a água clara"><figcaption>Depois</figcaption><small>ilustração</small></figure>
         </div>
         <span>Começando a esverdear</span>
       </li>
       <li>
         <div class="duo">
-          <figure><img src="img/par-gramado-a.webp" width="540" height="720" loading="lazy" alt="Ilustração: piscina com a água verde e folhas"><figcaption>Antes</figcaption><small>ilustração</small></figure>
-          <figure><img src="img/par-gramado-d.webp" width="540" height="720" loading="lazy" alt="Ilustração: a piscina com a água azul"><figcaption>Depois</figcaption><small>ilustração</small></figure>
+          <figure><img src="img/ad-gramado-a.webp" width="400" height="533" loading="lazy" decoding="async" style="background:#819183" alt="Ilustração: piscina com a água verde e folhas"><figcaption>Antes</figcaption><small>ilustração</small></figure>
+          <figure><img src="img/ad-gramado-d.webp" width="400" height="533" loading="lazy" decoding="async" style="background:#6b91a3" alt="Ilustração: a piscina com a água azul"><figcaption>Depois</figcaption><small>ilustração</small></figure>
         </div>
         <span>Verde, com folhas</span>
       </li>
@@ -349,6 +354,7 @@
 
 <section class="planos" id="planos">
   <div class="agua parada funda" aria-hidden="true"><i></i></div>
+  <div class="bolhas" data-n="10" aria-hidden="true"></div>
   <div class="cont centro">
     <h2>Quanto custa continuar no chute</h2>
     <p class="sub">Compare com o que a água verde já custa.</p>
@@ -398,16 +404,6 @@
 
 <section class="secao" id="garantia">
   <div class="cont estreito">
-    <div class="franco">
-      <h3>Por que você não vê depoimentos aqui</h3>
-      <p>O Piscina no Ponto saiu em dezembro de 2026. Ainda não temos depoimentos, e não vamos inventar. O que você mesmo pode conferir hoje:</p>
-      <ul>
-        <li>O teste lá em cima, com a conta real da sua piscina.</li>
-        <li>As telas do app, como elas são.</li>
-        <li>A origem das doses: rótulos de fabricantes e orientações do CDC.</li>
-        <li>7 dias para usar e pedir o dinheiro de volta.</li>
-      </ul>
-    </div>
     <div class="garantia forte">
       <div class="selo7" aria-hidden="true"><b>7</b><span>dias</span></div>
       <div>
@@ -509,6 +505,7 @@
 
 <section class="fim">
   <div class="agua parada" aria-hidden="true"><i></i></div>
+  <div class="bolhas" data-n="9" aria-hidden="true"></div>
   <div class="cont">
     <h2>Você tem dois caminhos.</h2>
     <ul class="caminhos">

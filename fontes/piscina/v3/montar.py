@@ -11,6 +11,7 @@ cab = cab.replace('<meta property="og:title" content="Água verde? Saiba o que c
                   '<meta property="og:title" content="Jogou cloro e a água continua verde? Quase nunca é falta de cloro.">')
 cab = cab.replace('<meta property="og:description" content="Toque em como está a água, informe o tamanho da piscina e veja o passo a passo com a dose de cada produto.">',
                   '<meta property="og:description" content="É o pH travando o cloro. O app mostra o que colocar, quanto e em que ordem para a sua piscina. Pagamento único, garantia de 7 dias.">')
+cab += '<link rel="preload" href="img/tela-inicio.webp" as="image" type="image/webp">\n<link rel="preload" href="img/topo-a.webp" as="image" type="image/webp">\n<link rel="preload" href="img/topo-d.webp" as="image" type="image/webp">\n'
 cab += "<script>document.documentElement.className='js'</script>\n"
 
 css = velha[i_style + len('<style>'):velha.find('</style>')]

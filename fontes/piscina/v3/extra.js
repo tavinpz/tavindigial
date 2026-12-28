@@ -70,6 +70,26 @@ if (fx && rec && pls && 'IntersectionObserver' in window){
   new IntersectionObserver(function(es){ var e = es[es.length - 1]; if (e.intersectionRatio >= .2 || e.boundingClientRect.top < 0) poe(2); }, {threshold:[0, .2]}).observe(pls);
 }
 
+/* ---- bolhas na água: criadas aqui para não pesar o HTML ---- */
+if (!reduz){
+  todos('.bolhas').forEach(function(c){
+    var n = +c.getAttribute('data-n') || 10, h = c.offsetHeight + 70, f = d.createDocumentFragment();
+    for (var k = 0; k < n; k++){
+      var b = d.createElement('i');
+      b.style.cssText = '--x:' + (2 + Math.random() * 95).toFixed(1) + '%;--s:' + (6 + Math.random() * 20).toFixed(0) + 'px;--d:' + (8 + Math.random() * 9).toFixed(1) + 's;--a:-' + (Math.random() * 16).toFixed(1) + 's;--dx:' + (Math.random() * 70 - 35).toFixed(0) + 'px;--y:-' + h + 'px';
+      f.appendChild(b);
+    }
+    c.appendChild(f);
+    if ('IntersectionObserver' in window) new IntersectionObserver(function(es){ c.classList.toggle('parada', !es[es.length - 1].isIntersecting); }).observe(c);
+  });
+}
+
+/* ---- blocos entram suaves quando chegam na tela (sem JS, tudo já aparece) ---- */
+if (!reduz && 'IntersectionObserver' in window){
+  var io4 = new IntersectionObserver(function(es){ es.forEach(function(en){ if (en.isIntersecting || en.boundingClientRect.top < 0){ en.target.classList.add('ok'); io4.unobserve(en.target); } }); }, {rootMargin:'0px 0px -4% 0px'});
+  todos('main h2, main .sub, .pares > li, .galeria > li, #recebe .item, .cartoes > .plano, .garantia, .opcoes > li, .caminhos > li, .caixa').forEach(function(el){ el.classList.add('rv'); io4.observe(el); });
+}
+
 /* ---- prazo de verdade: dias até a virada, pela data do aparelho ---- */
 var v = $('virada');
 if (v){

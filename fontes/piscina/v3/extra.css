@@ -452,3 +452,77 @@ h1 .vira{color:var(--sol)}
 .segue .cta{max-width:420px;margin:26px auto 0}
 .fixo b,.fixo small{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .fixo:not([data-tempo="2"]) b{font-size:17px}
+
+/* ===== v6: home sem logotipo, com fotos, bolhas, ondas e mais movimento ===== */
+.topo{border-radius:0}
+.topo .cont{padding-top:calc(30px + env(safe-area-inset-top))}
+.chamada{margin-top:0}
+.palco{position:relative;width:100%;max-width:400px;margin:46px auto 0;height:calc(var(--pw)*1.92 + 46px);--pw:clamp(170px,50vw,204px);--f:calc(100% - var(--pw) + 24px)}
+.palco .topo-f{position:absolute;z-index:2;right:0;top:46px;margin:0;height:auto;--w:var(--pw)}
+.palco .topo-f::before{top:0}
+.fotos{position:absolute;left:0;top:20px;width:var(--f);display:grid;gap:14px}
+.foto{position:relative;margin:0;border-radius:18px;overflow:hidden;box-shadow:0 26px 40px -18px rgba(3,26,48,.78)}
+.foto img{display:block;width:100%;height:auto;aspect-ratio:1/.92;object-fit:cover;object-position:50% 84%}
+.foto figcaption{position:absolute;left:8px;top:8px;padding:5px 10px 6px;border-radius:20px;background:rgba(6,44,71,.82);color:#fff;font:800 12.5px/1 var(--corpo)}
+.foto.depois figcaption{background:var(--piscina)}
+.foto small{position:absolute;left:8px;bottom:7px;padding:3px 7px 4px;border-radius:6px;background:rgba(6,44,71,.55);color:rgba(255,255,255,.92);font:600 10.5px/1 var(--corpo)}
+.foto.antes{rotate:-4deg}
+.foto.depois{margin-left:12px;rotate:3deg}
+.bilhete{left:auto;right:-6px;top:calc(var(--w)*1.12)}
+/* ondas no pé do topo, no lugar da borda arredondada */
+.ondas{position:absolute;z-index:3;left:0;right:0;bottom:-1px;height:44px;overflow:hidden;pointer-events:none}
+.ondas i{position:absolute;left:0;bottom:0;width:calc(100% + var(--p));height:100%;background:url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20720%2054'%20preserveAspectRatio='none'%3E%3Cpath%20fill='%23fff'%20d='M0%2030C120%206%20240%206%20360%2030S600%2054%20720%2030V54H0Z'/%3E%3C/svg%3E") repeat-x 0 100%/var(--p) 100%;animation:onda var(--t) linear infinite;will-change:transform}
+.ondas i:nth-child(1){--p:980px;--t:23s;height:100%;opacity:.3}
+.ondas i:nth-child(2){--p:760px;--t:15s;height:82%;opacity:.55;animation-direction:reverse}
+.ondas i:nth-child(3){--p:600px;--t:10s;height:62%}
+@keyframes onda{to{transform:translate3d(calc(var(--p) * -1),0,0)}}
+/* bolhas subindo na água */
+.bolhas{position:absolute;inset:0;z-index:-1;overflow:hidden;pointer-events:none}
+.bolhas i{position:absolute;left:var(--x);bottom:-34px;width:var(--s);height:var(--s);border-radius:50%;background:radial-gradient(circle at 30% 28%,rgba(255,255,255,.85) 0,rgba(255,255,255,.2) 36%,rgba(255,255,255,.06) 60%,rgba(255,255,255,0) 72%);box-shadow:inset 0 0 0 1px rgba(255,255,255,.34);opacity:0;animation:sobe var(--d) linear var(--a) infinite;will-change:transform}
+.bolhas.parada i{animation-play-state:paused}
+@keyframes sobe{0%{transform:translate3d(0,0,0) scale(.55);opacity:0}9%{opacity:.8}82%{opacity:.5}100%{transform:translate3d(var(--dx),var(--y),0) scale(1);opacity:0}}
+/* entrada do topo e movimento leve */
+@keyframes entra{from{opacity:0;transform:translate3d(0,24px,0)}}
+@keyframes boia{50%{translate:0 -9px}}
+@keyframes brilho{0%{transform:translateX(-130%)}26%,100%{transform:translateX(130%)}}
+.chamada,h1 span,.lide,.topo .cta,.teste-l,.foto,.palco .topo-f{animation:entra .75s cubic-bezier(.2,.8,.2,1) both}
+h1 span{animation-delay:.07s} h1 .vira{animation-delay:.16s} .lide{animation-delay:.24s} .topo .cta{animation-delay:.32s} .teste-l{animation-delay:.4s}
+.palco .topo-f{animation-delay:.3s}
+.foto.antes{animation:entra .8s .42s cubic-bezier(.2,.8,.2,1) both,boia 7s 1.4s ease-in-out infinite}
+.foto.depois{animation:entra .8s .58s cubic-bezier(.2,.8,.2,1) both,boia 8s 2.2s ease-in-out infinite}
+.topo .cta{position:relative;overflow:hidden}
+.topo .cta::after{content:"";position:absolute;inset:0;background:linear-gradient(105deg,rgba(255,255,255,0) 38%,rgba(255,255,255,.6) 50%,rgba(255,255,255,0) 62%);transform:translateX(-130%);animation:brilho 5s 1.8s ease-in-out infinite;pointer-events:none}
+/* faixa clara, sem tarja nem linha */
+.faixa{background:#fff;color:var(--tinta);-webkit-mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent)}
+.faixa ul{padding-top:18px;padding-bottom:4px;font-weight:700}
+.faixa svg{color:var(--piscina)}
+/* cartões sem linha em volta */
+.pares li{box-shadow:0 22px 44px -24px rgba(6,44,71,.42),0 2px 10px -4px rgba(6,44,71,.1)}
+.galeria .duo{box-shadow:none}
+.fixo{-webkit-backdrop-filter:none;backdrop-filter:none;background:#fff}
+/* blocos entram suaves quando chegam na tela */
+.rv{opacity:0;translate:0 20px;transition:opacity .6s ease,translate .6s cubic-bezier(.2,.8,.2,1)}
+.rv.ok{opacity:1;translate:none}
+.pares>.rv:nth-child(2),.galeria>.rv:nth-child(2),.cartoes>.rv:nth-child(2){transition-delay:.08s}
+.pares>.rv:nth-child(3),.galeria>.rv:nth-child(3){transition-delay:.16s}
+.pares>.rv:nth-child(4),.galeria>.rv:nth-child(4){transition-delay:.24s}
+@media (min-width:760px){
+  .topo .cont{padding-top:54px}
+  .topo-g{padding-top:0}
+  .topo-t{padding-bottom:70px}
+  .palco{max-width:none;margin:0;height:calc(var(--pw)*1.9 + 46px);--pw:222px;--f:calc(100% - var(--pw) + 30px)}
+  .foto{border-radius:22px}
+  .fotos{top:62px;gap:20px}
+  .foto.depois{margin-left:18px}
+  .foto figcaption{font-size:13.5px;left:10px;top:10px}
+  .bilhete{left:auto;right:-14px;top:calc(var(--w)*1.3)}
+  .ondas{height:64px}
+}
+@media (min-width:1000px){ .palco{--pw:270px} }
+@media (min-width:1100px){ h1{font-size:64px} .topo-g{grid-template-columns:minmax(0,1fr) minmax(0,1fr)} .palco{--pw:296px;--f:calc(100% - var(--pw) + 44px)} }
+@media (min-width:1280px){ .bilhete{right:-40px} }
+@media (prefers-reduced-motion:reduce){
+  .chamada,h1 span,.lide,.topo .cta,.teste-l,.foto,.palco .topo-f,.ondas i,.topo .cta::after{animation:none}
+  .bolhas{display:none}
+  .rv{opacity:1;translate:none;transition:none}
+}
