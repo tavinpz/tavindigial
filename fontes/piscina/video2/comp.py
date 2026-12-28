@@ -119,9 +119,23 @@ FIM = '''<section class="cena fim" data-c="fim" data-dur="3">
  <p class="sub" style="animation:f3 3s linear both">Toque em como está a água, informe o tamanho e veja a dose.</p>
  <div class="preco" style="animation:f4 3s linear both">App completo: R$ 17,90</div>
  <p class="mini" style="animation:f5 3s linear both">Pagamento único. Garantia de 7 dias.</p>
+ <p class="ia" style="animation:f5 3s linear both">Vídeo com personagens criados por IA.</p>
  <svg class="seta" style="animation:seta 3s linear both" viewBox="0 0 80 80"><path d="M16 22l24 22 24-22M16 44l24 22 24-22" fill="none" stroke="#FFC83A" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/></svg>
  <div class="fone f2" style="animation:f6 3s linear both"><div class="tela"><div class="lay"><img src="telas/a.png"></div></div></div>
 </section>''' % MARCA
+
+
+# ---------- TRILHA DE LEGENDAS do anuncio de 15 s (fundo transparente) ----------
+import json as _j
+L_B1 = [[0.05,1.45,"Três dias|jogando cloro."],[1.88,3.00,"Olha a cor|disso aqui."]]
+L_L1 = [[4.65,5.80,"Para de|jogar cloro."],[6.25,6.95,"Ele tá aí."],[7.25,8.40,"Só não tá|trabalhando."]]
+L_APP = [[8.78,10.75,"Faz o teste grátis|da sua piscina."],[10.95,12.15,"A dose para|os seus litros."]]
+L_L5 = [[12.30,13.55,"Tá no link|aqui embaixo."]]
+TRILHA = ('<section class="cena trilha" data-c="trilha" data-dur="15.4">'
+  '<span class="tagc" data-de="0" data-ate="4.5">Encenação</span>'
+  + "<div class=\"leg\" style=\"top:1090px\" data-leg='%s'></div>" % _j.dumps(L_B1 + L_L1 + L_L5, ensure_ascii=False)
+  + "<div class=\"leg\" style=\"top:196px\" data-leg='%s'></div>" % _j.dumps(L_APP, ensure_ascii=False)
+  + '</section>')
 
 CSS = '''
 @font-face{font-family:"Bric";font-weight:600 800;src:url(../v3/f/bric.woff2) format("woff2")}
@@ -168,15 +182,20 @@ body{font-family:"Fig",sans-serif;color:#fff;-webkit-font-smoothing:antialiased}
 .fim .sub{position:absolute;left:110px;right:110px;top:742px;font:500 44px/1.25 "Fig";color:#CFEBFA}
 .fim .preco{position:absolute;left:50%%;top:890px;margin-left:-360px;width:720px;background:#FFC83A;color:#062C47;font:800 60px "Bric";padding:22px 0 28px;border-radius:999px}
 .fim .mini{position:absolute;left:0;right:0;top:1030px;font:500 38px "Fig";color:#A9D3EA}
-.fim .seta{position:absolute;left:500px;top:1110px;width:80px;height:80px}
+.fim .seta{position:absolute;left:500px;top:1090px;width:80px;height:80px}
 .fim .f2{top:1250px}
+.fim .ia{position:absolute;left:0;right:0;top:1178px;font:500 28px "Fig";color:#8FBAD3}
+.cena.trilha{background:none}
+.tagc{position:absolute;left:54px;top:286px;display:none;padding:10px 22px 12px;border-radius:999px;background:rgba(3,24,44,.55);font:600 30px "Fig";color:#fff}
+.tagc.on{display:block}
 '''.replace('%%','%').replace('%(S).5f','%.5f' % S)
 
 JS = '''
 var q=new URLSearchParams(location.search), C=q.get('c')||'app', LEG=q.get('leg')!=='0';
 var cena=document.querySelector('[data-c="'+C+'"]'); if(cena) cena.classList.add('on');
 document.querySelectorAll('.cena:not(.on)').forEach(function(e){e.remove()});
-var legs=[];
+if(C==='trilha'){document.documentElement.style.background='transparent';document.body.style.background='transparent'}
+var legs=[], tags=[].slice.call(document.querySelectorAll('[data-de]'));
 document.querySelectorAll('.leg').forEach(function(L){
   if(!LEG){L.remove();return}
   JSON.parse(L.dataset.leg).forEach(function(p){
@@ -188,6 +207,7 @@ document.querySelectorAll('.leg').forEach(function(L){
 });
 window.vaiPara=function(t){
   document.getAnimations().forEach(function(a){a.pause();a.currentTime=t*1000});
+  tags.forEach(function(e){e.classList.toggle('on',t>=+e.dataset.de&&t<+e.dataset.ate)});
   legs.forEach(function(g){
     var on=t>=g.t0&&t<g.t1; g.d.classList.toggle('on',on); if(!on) return;
     var k=Math.min(1,(t-g.t0)/.12), e=1-Math.pow(1-k,3); g.d.style.transform='scale('+(.88+.12*e)+')';
@@ -197,6 +217,6 @@ window.vaiPara=function(t){
 };
 vaiPara(0);
 '''
-HTML = '<!doctype html><html lang="pt-BR"><meta charset="utf-8"><title>comp</title><style>' + CSS + ''.join(css_app + css_med + css_ord + css_fim) + '</style><body>' + APP + MED + ORD + FIM + '<script>' + JS + '</script></body></html>'
+HTML = '<!doctype html><html lang="pt-BR"><meta charset="utf-8"><title>comp</title><style>' + CSS + ''.join(css_app + css_med + css_ord + css_fim) + '</style><body>' + APP + MED + ORD + FIM + TRILHA + '<script>' + JS + '</script></body></html>'
 (aqui / 'comp.html').write_text(HTML, encoding='utf-8')
 print('ok', len(HTML))

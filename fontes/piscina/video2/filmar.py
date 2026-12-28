@@ -24,6 +24,15 @@ try:
                 for t in lista[c]:
                     pg.evaluate("vaiPara(%s)" % t)
                     pg.screenshot(path='%s/sai/p-%s-%03d.jpg' % (aqui, c, int(t * 100)), type='jpeg', quality=78)
+        elif sys.argv[1] == 'trilha':
+            dur, fps = float(sys.argv[2]), 30
+            d = aqui + '/sai/q-trilha'; shutil.rmtree(d, ignore_errors=True); os.makedirs(d)
+            pg.goto(U + 'trilha', wait_until='load'); pronto(pg)
+            n = int(round(dur * fps)); t0 = time.time()
+            for i in range(n):
+                pg.evaluate("vaiPara(%f)" % (i / fps))
+                pg.screenshot(path='%s/%04d.png' % (d, i), omit_background=True)
+            print('trilha', n, 'quadros em', round(time.time() - t0), 's')
         else:
             c, dur, fps = sys.argv[2], float(sys.argv[3]), 30
             extra = sys.argv[4] if len(sys.argv) > 4 else ''

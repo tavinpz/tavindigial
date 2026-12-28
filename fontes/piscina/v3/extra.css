@@ -305,7 +305,17 @@ h3{text-wrap:balance}
 .caminhos .sim span{color:var(--tinta-2)}
 .decide{margin:22px auto 0;max-width:30em;font:600 17.5px/1.5 var(--corpo);color:#EAF6FC;text-wrap:balance}
 
+#video{padding-bottom:20px}
+.duo-v{display:grid;gap:22px;justify-items:center;text-align:center}
+.vid{width:min(74vw,290px);border-radius:28px;overflow:hidden;background:#04284A;box-shadow:0 0 0 1px var(--linha),0 30px 50px -28px rgba(6,44,71,.55)}
+.vid video{display:block;width:100%;height:auto;aspect-ratio:9/16}
+.vid-t .sub{margin-left:auto;margin-right:auto}
+.nota-v{margin-top:12px;font-size:13.5px;line-height:1.4;color:var(--tinta-2)}
+
 @media (min-width:760px){
+  .duo-v{grid-template-columns:320px minmax(0,1fr);gap:56px;align-items:center;justify-items:start;text-align:left}
+  .vid{width:320px}
+  .vid-t .sub{margin-left:0}
   .faixa ul{font-size:15.5px}
   .tentou{margin:20px 0 0;padding:0;grid-auto-flow:row;grid-template-columns:repeat(3,minmax(0,1fr));overflow:visible}
   .rotulo{grid-template-columns:1.1fr .9fr;gap:44px;margin-top:60px}
