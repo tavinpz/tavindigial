@@ -72,3 +72,14 @@ if (v){
   if (txt){ v.textContent = txt; v.hidden = false; }
 }
 })();
+
+/* ---- v4: faixa em movimento e trilho das 13 situações ---- */
+(function(){
+  var f = document.querySelector('.faixa ul');
+  if (f && !(window.matchMedia && matchMedia('(prefers-reduced-motion:reduce)').matches)){
+    [].slice.call(f.children).forEach(function(li){ var c = li.cloneNode(true); c.setAttribute('aria-hidden', 'true'); f.appendChild(c); });
+    f.classList.add('dup'); f.parentNode.style.overflow = 'hidden';
+  }
+  var t = document.getElementById('fichas'), b = document.querySelector('.passo-f i');
+  if (t && b){ t.addEventListener('scroll', function(){ var m = t.scrollWidth - t.clientWidth; b.style.setProperty('--p', m > 0 ? (t.scrollLeft / m).toFixed(3) : 0); }, {passive:true}); }
+})();
