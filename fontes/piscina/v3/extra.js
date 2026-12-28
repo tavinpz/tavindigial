@@ -106,3 +106,43 @@ document.querySelectorAll('.par-ver').forEach(function (b) {
     if (t) t.scrollIntoView({ behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' });
   });
 });
+
+/* ---- relatos: prints reais de quem usou o app ----
+   Só entra print verdadeiro, com a autorização de quem mandou.
+   Com a lista vazia o bloco e o atalho do topo ficam escondidos.
+   Modelo de item: {img:'img/relatos/01.webp', w:575, h:1242, nome:'Primeiro nome', ctx:'Piscina de 35 mil litros'} */
+var RELATOS = [];
+(function(){
+  var L = RELATOS, d = document;
+  var sec = d.getElementById('relatos'), ul = d.getElementById('relatos-l');
+  if (!L.length || !sec || !ul) return;
+  var zoom = d.createElement('dialog'), zi = d.createElement('img'), zb = d.createElement('button');
+  zoom.className = 'rel-zoom'; zb.type = 'button'; zb.textContent = 'Fechar'; zi.alt = '';
+  zoom.appendChild(zi); zoom.appendChild(zb); d.body.appendChild(zoom);
+  zoom.addEventListener('click', function(){ if (zoom.open) zoom.close(); });
+  L.forEach(function(r, i){
+    var li = d.createElement('li'), b = d.createElement('button'), im = d.createElement('img');
+    b.type = 'button'; b.className = 'rel-b';
+    b.setAttribute('aria-label', 'Ampliar o print de ' + (r.nome || 'cliente'));
+    im.src = r.img; im.loading = 'lazy'; im.decoding = 'async';
+    if (r.w && r.h){ im.width = r.w; im.height = r.h; }
+    im.alt = 'Print de conversa: relato de ' + (r.nome || 'cliente') + (r.ctx ? ', ' + r.ctx : '');
+    b.appendChild(im); li.appendChild(b);
+    if (r.nome){ var n = d.createElement('b'); n.textContent = r.nome; li.appendChild(n); }
+    if (r.ctx){ var c = d.createElement('span'); c.textContent = r.ctx; li.appendChild(c); }
+    b.addEventListener('click', function(){
+      if (!zoom.showModal){ window.open(r.img, '_blank'); return; }
+      zi.src = r.img; zi.alt = im.alt; zoom.showModal();
+      try{ if (window.fbq) fbq('trackCustom', 'AbriuRelato', {n: i + 1}); }catch(e){}
+    });
+    ul.appendChild(li);
+  });
+  sec.hidden = false;
+  var topo = d.getElementById('rel-topo'), pilha = d.getElementById('rel-pilha'), tt = d.getElementById('rel-topo-t'), nota = d.getElementById('nota-il');
+  if (topo && pilha && tt){
+    L.slice(0, 3).forEach(function(r){ var m = d.createElement('img'); m.src = r.img; m.alt = ''; m.loading = 'lazy'; pilha.appendChild(m); });
+    tt.textContent = L.length === 1 ? '1 relato de quem já usou' : L.length + ' relatos de quem já usou';
+    topo.hidden = false;
+  }
+  if (nota) nota.textContent = 'As fotos acima são ilustrativas, feitas por IA para mostrar cada situação. Os relatos de quem usou o app estão nos prints mais abaixo.';
+})();
