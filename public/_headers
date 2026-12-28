@@ -23,6 +23,10 @@
   Cache-Control: public, max-age=86400
 /piscina/f/*
   Cache-Control: public, max-age=2592000
+# Prévia dos anúncios para o painel: fora de busca
+/piscina/anuncios/*
+  Cache-Control: public, max-age=86400
+  X-Robots-Tag: noindex
 /piscina/app-q7x2/
   Cache-Control: no-cache
 /piscina/app-q7x2/index.html
