@@ -362,3 +362,18 @@ h3{text-wrap:balance}
   .pares{margin-right:0;padding:0;grid-auto-flow:row;grid-template-columns:repeat(4,minmax(0,1fr));overflow:visible}
   .nota-il{margin-top:18px}
 }
+
+/* galeria de antes e depois ilustrativo, antes dos planos, sem botão */
+.galeria-s{background:#031E36;color:#fff;padding:60px 0 54px}
+.galeria-s h2{color:#fff}
+.galeria-s .sub{color:#BFD8E8;max-width:31em}
+.galeria{list-style:none;margin:26px calc(var(--lado) * -1) 0 0;padding:0 var(--lado) 6px 0;display:grid;grid-auto-flow:column;grid-auto-columns:min(74vw,290px);gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
+.galeria::-webkit-scrollbar{display:none}
+.galeria li{scroll-snap-align:start}
+.galeria .duo{border-radius:18px;overflow:hidden;box-shadow:0 0 0 1px rgba(255,255,255,.14)}
+.galeria .duo figure{background:#0B3A5C}
+.galeria span{display:block;padding:11px 2px 0;font:700 15px/1.25 var(--corpo);color:#DCEBF4}
+@media(min-width:760px){
+  .galeria-s{padding:84px 0 76px}
+  .galeria{margin-right:0;padding:0;grid-auto-flow:row;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px 16px;overflow:visible}
+}
