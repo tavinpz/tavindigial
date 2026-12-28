@@ -691,6 +691,38 @@ h3{text-wrap:balance}
   .galeria-t h2{font-size:clamp(28px,2.65vw,34px)}
   .galeria-t .sub{margin-top:12px;font-size:clamp(14px,1.2vw,15.5px);line-height:1.45;max-width:none}
 }
+
+/* relatos: prints reais de quem usou o app. A lista (RELATOS) fica no fim da página; vazia, nada disto aparece */
+.relatos-s{padding:64px 0 58px}
+.relatos-s[hidden]{display:none}
+.relatos{list-style:none;margin:26px calc(var(--lado) * -1) 0 0;padding:3px var(--lado) 10px 1px;display:grid;grid-auto-flow:column;grid-auto-columns:min(72vw,280px);gap:14px;align-items:start;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
+.relatos::-webkit-scrollbar{display:none}
+.relatos li{scroll-snap-align:start}
+.rel-b{display:block;width:100%;padding:0;border:0;border-radius:20px;overflow:hidden;background:var(--raso);box-shadow:0 0 0 1px var(--linha),0 20px 38px -26px rgba(6,44,71,.45);cursor:zoom-in}
+.rel-b img{display:block;width:100%;height:auto}
+.rel-b:focus-visible{outline:3px solid var(--piscina);outline-offset:3px}
+.relatos b{display:block;padding:12px 2px 0;font:800 16.5px/1.2 var(--titulo);letter-spacing:-.01em}
+.relatos span{display:block;padding:3px 2px 0;font-size:14.5px;line-height:1.35;color:var(--tinta-2)}
+.rel-topo{margin-top:20px;display:flex;align-items:center;gap:14px;max-width:26em;padding:12px 16px 12px 12px;border-radius:18px;background:var(--fundo);color:var(--tinta);text-decoration:none}
+.rel-topo[hidden]{display:none}
+.rel-topo:focus-visible{outline:3px solid var(--piscina);outline-offset:2px}
+.rel-pilha{display:flex;flex:none}
+.rel-pilha img{width:42px;height:60px;object-fit:cover;object-position:top;border-radius:9px;box-shadow:0 0 0 2px #fff,0 6px 12px -6px rgba(6,44,71,.5)}
+.rel-pilha img+img{margin-left:-16px}
+.rel-topo b{display:block;font:800 16.5px/1.2 var(--titulo);letter-spacing:-.01em}
+.rel-topo span span{display:block;margin-top:3px;font:700 14.5px/1.2 var(--corpo);color:var(--piscina-2)}
+.rel-zoom{padding:0;border:0;background:transparent;max-width:min(94vw,520px);max-height:96vh;overflow:visible}
+.rel-zoom::backdrop{background:rgba(3,22,40,.88)}
+.rel-zoom img{display:block;width:auto;height:auto;max-width:100%;max-height:82vh;margin:0 auto;border-radius:16px}
+.rel-zoom button{display:block;margin:14px auto 0;min-height:46px;padding:10px 26px;border:0;border-radius:14px;background:#fff;color:var(--tinta);font:800 15.5px/1 var(--corpo);cursor:pointer}
+@media(min-width:760px){
+  .relatos-s{padding:84px 0 62px}
+  .relatos{display:block;margin-right:0;padding:0;overflow:visible;columns:3;column-gap:18px}
+  .relatos li{break-inside:avoid;margin-bottom:24px}
+}
+@media(min-width:1000px){
+  .relatos{columns:4}
+}
 </style>
 </head>
 <body>
@@ -778,7 +810,8 @@ h3{text-wrap:balance}
         <button type="button" class="par-ver" data-agua="verde">Fazer a conta da minha</button>
       </li>
     </ul>
-    <p class="nota-il">Fotos ilustrativas, feitas por IA para mostrar cada situação. Não são de clientes: o app acabou de sair, e os primeiros relatos reais entram aqui.</p>
+    <a class="rel-topo" id="rel-topo" href="#relatos" hidden><span class="rel-pilha" id="rel-pilha" aria-hidden="true"></span><span><b id="rel-topo-t"></b><span>Ver os prints</span></span></a>
+    <p class="nota-il" id="nota-il">Fotos ilustrativas, feitas por IA para mostrar cada situação. Não são de clientes: o app acabou de sair, e os primeiros relatos reais entram aqui.</p>
   </div>
 </section>
 
@@ -1032,6 +1065,14 @@ h3{text-wrap:balance}
         <span>Verde, com folhas</span>
       </li>
     </ul>
+  </div>
+</section>
+
+<section class="secao relatos-s" id="relatos" hidden>
+  <div class="cont">
+    <h2>Quem já colocou a água no ponto</h2>
+    <p class="sub">Prints de quem usou o app, do jeito que chegaram. Toque em um para ampliar.</p>
+    <ul class="relatos" id="relatos-l"></ul>
   </div>
 </section>
 
@@ -1397,6 +1438,46 @@ document.querySelectorAll('.par-ver').forEach(function (b) {
     if (t) t.scrollIntoView({ behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' });
   });
 });
+
+/* ---- relatos: prints reais de quem usou o app ----
+   Só entra print verdadeiro, com a autorização de quem mandou.
+   Com a lista vazia o bloco e o atalho do topo ficam escondidos.
+   Modelo de item: {img:'img/relatos/01.webp', w:575, h:1242, nome:'Primeiro nome', ctx:'Piscina de 35 mil litros'} */
+var RELATOS = [];
+(function(){
+  var L = RELATOS, d = document;
+  var sec = d.getElementById('relatos'), ul = d.getElementById('relatos-l');
+  if (!L.length || !sec || !ul) return;
+  var zoom = d.createElement('dialog'), zi = d.createElement('img'), zb = d.createElement('button');
+  zoom.className = 'rel-zoom'; zb.type = 'button'; zb.textContent = 'Fechar'; zi.alt = '';
+  zoom.appendChild(zi); zoom.appendChild(zb); d.body.appendChild(zoom);
+  zoom.addEventListener('click', function(){ if (zoom.open) zoom.close(); });
+  L.forEach(function(r, i){
+    var li = d.createElement('li'), b = d.createElement('button'), im = d.createElement('img');
+    b.type = 'button'; b.className = 'rel-b';
+    b.setAttribute('aria-label', 'Ampliar o print de ' + (r.nome || 'cliente'));
+    im.src = r.img; im.loading = 'lazy'; im.decoding = 'async';
+    if (r.w && r.h){ im.width = r.w; im.height = r.h; }
+    im.alt = 'Print de conversa: relato de ' + (r.nome || 'cliente') + (r.ctx ? ', ' + r.ctx : '');
+    b.appendChild(im); li.appendChild(b);
+    if (r.nome){ var n = d.createElement('b'); n.textContent = r.nome; li.appendChild(n); }
+    if (r.ctx){ var c = d.createElement('span'); c.textContent = r.ctx; li.appendChild(c); }
+    b.addEventListener('click', function(){
+      if (!zoom.showModal){ window.open(r.img, '_blank'); return; }
+      zi.src = r.img; zi.alt = im.alt; zoom.showModal();
+      try{ if (window.fbq) fbq('trackCustom', 'AbriuRelato', {n: i + 1}); }catch(e){}
+    });
+    ul.appendChild(li);
+  });
+  sec.hidden = false;
+  var topo = d.getElementById('rel-topo'), pilha = d.getElementById('rel-pilha'), tt = d.getElementById('rel-topo-t'), nota = d.getElementById('nota-il');
+  if (topo && pilha && tt){
+    L.slice(0, 3).forEach(function(r){ var m = d.createElement('img'); m.src = r.img; m.alt = ''; m.loading = 'lazy'; pilha.appendChild(m); });
+    tt.textContent = L.length === 1 ? '1 relato de quem já usou' : L.length + ' relatos de quem já usou';
+    topo.hidden = false;
+  }
+  if (nota) nota.textContent = 'As fotos acima são ilustrativas, feitas por IA para mostrar cada situação. Os relatos de quem usou o app estão nos prints mais abaixo.';
+})();
 </script>
 <noscript><img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id=1196264592984187&ev=PageView&noscript=1"></noscript>
 </body>
