@@ -692,37 +692,42 @@ h3{text-wrap:balance}
   .galeria-t .sub{margin-top:12px;font-size:clamp(14px,1.2vw,15.5px);line-height:1.45;max-width:none}
 }
 
-/* relatos: prints reais de quem usou o app. A lista (RELATOS) fica no fim da página; vazia, nada disto aparece */
-.relatos-s{padding:64px 0 58px}
-.relatos-s[hidden]{display:none}
-.relatos{list-style:none;margin:26px calc(var(--lado) * -1) 0 0;padding:3px var(--lado) 10px 1px;display:grid;grid-auto-flow:column;grid-auto-columns:min(72vw,280px);gap:14px;align-items:start;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
-.relatos::-webkit-scrollbar{display:none}
-.relatos li{scroll-snap-align:start}
-.rel-b{display:block;width:100%;padding:0;border:0;border-radius:20px;overflow:hidden;background:var(--raso);box-shadow:0 0 0 1px var(--linha),0 20px 38px -26px rgba(6,44,71,.45);cursor:zoom-in}
-.rel-b img{display:block;width:100%;height:auto}
-.rel-b:focus-visible{outline:3px solid var(--piscina);outline-offset:3px}
-.relatos b{display:block;padding:12px 2px 0;font:800 16.5px/1.2 var(--titulo);letter-spacing:-.01em}
-.relatos span{display:block;padding:3px 2px 0;font-size:14.5px;line-height:1.35;color:var(--tinta-2)}
-.rel-topo{margin-top:20px;display:flex;align-items:center;gap:14px;max-width:26em;padding:12px 16px 12px 12px;border-radius:18px;background:var(--fundo);color:var(--tinta);text-decoration:none}
-.rel-topo[hidden]{display:none}
-.rel-topo:focus-visible{outline:3px solid var(--piscina);outline-offset:2px}
-.rel-pilha{display:flex;flex:none}
-.rel-pilha img{width:42px;height:60px;object-fit:cover;object-position:top;border-radius:9px;box-shadow:0 0 0 2px #fff,0 6px 12px -6px rgba(6,44,71,.5)}
-.rel-pilha img+img{margin-left:-16px}
-.rel-topo b{display:block;font:800 16.5px/1.2 var(--titulo);letter-spacing:-.01em}
-.rel-topo span span{display:block;margin-top:3px;font:700 14.5px/1.2 var(--corpo);color:var(--piscina-2)}
-.rel-zoom{padding:0;border:0;background:transparent;max-width:min(94vw,520px);max-height:96vh;overflow:visible}
-.rel-zoom::backdrop{background:rgba(3,22,40,.88)}
-.rel-zoom img{display:block;width:auto;height:auto;max-width:100%;max-height:82vh;margin:0 auto;border-radius:16px}
-.rel-zoom button{display:block;margin:14px auto 0;min-height:46px;padding:10px 26px;border:0;border-radius:14px;background:#fff;color:var(--tinta);font:800 15.5px/1 var(--corpo);cursor:pointer}
-@media(min-width:760px){
-  .relatos-s{padding:84px 0 62px}
-  .relatos{display:block;margin-right:0;padding:0;overflow:visible;columns:3;column-gap:18px}
-  .relatos li{break-inside:avoid;margin-bottom:24px}
+/* ===== v5: topo refeito (celular primeiro, sem preço) e caminho dos botões ===== */
+.barra{justify-content:center;padding-bottom:0}
+.topo-t{text-align:center}
+.chamada{margin-top:20px;color:#BDE6FB;font:700 16px/1.2 var(--corpo)}
+h1{margin-top:10px;font-size:clamp(35px,11.2vw,46px);line-height:.98}
+h1 span{display:block}
+h1 .vira{color:var(--sol)}
+.lide{margin:16px auto 0;font-size:17.5px;line-height:1.45;max-width:21.5em}
+.lide b{font-weight:700;color:#fff}
+.topo .cta{margin-top:24px;min-height:60px}
+.teste-l{display:inline-block;margin-top:12px;padding:6px 4px;color:#E3F3FB;font:600 15.5px/1.25 var(--corpo);text-decoration:underline;text-decoration-color:rgba(255,255,255,.45);text-underline-offset:4px}
+.topo-f{--w:clamp(216px,66vw,264px);height:calc(var(--w)*1.3);margin-top:76px}
+.topo-f::before{content:"";position:absolute;z-index:-1;left:50%;top:4%;width:calc(var(--w)*2);height:calc(var(--w)*2);margin-left:calc(var(--w)*-1);border-radius:50%;background:radial-gradient(closest-side,rgba(134,222,255,.4),rgba(134,222,255,0))}
+.bilhete{left:calc(var(--w)*-.2);top:calc(var(--w)*.8)}
+@media (min-width:760px){
+  .barra{justify-content:flex-start}
+  .topo-t{text-align:left}
+  .chamada{margin-top:0;font-size:18px}
+  h1{margin-top:14px;font-size:46px}
+  .topo-t{padding-bottom:30px}
+  .lide{margin-left:0;font-size:20px;max-width:25em}
+  .topo .cta{min-height:62px}
+  .teste-l{display:table;margin-top:14px}
+  .topo-f{--w:272px;height:calc(var(--w)*1.86);margin:0 auto}
+  .bilhete{left:calc(var(--w)*-.115);top:calc(var(--w)*1.3)}
 }
-@media(min-width:1000px){
-  .relatos{columns:4}
-}
+@media (min-width:900px){ h1{font-size:56px} }
+@media (min-width:1000px){ .topo-f{--w:310px} }
+@media (min-width:1100px){ h1{font-size:70px} .topo-f{--w:330px} }
+@media (min-width:1280px){ .bilhete{left:auto;right:calc(var(--w)*-.34)} }
+/* caminho dos botões */
+#recebe{scroll-margin-top:-26px}
+#escolha{scroll-margin-top:26px}
+.segue .cta{max-width:420px;margin:26px auto 0}
+.fixo b,.fixo small{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.fixo:not([data-tempo="2"]) b{font-size:17px}
 </style>
 </head>
 <body>
@@ -731,17 +736,14 @@ h3{text-wrap:balance}
   <div class="cont">
     <nav class="barra" aria-label="Topo">
       <a class="marca" href="#topo" aria-label="Piscina no Ponto"><svg viewBox="0 0 100 100" aria-hidden="true"><defs><linearGradient id="mg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2EC0F2"/><stop offset="1" stop-color="#0A6FC2"/></linearGradient></defs><rect width="100" height="100" rx="28" fill="url(#mg)"/><path d="M16 60c9-10 19-10 28 0s19 10 28 0c5-5 8-6 12-5" fill="none" stroke="#fff" stroke-width="10" stroke-linecap="round"/><path d="M16 80c9-10 19-10 28 0s19 10 28 0c5-5 8-6 12-5" fill="none" stroke="#fff" stroke-width="10" stroke-linecap="round" opacity=".5"/><circle cx="70" cy="30" r="12" fill="#FFC83A"/></svg>Piscina no Ponto</a>
-      <a class="ver" href="#planos">Ver preço</a>
     </nav>
     <div class="topo-g" id="topo">
-      <div>
-        <h1>Pare de jogar cloro na água verde.</h1>
-        <p class="lide">O cloro está lá, só não está trabalhando. Veja o que colocar, quanto e em que ordem, com a dose calculada para a sua piscina.</p>
-        <a class="cta" id="cta-topo" href="#teste">Ver a dose da minha piscina, grátis</a>
-        <ul class="selos">
-          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" stroke-width="2.8"/></svg>App completo por R$ 17,90</li>
-          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" stroke-width="2.8"/></svg>Garantia de 7 dias</li>
-        </ul>
+      <div class="topo-t">
+        <p class="chamada">Piscina verde mesmo com cloro?</p>
+        <h1><span>Pare de jogar mais cloro.</span> <span class="vira">Acerte a ordem.</span></h1>
+        <p class="lide"><b>O cloro que você jogou está lá, só não está trabalhando.</b> O app mostra o que colocar, quanto e em que ordem, com a dose calculada para a sua piscina.</p>
+        <a class="cta" id="cta-topo" href="#recebe">Ver o app por dentro</a>
+        <a class="teste-l" href="#teste">ou faça o teste grátis da sua piscina</a>
       </div>
       <div class="topo-f">
         <p class="passo-d" id="demo-leg" aria-hidden="true"><b>1</b>Toque em como está a água</p>
@@ -762,8 +764,8 @@ h3{text-wrap:balance}
   <ul>
     <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" stroke-width="2.8"/></svg>Doses conferidas nos rótulos de 5 fabricantes</li>
     <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" stroke-width="2.8"/></svg>Alvenaria, vinil, fibra e plástico</li>
-    <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" stroke-width="2.8"/></svg>Pagamento único, sem mensalidade</li>
-    <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" stroke-width="2.8"/></svg>Acesso por e-mail assim que o pagamento é aprovado</li>
+    <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" stroke-width="2.8"/></svg>13 situações da água, cada uma com o passo a passo</li>
+    <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" stroke-width="2.8"/></svg>Abre no navegador do celular, sem instalar nada</li>
     <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" stroke-width="2.8"/></svg>7 dias de garantia</li>
   </ul>
 </div>
@@ -810,8 +812,7 @@ h3{text-wrap:balance}
         <button type="button" class="par-ver" data-agua="verde">Fazer a conta da minha</button>
       </li>
     </ul>
-    <a class="rel-topo" id="rel-topo" href="#relatos" hidden><span class="rel-pilha" id="rel-pilha" aria-hidden="true"></span><span><b id="rel-topo-t"></b><span>Ver os prints</span></span></a>
-    <p class="nota-il" id="nota-il">Fotos ilustrativas, feitas por IA para mostrar cada situação. Não são de clientes: o app acabou de sair, e os primeiros relatos reais entram aqui.</p>
+    <p class="nota-il">Fotos ilustrativas, feitas por IA para mostrar cada situação. Não são de clientes: o app acabou de sair, e os primeiros relatos reais entram aqui.</p>
   </div>
 </section>
 
@@ -835,7 +836,7 @@ h3{text-wrap:balance}
         <button type="button" data-a="amarela" aria-pressed="false"><img src="img/agua-amarela.webp" width="480" height="360" loading="lazy" alt=""><b>Amarelada</b></button>
       </div>
       <div class="saida" id="saida" aria-live="polite"></div>
-      <a class="cta" href="#planos">Quero o passo a passo</a>
+      <a class="cta" data-sem-fixo href="#recebe">Ver o passo a passo no app</a>
     </div>
   </div>
 </section>
@@ -989,6 +990,7 @@ h3{text-wrap:balance}
     </article>
 
     <p class="serve centro"><b>Serve para a sua piscina:</b> alvenaria, vinil, fibra e plástico de armação ou inflável. Com filtro de areia, bombinha de cartucho ou sem filtro.</p>
+    <p class="segue centro" data-sem-fixo><a class="cta" href="#planos">Ver quanto custa</a></p>
   </div>
 </section>
 
@@ -1068,14 +1070,6 @@ h3{text-wrap:balance}
   </div>
 </section>
 
-<section class="secao relatos-s" id="relatos" hidden>
-  <div class="cont">
-    <h2>Quem já colocou a água no ponto</h2>
-    <p class="sub">Prints de quem usou o app, do jeito que chegaram. Toque em um para ampliar.</p>
-    <ul class="relatos" id="relatos-l"></ul>
-  </div>
-</section>
-
 <section class="planos" id="planos">
   <div class="agua parada funda" aria-hidden="true"><i></i></div>
   <div class="cont centro">
@@ -1089,7 +1083,7 @@ h3{text-wrap:balance}
     </ul>
     <p class="regua-f">Piscineiro: valores do verão de 2026 publicados pela <a href="https://revistaoeste.com/oestegeral/?p=50755" target="_blank" rel="noopener">Revista Oeste</a>, para piscinas de até 40 m². Algicida: lojas online, dezembro de 2026. Varia por cidade.</p>
     <p class="paga">Se o app evitar uma única visita de piscineiro, ele já se pagou mais de cinco vezes.</p>
-    <h3 class="h3p">Escolha o seu plano</h3>
+    <h3 class="h3p" id="escolha">Escolha o seu plano</h3>
     <div class="cartoes" style="text-align:left">
       <article class="plano">
         <h3>Só o app</h3>
@@ -1144,7 +1138,7 @@ h3{text-wrap:balance}
         <p>Faça o tratamento e veja a água mudar. Se achar que não valeu, por qualquer motivo, peça o reembolso pela Kiwify em até 7 dias e receba 100% de volta. Sem explicar nada.</p>
         <p class="pior">O pior que pode acontecer é você ter usado o app sem pagar.</p>
         <p class="porque">A gente garante porque a conta é de verdade. Você mesmo testou um pedaço dela lá em cima.</p>
-        <a class="cta" href="#planos">Quero testar por 7 dias</a>
+        <a class="cta" href="#escolha">Quero testar por 7 dias</a>
       </div>
     </div>
   </div>
@@ -1183,7 +1177,7 @@ h3{text-wrap:balance}
       <li><b>Jogar mais cloro e torcer.</b><span>Ou ver mais um vídeo que diz o contrário do anterior.</span></li>
       <li><b>Chamar um piscineiro.</b><span>De R$ 100 a R$ 200 por visita.</span></li>
       <li><b>Esvaziar e encher de novo.</b><span>Milhares de litros na conta, e a água volta a ficar verde.</span></li>
-      <li class="sim" data-sem-fixo><b>Abrir o app agora.</b><span>R$ 17,90, uma vez. Em 1 minuto você sabe o que colocar, quanto e em que ordem.</span><a class="cta" href="#planos">Quero o app por R$ 17,90</a></li>
+      <li class="sim" data-sem-fixo><b>Abrir o app agora.</b><span>R$ 17,90, uma vez. Em 1 minuto você sabe o que colocar, quanto e em que ordem.</span><a class="cta" href="#escolha">Quero o app por R$ 17,90</a></li>
     </ul>
     <div class="imagine">
       <h3>Imagine o próximo sábado</h3>
@@ -1212,7 +1206,7 @@ h3{text-wrap:balance}
           <li class="mais3">No plano completo: mais 3 guias para imprimir</li>
         </ul>
         <p class="recap-p"><b>R$ 17,90</b> uma vez só. Sem mensalidade.</p>
-        <a class="cta" href="#planos">Quero o app por R$ 17,90</a>
+        <a class="cta" href="#escolha">Quero o app por R$ 17,90</a>
       </div>
     </div>
   </div>
@@ -1245,7 +1239,7 @@ h3{text-wrap:balance}
       <li class="sim"><b>Seguir a ordem</b><span>Alcalinidade, pH e cloro, com a dose da sua piscina. Sábado que vem, a água pode estar azul.</span></li>
     </ul>
     <p class="decide">A conta está feita. O preço é R$ 17,90. O risco fica com a gente por 7 dias. A decisão é sua.</p>
-    <a class="cta" href="#planos">Quero o app por R$ 17,90</a>
+    <a class="cta" href="#escolha">Quero o app por R$ 17,90</a>
     <ul class="selos" style="justify-content:center">
       <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" stroke-width="2.8"/></svg>Pagamento único</li>
       <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" stroke-width="2.8"/></svg>Garantia de 7 dias</li>
@@ -1267,8 +1261,8 @@ h3{text-wrap:balance}
 </footer>
 
 <div class="fixo" id="fixo">
-  <div><b>R$ 17,90</b><small>pagamento único</small></div>
-  <a class="cta" href="#planos">Quero o app</a>
+  <div><b>Piscina no Ponto</b><small>dose certa, na ordem certa</small></div>
+  <a class="cta" href="#recebe">Ver o app</a>
 </div>
 <div class="cookies" id="cookies" role="region" aria-label="Aviso de cookies">
   <span>Usamos cookies para medir os anúncios. <a href="termos.html#cookies">Saiba mais</a></span>
@@ -1380,17 +1374,18 @@ if (demo && !reduz){
   var imgs = demo.querySelectorAll('img'), toque = demo.querySelector('.toque'), leg = $('demo-leg'), bil = d.querySelector('.bilhete'), pai = demo.parentNode;
   var passos = [
     {t:'Toque em como está a água', x:'27%', y:'35%', ms:2700},
-    {t:'Informe o tamanho', x:'50%', y:'88%', ms:2700},
-    {t:'Siga o passo a passo', ms:4400}
+    {t:'Informe o tamanho', x:'50%', y:'88%', ms:2900, b:['Sua piscina', '31.850 litros', 'pelas medidas que você digitou'], bm:900},
+    {t:'Siga o passo a passo', ms:4400, b:['Cloro para a sua piscina', '320 a 450 g', 'calculado para 31.850 litros'], bm:450}
   ];
-  var i = 0, timer = null, timer2 = null, ativo = true;
+  var i = 0, timer = null, timer2 = null, timer3 = null, ativo = true;
   [].forEach.call(imgs, function(im){ im.loading = 'eager'; });
   pai.classList.add('demo-on');
   var vai = function(){
     var p = passos[i];
     [].forEach.call(imgs, function(im, j){ im.classList.toggle('on', j === i); });
     leg.innerHTML = '<b>' + (i + 1) + '</b>' + p.t;
-    bil.classList.toggle('on', i === 2);
+    clearTimeout(timer3); bil.classList.remove('on');
+    if (p.b) timer3 = setTimeout(function(){ bil.innerHTML = '<small>' + p.b[0] + '</small><b>' + p.b[1] + '</b><span>' + p.b[2] + '</span>'; bil.classList.add('on'); }, p.bm);
     toque.classList.remove('go');
     clearTimeout(timer2);
     if (p.x){ toque.style.setProperty('--x', p.x); toque.style.setProperty('--y', p.y); timer2 = setTimeout(function(){ void toque.offsetWidth; toque.classList.add('go'); }, p.ms - 1050); }
@@ -1398,8 +1393,20 @@ if (demo && !reduz){
   };
   vai();
   if ('IntersectionObserver' in window){
-    new IntersectionObserver(function(es){ var v = es[0].isIntersecting; if (v && !ativo){ ativo = true; vai(); } else if (!v && ativo){ ativo = false; clearTimeout(timer); clearTimeout(timer2); } }).observe(demo);
+    new IntersectionObserver(function(es){ var v = es[0].isIntersecting; if (v && !ativo){ ativo = true; vai(); } else if (!v && ativo){ ativo = false; clearTimeout(timer); clearTimeout(timer2); clearTimeout(timer3); } }).observe(demo);
   }
+}
+
+/* ---- barra fixa em três tempos: conhecer o app, ver o preço, comprar ---- */
+var fx = $('fixo'), rec = $('recebe'), pls = $('planos');
+if (fx && rec && pls && 'IntersectionObserver' in window){
+  var fxB = fx.querySelector('b'), fxS = fx.querySelector('small'), fxA = fx.querySelector('a'), tempo = 0;
+  var TEMPOS = [null,
+    ['Piscina no Ponto', 'dose certa, na ordem certa', 'Ver planos', '#planos'],
+    ['R$ 17,90', 'pagamento único', 'Quero o app', '#escolha']];
+  var poe = function(n){ if (n <= tempo) return; tempo = n; var t = TEMPOS[n]; fxB.textContent = t[0]; fxS.textContent = t[1]; fxA.textContent = t[2]; fxA.setAttribute('href', t[3]); fx.setAttribute('data-tempo', n); };
+  new IntersectionObserver(function(es){ var e = es[es.length - 1]; if (e.isIntersecting || e.boundingClientRect.top < 0) poe(1); }, {rootMargin:'0px 0px -45% 0px'}).observe(rec);
+  new IntersectionObserver(function(es){ var e = es[es.length - 1]; if (e.intersectionRatio >= .2 || e.boundingClientRect.top < 0) poe(2); }, {threshold:[0, .2]}).observe(pls);
 }
 
 /* ---- prazo de verdade: dias até a virada, pela data do aparelho ---- */
@@ -1438,46 +1445,6 @@ document.querySelectorAll('.par-ver').forEach(function (b) {
     if (t) t.scrollIntoView({ behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' });
   });
 });
-
-/* ---- relatos: prints reais de quem usou o app ----
-   Só entra print verdadeiro, com a autorização de quem mandou.
-   Com a lista vazia o bloco e o atalho do topo ficam escondidos.
-   Modelo de item: {img:'img/relatos/01.webp', w:575, h:1242, nome:'Primeiro nome', ctx:'Piscina de 35 mil litros'} */
-var RELATOS = [];
-(function(){
-  var L = RELATOS, d = document;
-  var sec = d.getElementById('relatos'), ul = d.getElementById('relatos-l');
-  if (!L.length || !sec || !ul) return;
-  var zoom = d.createElement('dialog'), zi = d.createElement('img'), zb = d.createElement('button');
-  zoom.className = 'rel-zoom'; zb.type = 'button'; zb.textContent = 'Fechar'; zi.alt = '';
-  zoom.appendChild(zi); zoom.appendChild(zb); d.body.appendChild(zoom);
-  zoom.addEventListener('click', function(){ if (zoom.open) zoom.close(); });
-  L.forEach(function(r, i){
-    var li = d.createElement('li'), b = d.createElement('button'), im = d.createElement('img');
-    b.type = 'button'; b.className = 'rel-b';
-    b.setAttribute('aria-label', 'Ampliar o print de ' + (r.nome || 'cliente'));
-    im.src = r.img; im.loading = 'lazy'; im.decoding = 'async';
-    if (r.w && r.h){ im.width = r.w; im.height = r.h; }
-    im.alt = 'Print de conversa: relato de ' + (r.nome || 'cliente') + (r.ctx ? ', ' + r.ctx : '');
-    b.appendChild(im); li.appendChild(b);
-    if (r.nome){ var n = d.createElement('b'); n.textContent = r.nome; li.appendChild(n); }
-    if (r.ctx){ var c = d.createElement('span'); c.textContent = r.ctx; li.appendChild(c); }
-    b.addEventListener('click', function(){
-      if (!zoom.showModal){ window.open(r.img, '_blank'); return; }
-      zi.src = r.img; zi.alt = im.alt; zoom.showModal();
-      try{ if (window.fbq) fbq('trackCustom', 'AbriuRelato', {n: i + 1}); }catch(e){}
-    });
-    ul.appendChild(li);
-  });
-  sec.hidden = false;
-  var topo = d.getElementById('rel-topo'), pilha = d.getElementById('rel-pilha'), tt = d.getElementById('rel-topo-t'), nota = d.getElementById('nota-il');
-  if (topo && pilha && tt){
-    L.slice(0, 3).forEach(function(r){ var m = d.createElement('img'); m.src = r.img; m.alt = ''; m.loading = 'lazy'; pilha.appendChild(m); });
-    tt.textContent = L.length === 1 ? '1 relato de quem já usou' : L.length + ' relatos de quem já usou';
-    topo.hidden = false;
-  }
-  if (nota) nota.textContent = 'As fotos acima são ilustrativas, feitas por IA para mostrar cada situação. Os relatos de quem usou o app estão nos prints mais abaixo.';
-})();
 </script>
 <noscript><img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id=1196264592984187&ev=PageView&noscript=1"></noscript>
 </body>

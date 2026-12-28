@@ -383,3 +383,40 @@ h3{text-wrap:balance}
   .galeria-t h2{font-size:clamp(28px,2.65vw,34px)}
   .galeria-t .sub{margin-top:12px;font-size:clamp(14px,1.2vw,15.5px);line-height:1.45;max-width:none}
 }
+
+/* ===== v5: topo refeito (celular primeiro, sem preço) e caminho dos botões ===== */
+.barra{justify-content:center;padding-bottom:0}
+.topo-t{text-align:center}
+.chamada{margin-top:20px;color:#BDE6FB;font:700 16px/1.2 var(--corpo)}
+h1{margin-top:10px;font-size:clamp(35px,11.2vw,46px);line-height:.98}
+h1 span{display:block}
+h1 .vira{color:var(--sol)}
+.lide{margin:16px auto 0;font-size:17.5px;line-height:1.45;max-width:21.5em}
+.lide b{font-weight:700;color:#fff}
+.topo .cta{margin-top:24px;min-height:60px}
+.teste-l{display:inline-block;margin-top:12px;padding:6px 4px;color:#E3F3FB;font:600 15.5px/1.25 var(--corpo);text-decoration:underline;text-decoration-color:rgba(255,255,255,.45);text-underline-offset:4px}
+.topo-f{--w:clamp(216px,66vw,264px);height:calc(var(--w)*1.3);margin-top:76px}
+.topo-f::before{content:"";position:absolute;z-index:-1;left:50%;top:4%;width:calc(var(--w)*2);height:calc(var(--w)*2);margin-left:calc(var(--w)*-1);border-radius:50%;background:radial-gradient(closest-side,rgba(134,222,255,.4),rgba(134,222,255,0))}
+.bilhete{left:calc(var(--w)*-.2);top:calc(var(--w)*.8)}
+@media (min-width:760px){
+  .barra{justify-content:flex-start}
+  .topo-t{text-align:left}
+  .chamada{margin-top:0;font-size:18px}
+  h1{margin-top:14px;font-size:46px}
+  .topo-t{padding-bottom:30px}
+  .lide{margin-left:0;font-size:20px;max-width:25em}
+  .topo .cta{min-height:62px}
+  .teste-l{display:table;margin-top:14px}
+  .topo-f{--w:272px;height:calc(var(--w)*1.86);margin:0 auto}
+  .bilhete{left:calc(var(--w)*-.115);top:calc(var(--w)*1.3)}
+}
+@media (min-width:900px){ h1{font-size:56px} }
+@media (min-width:1000px){ .topo-f{--w:310px} }
+@media (min-width:1100px){ h1{font-size:70px} .topo-f{--w:330px} }
+@media (min-width:1280px){ .bilhete{left:auto;right:calc(var(--w)*-.34)} }
+/* caminho dos botões */
+#recebe{scroll-margin-top:-26px}
+#escolha{scroll-margin-top:26px}
+.segue .cta{max-width:420px;margin:26px auto 0}
+.fixo b,.fixo small{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.fixo:not([data-tempo="2"]) b{font-size:17px}

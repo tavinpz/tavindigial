@@ -35,17 +35,18 @@ if (demo && !reduz){
   var imgs = demo.querySelectorAll('img'), toque = demo.querySelector('.toque'), leg = $('demo-leg'), bil = d.querySelector('.bilhete'), pai = demo.parentNode;
   var passos = [
     {t:'Toque em como está a água', x:'27%', y:'35%', ms:2700},
-    {t:'Informe o tamanho', x:'50%', y:'88%', ms:2700},
-    {t:'Siga o passo a passo', ms:4400}
+    {t:'Informe o tamanho', x:'50%', y:'88%', ms:2900, b:['Sua piscina', '31.850 litros', 'pelas medidas que você digitou'], bm:900},
+    {t:'Siga o passo a passo', ms:4400, b:['Cloro para a sua piscina', '320 a 450 g', 'calculado para 31.850 litros'], bm:450}
   ];
-  var i = 0, timer = null, timer2 = null, ativo = true;
+  var i = 0, timer = null, timer2 = null, timer3 = null, ativo = true;
   [].forEach.call(imgs, function(im){ im.loading = 'eager'; });
   pai.classList.add('demo-on');
   var vai = function(){
     var p = passos[i];
     [].forEach.call(imgs, function(im, j){ im.classList.toggle('on', j === i); });
     leg.innerHTML = '<b>' + (i + 1) + '</b>' + p.t;
-    bil.classList.toggle('on', i === 2);
+    clearTimeout(timer3); bil.classList.remove('on');
+    if (p.b) timer3 = setTimeout(function(){ bil.innerHTML = '<small>' + p.b[0] + '</small><b>' + p.b[1] + '</b><span>' + p.b[2] + '</span>'; bil.classList.add('on'); }, p.bm);
     toque.classList.remove('go');
     clearTimeout(timer2);
     if (p.x){ toque.style.setProperty('--x', p.x); toque.style.setProperty('--y', p.y); timer2 = setTimeout(function(){ void toque.offsetWidth; toque.classList.add('go'); }, p.ms - 1050); }
@@ -53,8 +54,20 @@ if (demo && !reduz){
   };
   vai();
   if ('IntersectionObserver' in window){
-    new IntersectionObserver(function(es){ var v = es[0].isIntersecting; if (v && !ativo){ ativo = true; vai(); } else if (!v && ativo){ ativo = false; clearTimeout(timer); clearTimeout(timer2); } }).observe(demo);
+    new IntersectionObserver(function(es){ var v = es[0].isIntersecting; if (v && !ativo){ ativo = true; vai(); } else if (!v && ativo){ ativo = false; clearTimeout(timer); clearTimeout(timer2); clearTimeout(timer3); } }).observe(demo);
   }
+}
+
+/* ---- barra fixa em três tempos: conhecer o app, ver o preço, comprar ---- */
+var fx = $('fixo'), rec = $('recebe'), pls = $('planos');
+if (fx && rec && pls && 'IntersectionObserver' in window){
+  var fxB = fx.querySelector('b'), fxS = fx.querySelector('small'), fxA = fx.querySelector('a'), tempo = 0;
+  var TEMPOS = [null,
+    ['Piscina no Ponto', 'dose certa, na ordem certa', 'Ver planos', '#planos'],
+    ['R$ 17,90', 'pagamento único', 'Quero o app', '#escolha']];
+  var poe = function(n){ if (n <= tempo) return; tempo = n; var t = TEMPOS[n]; fxB.textContent = t[0]; fxS.textContent = t[1]; fxA.textContent = t[2]; fxA.setAttribute('href', t[3]); fx.setAttribute('data-tempo', n); };
+  new IntersectionObserver(function(es){ var e = es[es.length - 1]; if (e.isIntersecting || e.boundingClientRect.top < 0) poe(1); }, {rootMargin:'0px 0px -45% 0px'}).observe(rec);
+  new IntersectionObserver(function(es){ var e = es[es.length - 1]; if (e.intersectionRatio >= .2 || e.boundingClientRect.top < 0) poe(2); }, {threshold:[0, .2]}).observe(pls);
 }
 
 /* ---- prazo de verdade: dias até a virada, pela data do aparelho ---- */
