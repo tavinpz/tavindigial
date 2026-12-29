@@ -82,21 +82,49 @@ Caril de frango (com ou sem osso) com funje, pirão ou arroz | Angolan chicken c
 Muamba de galinha | Chicken stewed with okra, pumpkin and piri-piri, the Angolan way | Poulet mijoté au gombo, à la courge et au piri-piri, à l'angolaise | Hähnchen, mit Okra, Kürbis und Piri-Piri geschmort, nach angolanischer Art | muamba
 Caril de borrego com grão e cogumelos | Lamb curry with chickpeas and mushrooms | Curry d'agneau aux pois chiches et aux champignons | Lammcurry mit Kichererbsen und Pilzen
 """)]),
-# Sobremesas: 1.ª página (Doces) do Word "Sobremesas_Lista_Principal" (29/12/2026), sem preços; traduções dele, com gralhas corrigidas.
-("sobremesas", ("Sobremesas", "Desserts", "Desserts", "Nachspeisen"), [("", """
-Sericaia, simples ou com ameixa de Elvas | Baked milk, lemon, egg and cinnamon pudding, plain or with Elvas plums | Flan au lait, citron, œufs et cannelle, nature ou aux prunes d'Elvas | Gebackene Milchcreme mit Zitrone, Eiern und Zimt, pur oder mit Elvas-Pflaumen
+# Sobremesas: 1.ª e 2.ª páginas do Word "Sobremesas_Lista_Principal" (29/12/2026), sem preços; textos dele, com gralhas corrigidas.
+# "nome :: descrição" = descrição em português por baixo do nome (tirada das traduções dele).
+("sobremesas", ("Sobremesas", "Desserts", "Desserts", "Nachspeisen"), [
+(("Doces", "Sweets", "Douceurs", "Süßes"), """
+Sericaia, simples ou com ameixa de Elvas :: Creme de leite especial, limão, ovos e canela. | Special milk cream, lemon, eggs and cinnamon; plain or with Elvas plums | Crème de lait spéciale, citron, œufs et cannelle ; nature ou aux prunes d'Elvas | Spezielle Milchcreme, Zitrone, Eier und Zimt; pur oder mit Elvas-Pflaumen
 Pera confitada em vinho do Porto | Pear confit in Port wine | Poire confite au porto | In Portwein confierte Birne
-Pudim d'ovos d'Avó | Grandma's egg pudding with Port wine | Pudding aux œufs de grand-mère, au porto | Großmutters Eierpudding mit Portwein
-Toucinho do Céu | "Bacon from heaven": a sweet of almonds, cinnamon and eggs | « Lard du ciel » : douceur aux amandes, à la cannelle et aux œufs | „Himmelsspeck“: Süßspeise aus Mandeln, Zimt und Eiern
-Pudim Abade de Priscos | Traditional pudding made with bacon | Pudding traditionnel à base de lard | Traditioneller Pudding mit Speck
+Pudim d'ovos d'Avó :: Pudim de ovos com vinho do Porto. | Grandma's egg pudding with Port wine | Pudding aux œufs de grand-mère, au porto | Großmutters Eierpudding mit Portwein
+Toucinho do Céu :: Amêndoas, canela e ovos. | "Bacon from heaven": almonds, cinnamon and eggs | « Lard du ciel » : amandes, cannelle et œufs | „Himmelsspeck“: Mandeln, Zimt und Eier
+Pudim Abade de Priscos :: Pudim típico feito com toucinho. | Typical pudding made with bacon | Pudding typique à base de lard | Typischer Pudding mit Speck
 Brownie com calda de frutos vermelhos em vinho do Porto | Brownie with red fruit and Port wine sauce | Brownie, sauce aux fruits rouges et au porto | Brownie mit Soße aus roten Früchten und Portwein
 Petit gâteau com bola de gelado e chantilly | Petit gâteau with a scoop of ice cream and whipped cream | Petit gâteau, boule de glace et chantilly | Petit Gâteau mit einer Kugel Eis und Schlagsahne
 Tarte de amêndoa ou de maçã | Almond or apple tart | Tarte aux amandes ou aux pommes | Mandel- oder Apfelkuchen
 Taça de gelado tiramisù artesanal | Homemade tiramisu ice cream | Glace tiramisu maison | Hausgemachtes Tiramisu-Eis
-Pão de Rala (doce conventual) | Traditional Alentejo convent sweet with almonds, pumpkin preserve (gila) and eggs | Douceur conventuelle de l'Alentejo aux amandes, à la confiture de courge (gila) et aux œufs | Klostersüßspeise aus dem Alentejo mit Mandeln, Kürbiskonfitüre (Gila) und Eiern
-Torta de amêndoa do Algarve | Algarve almond tart with egg custard filling | Tarte aux amandes de l'Algarve, fourrée à la crème aux œufs | Algarve-Mandeltarte mit Eiercremefüllung
-Conventual Alentejano | Alentejo convent dessert with egg yolks, chila preserve, cherries and almonds | Dessert conventuel de l'Alentejo aux jaunes d'œufs, confiture de chila, cerises et amandes | Klosterdessert aus dem Alentejo mit Eigelb, Chila-Konfitüre, Kirschen und Mandeln
-Bolo Fidalgo (doce conventual) | Portuguese convent cake, rich in egg yolks and almonds | Gâteau conventuel portugais, riche en jaunes d'œufs et en amandes | Portugiesischer Klosterkuchen, reich an Eigelb und Mandeln
+Pão de Rala (doce conventual) :: Doce conventual tradicional do Alentejo, com amêndoa, doce de gila e ovos, de massa delicada e recheio rico e doce. | Traditional convent sweet from the Alentejo, made with almonds, pumpkin preserve (gila) and eggs, with a delicate dough and a rich, sweet filling | Douceur conventuelle traditionnelle de l'Alentejo, faite d'amandes, de confiture de courge (gila) et d'œufs, avec une pâte délicate et une garniture riche et sucrée | Traditionelle Klosterspezialität aus dem Alentejo mit Mandeln, Kürbiskonfitüre (Gila) und Eiern, mit zartem Teig und einer reichhaltigen, süßen Füllung
+Torta de amêndoa do Algarve :: Torta de amêndoa com recheio de creme de ovos. Uma combinação suave e equilibrada, para quem procura uma sobremesa tradicional. | Algarve almond tart with egg custard filling. A smooth and balanced combination, ideal for those seeking a traditional dessert | Tarte aux amandes de l'Algarve, fourrée à la crème aux œufs. Une combinaison onctueuse et équilibrée, idéale pour ceux qui recherchent un dessert traditionnel | Algarve-Mandeltarte mit Eiercremefüllung. Eine harmonische und ausgewogene Kombination, ideal für alle, die ein traditionelles Dessert suchen
+Conventual Alentejano :: Uma expressão refinada da tradição doceira do Alentejo, com gemas de ovo, doce de chila, cerejas e amêndoas. | A refined expression of the Alentejo's culinary heritage, crafted with rich egg yolks, delicate chila preserve, cherries and almonds | Une expression raffinée de la tradition culinaire de l'Alentejo, à base de jaunes d'œufs onctueux, de confiture de chila, de cerises et d'amandes | Eine raffinierte Interpretation der kulinarischen Tradition des Alentejo, mit feinem Eigelb, edler Chila-Konfitüre, Kirschen und Mandeln
+Bolo Fidalgo (doce conventual) :: Bolo conventual português, rico em gemas de ovo e amêndoa, de textura macia e sabor intenso. | Portuguese convent cake, rich in egg yolks and almonds, with a soft texture and intense flavour | Gâteau conventuel portugais, riche en jaunes d'œufs et en amandes, à la texture moelleuse et à la saveur intense | Portugiesischer Klosterkuchen, reich an Eigelb und Mandeln, mit weicher Textur und intensivem Geschmack
+"""),
+(("Gelados e crepes", "Ice cream and crêpes", "Glaces et crêpes", "Eis und Crêpes"), """
+Delícia Quente & Frio :: Uma explosão de temperatura e sabores. | An explosion of temperature and flavours | Une explosion de températures et de saveurs | Eine Explosion von Temperaturen und Aromen
+Taça de gelado de dois sabores | Ice cream bowl, two flavours | Coupe de glace à deux saveurs | Eisbecher mit zwei Geschmacksrichtungen
+Taça de gelado de dois sabores, chantilly e topping | Ice cream cup, two flavours, with whipped cream and topping | Coupe de glace à deux saveurs, crème fouettée et nappage | Eisbecher mit zwei Geschmacksrichtungen, Schlagsahne und Topping
+Crepe simples com canela e açúcar | Simple crêpe with cinnamon and sugar | Crêpe simple à la cannelle et au sucre | Einfacher Crêpe mit Zimt und Zucker
+Crepe com banana e chocolate | Crêpe with banana and chocolate | Crêpe à la banane et au chocolat | Crêpe mit Banane und Schokolade
+Crepe com bola de gelado e chantilly | Crêpe with a scoop of ice cream and whipped cream | Crêpe avec une boule de glace et de la crème fouettée | Crêpe mit einer Kugel Eis und Schlagsahne
+Taça especial Banana Split | Special banana split bowl | Coupe spéciale banana split | Spezieller Bananensplit-Becher
+"""),
+(("Frutas", "Fruit", "Fruits", "Obst"), """
+Fruta da época (pergunte o que há) | Seasonal fruit (ask what's available) | Fruits de saison (demandez ce qu'il y a) | Saisonales Obst (fragen Sie nach dem Angebot)
+Morangos com chantilly ou vinho do Porto | Strawberries with whipped cream or Port wine | Fraises à la chantilly ou au porto | Erdbeeren mit Schlagsahne oder Portwein
+"""),
+(("Queijos", "Cheese", "Fromages", "Käse"), """
+Requeijão com doce de abóbora e amêndoa | Requeijão (fresh curd cheese) with pumpkin jam and almonds | Requeijão (fromage frais) à la confiture de potiron et aux amandes | Requeijão (Frischkäse) mit Kürbismarmelade und Mandeln
+Queijo com compota ou marmelada | Cheese with jam or quince paste | Fromage avec confiture ou pâte de coing | Käse mit Konfitüre oder Quittenpaste
+Queijo da Serra :: Especialidade da serra. | Serra cheese, a speciality from the mountains | Fromage de la Serra, spécialité des montagnes | Serra-Käse, Spezialität aus den Bergen
+"""),
+(("Bebidas para após a refeição", "Drinks for after the meal", "Boissons après le repas", "Getränke nach dem Essen"), """
+Aguardente Bagaceira | Grape brandy | Eau-de-vie de marc de raisin | Tresterbrand
+Aguardente de Medronho | Arbutus brandy | Eau-de-vie d'arbouse | Erdbeerbaum-Brand
+Aguardente Velha | Old brandy | Vieille eau-de-vie | Alter Weinbrand
+Vinho do Porto Tawny ou Ruby | Port wine, Tawny or Ruby | Porto Tawny ou Ruby | Portwein, Tawny oder Ruby
+Cappuccino | Cappuccino | Cappuccino | Cappuccino
+Irish Coffee | Irish coffee | Irish coffee | Irish Coffee
 """)]),
 ]
 
@@ -133,6 +161,7 @@ def ementa():
             for ln in bloco.strip().split("\n"):
                 p = [x.strip() for x in ln.split(" | ")]
                 it = {"pt": p[0], "en": p[1], "fr": p[2], "de": p[3]}
+                if " :: " in p[0]: it["pt"], it["d"] = p[0].split(" :: ")
                 if len(p) > 4:
                     extra = p[4].replace("[L]", "").strip()
                     if extra: it["id"] = extra
