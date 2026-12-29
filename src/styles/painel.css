@@ -2298,3 +2298,6 @@ label.lt-caixa textarea { margin-top: 6px; }
 .fl-msg { background: var(--papel); border-radius: 12px; padding: 12px; }
 .fl-msg small { color: var(--cinza); }
 .fl-item summary { cursor: pointer; font-size: 14px; color: var(--cinza); }
+.fl-plat .p-campo { max-width: 220px; }
+.fl-plat .p-campo input { width: 100%; box-sizing: border-box; }
+.fl-plat .p-campo small { font-weight: 400; }

@@ -31,6 +31,12 @@ function Plataforma({ p, salvar }) {
         <label><input type="checkbox" checked={p.conta_ok} onChange={(e) => salvar(p.id, { conta_ok: e.target.checked })} /> Conta logada</label>
         <label><input type="checkbox" checked={p.perfil_ok} onChange={(e) => salvar(p.id, { perfil_ok: e.target.checked })} /> Perfil pronto</label>
       </div>
+      {p.modo === 'auto' && (
+        <label className="p-campo">Enviar sozinho até (R$)
+          <input type="number" min="0" step="10" defaultValue={Number(p.auto_ate || 0)} onBlur={(e) => { const v = Math.max(0, Number(e.target.value) || 0); if (v !== Number(p.auto_ate || 0)) salvar(p.id, { auto_ate: v }) }} />
+          <small>0 desliga: tudo passa por você</small>
+        </label>
+      )}
       <div className="fl-botoes">
         {!p.conta_ok && <a className="p-btn p-btn--mini p-btn--forte" href={p.url_cadastro} target="_blank" rel="noreferrer">Criar conta</a>}
         <a className="p-btn p-btn--mini p-btn--fraco" href={p.url_login} target="_blank" rel="noreferrer">Entrar</a>
@@ -145,7 +151,7 @@ export default function Freela() {
   const soma = (m) => itens.filter((i) => i.status === 'pago' && i.moeda === m).reduce((t, i) => t + Number(i.recebido || 0), 0)
   return (
     <section className="fl">
-      <div className="p-cab"><div><h1>Freela</h1><p className="p-sub">O Claude procura, escreve e faz o trabalho. Nada sai sem a sua aprovação aqui.</p></div></div>
+      <div className="p-cab"><div><h1>Freela</h1><p className="p-sub">O Claude procura, escreve e faz o trabalho. Propostas até o seu limite saem sozinhas. O resto e a entrega final passam por você.</p></div></div>
       <div className="jg-nums">
         <div><b>{n('aprovar')}</b><span>para aprovar</span></div>
         <div><b>{n('aprovada', 'enviada')}</b><span>propostas na rua</span></div>
