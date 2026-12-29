@@ -1,0 +1,274 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sancho Panza no Cais de Gaia (prévia de site)</title>
+<meta name="description" content="Francesinha em forno a lenha, tapas e cozinha portuguesa com vista para o Douro. Cais de Gaia, junto ao teleférico.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0d0908">
+<meta property="og:title" content="Sancho Panza no Cais de Gaia">
+<meta property="og:description" content="Do forno a lenha para a mesa, com o Douro à frente.">
+<meta property="og:image" content="https://tavindigital.online/s/sancho-panza/fotos/og.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Ccircle cx='24' cy='24' r='24' fill='%230d0908'/%3E%3Ctext x='24' y='34' font-size='30' font-weight='800' text-anchor='middle' fill='%23efc400' font-family='Georgia'%3ES%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://lh3.googleusercontent.com">
+<link rel="preload" href="fonts/sansita.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/albert.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:Sansita;src:url(fonts/sansita.woff2) format("woff2");font-weight:800;font-display:swap}
+@font-face{font-family:Albert;src:url(fonts/albert.woff2) format("woff2");font-weight:100 900;font-display:swap}
+:root{--k:#0d0908;--y:#efc400;--creme:#fbf3e0;--barro:#a63f1c;--azul:#1f3f7f;--ink:#23150f;--soft:#6a5548;--line:#e4d5b8;
+--h:Sansita,Georgia,serif;--b:Albert,system-ui,sans-serif;--pad:22px;--sec:84px;--bar:68px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;scroll-padding-top:var(--bar)}
+body{font:400 17px/1.55 var(--b);color:var(--ink);background:var(--creme);-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}a{color:inherit;text-decoration:none}
+button,input,select{font:inherit;color:inherit}button{background:none;border:0;cursor:pointer}
+:focus-visible{outline:3px solid var(--y);outline-offset:3px}
+.w{width:min(1180px,100% - 2*var(--pad));margin-inline:auto}
+section{padding:var(--sec) 0}
+h1,h2,h3{font-family:var(--h);font-weight:800;line-height:1;letter-spacing:-.015em;text-wrap:balance}
+h2{font-size:clamp(42px,6vw,76px)}
+.sub{margin-top:16px;max-width:46ch;color:var(--soft);text-wrap:pretty}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:0 28px;border-radius:12px;font-weight:700;background:var(--y);color:var(--k);transition:background .2s,transform .12s}
+.btn:hover{background:#ffd92e}.btn:active{transform:scale(.98)}
+.btn.v{background:transparent;color:inherit;box-shadow:inset 0 0 0 2px currentColor}.btn.v:hover{background:rgba(255,255,255,.12)}
+
+header{position:sticky;top:0;z-index:20;background:var(--k);color:#fff}
+header .w{display:flex;align-items:center;gap:26px;height:var(--bar)}
+header img{height:46px;width:auto}
+header nav{display:none;gap:26px;margin-left:auto;font-weight:600}
+header nav a:hover{color:var(--y)}
+.ling{margin-left:auto;display:flex}
+.ling button{width:38px;height:44px;font-weight:700;font-size:15px;color:#b9aca2}
+.ling [aria-pressed=true]{color:var(--y)}
+
+/* do lume para a mesa */
+.lume{height:230svh;padding:0;background:var(--k)}
+.palco{position:sticky;top:var(--bar);height:calc(100svh - var(--bar));overflow:hidden}
+.cena{position:absolute;inset:0}
+.cena .im{position:absolute;inset:0 0 38%}
+.cena .im img{width:100%;height:100%;object-fit:cover}
+.cena .tx{position:absolute;left:var(--pad);right:var(--pad);bottom:clamp(22px,4svh,40px)}
+.cena h1,.cena h2{font-size:clamp(50px,14.6vw,68px);line-height:.94}
+.cena p{margin-top:14px;max-width:34ch}
+.fogo{background:var(--k);color:#fff}
+.fogo .im img{object-position:21% 50%}
+.fogo .im::after{content:"";position:absolute;inset:55% 0 -1px;background:linear-gradient(180deg,rgba(13,9,8,0),var(--k))}
+.fogo .acoes{display:flex;gap:10px;margin-top:20px}.fogo .btn{flex:1;padding:0 14px}
+#brasas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.mesa{background:var(--creme);clip-path:circle(var(--r,0px) at var(--cx,38%) var(--cy,44%))}
+.mesa .im img{object-position:73% 60%}
+.mesa h2{color:var(--barro)}
+
+/* vista */
+.vista{padding:0;background:var(--creme)}
+.vista .im{height:74svh;max-height:760px;min-height:430px;overflow:hidden}
+.vista .im img{width:100%;height:100%;object-fit:cover;object-position:88% 60%}
+.vista .tx{padding:44px 0 var(--sec)}
+.vista h2{color:var(--azul)}
+
+/* pratos */
+.pratos{background:var(--k);color:#fff}
+.pratos .sub{color:#cdbfb4}
+.gr{display:grid;gap:34px;margin-top:40px}
+.gr figure{overflow:hidden}
+.gr .f{overflow:hidden;border-radius:14px;aspect-ratio:4/3}
+.gr img{width:100%;height:100%;object-fit:cover;transition:transform .7s cubic-bezier(.2,.7,.2,1)}
+.gr figure:hover img{transform:scale(1.04)}
+.gr figcaption{font:800 29px/1.1 var(--h);margin-top:14px}
+.gr span{display:block;font:400 16.5px/1.45 var(--b);color:#cdbfb4;margin-top:5px;letter-spacing:0}
+
+/* ementa */
+.cols{margin-top:42px;display:grid;gap:42px}
+.cols h3{font-size:31px;color:var(--barro);margin-bottom:10px}
+.cols ul{list-style:none}
+.cols li{padding:11px 0;border-bottom:1px solid var(--line);font-size:18px;font-weight:500}
+.cols li small{display:block;font-size:15px;font-weight:400;color:var(--soft)}
+.nota{margin-top:34px;color:var(--soft);max-width:60ch}
+
+/* sala */
+.sala{padding-top:0}
+.fotos{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:36px}
+.fotos img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:14px}
+.fotos img:first-child{grid-column:1/-1;aspect-ratio:1}
+.voz{margin-top:52px;display:grid;gap:30px}
+blockquote{font:800 27px/1.18 var(--h);color:var(--azul);text-wrap:balance}
+blockquote cite{display:block;margin-top:9px;font:500 16px/1.4 var(--b);color:var(--soft)}
+
+/* reserva */
+.reserva{background:var(--y);color:var(--k)}
+.reserva .sub{color:#3d3000}
+form{display:grid;gap:16px;margin-top:32px}
+label{font-weight:700;font-size:16px}
+input,select{display:block;width:100%;min-width:0;height:56px;margin-top:6px;padding:0 15px;border:2px solid var(--k);border-radius:12px;background:#fff8dc;font-size:17px;font-weight:500;-webkit-appearance:none;appearance:none}
+.reserva :focus-visible{outline-color:var(--k)}
+.dois{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+form .btn{background:var(--k);color:#fff;width:100%;margin-top:6px}form .btn:hover{background:#3a2a22}
+.info{margin-top:46px}
+.info div{padding:16px 0;border-top:2px solid rgba(13,9,8,.18)}
+.info b{display:block;font:800 23px/1.2 var(--h)}
+.info a{text-decoration:underline;text-underline-offset:4px;display:inline-block;padding:5px 0}
+
+.casas{background:var(--barro);color:#fff}
+.casas ul{list-style:none;margin-top:28px}
+.casas a,.casas .aqui{display:flex;justify-content:space-between;align-items:baseline;gap:18px;padding:20px 0;border-top:1px solid rgba(255,255,255,.35)}
+.casas b{font:800 34px/1.05 var(--h)}.casas a:hover b{color:var(--y)}
+.casas span{text-align:right}
+footer{background:var(--k);color:#cdbfb4;padding:44px 0 50px;font-size:16px}
+footer img{height:78px;width:auto;margin-bottom:22px}
+footer .lk{display:flex;flex-wrap:wrap;gap:6px 24px;margin-bottom:22px}
+footer .lk a{color:#fff;padding:8px 0;font-weight:600}footer .lk a:hover{color:var(--y)}
+
+@media(min-width:900px){
+:root{--pad:44px;--sec:120px;--bar:78px}
+header img{height:54px}header nav{display:flex}.ling{margin-left:0}
+.cena .im{inset:0 34% 0 0}
+.cena .tx{left:auto;right:max(var(--pad),calc(50vw - 590px));bottom:auto;top:50%;transform:translateY(-50%);width:min(35%,450px)}
+.cena h1{font-size:clamp(66px,7.4vw,112px)}
+.cena p{font-size:20px;margin-top:22px}
+.fogo .im{inset:0 38% 0 0}.fogo .im img{object-position:14% 50%}
+.fogo .im::after{inset:0 -1px 0 55%;background:linear-gradient(90deg,rgba(13,9,8,0),var(--k) 96%)}
+.fogo .acoes{margin-top:30px}.fogo .btn{flex:none;padding:0 28px}
+.mesa .im{inset:0 0 0 42%}.mesa .im img{object-position:70% 50%}
+.mesa .tx{right:auto;left:max(var(--pad),calc(50vw - 590px));width:min(36%,460px)}
+.mesa h2{font-size:clamp(52px,5.5vw,84px)}
+.vista .im{height:88svh;max-height:920px}.vista .im img{object-position:50% 62%}
+.vista .tx .w{display:grid;grid-template-columns:1.25fr 1fr;gap:60px;align-items:end}
+.vista .tx{padding-top:64px}
+.gr{grid-template-columns:7fr 5fr;gap:52px 28px}
+.gr .f{aspect-ratio:auto;height:430px}
+.gr figure:nth-child(3){order:4}
+.cols{grid-template-columns:repeat(3,1fr);gap:56px 48px}
+.fotos{grid-template-columns:repeat(3,1fr);gap:20px}.fotos img:first-child{grid-column:auto;aspect-ratio:3/4}
+.voz{grid-template-columns:repeat(3,1fr);gap:48px}
+.reserva .w{display:grid;grid-template-columns:1.1fr 1fr;gap:0 90px}
+.info{grid-column:2;grid-row:1/3;margin-top:8px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.lume{height:auto}.palco{position:static;height:auto;overflow:visible}.cena{position:relative;height:calc(100svh - var(--bar))}.mesa{clip-path:none}#brasas{display:none}*{transition:none!important}}
+</style>
+</head>
+<body>
+<header><div class="w">
+<a href="#topo" aria-label="Sancho Panza"><img src="fotos/logo.webp" width="522" height="341" alt="Sancho Panza no Cais de Gaia"></a>
+<nav><a href="#ementa" data-t="n1">Ementa</a><a href="#sala" data-t="n2">A sala</a><a href="#reserva" data-t="n3">Reservar mesa</a></nav>
+<div class="ling" role="group" aria-label="Idioma"><button data-l="pt" aria-label="Português">PT</button><button data-l="en" aria-label="English">EN</button><button data-l="es" aria-label="Español">ES</button><button data-l="fr" aria-label="Français">FR</button></div>
+</div></header>
+
+<main id="topo">
+<section class="lume"><div class="palco">
+<div class="cena fogo">
+<div class="im"><img data-g="gps-cs-s/ALf8eb4ygcz73YqLhGbXKLtOej8QVud7goSUJHP4r6qAtf0BkW0acagKFXY4iw04pc17Ckg6kMhfm7OsPl9zdzNX3d98i66PkN9g0eatsvg2Qdr022vgRC9EMisKruE1RNUtI1ADXUsI=h1300-rw" src="fotos/forno.webp" alt="Duas francesinhas em pratos de barro dentro do forno a lenha, ao lado do lume" fetchpriority="high"><canvas id="brasas" aria-hidden="true"></canvas></div>
+<div class="tx"><h1 data-t="h1">Sai do lume.</h1><p data-t="h1p">Francesinha em forno a lenha, tapas e cozinha portuguesa no Cais de Gaia, junto ao teleférico.</p>
+<div class="acoes"><a class="btn" href="#reserva" data-t="n3">Reservar mesa</a><a class="btn v" href="#ementa" data-t="ver">Ver a ementa</a></div></div>
+</div>
+<div class="cena mesa">
+<div class="im"><img data-g="gps-cs-s/ALf8eb5x6DfpCudyju2LegdbSlLOfv63qq5v4fYEjYSYS-lPgbtfN1ksOQjmvUJT3pZ8TS4xRi93mdduhuKRUp6ovJsaSQm5qbqiVhFiFopfkmc4Nw1YX9YAJHfJDKxNU2Dt8VBmhJsFrErQtgY=w1800-rw" src="fotos/mesa.webp" alt="Francesinha com molho em prato de barro e batatas fritas, numa mesa de azulejo"></div>
+<div class="tx"><h2 data-t="h2">Chega à mesa a borbulhar.</h2><p data-t="h2p">No barro onde foi ao forno, com batata frita ao lado, sobre as nossas mesas de azulejo.</p></div>
+</div>
+</div></section>
+
+<section class="vista"><div class="im"><img src="fotos/vista.webp" loading="lazy" width="1476" height="993" alt="Vista da sala para o rio Douro, a Ribeira do Porto e a ponte Luís I"></div>
+<div class="tx"><div class="w"><h2 data-t="v">O Porto inteiro à janela.</h2><p class="sub" data-t="vp">A Ribeira, o Douro e a ponte Luís I, do almoço ao fim do jantar. Peça uma mesa junto à janela quando reservar.</p></div></div></section>
+
+<section class="pratos"><div class="w"><h2 data-t="p">Para começar por aqui</h2><p class="sub" data-t="pp">Quatro pratos da casa, além da francesinha.</p>
+<div class="gr">
+<figure><div class="f"><img src="fotos/bacalhau.webp" loading="lazy" alt=""></div><figcaption><i style="font-style:normal" data-t="d1">Bacalhau com broa</i><span data-t="d1p">Crosta de broa dourada, batata a murro e legumes salteados.</span></figcaption></figure>
+<figure><div class="f"><img src="fotos/polvo.webp" loading="lazy" alt=""></div><figcaption><i style="font-style:normal" data-t="d2">Polvo no forno</i><span data-t="d2p">Tostado por fora, tenro por dentro, com alho e batata.</span></figcaption></figure>
+<figure><div class="f"><img src="fotos/mariscada.webp" loading="lazy" alt=""></div><figcaption><i style="font-style:normal" data-t="d3">Nossa mariscada</i><span data-t="d3p">Camarão, mexilhão e recheio de sapateira, para partilhar.</span></figcaption></figure>
+<figure><div class="f"><img src="fotos/secretos.webp" loading="lazy" alt=""></div><figcaption><i style="font-style:normal" data-t="d4">Secretos de porco preto</i><span data-t="d4p">Grelhados e fatiados, com migas de grelos.</span></figcaption></figure>
+</div></div></section>
+
+<section id="ementa"><div class="w"><h2 data-t="e">A ementa</h2><p class="sub" data-t="ep">Tapas para o meio da mesa ou um prato só para si.</p><div class="cols" id="cols"></div><p class="nota" data-t="en">Ementa de exemplo, feita com pratos publicados pelo Sancho Panza. Pratos, preços e alergénios entram com a carta atual da casa.</p></div></section>
+
+<section class="sala" id="sala"><div class="w"><h2 data-t="s">Mesas de azulejo, teto de madeira</h2><p class="sub" data-t="sp">Uma casa grande, para jantar a dois ou juntar o grupo todo.</p>
+<div class="fotos">
+<img data-g="grass-cs/AL4_8WhGG4n4acwH0WLhMhD_QA6v24l02iVVetpZZOs1C381GrmXc7CrifJVz6qhCecRVbFkouj_tE-daVlEv8c75Ul9h9sDWUR6iJjp8MZqQVxo3FBaIVkYi_NIRmAt86Me0624q9yqpeC7N1jT=w1100-rw" src="fotos/esplanada.webp" loading="lazy" style="object-position:50% 100%" alt="Sala com vigas de madeira, folhas de videira e mesas de azulejo">
+<img data-g="gps-cs-s/ALf8eb412yfEa8gQcDQiGh2JRvXmJYM-f0yfEFGdzvefgRm-5zH5vwSQfjHqKD4S6G1qj-bgsQnSWr5z4LmCm1R1yPEy5gV7WHa6TjfCxKWBedzkiJxWfHNc4Tb4IWCySGpD2gPNzstG1K5YTDZ7=w900-rw" src="fotos/sala.webp" loading="lazy" alt="Corredor da sala de dia, com janelas altas e flores">
+<img data-g="gps-cs-s/ALf8eb6NqnIyq7pr3kXucIPGVL30cIwWicG3MZhhQ2Cw6BgaFiLV5GV10s-oevGWhqC91eeBGHddGWz7yMY9DZlsf3SkoozUfElnceoBTDEe7l0GMZxvvFWC7cIEoLIfZjIWXI87OlM6ELU2hThu=w900-rw" src="fotos/noite.webp" loading="lazy" alt="A mesma sala à noite, com luz quente">
+</div>
+<div class="voz">
+<blockquote>“<span data-t="q1">Levo todas as pessoas que visitam o Porto.</span>”<cite data-t="g">Crítica no Google</cite></blockquote>
+<blockquote>“<span data-t="q2">As melhores natas do céu que já provei.</span>”<cite>Sofia Santos</cite></blockquote>
+<blockquote><span data-t="q3">3.176 pessoas deram 5 estrelas</span><cite data-t="q3p">No Google, em 5.821 críticas (dezembro de 2026)</cite></blockquote>
+</div></div></section>
+
+<section class="reserva" id="reserva"><div class="w">
+<div><h2 data-t="r">Reservar mesa</h2><p class="sub" data-t="rp">Preencha e abrimos o WhatsApp com o pedido escrito. A mesa fica marcada quando a casa confirmar.</p></div>
+<form id="f">
+<div class="dois"><label><span data-t="fd">Dia</span><input type="date" id="dia" required></label><label><span data-t="fh">Hora</span><select id="hora"></select></label></div>
+<label><span data-t="fp">Pessoas</span><select id="px"></select></label>
+<label><span data-t="fn">Nome</span><input id="nome" autocomplete="name" required maxlength="60"></label>
+<button class="btn" data-t="fb">Pedir mesa pelo WhatsApp</button>
+</form>
+<div class="info">
+<div><b data-t="i1">Horário</b><span data-t="i1p">Todos os dias, das 12h às 23h</span></div>
+<div><b data-t="i2">Morada</b>Av. de Ramos Pinto 250, 4400-261 Vila Nova de Gaia<br><a href="https://www.google.com/maps/dir/?api=1&destination=Sancho+Panza+no+Cais+de+Gaia" target="_blank" rel="noopener" data-t="i2a">Como chegar</a></div>
+<div><b data-t="i3">Telefone</b><a href="tel:+351917113196">+351 917 113 196</a></div>
+</div></div></section>
+
+<section class="casas"><div class="w"><h2 data-t="c">Três casas Sancho Panza</h2><ul>
+<li><div class="aqui"><b>Cais de Gaia</b><span data-t="c1">Está aqui</span></div></li>
+<li><a href="https://restaurantesanchopanza.pt/sancho-viana/" target="_blank" rel="noopener"><b>Viana</b><span>Viana Grill</span></a></li>
+<li><a href="https://restaurantesanchopanza.pt/sancho-salgueiros/" target="_blank" rel="noopener"><b>Salgueiros</b><span>Praia Grill</span></a></li></ul></div></section>
+</main>
+<footer><div class="w"><img src="fotos/logo.webp" width="522" height="341" alt="" loading="lazy">
+<div class="lk"><a href="https://www.instagram.com/sanchopanzagaia/" target="_blank" rel="noopener">Instagram</a><a href="https://www.facebook.com/sanchopanzagaia/" target="_blank" rel="noopener">Facebook</a><a href="https://www.livroreclamacoes.pt/inicio" target="_blank" rel="noopener" data-t="lr">Livro de reclamações</a></div>
+<p data-t="pv">Prévia criada pela Tavin Digital para apresentar ao Sancho Panza. Não é o site oficial do restaurante.</p></div></footer>
+
+<script>
+const T={
+en:{n1:"Menu",n2:"The room",n3:"Book a table",h1:"Straight from the fire.",h1p:"Wood-fired francesinha, tapas and Portuguese cooking on the Gaia quayside, next to the cable car.",ver:"See the menu",h2:"Bubbling at your table.",h2p:"In the clay dish it was baked in, with chips on the side, on our tiled tables.",v:"All of Porto at the window.",vp:"The Ribeira, the Douro and the Luís I bridge, from lunch to the end of dinner. Ask for a window table when you book.",p:"Start here",pp:"Four house dishes, besides the francesinha.",d1:"Cod with cornbread crust",d1p:"Golden cornbread crust, roast potatoes and sautéed vegetables.",d2:"Oven-baked octopus",d2p:"Charred outside, tender inside, with garlic and potatoes.",d3:"Our seafood platter",d3p:"Prawns, mussels and stuffed crab, made for sharing.",d4:"Iberian black pork secretos",d4p:"Grilled and sliced, with greens and breadcrumbs.",e:"The menu",ep:"Tapas for the middle of the table or a dish all to yourself.",en:"Sample menu based on dishes published by Sancho Panza. Dishes, prices and allergens will follow the restaurant's current menu.",s:"Tiled tables, timber ceiling",sp:"A big house, for dinner for two or the whole group.",q1:"I take everyone who visits Porto.",g:"Google review",q2:"The best natas do céu I have ever had.",q3:"3,176 people gave 5 stars",q3p:"On Google, out of 5,821 reviews (December 2026)",r:"Book a table",rp:"Fill this in and WhatsApp opens with your request written. Your table is booked once the restaurant confirms.",fd:"Day",fh:"Time",fp:"Guests",fn:"Name",fb:"Request a table on WhatsApp",i1:"Opening hours",i1p:"Every day, 12 noon to 11 pm",i2:"Address",i2a:"Get directions",i3:"Phone",c:"Three Sancho Panza houses",c1:"You are here",lr:"Complaints book",pv:"Preview made by Tavin Digital to present to Sancho Panza. This is not the restaurant's official website."},
+es:{n1:"Carta",n2:"La sala",n3:"Reservar mesa",h1:"Recién salida del fuego.",h1p:"Francesinha en horno de leña, tapas y cocina portuguesa en el Cais de Gaia, junto al teleférico.",ver:"Ver la carta",h2:"Llega a la mesa burbujeando.",h2p:"En el barro en el que se horneó, con patatas fritas al lado, sobre nuestras mesas de azulejo.",v:"Todo Oporto en la ventana.",vp:"La Ribeira, el Duero y el puente Luís I, desde la comida hasta el final de la cena. Pida mesa junto a la ventana al reservar.",p:"Para empezar por aquí",pp:"Cuatro platos de la casa, además de la francesinha.",d1:"Bacalao con pan de maíz",d1p:"Costra dorada de pan de maíz, patatas asadas y verduras salteadas.",d2:"Pulpo al horno",d2p:"Tostado por fuera, tierno por dentro, con ajo y patatas.",d3:"Nuestra mariscada",d3p:"Gambas, mejillones y relleno de buey de mar, para compartir.",d4:"Secreto ibérico",d4p:"A la parrilla y fileteado, con migas y verdura.",e:"La carta",ep:"Tapas para el centro de la mesa o un plato solo para usted.",en:"Carta de ejemplo, hecha con platos publicados por Sancho Panza. Platos, precios y alérgenos seguirán la carta actual de la casa.",s:"Mesas de azulejo, techo de madera",sp:"Una casa grande, para cenar en pareja o reunir a todo el grupo.",q1:"Llevo a todas las personas que visitan Oporto.",g:"Reseña en Google",q2:"Las mejores natas do céu que he probado.",q3:"3.176 personas dieron 5 estrellas",q3p:"En Google, de 5.821 reseñas (diciembre de 2026)",r:"Reservar mesa",rp:"Rellene los datos y abrimos WhatsApp con la petición escrita. La mesa queda reservada cuando la casa confirme.",fd:"Día",fh:"Hora",fp:"Personas",fn:"Nombre",fb:"Pedir mesa por WhatsApp",i1:"Horario",i1p:"Todos los días, de 12 a 23 h",i2:"Dirección",i2a:"Cómo llegar",i3:"Teléfono",c:"Tres casas Sancho Panza",c1:"Está aquí",lr:"Libro de reclamaciones",pv:"Vista previa creada por Tavin Digital para presentar a Sancho Panza. No es la web oficial del restaurante."},
+fr:{n1:"Carte",n2:"La salle",n3:"Réserver",h1:"Tout droit sortie du feu.",h1p:"Francesinha au four à bois, tapas et cuisine portugaise sur le quai de Gaia, à côté du téléphérique.",ver:"Voir la carte",h2:"Bouillonnante jusqu'à la table.",h2p:"Dans le plat en terre cuite sorti du four, avec des frites, sur nos tables en azulejos.",v:"Tout Porto à la fenêtre.",vp:"La Ribeira, le Douro et le pont Luís I, du déjeuner à la fin du dîner. Demandez une table près de la fenêtre en réservant.",p:"Pour commencer",pp:"Quatre plats de la maison, en plus de la francesinha.",d1:"Morue en croûte de broa",d1p:"Croûte dorée de pain de maïs, pommes de terre et légumes sautés.",d2:"Poulpe au four",d2p:"Grillé dehors, tendre dedans, avec ail et pommes de terre.",d3:"Notre plateau de fruits de mer",d3p:"Crevettes, moules et farce de tourteau, à partager.",d4:"Secretos de porc noir",d4p:"Grillés et tranchés, avec migas aux légumes verts.",e:"La carte",ep:"Des tapas au milieu de la table ou un plat rien que pour vous.",en:"Carte d'exemple, composée de plats publiés par Sancho Panza. Plats, prix et allergènes suivront la carte actuelle de la maison.",s:"Tables en azulejos, plafond en bois",sp:"Une grande maison, pour dîner à deux ou réunir tout le groupe.",q1:"J'y emmène tous ceux qui visitent Porto.",g:"Avis Google",q2:"Les meilleures natas do céu que j'aie goûtées.",q3:"3 176 personnes ont mis 5 étoiles",q3p:"Sur Google, parmi 5 821 avis (décembre 2026)",r:"Réserver une table",rp:"Remplissez et WhatsApp s'ouvre avec la demande déjà écrite. La table est réservée dès que la maison confirme.",fd:"Jour",fh:"Heure",fp:"Personnes",fn:"Nom",fb:"Demander une table sur WhatsApp",i1:"Horaires",i1p:"Tous les jours, de 12 h à 23 h",i2:"Adresse",i2a:"Itinéraire",i3:"Téléphone",c:"Trois maisons Sancho Panza",c1:"Vous êtes ici",lr:"Livre de réclamations",pv:"Aperçu créé par Tavin Digital pour le présenter à Sancho Panza. Ce n'est pas le site officiel du restaurant."}};
+const M=[
+[["Forno a lenha","From the wood oven","Del horno de leña","Au four à bois"],["Francesinha em forno a lenha","Francesinha, Porto's meat and cheese sandwich","Francesinha, sándwich de carne y queso gratinado","Francesinha, sandwich de viande gratiné"],["Cachorro em forno a lenha","Wood-fired hot dog","Perrito en horno de leña","Hot-dog au four à bois"]],
+[["Peixe e marisco","Fish and seafood","Pescado y marisco","Poisson et fruits de mer"],["Bacalhau com broa","Cod with cornbread crust","Bacalao con pan de maíz","Morue en croûte de maïs"],["Bacalhau à Zé do Pipo","Cod with mash and mayonnaise gratin","Bacalao gratinado con puré y mayonesa","Morue gratinée, purée et mayonnaise"],["Polvo no forno","Oven-baked octopus","Pulpo al horno","Poulpe au four"],["Robalo na brasa","Chargrilled sea bass","Lubina a la brasa","Bar grillé"],["Salmão grelhado com molho cítrico","Grilled salmon, citrus sauce","Salmón a la parrilla con salsa cítrica","Saumon grillé, sauce aux agrumes"],["Nossa mariscada","Our seafood platter","Nuestra mariscada","Notre plateau de fruits de mer"]],
+[["Carnes","Meat","Carnes","Viandes"],["Posta do vazio na brasa","Chargrilled sirloin steak","Entrecot de vacío a la brasa","Pièce de bœuf grillée"],["Bife do lombo","Beef tenderloin","Solomillo de ternera","Filet de bœuf"],["Secretos de porco preto","Black pork secretos","Secreto ibérico","Secretos de porc noir"],["Bochechas de porco preto","Black pork cheeks","Carrilleras ibéricas","Joues de porc noir"],["Rojões","Fried marinated pork","Taquitos de cerdo adobado","Porc mariné et frit"]],
+[["Tapas e petiscos","Tapas","Tapas","Tapas"],["Cogumelos recheados","Stuffed mushrooms","Champiñones rellenos","Champignons farcis"],["Ovos rotos","Broken eggs over potatoes","Huevos rotos","Œufs cassés sur pommes de terre"],["Alheira de caça na brasa","Chargrilled game sausage","Embutido de caza a la brasa","Saucisse de gibier grillée"],["Bolinhos de bacalhau","Codfish fritters","Buñuelos de bacalao","Beignets de morue"],["Pimentos padrón","Padrón peppers","Pimientos de Padrón","Piments de Padrón"],["Batatas bravas","Spicy potatoes","Patatas bravas","Pommes de terre épicées"]],
+[["Acompanhar","On the side","Para acompañar","Accompagnements"],["Arroz malandro de tomate ou feijão","Loose rice with tomato or beans","Arroz caldoso de tomate o alubias","Riz crémeux à la tomate ou aux haricots"],["Batata frita","Chips","Patatas fritas","Frites"]],
+[["Doces","Desserts","Postres","Desserts"],["Leite creme","Portuguese custard, burnt sugar","Crema quemada","Crème brûlée portugaise"],["Bolo de chocolate quente","Warm chocolate cake","Bizcocho de chocolate caliente","Gâteau au chocolat chaud"]]];
+const $=s=>document.querySelector(s),els=[...document.querySelectorAll('[data-t]')];
+T.pt={};els.forEach(e=>T.pt[e.dataset.t]=e.textContent);
+let L='pt';
+function lingua(l){L=l;const i=['pt','en','es','fr'].indexOf(l);document.documentElement.lang=l=='pt'?'pt-PT':l;
+els.forEach(e=>e.textContent=T[l][e.dataset.t]);
+document.querySelectorAll('[data-l]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l==l));
+$('#cols').innerHTML=M.map(([t,...p])=>`<div><h3>${t[i]}</h3><ul>${p.map(x=>`<li>${x[0]}${i?`<small>${x[i]}</small>`:''}</li>`).join('')}</ul></div>`).join('');}
+document.querySelectorAll('[data-l]').forEach(b=>b.onclick=()=>lingua(b.dataset.l));
+const q=new URLSearchParams(location.search).get('lang');lingua(T[q]?q:'pt');
+
+// fotografias em tamanho maior; se falharem, ficam as locais
+document.querySelectorAll('[data-g]').forEach(im=>{const n=new Image();n.onload=()=>im.src=n.src;const u='https://lh3.googleusercontent.com/'+im.dataset.g;
+if(im.loading=='lazy')new IntersectionObserver((e,o)=>{if(e[0].isIntersecting){n.src=u;o.disconnect()}},{rootMargin:'600px'}).observe(im);else n.src=u});
+
+// reserva
+const d=$('#dia'),hj=new Date(),iso=x=>new Date(x-x.getTimezoneOffset()*6e4).toISOString().slice(0,10);d.min=d.value=iso(hj);
+for(let m=720;m<=1320;m+=30){const h=(m/60|0)+':'+String(m%60).padStart(2,'0');$('#hora').add(new Option(h,h,m==1200,m==1200))}
+for(let i=1;i<=20;i++)$('#px').add(new Option(i,i,i==2,i==2));
+$('#f').onsubmit=e=>{e.preventDefault();const [a,m,g]=d.value.split('-'),D=`${g}/${m}/${a}`,h=$('#hora').value,p=$('#px').value,n=$('#nome').value.trim();
+const x={pt:`Olá! Gostava de reservar mesa no Sancho Panza do Cais de Gaia.\nDia: ${D}\nHora: ${h}\nPessoas: ${p}\nNome: ${n}\nFico a aguardar a confirmação. Obrigado!`,
+en:`Hello! I would like to book a table at Sancho Panza, Cais de Gaia.\nDay: ${D}\nTime: ${h}\nGuests: ${p}\nName: ${n}\nI will wait for your confirmation. Thank you!`,
+es:`¡Hola! Me gustaría reservar mesa en Sancho Panza, Cais de Gaia.\nDía: ${D}\nHora: ${h}\nPersonas: ${p}\nNombre: ${n}\nQuedo a la espera de confirmación. ¡Gracias!`,
+fr:`Bonjour ! Je voudrais réserver une table au Sancho Panza, Cais de Gaia.\nJour : ${D}\nHeure : ${h}\nPersonnes : ${p}\nNom : ${n}\nJ'attends votre confirmation. Merci !`}[L];
+window.open('https://wa.me/351917113196?text='+encodeURIComponent(x),'_blank','noopener')};
+
+// do lume para a mesa
+if(!matchMedia('(prefers-reduced-motion:reduce)').matches){
+const S=$('.lume'),P=$('.palco'),Z=$('.mesa'),F=$('.fogo');let t=0;
+const rola=()=>{t=0;const c=S.getBoundingClientRect(),k=P.offsetHeight,W=P.offsetWidth,pr=Math.min(1,Math.max(0,(P.offsetTop-0)/(S.offsetHeight-k))),
+v=Math.min(1,Math.max(0,(pr-.12)/.62)),wide=W>=900,cx=wide?W*.26:W*.45,cy=wide?k*.72:k*.44,R=Math.hypot(Math.max(cx,W-cx),Math.max(cy,k-cy));
+Z.style.setProperty('--cx',cx+'px');Z.style.setProperty('--cy',cy+'px');Z.style.setProperty('--r',(v*v*(3-2*v)*R*1.02)+'px');
+Z.style.visibility=v?'visible':'hidden';F.style.pointerEvents=v>.5?'none':'';Z.style.pointerEvents=v>.5?'':'none'};
+addEventListener('scroll',()=>{t||(t=requestAnimationFrame(rola))},{passive:true});addEventListener('resize',rola);rola();
+// brasas a subir
+const C=$('#brasas'),x=C.getContext('2d');let w,h,on=false,B=[];
+const tam=()=>{w=C.width=C.offsetWidth;h=C.height=C.offsetHeight};tam();addEventListener('resize',tam);
+const nova=()=>({x:Math.random()*w*.7,y:h*(.5+Math.random()*.3),r:.7+Math.random()*1.9,v:.5+Math.random()*1.3,f:Math.random()*6,a:1});
+for(let i=0;i<46;i++){const b=nova();b.y=Math.random()*h*.75;b.a=Math.random();B.push(b)}
+const lume=()=>{if(!on)return;x.clearRect(0,0,w,h);B.forEach((b,i)=>{b.y-=b.v;b.f+=.03;b.x+=Math.sin(b.f)*.5;b.a-=.0042;if(b.a<=0||b.y<0)b=B[i]=nova();
+x.fillStyle=`rgba(255,${150+b.a*80|0},${60*b.a|0},${Math.min(1,b.a*1.3)})`;x.beginPath();x.arc(b.x,b.y,b.r,0,7);x.fill()});requestAnimationFrame(lume)};
+new IntersectionObserver(e=>{const v=e[0].isIntersecting;if(v&&!on){on=true;lume()}else if(!v)on=false}).observe(C);
+}
+</script>
+</body></html>
