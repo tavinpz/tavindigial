@@ -5,8 +5,8 @@ import { usePainel } from './Painel'
 // Frentes: o mapa geral do Ecoom. Toda forma de renda numa tela só, por frente (as mesmas do menu),
 // com status, de onde vem o dinheiro, a prova que justifica e o próximo passo.
 // As frentes seguem os grupos do menu. Setor novo (Blogs e outros) aparece sozinho quando uma frente é criada nele.
-const NOMES = { sites: 'Sites (WhatsApp)', lowticket: 'Low ticket', canais: 'Canais', jogos: 'Jogos', blogs: 'Blogs', afiliados: 'Afiliados', outras: 'Outras ideias' }
-const BASE = ['sites', 'lowticket', 'canais', 'jogos']
+const NOMES = { sites: 'Sites (WhatsApp)', lowticket: 'Low ticket', freela: 'Freela', canais: 'Canais', jogos: 'Jogos', blogs: 'Blogs', afiliados: 'Afiliados', outras: 'Outras ideias' }
+const BASE = ['sites', 'lowticket', 'freela', 'canais', 'jogos']
 const nomeSetor = (id) => NOMES[id] || id.charAt(0).toUpperCase() + id.slice(1).replace(/-/g, ' ')
 const slug = (t) => t.trim().toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')
 const STATUS = { rendendo: 'Já deu dinheiro', rodando: 'Rodando', montando: 'Montando', fila: 'Na fila', travada: 'Travada', pausada: 'Pausada', descartada: 'Descartada' }
