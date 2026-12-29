@@ -17,6 +17,9 @@ const ESTADOS = { aprovar: 'Para aprovar', aprovada: 'Aprovada', enviada: 'Envia
 const MODO = { auto: ['Automático', 'ok'], anuncio: ['Por anúncio', 'ok'], manual: ['Você envia', 'meio'] }
 const LINGUA = { pt: 'Português', es: 'Espanhol', en: 'Inglês' }
 const dinheiro = (v, m) => Number(v || 0).toLocaleString('pt-BR', { style: 'currency', currency: m, minimumFractionDigits: 0, maximumFractionDigits: 2 })
+const SIMBOLO = { BRL: 'R$', USD: 'US$', EUR: '€' }
+const MOEDA = { BRL: 'real', USD: 'dólar', EUR: 'euro' }
+const dia = (d) => new Date(d).toLocaleDateString('en-CA', { timeZone: 'America/Sao_Paulo' })
 const quando = (d) => new Date(d).toLocaleString('pt-BR', { timeZone: 'America/Sao_Paulo', day: '2-digit', month: '2-digit', hour: '2-digit', minute: '2-digit' })
 
 function Plataforma({ p, salvar }) {
@@ -56,7 +59,7 @@ function Item({ i, plat, mudar, avisar }) {
   const oferta = () => ({ proposta: f.proposta.trim(), preco: f.preco === '' ? null : Number(f.preco), prazo_dias: f.prazo_dias === '' ? null : Number(f.prazo_dias) })
   const copiar = async (t) => { try { await navigator.clipboard.writeText(t); avisar('Copiado') } catch { avisar('Não copiou, selecione o texto') } }
   const receber = () => {
-    const v = window.prompt(`Quanto caiu na conta, em ${i.moeda === 'USD' ? 'dólar' : 'real'}?`, i.preco ?? '')
+    const v = window.prompt(`Quanto caiu na conta, em ${MOEDA[i.moeda]}?`, i.preco ?? '')
     if (v === null) return
     const valor = Number(String(v).replace(',', '.'))
     if (!Number.isFinite(valor)) { avisar('Valor inválido'); return }
@@ -79,7 +82,7 @@ function Item({ i, plat, mudar, avisar }) {
         <>
           <label className="p-campo">Proposta<textarea rows={7} {...campo('proposta')} /></label>
           <div className="fl-valores">
-            <label className="p-campo">Preço ({i.moeda === 'USD' ? 'US$' : 'R$'})<input type="number" min="0" step="any" {...campo('preco')} /></label>
+            <label className="p-campo">Preço ({SIMBOLO[i.moeda]})<input type="number" min="0" step="any" {...campo('preco')} /></label>
             <label className="p-campo">Prazo (dias)<input type="number" min="1" {...campo('prazo_dias')} /></label>
           </div>
           <div className="fl-botoes">
@@ -149,6 +152,11 @@ export default function Freela() {
   if (erro && !plats.length) return <p className="p-vazio">Não consegui ler a área de freela. Recarregue a página.</p>
   const n = (...s) => itens.filter((i) => s.includes(i.status)).length
   const soma = (m) => itens.filter((i) => i.status === 'pago' && i.moeda === m).reduce((t, i) => t + Number(i.recebido || 0), 0)
+  const hoje = dia(new Date())
+  const enviadasHoje = itens.filter((i) => i.enviado_em && dia(i.enviado_em) === hoje).length
+  const fechados = itens.filter((i) => i.fechado_em)
+  const fechadosHoje = fechados.filter((i) => dia(i.fechado_em) === hoje).length
+  const fechadosMes = fechados.filter((i) => dia(i.fechado_em).slice(0, 7) === hoje.slice(0, 7)).length
   return (
     <section className="fl">
       <div className="p-cab"><div><h1>Freela</h1><p className="p-sub">O Claude procura, escreve e faz o trabalho. Propostas até o seu limite saem sozinhas. O resto e a entrega final passam por você.</p></div></div>
@@ -159,7 +167,10 @@ export default function Freela() {
         <div><b>{n('fazendo', 'conferir')}</b><span>em produção</span></div>
         <div><b>{dinheiro(soma('BRL'), 'BRL')}</b><span>recebido em real</span></div>
         <div><b>{dinheiro(soma('USD'), 'USD')}</b><span>recebido em dólar</span></div>
+        {soma('EUR') > 0 && <div><b>{dinheiro(soma('EUR'), 'EUR')}</b><span>recebido em euro</span></div>}
       </div>
+      <article className="jg-card"><h2 className="fl-h2">Meta: fechar 1 trabalho por dia</h2>
+        <p className="fl-meta"><b>{fechadosHoje}</b> fechado{fechadosHoje === 1 ? '' : 's'} hoje, <b>{fechadosMes}</b> no mês, <b>{enviadasHoje}</b> proposta{enviadasHoje === 1 ? '' : 's'} enviada{enviadasHoje === 1 ? '' : 's'} hoje</p></article>
       <article className="jg-card"><h2 className="fl-h2">Plataformas</h2><ul className="fl-plats">{plats.map((p) => <Plataforma key={p.id} p={p} salvar={salvarPlat} />)}</ul></article>
       {GRUPOS.map(([id, nome, estados]) => {
         const lista = itens.filter((i) => estados.includes(i.status))

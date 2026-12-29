@@ -2301,3 +2301,4 @@ label.lt-caixa textarea { margin-top: 6px; }
 .fl-plat .p-campo { max-width: 220px; }
 .fl-plat .p-campo input { width: 100%; box-sizing: border-box; }
 .fl-plat .p-campo small { font-weight: 400; }
+.fl-meta { margin: 6px 0 0; }
