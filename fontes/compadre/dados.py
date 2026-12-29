@@ -82,6 +82,22 @@ Caril de frango (com ou sem osso) com funje, pirão ou arroz | Angolan chicken c
 Muamba de galinha | Chicken stewed with okra, pumpkin and piri-piri, the Angolan way | Poulet mijoté au gombo, à la courge et au piri-piri, à l'angolaise | Hähnchen, mit Okra, Kürbis und Piri-Piri geschmort, nach angolanischer Art | muamba
 Caril de borrego com grão e cogumelos | Lamb curry with chickpeas and mushrooms | Curry d'agneau aux pois chiches et aux champignons | Lammcurry mit Kichererbsen und Pilzen
 """)]),
+# Sobremesas: 1.ª página (Doces) do Word "Sobremesas_Lista_Principal" (29/12/2026), sem preços; traduções dele, com gralhas corrigidas.
+("sobremesas", ("Sobremesas", "Desserts", "Desserts", "Nachspeisen"), [("", """
+Sericaia, simples ou com ameixa de Elvas | Baked milk, lemon, egg and cinnamon pudding, plain or with Elvas plums | Flan au lait, citron, œufs et cannelle, nature ou aux prunes d'Elvas | Gebackene Milchcreme mit Zitrone, Eiern und Zimt, pur oder mit Elvas-Pflaumen
+Pera confitada em vinho do Porto | Pear confit in Port wine | Poire confite au porto | In Portwein confierte Birne
+Pudim d'ovos d'Avó | Grandma's egg pudding with Port wine | Pudding aux œufs de grand-mère, au porto | Großmutters Eierpudding mit Portwein
+Toucinho do Céu | "Bacon from heaven": a sweet of almonds, cinnamon and eggs | « Lard du ciel » : douceur aux amandes, à la cannelle et aux œufs | „Himmelsspeck“: Süßspeise aus Mandeln, Zimt und Eiern
+Pudim Abade de Priscos | Traditional pudding made with bacon | Pudding traditionnel à base de lard | Traditioneller Pudding mit Speck
+Brownie com calda de frutos vermelhos em vinho do Porto | Brownie with red fruit and Port wine sauce | Brownie, sauce aux fruits rouges et au porto | Brownie mit Soße aus roten Früchten und Portwein
+Petit gâteau com bola de gelado e chantilly | Petit gâteau with a scoop of ice cream and whipped cream | Petit gâteau, boule de glace et chantilly | Petit Gâteau mit einer Kugel Eis und Schlagsahne
+Tarte de amêndoa ou de maçã | Almond or apple tart | Tarte aux amandes ou aux pommes | Mandel- oder Apfelkuchen
+Taça de gelado tiramisù artesanal | Homemade tiramisu ice cream | Glace tiramisu maison | Hausgemachtes Tiramisu-Eis
+Pão de Rala (doce conventual) | Traditional Alentejo convent sweet with almonds, pumpkin preserve (gila) and eggs | Douceur conventuelle de l'Alentejo aux amandes, à la confiture de courge (gila) et aux œufs | Klostersüßspeise aus dem Alentejo mit Mandeln, Kürbiskonfitüre (Gila) und Eiern
+Torta de amêndoa do Algarve | Algarve almond tart with egg custard filling | Tarte aux amandes de l'Algarve, fourrée à la crème aux œufs | Algarve-Mandeltarte mit Eiercremefüllung
+Conventual Alentejano | Alentejo convent dessert with egg yolks, chila preserve, cherries and almonds | Dessert conventuel de l'Alentejo aux jaunes d'œufs, confiture de chila, cerises et amandes | Klosterdessert aus dem Alentejo mit Eigelb, Chila-Konfitüre, Kirschen und Mandeln
+Bolo Fidalgo (doce conventual) | Portuguese convent cake, rich in egg yolks and almonds | Gâteau conventuel portugais, riche en jaunes d'œufs et en amandes | Portugiesischer Klosterkuchen, reich an Eigelb und Mandeln
+""")]),
 ]
 
 COUVERT = {
