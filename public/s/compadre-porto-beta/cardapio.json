@@ -709,6 +709,99 @@
      ]
     }
    ]
+  },
+  {
+   "id": "sobremesas",
+   "t": {
+    "pt": "Sobremesas",
+    "en": "Desserts",
+    "fr": "Desserts",
+    "de": "Nachspeisen"
+   },
+   "grupos": [
+    {
+     "itens": [
+      {
+       "pt": "Sericaia, simples ou com ameixa de Elvas",
+       "en": "Baked milk, lemon, egg and cinnamon pudding, plain or with Elvas plums",
+       "fr": "Flan au lait, citron, œufs et cannelle, nature ou aux prunes d'Elvas",
+       "de": "Gebackene Milchcreme mit Zitrone, Eiern und Zimt, pur oder mit Elvas-Pflaumen"
+      },
+      {
+       "pt": "Pera confitada em vinho do Porto",
+       "en": "Pear confit in Port wine",
+       "fr": "Poire confite au porto",
+       "de": "In Portwein confierte Birne"
+      },
+      {
+       "pt": "Pudim d'ovos d'Avó",
+       "en": "Grandma's egg pudding with Port wine",
+       "fr": "Pudding aux œufs de grand-mère, au porto",
+       "de": "Großmutters Eierpudding mit Portwein"
+      },
+      {
+       "pt": "Toucinho do Céu",
+       "en": "\"Bacon from heaven\": a sweet of almonds, cinnamon and eggs",
+       "fr": "« Lard du ciel » : douceur aux amandes, à la cannelle et aux œufs",
+       "de": "„Himmelsspeck“: Süßspeise aus Mandeln, Zimt und Eiern"
+      },
+      {
+       "pt": "Pudim Abade de Priscos",
+       "en": "Traditional pudding made with bacon",
+       "fr": "Pudding traditionnel à base de lard",
+       "de": "Traditioneller Pudding mit Speck"
+      },
+      {
+       "pt": "Brownie com calda de frutos vermelhos em vinho do Porto",
+       "en": "Brownie with red fruit and Port wine sauce",
+       "fr": "Brownie, sauce aux fruits rouges et au porto",
+       "de": "Brownie mit Soße aus roten Früchten und Portwein"
+      },
+      {
+       "pt": "Petit gâteau com bola de gelado e chantilly",
+       "en": "Petit gâteau with a scoop of ice cream and whipped cream",
+       "fr": "Petit gâteau, boule de glace et chantilly",
+       "de": "Petit Gâteau mit einer Kugel Eis und Schlagsahne"
+      },
+      {
+       "pt": "Tarte de amêndoa ou de maçã",
+       "en": "Almond or apple tart",
+       "fr": "Tarte aux amandes ou aux pommes",
+       "de": "Mandel- oder Apfelkuchen"
+      },
+      {
+       "pt": "Taça de gelado tiramisù artesanal",
+       "en": "Homemade tiramisu ice cream",
+       "fr": "Glace tiramisu maison",
+       "de": "Hausgemachtes Tiramisu-Eis"
+      },
+      {
+       "pt": "Pão de Rala (doce conventual)",
+       "en": "Traditional Alentejo convent sweet with almonds, pumpkin preserve (gila) and eggs",
+       "fr": "Douceur conventuelle de l'Alentejo aux amandes, à la confiture de courge (gila) et aux œufs",
+       "de": "Klostersüßspeise aus dem Alentejo mit Mandeln, Kürbiskonfitüre (Gila) und Eiern"
+      },
+      {
+       "pt": "Torta de amêndoa do Algarve",
+       "en": "Algarve almond tart with egg custard filling",
+       "fr": "Tarte aux amandes de l'Algarve, fourrée à la crème aux œufs",
+       "de": "Algarve-Mandeltarte mit Eiercremefüllung"
+      },
+      {
+       "pt": "Conventual Alentejano",
+       "en": "Alentejo convent dessert with egg yolks, chila preserve, cherries and almonds",
+       "fr": "Dessert conventuel de l'Alentejo aux jaunes d'œufs, confiture de chila, cerises et amandes",
+       "de": "Klosterdessert aus dem Alentejo mit Eigelb, Chila-Konfitüre, Kirschen und Mandeln"
+      },
+      {
+       "pt": "Bolo Fidalgo (doce conventual)",
+       "en": "Portuguese convent cake, rich in egg yolks and almonds",
+       "fr": "Gâteau conventuel portugais, riche en jaunes d'œufs et en amandes",
+       "de": "Portugiesischer Klosterkuchen, reich an Eigelb und Mandeln"
+      }
+     ]
+    }
+   ]
   }
  ],
  "couvert": {
