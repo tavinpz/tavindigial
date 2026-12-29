@@ -2270,3 +2270,31 @@ label.lt-caixa textarea { margin-top: 6px; }
 
 /* Menu: título do grupo numa linha só */
 .m-grupo-btn .m-txt { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; min-width: 0; }
+
+/* Freela */
+.fl { display: grid; gap: 16px; min-width: 0; }
+.fl .p-cab { margin-bottom: 0; }
+.fl p { margin: 0; font-size: 14px; }
+.fl-h2 { margin: 0; font-family: var(--f-display); font-size: 18px; }
+.fl-h2 small { font-size: 14px; color: var(--cinza); font-weight: 400; }
+.fl .jg-nums > div { background: var(--branco); border: 1px solid var(--linha); }
+.fl-plats, .fl-itens { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
+.fl-plats { grid-template-columns: repeat(auto-fit, minmax(min(100%, 270px), 1fr)); }
+.fl-itens { grid-template-columns: repeat(auto-fill, minmax(min(100%, 460px), 1fr)); align-items: start; }
+.fl-plat, .fl-item { border: 1px solid var(--linha); border-radius: 14px; padding: 16px; display: grid; gap: 10px; align-content: start; min-width: 0; }
+.fl-linha { display: flex; justify-content: space-between; align-items: center; gap: 10px; }
+.fl-linha strong { font-size: 16px; min-width: 0; overflow-wrap: anywhere; }
+.fl-linha select { flex: none; max-width: 45%; }
+.fl-plat small, .fl-nota { color: var(--cinza); font-size: 12.5px; }
+.fl-checks { display: flex; gap: 6px 16px; flex-wrap: wrap; font-size: 14px; }
+.fl-checks label { display: inline-flex; gap: 6px; align-items: center; min-height: 28px; cursor: pointer; }
+.fl-tags, .fl-botoes { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+.fl-tags .lt-tag { white-space: normal; }
+.fl-botoes a { text-decoration: none; }
+.fl-valores { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.fl-valores input, .fl-item textarea { width: 100%; box-sizing: border-box; min-width: 0; }
+.fl-item textarea { font-weight: 400; line-height: 1.5; resize: vertical; }
+.fl-texto { white-space: pre-wrap; overflow-wrap: anywhere; line-height: 1.5; }
+.fl-msg { background: var(--papel); border-radius: 12px; padding: 12px; }
+.fl-msg small { color: var(--cinza); }
+.fl-item summary { cursor: pointer; font-size: 14px; color: var(--cinza); }

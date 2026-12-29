@@ -23,6 +23,7 @@ import Radar from './Radar'
 import CanaisGeral from './CanaisGeral'
 import LowTicket from './LowTicket'
 import Frentes from './Frentes'
+import Freela from './Freela'
 import '../styles/painel.css'
 
 const Ctx = createContext(null)
@@ -55,6 +56,8 @@ const JOGOS_ABAS = [['jogos', 'Todos os jogos', Jogos, 'M6 11h4M8 9v4M15 12h.01M
 const FRENTES_ABA = ['frentes', 'Frentes', Frentes, 'M3 3h7v7H3zM14 3h7v7h-7zM14 14h7v7h-7zM3 14h7v7H3z']
 // Low ticket: uma oferta por vez (anúncios, páginas, versões, custos e números do Meta)
 const LT_ABAS = [['lowticket', 'Ofertas', LowTicket, 'M20.6 13.4 13.4 20.6a2 2 0 0 1-2.8 0L2 12V2h10l8.6 8.6a2 2 0 0 1 0 2.8zM7 7h.01']]
+// Freela: vagas, propostas, conversas, entregas e recebimentos das plataformas
+const FREELA_ABAS = [['freela', 'Vagas e propostas', Freela, 'M3 8h18v12H3zM8 8V5a1 1 0 0 1 1-1h6a1 1 0 0 1 1 1v3M3 13h18']]
 // Menu: Início e Frentes fixos no topo + um grupo por frente, em ordem fixa (abre e fecha). Frente nova = mais um grupo aqui.
 const TOPO = [...ABAS.filter(([id]) => ['inicio'].includes(id)), FRENTES_ABA]
 function montarMenu(leitura = false) {
@@ -64,14 +67,15 @@ function montarMenu(leitura = false) {
     grupos: [
       { id: 'sites', nome: 'Sites (WhatsApp)', itens: [...ABAS.filter(([id]) => ['prospectar', 'crm'].includes(id)), ...EXTRAS] },
       { id: 'lowticket', nome: 'Low ticket', itens: LT_ABAS },
+      { id: 'freela', nome: 'Freela', itens: FREELA_ABAS },
       { id: 'canais', nome: 'Canais', canais: true, itens: canais, fixos: [GERAL_ABA, ...ABAS.filter(([id]) => id === 'metricas'), ...RADAR_ABA] },
       { id: 'jogos', nome: 'Jogos', itens: JOGOS_ABAS },
       { id: 'contas', nome: 'Contas', itens: ABAS.filter(([id]) => ['cofre', 'acessos'].includes(id)) },
     ],
-    todas: [...ABAS, FRENTES_ABA, GERAL_ABA, ...RADAR_ABA, ...canais, ...EXTRAS, ...LT_ABAS, ...JOGOS_ABAS],
+    todas: [...ABAS, FRENTES_ABA, GERAL_ABA, ...RADAR_ABA, ...canais, ...EXTRAS, ...LT_ABAS, ...FREELA_ABAS, ...JOGOS_ABAS],
   }
 }
-const FIXAS = [...ABAS, FRENTES_ABA, GERAL_ABA, ...RADAR_ABA, ...EXTRAS, ...LT_ABAS, ...JOGOS_ABAS]
+const FIXAS = [...ABAS, FRENTES_ABA, GERAL_ABA, ...RADAR_ABA, ...EXTRAS, ...LT_ABAS, ...FREELA_ABAS, ...JOGOS_ABAS]
 const ANTIGAS = { conteudo: 'canal:tavin-digital', videos: 'canal:concrete-atlas', leads: 'prospectar' }
 
 const Ico = ({ d }) => (
