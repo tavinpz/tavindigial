@@ -60,7 +60,7 @@ function render(){document.documentElement.lang=L==='pt'?'pt-PT':L;const x=TX[L]
  document.getElementById('res').textContent=x.res;document.getElementById('nota').textContent=x.nota;
  if(!dados)return;
  const tl=o=>o[L]||o.pt;document.getElementById('hoje').hidden=true;
- document.getElementById('lista').innerHTML=dados.ementa.map(s=>`<h2>${esc(tl(s.t))}</h2>`+s.grupos.map(g=>(g.t?`<h3>${esc(tl(g.t))}</h3>`:'')+g.itens.map(q=>`<div class="prato"><strong>${esc(q.pt)}</strong>${L==='pt'?'':`<span>${esc(q[L]||'')}</span>`}</div>`).join('')).join('')).join('')+(dados.couvert?`<p class="nota">${esc(tl(dados.couvert))}</p>`:'')}
+ document.getElementById('lista').innerHTML=dados.ementa.map(s=>`<h2>${esc(tl(s.t))}</h2>`+s.grupos.map(g=>(g.t?`<h3>${esc(tl(g.t))}</h3>`:'')+g.itens.map(q=>`<div class="prato"><strong>${esc(q.pt)}</strong>${L==='pt'?(q.d?`<span>${esc(q.d)}</span>`:''):`<span>${esc(q[L]||'')}</span>`}</div>`).join('')).join('')).join('')+(dados.couvert?`<p class="nota">${esc(tl(dados.couvert))}</p>`:'')}
 document.getElementById('langs').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;L=b.dataset.l;try{localStorage.setItem('compadre-lang',L)}catch(x){}render()});
 fetch('cardapio.json').then(r=>r.json()).then(j=>{dados=j;render()}).catch(()=>{});
 render();

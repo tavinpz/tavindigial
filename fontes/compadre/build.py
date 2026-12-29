@@ -127,7 +127,7 @@ JS = r"""/* ===== ementa completa (carta do Sr. Carlos) ===== */
 const emAb=new Set(['rec']);
 function desenharEmenta(){const E=cardapio&&cardapio.ementa,el=$('#ementa');if(!E||!el)return;const tl=o=>o[L]||o.pt;
  el.innerHTML=E.map(s=>{const n=s.grupos.reduce((a,g)=>a+g.itens.length,0);
-  return `<details class="em-s" data-s="${esc(s.id)}"${emAb.has(s.id)?' open':''}><summary><span>${esc(tl(s.t))}</span><em>${n}</em>${chev}</summary><div class="em-l">`+s.grupos.map(g=>(g.t?`<h4>${esc(tl(g.t))}</h4>`:'')+g.itens.map(it=>{const tx=`<span class="tx"><strong>${esc(it.pt)}</strong>${L==='pt'?'':`<span>${esc(it[L]||'')}</span>`}</span>`;
+  return `<details class="em-s" data-s="${esc(s.id)}"${emAb.has(s.id)?' open':''}><summary><span>${esc(tl(s.t))}</span><em>${n}</em>${chev}</summary><div class="em-l">`+s.grupos.map(g=>(g.t?`<h4>${esc(tl(g.t))}</h4>`:'')+g.itens.map(it=>{const tx=`<span class="tx"><strong>${esc(it.pt)}</strong>${L==='pt'?(it.d?`<span>${esc(it.d)}</span>`:''):`<span>${esc(it[L]||'')}</span>`}</span>`;
    return it.id&&prato(it.id)?`<button type="button" class="em-i tem" data-id="${esc(it.id)}">${tx}<span class="fo"><img src="${foto(prato(it.id).foto,160)}" alt="" loading="lazy"></span></button>`:`<div class="em-i">${tx}</div>`}).join('')).join('')+`</div></details>`}).join('')+(cardapio.couvert?`<p class="em-c">${esc(tl(cardapio.couvert))}</p>`:'')}
 $('#ementa').addEventListener('toggle',e=>{const d=e.target;if(d&&d.dataset&&d.dataset.s){if(d.open)emAb.add(d.dataset.s);else emAb.delete(d.dataset.s)}},true);
 $('#ementa').addEventListener('click',e=>{const b=e.target.closest('.tem');if(b){folhaLista=cardapio.pratos.slice();abrirFolha(b.dataset.id)}});
@@ -141,7 +141,7 @@ open(os.path.join(DST, 'index.html'), 'w', encoding='utf-8').write(h)
 # ---------- menu.html (carta leve para enviar) ----------
 m = open(os.path.join(DST, 'menu.html'), encoding='utf-8').read()
 m = sub1(r" const p=dados\.pratos\.find.*?\.join\(''\)\}\)\.join\(''\)\}",
-         " const tl=o=>o[L]||o.pt;document.getElementById('hoje').hidden=true;\n document.getElementById('lista').innerHTML=dados.ementa.map(s=>`<h2>${esc(tl(s.t))}</h2>`+s.grupos.map(g=>(g.t?`<h3>${esc(tl(g.t))}</h3>`:'')+g.itens.map(q=>`<div class=\"prato\"><strong>${esc(q.pt)}</strong>${L==='pt'?'':`<span>${esc(q[L]||'')}</span>`}</div>`).join('')).join('')).join('')+(dados.couvert?`<p class=\"nota\">${esc(tl(dados.couvert))}</p>`:'')}", m, flags=re.S)
+         " const tl=o=>o[L]||o.pt;document.getElementById('hoje').hidden=true;\n document.getElementById('lista').innerHTML=dados.ementa.map(s=>`<h2>${esc(tl(s.t))}</h2>`+s.grupos.map(g=>(g.t?`<h3>${esc(tl(g.t))}</h3>`:'')+g.itens.map(q=>`<div class=\"prato\"><strong>${esc(q.pt)}</strong>${L==='pt'?(q.d?`<span>${esc(q.d)}</span>`:''):`<span>${esc(q[L]||'')}</span>`}</div>`).join('')).join('')).join('')+(dados.couvert?`<p class=\"nota\">${esc(tl(dados.couvert))}</p>`:'')}", m, flags=re.S)
 m = rep1('</style>', '#lista h3{margin:16px 0 0;font:600 15px/1.3 inherit;color:#A86F07}\n</style>', m, n=m.count('</style>')) if m.count('</style>') == 1 else m
 for a, b in (("africa:'Angola e Cabo Verde'", "africa:'Angola'"), ("africa:'Angola and Cape Verde'", "africa:'Angola'"), ("africa:'Angola et Cap-Vert'", "africa:'Angola'"), ("africa:'Angola und Kap Verde'", "africa:'Angola'")):
     m = rep1(a, b, m)
