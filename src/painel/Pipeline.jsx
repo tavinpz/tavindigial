@@ -10,7 +10,7 @@ import { CANAIS } from './canais'
 import Cortes from './Cortes'
 import Ideias from './Ideias'
 // Canais com a aba Ideias (pipeline de pautas: em alta + validadas)
-const COM_IDEIAS = ['gusttacosta']
+const COM_IDEIAS = ['gusttacosta', 'gus-ramos']
 const PerfilCanal = lazy(() => import('./YouTubeLongo').then((m) => ({ default: m.PerfilCanal })))
 
 // Pipeline padrão de todos os canais: Prontos → Programados → Postados.
