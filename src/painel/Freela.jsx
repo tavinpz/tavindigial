@@ -171,7 +171,7 @@ export default function Freela() {
       </div>
       <article className="jg-card"><h2 className="fl-h2">Meta: fechar 1 trabalho por dia</h2>
         <p className="fl-meta"><b>{fechadosHoje}</b> fechado{fechadosHoje === 1 ? '' : 's'} hoje, <b>{fechadosMes}</b> no mês, <b>{enviadasHoje}</b> proposta{enviadasHoje === 1 ? '' : 's'} enviada{enviadasHoje === 1 ? '' : 's'} hoje</p></article>
-      <article className="jg-card"><h2 className="fl-h2">Plataformas</h2><ul className="fl-plats">{plats.map((p) => <Plataforma key={p.id} p={p} salvar={salvarPlat} />)}</ul></article>
+      <article className="jg-card"><h2 className="fl-h2">Plataformas</h2><ul className="fl-plats">{plats.filter((p) => p.modo !== 'fora').map((p) => <Plataforma key={p.id} p={p} salvar={salvarPlat} />)}</ul></article>
       {GRUPOS.map(([id, nome, estados]) => {
         const lista = itens.filter((i) => estados.includes(i.status))
         if (!lista.length) return null
