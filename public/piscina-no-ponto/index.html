@@ -1423,20 +1423,26 @@ var qs = location.search ? location.search.slice(1) : '';
   a.addEventListener('click', function(){ evento('CliquePlano', {plano:a.dataset.plano}); });
 });
 
-/* ---- gravação do app em uso: carrega só perto da tela, sem som; a foto fica de reserva ---- */
+/* ---- gravação do app em uso: carrega só perto da tela, sem som; a foto fica de reserva ----
+   O arquivo vem inteiro e toca da memória, porque a hospedagem não atende pedido de pedaço (Range) e o iPhone exige isso para tocar direto do endereço. */
 (function(){
-  var f = document.querySelector('.fone[data-video]'); if (!f || !('IntersectionObserver' in window)) return;
+  var f = document.querySelector('.fone[data-video]'); if (!f || !('IntersectionObserver' in window) || !window.fetch || !window.URL || !URL.createObjectURL) return;
   var c = navigator.connection || {};
   if (c.saveData || /(^|-)2g$/.test(c.effectiveType||'') || (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches)) return;
-  var v = null;
+  var v = null, pronto = false, naTela = false;
+  function toca(){ if (!v || !pronto) return; if (naTela){ var p = v.play(); if (p && p.catch) p.catch(function(){}); } else v.pause(); }
   new IntersectionObserver(function(es){ es.forEach(function(en){
-    if (en.isIntersecting && !v){
-      v = document.createElement('video'); v.muted = true; v.loop = true; v.playsInline = true; v.preload = 'auto'; v.tabIndex = -1;
+    naTela = en.isIntersecting;
+    if (naTela && !v){
+      v = document.createElement('video'); v.muted = true; v.loop = true; v.playsInline = true; v.tabIndex = -1;
       v.setAttribute('muted',''); v.setAttribute('playsinline',''); v.setAttribute('aria-hidden','true');
       v.addEventListener('playing', function(){ v.classList.add('on'); try{ document.dispatchEvent(new CustomEvent('lt',{detail:'video_app'})); }catch(e){} }, {once:true});
-      v.src = f.getAttribute('data-video'); f.appendChild(v);
+      f.appendChild(v);
+      fetch(f.getAttribute('data-video')).then(function(r){ if (!r.ok) throw 0; return r.blob(); }).then(function(b){
+        v.src = URL.createObjectURL(b.type ? b : new Blob([b], {type:'video/mp4'})); pronto = true; toca();
+      }).catch(function(){});
     }
-    if (v){ if (en.isIntersecting){ var p = v.play(); if (p && p.catch) p.catch(function(){}); } else v.pause(); }
+    toca();
   }); }, {rootMargin:'200px 0px'}).observe(f);
 })();
 
