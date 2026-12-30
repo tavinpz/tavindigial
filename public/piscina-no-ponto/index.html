@@ -841,18 +841,17 @@ h1 span{animation-delay:.07s} h1 .vira{animation-delay:.16s} .lide{animation-del
   .rv{opacity:1;translate:none;transition:none}
 }
 
-/* ---- preço logo depois do topo: o que é, quanto custa, a garantia e o botão ---- */
-.direto{padding:46px 0 54px;background:var(--sol-claro)}
-.direto .plano{box-shadow:0 0 0 1px rgba(120,76,0,.12),0 14px 32px -16px rgba(120,76,0,.3)}
-.direto-g{display:grid;gap:24px}
+/* ---- preço e planos logo depois do teste grátis ---- */
+.direto{padding:50px 0 54px;background:var(--sol-claro)}
 .direto .sub{margin-top:10px;color:#5B4A1B}
+.direto .cartoes{margin-top:28px}
+.direto .plano{box-shadow:0 0 0 1px rgba(120,76,0,.12),0 14px 32px -16px rgba(120,76,0,.3)}
+.direto .plano.destaque{box-shadow:0 0 0 3px var(--sol-2),0 14px 32px -16px rgba(120,76,0,.3)}
 .direto .tem{margin:18px 0 20px;padding-top:16px}
-.direto-l{display:block;margin-top:12px;padding:8px 0;text-align:center;font:700 15.5px/1.3 var(--corpo);color:var(--piscina-2);text-decoration:underline;text-underline-offset:3px}
-.direto-p{margin-top:6px;font-size:13.5px;line-height:1.45;color:var(--tinta-2);text-align:center;text-wrap:balance}
+.direto-p{margin:22px auto 0;max-width:36em;font-size:14px;line-height:1.45;color:#5B4A1B;text-align:center;text-wrap:balance}
 @media (min-width:760px){
-  .direto{padding:88px 0}
-  .direto-g{grid-template-columns:minmax(0,1fr) minmax(0,430px);gap:64px;align-items:center;max-width:1000px}
-  .direto .plano{padding:34px 32px 28px;display:block}
+  .direto{padding:92px 0 88px}
+  .direto .cartoes{margin-top:44px}
 }
 </style>
 </head>
@@ -928,25 +927,38 @@ h1 span{animation-delay:.07s} h1 .vira{animation-delay:.16s} .lide{animation-del
 </section>
 
 <section class="direto" id="direto" aria-labelledby="direto-t">
-  <div class="cont direto-g">
-    <div>
-      <h2 id="direto-t">Quanto custa</h2>
-      <p class="sub">Menos que um frasco de algicida. Você paga uma vez e o app fica no seu celular.</p>
+  <div class="cont centro">
+    <h2 id="direto-t">Quanto custa</h2>
+    <p class="sub">Menos que um frasco de algicida. Você paga uma vez e o app fica no seu celular.</p>
+    <div class="cartoes" style="text-align:left">
+      <article class="plano" data-sem-fixo>
+        <h3>Só o app</h3>
+        <p class="preco" aria-label="17 reais e 90 centavos"><span>R$</span>17<sup>,90</sup></p>
+        <p class="uma">pagamento único, sem mensalidade</p>
+        <ul class="tem">
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>As 13 situações da água, cada uma com o passo a passo</li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>A dose calculada para o tamanho da sua piscina</li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Abre no navegador do celular, sem instalar nada</li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Garantia de 7 dias</li>
+        </ul>
+        <a class="cta claro comprar" data-plano="basico" href="https://pay.kiwify.com.br/J1oBQ3g">Quero só o app</a>
+      </article>
+      <article class="plano destaque" data-sem-fixo>
+        <p class="etiqueta">Recomendado</p>
+        <h3>App e 3 guias para imprimir</h3>
+        <p class="preco" aria-label="27 reais e 90 centavos"><span>R$</span>27<sup>,90</sup></p>
+        <p class="uma">pagamento único, R$ 10 a mais pelos 3 guias</p>
+        <ul class="tem">
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><b>Tudo do app</b></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Rotina de 10 minutos por semana, para a água não desandar</li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Lista de compras: o que levar e o que deixar na loja</li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Filtro e bomba sem mistério, posição por posição da válvula</li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Garantia de 7 dias</li>
+        </ul>
+        <a class="cta comprar" data-plano="completo" href="https://pay.kiwify.com.br/K54ljeB">Quero o completo</a>
+      </article>
     </div>
-    <article class="plano" data-sem-fixo>
-      <h3>Piscina no Ponto, o app</h3>
-      <p class="preco" aria-label="17 reais e 90 centavos"><span>R$</span>17<sup>,90</sup></p>
-      <p class="uma">pagamento único, sem mensalidade</p>
-      <ul class="tem">
-        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>As 13 situações da água, cada uma com o passo a passo</li>
-        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>A dose calculada para o tamanho da sua piscina</li>
-        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Abre no navegador do celular, sem instalar nada</li>
-        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Garantia de 7 dias: se a água não mudar, o dinheiro volta</li>
-      </ul>
-      <a class="cta comprar" data-plano="basico" href="https://pay.kiwify.com.br/J1oBQ3g">Quero o app por R$ 17,90</a>
-      <a class="direto-l" href="#escolha">Ver o plano com os 3 guias para imprimir</a>
-      <p class="direto-p">Compra pela Kiwify, com Pix ou cartão. O acesso chega no seu e-mail assim que o pagamento é aprovado.</p>
-    </article>
+    <p class="direto-p">Compra pela Kiwify, com Pix ou cartão. O acesso chega no seu e-mail assim que o pagamento é aprovado.</p>
   </div>
 </section>
 
