@@ -87,6 +87,7 @@ async function criarContainer(db: SupabaseClient, c: Conta, v: Video) {
       d = await graph(c, `${c.userId}/media`, { ...base, trial_params: JSON.stringify({ graduation_strategy: "SS_PERFORMANCE" }) });
     } catch (_e) {
       await db.from("videos").update({ ig_teste: false }).eq("id", v.id);
+      v.ig_teste = false;
       d = await graph(c, `${c.userId}/media`, base);
     }
   } else {
@@ -94,6 +95,18 @@ async function criarContainer(db: SupabaseClient, c: Conta, v: Video) {
   }
   await db.from("videos").update({ ig_status: "processando", ig_container_id: d.id, ig_erro: null }).eq("id", v.id);
   return d.id as string;
+}
+
+// Falha no cron. Reel de teste recusado pelo Instagram volta para a fila uma única vez como Reel normal (ig_teste = false),
+// para o dia não ficar sem post. Falha de rede ou HTTP sem resposta do Instagram não repete, para não arriscar post duplicado.
+async function falhou(db: SupabaseClient, v: Video, e: unknown) {
+  const msg = ((e as Error)?.message ?? String(e)).slice(0, 500);
+  const recusa = !(e instanceof TypeError) && !msg.startsWith("HTTP ");
+  if (v.ig_teste && recusa && v.formato !== "post") {
+    await db.from("videos").update({ ig_teste: false, ig_status: "agendado", ig_container_id: null, ig_erro: `teste recusado, volta como Reel normal: ${msg}`.slice(0, 500) }).eq("id", v.id);
+    return;
+  }
+  await db.from("videos").update({ ig_status: "erro", ig_erro: msg }).eq("id", v.id);
 }
 
 // Stories: o mesmo vídeo vai também para os Stories logo depois do Reel (mesmo fluxo de 2 passos)
@@ -198,7 +211,7 @@ Deno.serve(async (req) => {
   for (const v of proc ?? []) {
     const c = await conta(db, v.canal); if (!c || !v.ig_container_id) continue;
     try { resultado.push({ id: v.id, publicado: await tentarPublicar(db, c, v, v.ig_container_id) }); }
-    catch (e) { await db.from("videos").update({ ig_status: "erro", ig_erro: (e as Error).message.slice(0, 500) }).eq("id", v.id); }
+    catch (e) { await falhou(db, v, e); }
   }
 
   // 2b) cron: termina os Stories que estavam processando
@@ -234,7 +247,7 @@ Deno.serve(async (req) => {
       }
       resultado.push({ id: v.id, iniciado: true });
     } catch (e) {
-      await db.from("videos").update({ ig_status: "erro", ig_erro: (e as Error).message.slice(0, 500) }).eq("id", v.id);
+      await falhou(db, v, e);
     }
   }
   return json(200, { ok: true, resultado });
