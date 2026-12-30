@@ -1,0 +1,540 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#053A66">
+<title>Cronograma da piscina pronta | Piscina no Ponto</title>
+<link rel="icon" type="image/png" href="/piscina/app-q7x2/icone-192.png">
+<link rel="apple-touch-icon" href="/piscina/app-q7x2/icone-180.png">
+<link rel="preload" href="/piscina/f/bric.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/piscina/f/fig.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:'Bricolage Grotesque';font-style:normal;font-weight:600 800;font-display:swap;src:url(/piscina/f/bric.woff2) format('woff2')}
+@font-face{font-family:'Figtree';font-style:normal;font-weight:400 800;font-display:swap;src:url(/piscina/f/fig.woff2) format('woff2')}
+
+:root{
+  --tinta:#062C47; --tinta-2:#4B6B80; --fundo:#EEF5F9; --branco:#fff; --linha:#DCE8EF;
+  --piscina:#0A86CC; --piscina-2:#075A96; --fundo-agua:#053A66; --raso:#DDF3FC;
+  --sol:#FFC83A; --sol-claro:#FFF4D2; --sol-tinta:#6A4A00;
+  --alerta:#C2371F; --alerta-claro:#FDEBE7; --ok:#11794A; --ok-claro:#E1F6E9;
+  --corpo:"Figtree",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --titulo:"Bricolage Grotesque","Figtree",system-ui,sans-serif;
+  --sombra:0 1px 2px rgba(6,44,71,.05),0 12px 28px -14px rgba(6,44,71,.26);
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--fundo);color:var(--tinta);font:400 17px/1.5 var(--corpo);-webkit-font-smoothing:antialiased;-webkit-tap-highlight-color:transparent}
+button,input{font:inherit;color:inherit}
+a{color:var(--piscina-2);text-underline-offset:3px}
+b,strong{font-weight:700}
+:focus-visible{outline:3px solid var(--sol);outline-offset:2px}
+#app{max-width:560px;margin:0 auto;min-height:100vh;min-height:100dvh}
+
+/* cabeçalho de água */
+.cab{position:relative;isolation:isolate;overflow:hidden;color:#fff;padding:calc(12px + env(safe-area-inset-top)) 18px 26px;border-radius:0 0 28px 28px;background:linear-gradient(180deg,#053A66 0%,#07599A 52%,#0A86CC 100%)}
+.cab::before{content:"";position:absolute;inset:0;z-index:-1;background:url(/piscina/app-q7x2/img/luz.webp) 50% 30%/460px;opacity:.55;mix-blend-mode:soft-light}
+.cab.arte{background:var(--arte) center/cover}
+.cab.arte::before{background:linear-gradient(180deg,rgba(4,34,58,.66),rgba(4,34,58,.30) 46%,rgba(4,34,58,.74));opacity:1;mix-blend-mode:normal}
+.cab-l{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:46px}
+.marca{display:flex;align-items:center;gap:10px;text-decoration:none;color:#fff;min-height:44px}
+.marca svg{width:34px;height:34px;flex:none;filter:drop-shadow(0 4px 8px rgba(3,26,48,.35))}
+.marca b{font:700 18px/1 var(--corpo);letter-spacing:-.01em}
+.vidro{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:6px 14px;border-radius:999px;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.34);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);color:#fff;text-decoration:none;font:700 14.5px/1.1 var(--corpo)}
+.vidro svg{width:18px;height:18px;flex:none}
+.vidro small{display:block;font:500 12px/1.1 var(--corpo);opacity:.86;margin-top:1px}
+.vidro.volta{padding:6px 16px 6px 10px}
+.cab h1{font:800 31px/1.03 var(--titulo);letter-spacing:-.022em;margin:22px 0 0;text-wrap:balance}
+.cab .sub{margin:9px 0 0;font:500 16.5px/1.42 var(--corpo);color:rgba(255,255,255,.9);max-width:34ch}
+.cab.arte h1{margin-top:74px;text-shadow:0 1px 12px rgba(3,26,48,.45)}
+
+.miolo{padding:20px 18px calc(118px + env(safe-area-inset-bottom))}
+h2{font:700 22px/1.15 var(--titulo);letter-spacing:-.015em;margin:32px 0 12px}
+.miolo>h2:first-child{margin-top:6px}
+h3{font:700 17.5px/1.25 var(--corpo);margin:0 0 4px}
+p{margin:0 0 12px}
+.apoio{color:var(--tinta-2)}
+.lide{font-size:18px;line-height:1.48}
+
+/* amostras de água */
+.amostras{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+.amostra{position:relative;display:block;aspect-ratio:1/.84;border-radius:20px;overflow:hidden;background:var(--piscina);color:#fff;text-decoration:none;box-shadow:var(--sombra);transition:transform .15s}
+.amostra:active{transform:scale(.975)}
+.amostra img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.amostra::after{content:"";position:absolute;inset:38% 0 0;background:linear-gradient(180deg,rgba(4,30,52,0),rgba(4,30,52,.80))}
+.amostra .nome{position:absolute;left:14px;right:12px;bottom:12px;z-index:1;font:700 17px/1.15 var(--corpo);text-shadow:0 1px 3px rgba(0,0,0,.3)}
+
+/* listas que levam a outra tela */
+.linhas{list-style:none;margin:0;padding:0;background:var(--branco);border-radius:20px;box-shadow:var(--sombra);overflow:hidden}
+.linhas a{display:flex;align-items:center;gap:14px;min-height:70px;padding:12px 14px;text-decoration:none;color:var(--tinta)}
+.linhas li+li a{box-shadow:inset 0 1px 0 var(--linha)}
+.linhas a:active{background:#F6FAFC}
+.ic{flex:none;width:44px;height:44px;border-radius:14px;background:var(--raso);color:var(--piscina-2);display:grid;place-items:center}
+.ic svg{width:23px;height:23px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.tx{flex:1;min-width:0;font:700 16.5px/1.25 var(--corpo)}
+.tx small{display:block;font:400 14.5px/1.3 var(--corpo);color:var(--tinta-2);margin-top:2px}
+.seta{flex:none;width:18px;height:18px;color:#9DB5C4}
+.chama{display:flex;align-items:center;gap:14px;margin:0 0 18px;padding:14px;border-radius:20px;background:var(--sol-claro);color:var(--tinta);text-decoration:none;box-shadow:inset 0 0 0 1.5px rgba(255,200,58,.75)}
+.chama .ic{background:var(--sol);color:var(--tinta)}
+.chama .seta{color:var(--sol-tinta)}
+
+/* blocos de aviso */
+.aviso,.perigo,.certo{border-radius:16px;padding:13px 15px;margin:14px 0;font-size:16px;line-height:1.45}
+.aviso{background:var(--sol-claro);color:#3B2C06}
+.perigo{background:var(--alerta-claro);color:#5C160B}
+.perigo b{color:var(--alerta)}
+.certo{background:var(--ok-claro);color:#0A3F27}
+.certo b{color:var(--ok)}
+.btn{display:flex;align-items:center;justify-content:center;width:100%;min-height:56px;padding:10px 20px;border:0;border-radius:999px;background:linear-gradient(180deg,#0F95DD,#0876BB);color:#fff;font:700 17.5px/1.2 var(--corpo);cursor:pointer;text-decoration:none;box-shadow:inset 0 1px 0 rgba(255,255,255,.3),0 10px 20px -10px rgba(7,90,150,.7);transition:transform .12s}
+.btn:active{transform:translateY(1px) scale(.99)}
+.btn.claro{background:var(--branco);color:var(--tinta);box-shadow:inset 0 0 0 1.5px var(--linha)}
+.btn + .btn{margin-top:10px}
+.aviso .btn{margin-top:12px}
+
+/* passo a passo */
+.passos{list-style:none;margin:6px 0 0;padding:0;counter-reset:p}
+.passos>li{counter-increment:p;position:relative;padding:0 0 24px 46px}
+.passos>li::before{content:counter(p);position:absolute;left:0;top:0;width:32px;height:32px;border-radius:50%;background:var(--piscina);color:#fff;font:700 16px/32px var(--corpo);text-align:center;box-shadow:0 0 0 4px var(--raso)}
+.passos>li:not(:last-child)::after{content:"";position:absolute;left:15px;top:42px;bottom:4px;width:2px;border-radius:2px;background:var(--linha)}
+.passos h3{padding-top:4px}
+.passos p{margin:0 0 8px}
+.momento{display:inline-block;font:700 12.5px/1 var(--corpo);color:var(--piscina-2);background:var(--raso);padding:6px 10px;border-radius:999px;margin:1px 0 8px}
+
+/* dose: lê como rótulo */
+.dose{background:var(--branco);border-radius:16px;margin:10px 0 8px;overflow:hidden;box-shadow:var(--sombra)}
+.dose .l{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:13px 15px}
+.dose .l + .l{box-shadow:inset 0 1px 0 var(--linha)}
+.dose .n{font:600 15.5px/1.25 var(--corpo)}
+.dose .q{font:800 23px/1 var(--titulo);letter-spacing:-.01em;white-space:nowrap;font-variant-numeric:tabular-nums;color:var(--piscina-2)}
+.dose .r{padding:9px 15px 11px;font-size:13.5px;line-height:1.4;color:var(--tinta-2);background:#F5F9FB;box-shadow:inset 0 1px 0 var(--linha)}
+.lista{margin:6px 0 0;padding:0 0 0 20px}
+.lista li{margin:0 0 9px}
+.lista li::marker{color:var(--piscina)}
+.lista.x{list-style:none;padding:0}
+.lista.x li{position:relative;padding-left:32px}
+.lista.x li::before{content:"";position:absolute;left:0;top:.14em;width:22px;height:22px;border-radius:50%;background:var(--alerta-claro) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12'%3E%3Cpath d='M2.5 2.5l7 7M9.5 2.5l-7 7' stroke='%23C2371F' stroke-width='1.9' stroke-linecap='round'/%3E%3C/svg%3E") center/11px no-repeat}
+
+/* formulário */
+label.c{display:block;font:700 15.5px/1.3 var(--corpo);margin:20px 0 7px}
+.campo{display:flex;align-items:center;border-radius:14px;background:var(--branco);box-shadow:inset 0 0 0 1.5px var(--linha);overflow:hidden;transition:box-shadow .15s}
+.campo:focus-within{box-shadow:inset 0 0 0 2px var(--piscina),0 0 0 4px rgba(10,134,204,.16)}
+.campo input{flex:1;min-width:0;width:100%;height:56px;padding:0 15px;border:0;background:none;font:700 20px/1 var(--corpo);outline:0}
+.campo input::placeholder{color:#A9BECB;font-weight:500}
+.campo span{padding:0 15px;font:600 15.5px/1 var(--corpo);color:var(--tinta-2)}
+.opcoes{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px}
+.opcoes.tres{grid-template-columns:repeat(3,minmax(0,1fr))}
+.opcoes label{position:relative;display:flex;align-items:center;justify-content:center;text-align:center;min-height:56px;padding:8px 10px;border-radius:14px;background:var(--branco);box-shadow:inset 0 0 0 1.5px var(--linha);font:600 15.5px/1.2 var(--corpo);cursor:pointer;transition:background .15s,color .15s}
+.opcoes input{position:absolute;opacity:0;inset:0;margin:0;cursor:pointer}
+.opcoes label:has(input:checked){background:var(--piscina-2);color:#fff;box-shadow:0 8px 16px -10px rgba(7,90,150,.8)}
+.opcoes label:has(input:focus-visible){outline:3px solid var(--sol);outline-offset:2px}
+.duas{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px}
+.duas>div{min-width:0}
+.resultado{position:relative;isolation:isolate;overflow:hidden;margin:20px 0 14px;padding:18px 18px 16px;background:linear-gradient(160deg,#075A96,#0A86CC);color:#fff;border-radius:20px;box-shadow:0 14px 28px -14px rgba(7,90,150,.8)}
+.resultado::before{content:"";position:absolute;inset:0;z-index:-1;background:url(/piscina/app-q7x2/img/luz.webp) 30% 60%/420px;opacity:.5;mix-blend-mode:soft-light}
+.resultado b{display:block;font:800 36px/1 var(--titulo);letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+.resultado span{display:block;margin-top:6px;font-size:15px;line-height:1.4;opacity:.92}
+table.faixas{width:100%;border-collapse:separate;border-spacing:0;margin:8px 0 12px;background:var(--branco);border-radius:16px;overflow:hidden;box-shadow:var(--sombra)}
+table.faixas th,table.faixas td{padding:11px 12px;text-align:left;border-bottom:1px solid var(--linha);font-size:15.5px;line-height:1.35;vertical-align:top}
+table.faixas tr:last-child td{border-bottom:0}
+table.faixas th{font:700 13px/1.2 var(--corpo);color:var(--tinta-2);background:#F5F9FB}
+table.faixas td:first-child{font-weight:700}
+table.faixas td b{font:800 19px/1.1 var(--titulo);white-space:nowrap;color:var(--piscina-2)}
+
+/* abas */
+.abas{position:fixed;left:0;right:0;bottom:0;z-index:5;padding:0 12px calc(10px + env(safe-area-inset-bottom));pointer-events:none}
+.abas div{pointer-events:auto;max-width:536px;margin:0 auto;display:grid;grid-template-columns:repeat(4,1fr);gap:2px;padding:6px;border-radius:24px;background:rgba(255,255,255,.92);-webkit-backdrop-filter:blur(18px) saturate(1.5);backdrop-filter:blur(18px) saturate(1.5);box-shadow:0 0 0 1px rgba(6,44,71,.06),0 14px 34px -12px rgba(6,44,71,.42),0 2px 6px rgba(6,44,71,.08)}
+.abas a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;min-height:56px;border-radius:18px;text-decoration:none;color:#63808F;font:600 12.5px/1 var(--corpo);transition:background .15s,color .15s}
+.abas svg{width:23px;height:23px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.abas a[aria-current="page"]{background:var(--raso);color:var(--piscina-2);font-weight:700}
+.rodape{margin-top:34px;padding-top:16px;border-top:1px solid var(--linha);font-size:14px;line-height:1.45;color:var(--tinta-2)}
+@media (max-width:359px){ .cab h1{font-size:27px} .dose .q{font-size:20px} .abas a{font-size:11.5px} .amostra .nome{font-size:15.5px} .opcoes label{font-size:14.5px} }
+@media (min-width:700px){ body{font-size:18px} #app{background:var(--fundo)} }
+@media (prefers-reduced-motion:reduce){ *{transition:none!important} }
+
+/* ---- complemento: cronograma e lista ---- */
+.cab .sub{max-width:38ch}
+.selo{display:inline-flex;align-items:center;gap:7px;margin-top:14px;padding:6px 12px;border-radius:999px;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.3);font:600 13.5px/1.1 var(--corpo);color:#fff}
+.miolo{padding-bottom:calc(46px + env(safe-area-inset-bottom))}
+.campo input[type=date],.campo select{flex:1;min-width:0;width:100%;height:56px;padding:0 15px;border:0;background:none;font:700 18px/1 var(--corpo);color:var(--tinta);outline:0;-webkit-appearance:none;appearance:none}
+.campo select{background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%234B6B80' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E") right 12px center/20px no-repeat;padding-right:40px}
+.opcoes.uma{grid-template-columns:minmax(0,1fr)}
+.opcoes.uma label{justify-content:flex-start;text-align:left;padding:10px 16px;gap:12px}
+.opcoes label small{display:block;font:400 13.5px/1.3 var(--corpo);opacity:.8;margin-top:2px}
+.opcoes .cor{flex:none;width:30px;height:30px;border-radius:9px;box-shadow:inset 0 0 0 1.5px rgba(6,44,71,.12)}
+.resultado.justo{background:linear-gradient(160deg,#8A5A00,#C98A0A)}
+.resultado.nao{background:linear-gradient(160deg,#8E2413,#C2371F)}
+.resultado b{font-size:30px;line-height:1.05;text-wrap:balance}
+.resultado .linha2{margin-top:10px;padding-top:10px;border-top:1px solid rgba(255,255,255,.28);font-size:15.5px}
+.dia{position:sticky;top:0;z-index:2;margin:26px -18px 12px;padding:9px 18px;background:rgba(238,245,249,.94);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);font:800 19px/1.2 var(--titulo);letter-spacing:-.01em}
+.dia small{font:600 14px/1 var(--corpo);color:var(--tinta-2);margin-left:6px}
+.linha-t{list-style:none;margin:0;padding:0}
+.linha-t>li{display:grid;grid-template-columns:62px minmax(0,1fr);gap:12px;margin:0 0 12px}
+.hora{font:800 19px/1.1 var(--titulo);font-variant-numeric:tabular-nums;color:var(--piscina-2);padding-top:15px;text-align:right}
+.hora small{display:block;font:600 12px/1.2 var(--corpo);color:var(--tinta-2);margin-top:3px}
+.cartao{background:var(--branco);border-radius:18px;padding:14px 15px 13px;box-shadow:var(--sombra)}
+.cartao h3{margin:0 0 5px;font:700 17.5px/1.25 var(--corpo)}
+.cartao p{margin:0 0 8px;font-size:16px;line-height:1.45}
+.cartao p:last-child{margin-bottom:0}
+.cartao .dose{box-shadow:inset 0 0 0 1.5px var(--linha);margin:8px 0}
+.cartao .dose .q{font-size:20px}
+.espera .cartao{background:none;box-shadow:inset 0 0 0 1.5px var(--linha);padding:11px 15px}
+.espera .cartao h3{font-size:16px;color:var(--tinta-2)}
+.espera .hora{color:var(--tinta-2);font-size:16px;padding-top:13px}
+.feito{display:flex;align-items:center;gap:9px;margin-top:10px;font:600 14.5px/1.2 var(--corpo);color:var(--tinta-2);cursor:pointer}
+.feito input{width:22px;height:22px;accent-color:var(--ok);flex:none}
+li.ok .cartao{opacity:.55}
+li.ok .cartao h3{text-decoration:line-through}
+li.livre .cartao{background:var(--ok-claro);box-shadow:inset 0 0 0 1.5px #BFE6CF}
+li.livre .hora{color:var(--ok)}
+.compras{list-style:none;margin:0;padding:0;background:var(--branco);border-radius:20px;box-shadow:var(--sombra);overflow:hidden}
+.compras li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 12px;padding:13px 15px}
+.compras li+li{box-shadow:inset 0 1px 0 var(--linha)}
+.compras .n{font:700 16.5px/1.25 var(--corpo)}
+.compras .q{font:800 20px/1.1 var(--titulo);color:var(--piscina-2);white-space:nowrap;font-variant-numeric:tabular-nums;text-align:right}
+.compras .p{grid-column:1/-1;font-size:14.5px;line-height:1.4;color:var(--tinta-2)}
+.compras li.depois .q{font:600 14px/1.2 var(--corpo);color:var(--tinta-2)}
+.acoes{display:grid;gap:10px;margin:22px 0 0}
+.oculto{display:none!important}
+@media print{
+  body{background:#fff;font-size:12.5pt}
+  .cab{background:none!important;color:#000;padding:0 0 8px;border-radius:0}
+  .cab::before,.vidro,.selo,.acoes,.form,.feito,.rodape a,.nao-imprime{display:none!important}
+  .cab h1{margin:0;font-size:20pt;color:#000}.cab .sub{color:#333;max-width:none}
+  .marca b{color:#000}.marca svg{filter:none}
+  #app{max-width:none}.miolo{padding:0}
+  .dia{position:static;margin:14pt 0 6pt;padding:0;background:none;font-size:13pt}
+  .cartao,.compras,.resultado{box-shadow:none!important;border:1px solid #bbb;background:#fff!important;color:#000!important}
+  .resultado b,.resultado span{color:#000}
+  .linha-t>li,.compras li{break-inside:avoid}
+  .hora,.compras .q,.dose .q{color:#000}
+}
+</style>
+</head>
+<body>
+<div id="app">
+<header class="cab">
+  <div class="cab-l">
+    <a class="marca" href="/piscina/app-q7x2/"><svg viewBox="0 0 100 100" aria-hidden="true"><defs><linearGradient id="mgx" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2EC0F2"/><stop offset="1" stop-color="#0A6FC2"/></linearGradient></defs><rect width="100" height="100" rx="28" fill="url(#mgx)"/><path d="M16 60c9-10 19-10 28 0s19 10 28 0c5-5 8-6 12-5" fill="none" stroke="#fff" stroke-width="10" stroke-linecap="round"/><path d="M16 80c9-10 19-10 28 0s19 10 28 0c5-5 8-6 12-5" fill="none" stroke="#fff" stroke-width="10" stroke-linecap="round" opacity=".5"/><circle cx="70" cy="30" r="12" fill="#FFC83A"/></svg><b>Piscina no Ponto</b></a>
+    <a class="vidro" href="/piscina/app-q7x2/">Abrir o app</a>
+  </div>
+  <h1>Cronograma da piscina pronta</h1>
+  <p class="sub">Diga o dia em que você quer usar a piscina. Ele monta a contagem hora por hora, avisa se dá tempo e soma a lista de compras.</p>
+</header>
+<main class="miolo">
+  <form id="form" class="form" novalidate>
+    <label class="c" for="f-data">Em que dia você quer usar a piscina?</label>
+    <div class="duas">
+      <div class="campo"><input type="date" id="f-data" required aria-label="Dia"></div>
+      <div class="campo"><select id="f-hora" aria-label="Hora">
+        <option value="08:00">8 da manhã</option><option value="10:00">10 da manhã</option><option value="12:00">meio-dia</option><option value="14:00">2 da tarde</option><option value="16:00">4 da tarde</option><option value="18:00">6 da tarde</option>
+      </select></div>
+    </div>
+
+    <label class="c" id="l-comeco">Quando você começa?</label>
+    <div class="opcoes tres" role="radiogroup" aria-labelledby="l-comeco">
+      <label><input type="radio" name="comeco" value="agora">Agora</label>
+      <label><input type="radio" name="comeco" value="tarde">Hoje, fim da tarde</label>
+      <label><input type="radio" name="comeco" value="manha">Amanhã cedo</label>
+    </div>
+    <label class="c" for="f-vol">Tamanho da piscina</label>
+    <div class="campo"><input id="f-vol" inputmode="numeric" autocomplete="off" placeholder="30.000" aria-describedby="vol-d"><span>litros</span></div>
+    <p class="apoio" id="vol-d" style="margin:7px 0 0;font-size:14.5px">Não sabe? O app calcula pelas medidas, em Minha piscina.</p>
+
+    <label class="c" id="l-agua">Como está a água hoje?</label>
+    <div class="opcoes uma" role="radiogroup" aria-labelledby="l-agua">
+      <label><input type="radio" name="agua" value="verde1"><span class="cor" style="background:#7FB069"></span><span>Verde clara<small>Ainda dá para ver o fundo</small></span></label>
+      <label><input type="radio" name="agua" value="verde2"><span class="cor" style="background:#3F6B3A"></span><span>Verde escura<small>Não dá para ver o fundo</small></span></label>
+      <label><input type="radio" name="agua" value="turva1"><span class="cor" style="background:#BFD9E4"></span><span>Turva leve<small>Sem brilho, mas o fundo aparece</small></span></label>
+      <label><input type="radio" name="agua" value="turva2"><span class="cor" style="background:#D9E2E6"></span><span>Turva forte ou leitosa<small>O fundo sumiu</small></span></label>
+      <label><input type="radio" name="agua" value="limpa"><span class="cor" style="background:#39B7EA"></span><span>Limpa<small>Só quero garantir para o dia</small></span></label>
+    </div>
+
+    <label class="c" id="l-tipo">Revestimento</label>
+    <div class="opcoes" role="radiogroup" aria-labelledby="l-tipo">
+      <label><input type="radio" name="tipo" value="alvenaria">Alvenaria ou azulejo</label>
+      <label><input type="radio" name="tipo" value="vinil">Vinil</label>
+      <label><input type="radio" name="tipo" value="fibra">Fibra</label>
+      <label><input type="radio" name="tipo" value="plastico">Plástico</label>
+    </div>
+
+    <label class="c" id="l-filtro">Filtro</label>
+    <div class="opcoes tres" role="radiogroup" aria-labelledby="l-filtro">
+      <label><input type="radio" name="filtro" value="areia">Areia</label>
+      <label><input type="radio" name="filtro" value="cartucho">Cartucho</label>
+      <label><input type="radio" name="filtro" value="nenhum">Não tem</label>
+    </div>
+
+    <p id="erro" class="perigo oculto" role="alert"></p>
+    <button class="btn" style="margin-top:24px">Montar meu cronograma</button>
+  </form>
+  <div id="saida" aria-live="polite"></div>
+</main>
+</div>
+
+<script>window.PNP_MODO='cronograma';</script>
+<script>
+(function(){
+'use strict';
+/* Complemento do Piscina no Ponto. MODO 'cronograma': contagem hora por hora até o dia marcado, com a lista de compras.
+   MODO 'lista': só a lista de compras calculada. As doses e os tempos são os mesmos das fichas do app. */
+var MODO = window.PNP_MODO === 'lista' ? 'lista' : 'cronograma';
+var REF = { cloroManut:[3,4], cloroChoque:[10,14], alcPor10:[15,20], sulfato:40, clarCorr:[3,6], algChoque:7 };
+var APP = '/piscina/app-q7x2/';
+var CHAVE = MODO === 'lista' ? 'pnp_lista_v1' : 'pnp_cronograma_v1', CHAVE_APP = 'pnp_piscina_v1';
+var MIN = 60000, H = 3600000;
+function $(id){ return document.getElementById(id); }
+function ler(k){ try{ var s = localStorage.getItem(k); return s ? JSON.parse(s) : null; }catch(e){ return null; } }
+function gravar(k, v){ try{ localStorage.setItem(k, JSON.stringify(v)); }catch(e){} }
+function esc(s){ return String(s).replace(/[&<>"]/g, function(m){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[m]; }); }
+
+/* ---------- números (mesma regra do app) ---------- */
+function nf(v, c){ return Number(v).toLocaleString('pt-BR', {maximumFractionDigits: c == null ? 0 : c}); }
+function qtd(v, un){
+  var grande = un === 'g' ? 'kg' : 'L';
+  if (v >= 1000){ var x = v / 1000; return nf(x, x < 10 ? 2 : 1) + ' ' + grande; }
+  var r = v < 20 ? Math.round(v * 2) / 2 : (v < 50 ? Math.round(v) : (v < 300 ? Math.round(v / 5) * 5 : Math.round(v / 10) * 10));
+  return nf(r, 1) + ' ' + un;
+}
+function faixa(a, b, un){
+  var x = qtd(a, un), y = qtd(b, un);
+  if (x === y) return x;
+  var xs = x.split(' '), ys = y.split(' ');
+  return xs[1] === ys[1] ? xs[0] + ' a ' + ys[0] + ' ' + ys[1] : x + ' a ' + y;
+}
+function par(p){ return p.length ? p : [p, p]; }
+function dose(nome, p, un, c, vezes){ p = par(p); var k = vezes || 1; return {nome:nome, q:faixa(p[0] * c.m3 * k, p[1] * c.m3 * k, un), ref:(p[0] === p[1] ? nf(p[0], 1) : nf(p[0], 1) + ' a ' + nf(p[1], 1)) + ' ' + un + ' por 1.000 L'}; }
+function litros(s){ var d = String(s || '').replace(/[^\d]/g, ''); return d ? parseInt(d, 10) : NaN; }
+
+/* ---------- textos que mudam com a piscina (iguais aos do app) ---------- */
+function aplicarCloro(c){
+  if (c.tipo === 'alvenaria') return 'Espalhe pelas bordas, perto da água, com o filtro ligado.';
+  return 'Dissolva antes em um balde plástico com água da piscina e despeje só a parte líquida, espalhando bem. Em vinil, fibra e plástico, grão parado no fundo mancha.';
+}
+function aspirar(c){
+  if (c.filtro === 'areia') return 'Aspire o fundo devagar com a válvula em "drenar", para a sujeira ir embora e não voltar pela filtragem. Depois complete o nível da água.';
+  return 'Aspire o fundo devagar, jogando a água suja para fora: use um aspirador de mangueira (tipo venturi) ou faça um sifão com a mangueira. Essa sujeira não deve passar pelo cartucho. Depois complete o nível da água.';
+}
+function limparFiltro(c){
+  if (c.filtro === 'areia') return 'Retrolave o filtro até a água do visor sair limpa.';
+  if (c.filtro === 'cartucho') return 'Tire o cartucho e lave com mangueira, de cima para baixo.';
+  return '';
+}
+
+/* ---------- datas ---------- */
+var DIAS = ['domingo', 'segunda', 'terça', 'quarta', 'quinta', 'sexta', 'sábado'];
+function d0(d){ var x = new Date(d); x.setHours(0, 0, 0, 0); return x; }
+function hm(d){ return String(d.getHours()).padStart(2, '0') + ':' + String(d.getMinutes()).padStart(2, '0'); }
+function ddmm(d){ return String(d.getDate()).padStart(2, '0') + '/' + String(d.getMonth() + 1).padStart(2, '0'); }
+function nomeDia(d, agora){
+  var n = Math.round((d0(d) - d0(agora)) / 86400000);
+  return n === 0 ? 'Hoje' : n === 1 ? 'Amanhã' : DIAS[d.getDay()].charAt(0).toUpperCase() + DIAS[d.getDay()].slice(1);
+}
+function quando(d, agora){ var n = nomeDia(d, agora); return (n === 'Hoje' || n === 'Amanhã' ? n.toLowerCase() : DIAS[d.getDay()] + ', ' + ddmm(d)) + ' às ' + hm(d); }
+function horas(ms){ var h = Math.round(ms / H); if (h < 48) return h + (h === 1 ? ' hora' : ' horas'); var dd = Math.floor(h / 24), r = h % 24; return dd + ' dias' + (r ? ' e ' + r + (r === 1 ? ' hora' : ' horas') : ''); }
+function hDec(d){ return d.getHours() + d.getMinutes() / 60; }
+function mais(d, min){ return new Date(d.getTime() + min * MIN); }
+/* trabalho de mão na massa só entre 6h30 e 21h; de madrugada só o que roda sozinho (filtro ligado, água parada) */
+function acordado(d){ var h = hDec(d); return h >= 6.5 && h <= 21; }
+function ativo(d){ if (acordado(d)) return new Date(d); var x = new Date(d); if (hDec(x) > 21) x.setDate(x.getDate() + 1); x.setHours(6, 30, 0, 0); return x; }
+/* supercloração: do fim da tarde em diante, para o sol não queimar o cloro */
+function fimDaTarde(d){ var x = new Date(d), h = hDec(x); if (h < 17.5){ x.setHours(17, 30, 0, 0); return x; } if (h <= 21) return x; x.setDate(x.getDate() + 1); x.setHours(17, 30, 0, 0); return x; }
+function redonda(d){ var x = new Date(d); var m = x.getMinutes(); if (m === 0 || m === 30){ x.setSeconds(0, 0); return x; } x.setMinutes(m < 30 ? 30 : 60, 0, 0); return x; }
+
+/* ---------- cronograma ---------- */
+function montar(e, inicio){
+  var c = {vol:e.vol, m3:e.vol / 1000, tipo:e.tipo, filtro:e.filtro};
+  var P = [], t = ativo(redonda(inicio)), ultimoChoque = null, n = 0;
+  function A(dur, titulo, html, doses){ t = ativo(t); if (dur >= 40 && hDec(t) + dur / 60 > 21.75){ t = ativo(mais(t, 180)); } P.push({k:'a' + (n++), tipo:'ativo', t:new Date(t), dur:dur, titulo:titulo, html:html, doses:doses || []}); t = mais(t, dur); }
+  function E(dur, titulo, html, ateAcordar){ var fim = mais(t, dur); if (ateAcordar) fim = ativo(fim); P.push({k:'e' + (n++), tipo:'espera', t:new Date(t), fim:fim, titulo:titulo, html:html || ''}); t = fim; }
+  function L(titulo, html){ t = ativo(t); P.push({k:'l' + (n++), tipo:'livre', t:new Date(t), dur:10, titulo:titulo, html:html, doses:[]}); }
+  var temFiltro = c.filtro !== 'nenhum';
+  function acerto(){
+    A(25, 'Meça e acerte a alcalinidade', 'Com a fita ou o kit, meça alcalinidade, pH e cloro e anote os três. Alcalinidade abaixo de 80 ppm: aplique o elevador' + (temFiltro ? ' com o filtro ligado' : ' e mexa bem a água') + '. Acima de 120 ppm, a dose do redutor está no app, em Doses.', [dose('Elevador de alcalinidade, para subir 10 ppm', REF.alcPor10, 'g', c)]);
+    E(60, temFiltro ? 'Filtro ligado por 1 hora' : 'Espere 1 hora', 'Depois meça de novo antes de mexer no pH.');
+    A(15, 'Acerte o pH', 'O alvo é pH entre 7,2 e 7,6. A dose do redutor ou do elevador sai da sua medição: calcule no app, em Doses. Com pH alto o cloro perde força e o tratamento não rende.');
+    E(60, temFiltro ? 'Circule por 1 hora' : 'Espere 1 hora', 'Meça o pH de novo antes de repetir a dose.');
+  }
+  if (e.agua === 'verde1' || e.agua === 'verde2'){
+    var ciclos = e.agua === 'verde2' ? 2 : 1;
+    acerto();
+    for (var i = 1; i <= ciclos; i++){
+      var tc = fimDaTarde(mais(ativo(t), 40));
+      t = mais(tc, -40);
+      A(40, i === 1 ? 'Escove paredes, fundo e degraus' : 'Escove tudo de novo', i === 1 ? 'A escova solta as algas e deixa o cloro chegar nelas.' : 'Segunda rodada. Água verde escura costuma pedir dois ou três choques.');
+      ultimoChoque = new Date(t);
+      A(20, i === 1 ? 'Faça a supercloração' : 'Segunda supercloração', aplicarCloro(c) + ' De noite o sol não queima o cloro.', [dose('Cloro granulado', REF.cloroChoque, 'g', c)]);
+      A(10, 'Aplique o algicida de choque', 'Veja no rótulo o intervalo em relação ao cloro. Se pedir só alguns minutos, aplique agora. Se pedir 12 horas, aplique amanhã cedo, antes de desligar o filtro.', [dose('Algicida de choque', REF.algChoque, 'mL', c)]);
+      if (temFiltro) E(480, c.filtro === 'areia' ? 'Filtro ligado em "filtrar", de 6 a 8 horas' : 'Bomba do filtro ligada, de 6 a 8 horas', 'Pode deixar a noite toda e desligar ao acordar.', true);
+      else E(10, 'Mexa bem a água por alguns minutos', 'Com a peneira ou um rodo limpo, para o produto se espalhar.');
+      A(5, 'Desligue tudo e deixe a água parada', 'As algas mortas descem para o fundo. Não ligue o filtro e não deixe ninguém entrar.' + (c.filtro === 'cartucho' ? ' Aproveite e lave o cartucho.' : ''));
+      E(600, 'Água parada, de 8 a 12 horas', '', true);
+      A(60, 'Aspire mandando a sujeira para fora', aspirar(c));
+      A(15, temFiltro ? 'Limpe o filtro e meça' : 'Meça cloro e pH', (limparFiltro(c) ? limparFiltro(c) + ' ' : '') + 'Anote o cloro e o pH.');
+    }
+    var lib = ativo(new Date(Math.max(mais(t, 12 * 60).getTime(), mais(ultimoChoque, 36 * 60).getTime())));
+    lib = redonda(lib); E((lib - t) / MIN, 'Espere o cloro baixar', 'Depois do choque o cloro fica alto. Ninguém entra até a medição liberar.');
+    L('Meça para liberar', 'Cloro livre entre 1 e 3 ppm e fundo nítido: piscina liberada. Cloro acima de 3 ppm: espere e meça de novo no fim da tarde. Água azul mas sem brilho: abra a ficha Água turva no app.');
+  } else if (e.agua === 'turva1' && temFiltro){
+    acerto();
+    A(15, 'Limpe o filtro', limparFiltro(c));
+    A(15, 'Aplique o clarificante', 'Dilua em um balde com água e espalhe pela superfície.', [dose('Clarificante líquido', REF.clarCorr, 'mL', c)]);
+    E(480, c.filtro === 'areia' ? 'Filtro ligado em "filtrar", de 6 a 8 horas' : 'Bomba do filtro ligada, de 6 a 8 horas', 'É o filtro que tira a sujeira que o clarificante juntou.', true);
+    L('Meça para liberar', 'Fundo nítido, cloro entre 1 e 3 ppm e pH entre 7,2 e 7,6: piscina liberada. Se a água continuar turva, refaça o cronograma como turva forte: é caso de decantar.');
+  } else if (e.agua === 'turva1' || e.agua === 'turva2'){
+    acerto();
+    if (temFiltro) A(15, 'Limpe o filtro', limparFiltro(c));
+    A(20, 'Decante a sujeira', 'Dissolva o sulfato de alumínio em um balde plástico com água e espalhe por toda a piscina.', [dose('Sulfato de alumínio', REF.sulfato, 'g', c)]);
+    if (c.filtro === 'areia') E(60, 'Bomba em "recircular" por 1 hora', 'Só para misturar. Nessa posição a água não passa pela areia.');
+    else if (c.filtro === 'cartucho') E(60, 'Bomba ligada sem o cartucho por 1 hora', 'Só para a água circular e misturar.');
+    else E(10, 'Mexa a água por alguns minutos', 'Com a peneira ou um rodo limpo.');
+    A(5, 'Desligue tudo e deixe a água parada', 'A sujeira desce para o fundo. Não ligue o filtro: ele devolve a sujeira para a piscina.');
+    E(720, 'Água parada por pelo menos 12 horas', '', true);
+    A(60, 'Aspire mandando a sujeira para fora', aspirar(c));
+    A(20, 'Meça e corrija', 'O sulfato baixa o pH e a alcalinidade. Meça os dois e acerte antes de voltar com o cloro. As doses estão no app, em Doses.');
+    E(60, temFiltro ? 'Circule por 1 hora' : 'Espere 1 hora', '');
+    A(15, 'Cloro de manutenção', aplicarCloro(c) + ' Se der para esperar o fim da tarde, o sol queima menos cloro.', [dose('Cloro granulado', REF.cloroManut, 'g', c)]);
+    E(30, 'Espere meia hora', '');
+    L('Meça para liberar', 'Cloro livre entre 1 e 3 ppm e pH entre 7,2 e 7,6: piscina liberada.');
+  } else { /* limpa: prepara na véspera, cuida no dia e trata na mesma noite (ficha "Vai ter gente na piscina") */
+    var alvo = new Date(e.alvo), vesp = new Date(alvo); vesp.setDate(vesp.getDate() - 1); vesp.setHours(17, 30, 0, 0);
+    var ini = ativo(redonda(inicio));
+    t = vesp > ini ? vesp : ini;
+    A(25, 'Meça e acerte', 'pH entre 7,2 e 7,6 e cloro no alto da faixa, com a dose de manutenção. ' + aplicarCloro(c), [dose('Cloro granulado', REF.cloroManut, 'g', c)]);
+    A(20, temFiltro ? 'Limpe os cestos e o filtro' : 'Peneire e cubra', temFiltro ? limparFiltro(c) : 'Peneire e deixe a capa até a hora de usar.');
+    var antes = mais(alvo, -60); if (antes > t){ E((antes - t) / MIN, temFiltro ? 'Filtro no tempo normal de cada dia' : 'Piscina coberta', ''); }
+    L('Meça antes de liberar', 'Cloro livre entre 1 e 3 ppm e pH entre 7,2 e 7,6: pode usar. Ducha antes de entrar e criança no banheiro de hora em hora: é o que mais poupa o cloro.');
+    var noite = new Date(alvo); noite.setHours(19, 0, 0, 0); if (noite < mais(alvo, 240)) noite = mais(alvo, 240); if (hDec(noite) > 21 || hDec(noite) < 6.5) noite.setHours(21, 0, 0, 0);
+    if (noite < alvo) noite = ativo(mais(alvo, 240));
+    t = mais(t, 10); E((noite - t) / MIN, 'Piscina em uso', 'Muita gente consome o cloro em poucas horas.');
+    ultimoChoque = new Date(t);
+    A(20, 'Na mesma noite: peneire e faça a supercloração', aplicarCloro(c), [dose('Cloro granulado', REF.cloroChoque, 'g', c)]);
+    if (temFiltro) E(480, 'Filtro ligado de 6 a 8 horas', 'Pode deixar a noite toda.', true); else E(600, 'Piscina coberta durante a noite', '', true);
+    A(10, 'No dia seguinte: meça antes de liberar de novo', 'Cloro livre entre 1 e 3 ppm.');
+    var lv = P.filter(function(p){ return p.tipo === 'livre'; })[0];
+    return {passos:P, liberacao:new Date(lv.t), fim:new Date(t), limpa:true};
+  }
+  return {passos:P, liberacao:new Date(P[P.length - 1].t), fim:mais(P[P.length - 1].t, 10)};
+}
+/* último horário para começar e ainda ficar pronta no dia marcado */
+function ultimoInicio(e){
+  if (e.agua === 'limpa') return null;
+  var alvo = new Date(e.alvo), x = new Date(alvo), i;
+  x.setMinutes(x.getMinutes() < 30 ? 0 : 30, 0, 0);
+  for (i = 0; i < 24 * 2 * 12; i++){ x = mais(x, -30); if (!acordado(x)) continue; if (montar(e, x).liberacao <= alvo) return x; }
+  return null;
+}
+
+/* ---------- lista de compras ---------- */
+function lista(e){
+  var c = {m3:e.vol / 1000}, L = [], verde = e.agua === 'verde1' || e.agua === 'verde2', ciclos = e.agua === 'verde2' ? 2 : 1;
+  var turvaForte = e.agua === 'turva2' || (e.agua === 'turva1' && e.filtro === 'nenhum');
+  function it(n, q, p, depois){ L.push({n:n, q:q, p:p, depois:!!depois}); }
+  it('Fita teste de cloro, pH e alcalinidade', '1 tubo', 'Se a sua acabou ou venceu. Sem medir, todo o resto é chute.');
+  var choques = verde ? ciclos : (e.agua === 'limpa' ? 1 : 0);
+  var cloro = 0, linhas = [];
+  if (choques){ cloro += REF.cloroChoque[1] * c.m3 * choques; linhas.push((choques === 1 ? '1 supercloração' : choques + ' superclorações') + ' de ' + faixa(REF.cloroChoque[0] * c.m3, REF.cloroChoque[1] * c.m3, 'g')); }
+  var manutMes = REF.cloroManut[1] * c.m3 * 15; cloro += manutMes; linhas.push('um mês de manutenção em dias alternados (' + faixa(REF.cloroManut[0] * c.m3, REF.cloroManut[1] * c.m3, 'g') + ' por vez)');
+  it('Cloro granulado', qtd(cloro, 'g'), 'Soma de ' + linhas.join(' e ') + '.' + (e.agua === 'verde2' ? ' Se precisar de um terceiro choque, some mais ' + qtd(REF.cloroChoque[1] * c.m3, 'g') + '.' : ''));
+  if (verde) it('Algicida de choque', qtd(REF.algChoque * c.m3 * ciclos, 'mL'), (ciclos === 1 ? 'Uma aplicação' : ciclos + ' aplicações') + ' de ' + qtd(REF.algChoque * c.m3, 'mL') + ', junto de cada supercloração.');
+  if (e.agua === 'turva1' && !turvaForte) it('Clarificante líquido', faixa(REF.clarCorr[0] * c.m3, REF.clarCorr[1] * c.m3, 'mL'), 'Uma aplicação. Dose a mais deixa a água ainda mais turva.');
+  if (turvaForte) it('Sulfato de alumínio', qtd(REF.sulfato * c.m3, 'g'), 'Uma decantação.');
+  if (verde || (e.agua === 'turva1' && !turvaForte)) it('Sulfato de alumínio', qtd(REF.sulfato * c.m3, 'g'), 'Só se a água ficar azul mas sem brilho e precisar decantar. Pode deixar para comprar depois.', true);
+  it('Elevador de alcalinidade', qtd(REF.alcPor10[1] * c.m3 * 3, 'g'), 'O bastante para subir 30 ppm. Compre se a sua medição der abaixo de 80 ppm.', true);
+  it('Corretor de pH', 'depois de medir', 'Redutor se o pH estiver acima de 7,6. Elevador (barrilha) se estiver abaixo de 7,2. Não leve os dois antes de medir.', true);
+  if (verde || turvaForte) it('Escova, peneira e aspirador', 'confira', 'Limpeza física vem antes de qualquer produto. ' + (e.filtro === 'areia' ? 'O aspirador vai trabalhar com a válvula em "drenar".' : 'Sem filtro de areia, o aspirador de mangueira (tipo venturi) joga a sujeira para fora.'), true);
+  return L;
+}
+
+/* ---------- tela ---------- */
+var el = {form:$('form'), saida:$('saida')};
+var salvo = ler(CHAVE) || {}, appP = ler(CHAVE_APP) || {};
+function marcar(nome, v){ var r = document.querySelector('input[name="' + nome + '"][value="' + v + '"]'); if (r) r.checked = true; }
+function valor(nome){ var r = document.querySelector('input[name="' + nome + '"]:checked'); return r ? r.value : ''; }
+function proximoSabado(){ var d = new Date(); var add = (6 - d.getDay() + 7) % 7; if (add < 2) add += (add === 0 ? 7 : 0); d.setDate(d.getDate() + (add || 7)); return d; }
+function isoData(d){ return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0'); }
+function preencher(){
+  var e = salvo.entrada || {};
+  $('f-vol').value = e.vol ? nf(e.vol) : (appP.vol ? nf(appP.vol) : '');
+  marcar('tipo', e.tipo || appP.tipo || 'alvenaria'); marcar('filtro', e.filtro || appP.filtro || 'areia'); marcar('agua', e.agua || 'verde1');
+  if (MODO === 'cronograma'){
+    var hoje = isoData(new Date()); $('f-data').min = hoje;
+    $('f-data').value = e.data && e.data >= hoje ? e.data : isoData(proximoSabado());
+    $('f-hora').value = e.hora || '10:00'; marcar('comeco', 'agora');
+  }
+}
+function entrada(){
+  var e = {vol:litros($('f-vol').value), tipo:valor('tipo'), filtro:valor('filtro'), agua:valor('agua')};
+  if (MODO === 'cronograma'){ e.data = $('f-data').value; e.hora = $('f-hora').value; var p = e.data.split('-'), h = e.hora.split(':'); e.alvo = new Date(+p[0], +p[1] - 1, +p[2], +h[0], +h[1], 0, 0).getTime(); }
+  return e;
+}
+function inicioDe(op){ var d = new Date(); if (op === 'tarde'){ if (hDec(d) < 17.5) d.setHours(17, 30, 0, 0); } else if (op === 'manha'){ d.setDate(d.getDate() + 1); d.setHours(7, 0, 0, 0); } return d; }
+function doseHtml(ds){ return ds.length ? '<div class="dose">' + ds.map(function(x){ return '<div class="l"><span class="n">' + esc(x.nome) + '</span><span class="q">' + esc(x.q) + '</span></div><div class="r">Referência: ' + esc(x.ref) + '. Confira o rótulo do seu produto.</div>'; }).join('') + '</div>' : ''; }
+function listaHtml(e){
+  return '<ul class="compras">' + lista(e).map(function(x){ return '<li class="' + (x.depois && !/\d/.test(x.q) ? 'depois' : '') + '"><span class="n">' + esc(x.n) + '</span><span class="q">' + esc(x.q) + '</span><span class="p">' + esc(x.p) + '</span></li>'; }).join('') + '</ul>';
+}
+function desenhar(){
+  var e = salvo.entrada; if (!e || !(e.vol >= 300)){ el.saida.innerHTML = ''; el.form.classList.remove('oculto'); return; }
+  var agora = new Date(), h = '';
+  var AGUAS = {verde1:'água verde clara', verde2:'água verde escura', turva1:'água turva leve', turva2:'água turva forte', limpa:'água limpa'};
+  if (MODO === 'lista'){
+    h += '<h2>Sua lista para a loja</h2><p class="apoio">Para ' + nf(e.vol) + ' litros, ' + AGUAS[e.agua] + '. As quantidades já cobrem o limite de cima de cada dose.</p>' + listaHtml(e);
+  } else {
+    var r = montar(e, new Date(salvo.inicio)), alvo = new Date(e.alvo), lib = r.liberacao, folga = alvo - lib, cls = '', tit = '', l1 = '', l2 = '';
+    if (r.limpa){
+      var curto = (alvo - new Date(salvo.inicio)) < 3 * H;
+      cls = curto ? 'justo' : ''; tit = curto ? 'Em cima da hora' : 'Dá tempo';
+      l1 = curto ? 'Meça agora. Com pH entre 7,2 e 7,6 e cloro entre 1 e 3 ppm, pode usar.' : 'Você prepara na véspera, mede antes de liberar e trata na mesma noite.';
+      l2 = 'Uso marcado para ' + quando(alvo, agora) + '.';
+    } else {
+      var ult = ultimoInicio(e);
+      if (folga >= 12 * H){ tit = 'Dá tempo, com folga'; l1 = 'Sobram ' + horas(folga) + ' entre a liberação provável e o horário que você marcou.'; }
+      else if (folga >= 0){ cls = 'justo'; tit = 'Dá tempo, mas sem folga'; l1 = folga < H ? 'A liberação provável cai em cima do horário que você marcou.' : 'Sobram só ' + horas(folga) + '. Qualquer atraso empurra a liberação.'; }
+      else { cls = 'nao'; tit = 'Não dá tempo de fazer direito'; l1 = 'Faltam ' + horas(-folga) + '. No horário marcado a água ainda vai estar em tratamento. Não libere com o cloro acima de 3 ppm nem sem ver o fundo.'; }
+      l2 = 'Liberação provável: ' + quando(lib, agora) + '. Você marcou ' + quando(alvo, agora) + '.' + (ult ? ' Último horário para começar e ficar pronta: ' + quando(ult, agora) + (ult < agora ? ', que já passou.' : '.') : '');
+    }
+    h += '<div class="resultado ' + cls + '"><b>' + tit + '</b><span>' + l1 + '</span><span class="linha2">' + l2 + '</span></div>';
+    h += '<p class="apoio">Para ' + nf(e.vol) + ' litros, ' + AGUAS[e.agua] + '. Quem libera a piscina é a medição, não o relógio: os horários são o caminho mais curto quando cada etapa responde.</p>';
+    var feitos = salvo.feitos || {}, diaAtual = '';
+    r.passos.forEach(function(p){
+      var chave = isoData(p.t);
+      if (chave !== diaAtual){ if (diaAtual) h += '</ol>'; diaAtual = chave; h += '<div class="dia">' + nomeDia(p.t, agora) + '<small>' + DIAS[p.t.getDay()] + ', ' + ddmm(p.t) + '</small></div><ol class="linha-t">'; }
+      if (p.tipo === 'espera'){
+        h += '<li class="espera"><div class="hora">' + hm(p.t) + '<small>até ' + hm(p.fim) + (isoData(p.fim) !== chave ? ' de ' + DIAS[p.fim.getDay()] : '') + '</small></div><div class="cartao"><h3>' + esc(p.titulo) + '</h3>' + (p.html ? '<p>' + p.html + '</p>' : '') + '</div></li>';
+      } else {
+        var ok = !!feitos[p.k];
+        h += '<li class="' + (p.tipo === 'livre' ? 'livre ' : '') + (ok ? 'ok' : '') + '"><div class="hora">' + hm(p.t) + '<small>' + (p.dur >= 60 ? '1 hora' : p.dur + ' min') + '</small></div><div class="cartao"><h3>' + esc(p.titulo) + '</h3><p>' + p.html + '</p>' + doseHtml(p.doses) + '<label class="feito"><input type="checkbox" data-k="' + p.k + '"' + (ok ? ' checked' : '') + '>Feito</label></div></li>';
+      }
+    });
+    h += '</ol><h2>Lista de compras deste cronograma</h2><p class="apoio">As quantidades já cobrem o limite de cima de cada dose.</p>' + listaHtml(e);
+  }
+  h += '<div class="acoes"><button type="button" class="btn" id="b-imprimir">Imprimir ou salvar em PDF</button><button type="button" class="btn claro" id="b-refazer">' + (MODO === 'lista' ? 'Mudar os dados' : 'Refazer o cronograma') + '</button><a class="btn claro" href="' + APP + '">Abrir o app</a></div>';
+  h += '<p class="rodape">As doses são de referência, tiradas de rótulos de fabricantes. O rótulo do seu produto é o que vale. Um produto de cada vez, nunca misturados, e ninguém na piscina durante a aplicação. Uso pessoal.</p>';
+  el.saida.innerHTML = h; el.form.classList.add('oculto');
+}
+el.form.addEventListener('submit', function(ev){
+  ev.preventDefault();
+  var e = entrada(), erro = $('erro');
+  if (!(e.vol >= 300 && e.vol <= 3000000)){ erro.textContent = 'Digite o volume da piscina em litros. Se não souber, o app calcula pelas medidas, em Minha piscina.'; erro.classList.remove('oculto'); $('f-vol').focus(); return; }
+  if (MODO === 'cronograma' && !(e.alvo > Date.now())){ erro.textContent = 'Escolha um dia e uma hora que ainda não passaram.'; erro.classList.remove('oculto'); return; }
+  erro.classList.add('oculto');
+  salvo = {entrada:e, inicio:inicioDe(valor('comeco')).getTime(), feitos:{}}; gravar(CHAVE, salvo); desenhar();
+  window.scrollTo(0, 0);
+});
+el.saida.addEventListener('change', function(ev){
+  var c = ev.target; if (!c.matches || !c.matches('input[data-k]')) return;
+  salvo.feitos = salvo.feitos || {}; if (c.checked) salvo.feitos[c.getAttribute('data-k')] = 1; else delete salvo.feitos[c.getAttribute('data-k')];
+  gravar(CHAVE, salvo); c.closest('li').classList.toggle('ok', c.checked);
+});
+el.saida.addEventListener('click', function(ev){
+  var b = ev.target.closest && ev.target.closest('button'); if (!b) return;
+  if (b.id === 'b-imprimir') window.print();
+  if (b.id === 'b-refazer'){ el.form.classList.remove('oculto'); el.saida.innerHTML = ''; preencher(); window.scrollTo(0, 0); }
+});
+$('f-vol').addEventListener('input', function(){ var d = litros(this.value); this.value = isNaN(d) ? '' : nf(d); });
+preencher(); desenhar();
+window.PNP_TESTE = {montar:montar, lista:lista, ultimoInicio:ultimoInicio, acordado:acordado};
+})();
+</script>
+</body>
+</html>
