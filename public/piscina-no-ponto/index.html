@@ -91,6 +91,8 @@ h1{font:800 41px/.98 var(--titulo);letter-spacing:-.028em;margin-top:30px;text-w
 /* celular */
 .fone{position:relative;width:var(--w);padding:calc(var(--w)*.034);border-radius:calc(var(--w)*.172);background:linear-gradient(140deg,#42525F 0%,#0E161D 26%,#0A1016 72%,#2D3A46 100%);box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.2),inset 0 0 0 3.5px #05080B,0 60px 70px -34px rgba(3,26,48,.75),0 26px 34px -20px rgba(3,26,48,.55)}
 .fone img{display:block;width:100%;height:auto;aspect-ratio:600/1298;border-radius:calc(var(--w)*.14);background:var(--fundo)}
+.fone video{position:absolute;z-index:0;left:calc(var(--w)*.034);top:calc(var(--w)*.034);width:calc(100% - var(--w)*.068);height:calc(100% - var(--w)*.068);object-fit:cover;border-radius:calc(var(--w)*.14);opacity:0;transition:opacity .35s}
+.fone video.on{opacity:1}
 .fone::before{content:"";position:absolute;z-index:2;left:50%;top:calc(var(--w)*.058);width:calc(var(--w)*.29);height:calc(var(--w)*.084);margin-left:calc(var(--w)*-.145);border-radius:999px;background:#04070A}
 .fone::after{content:"";position:absolute;z-index:1;inset:calc(var(--w)*.034);border-radius:calc(var(--w)*.14);background:linear-gradient(118deg,rgba(255,255,255,.16) 0%,rgba(255,255,255,0) 26%);pointer-events:none}
 .bilhete{position:absolute;z-index:3;left:calc(var(--w)*-.115);top:calc(var(--w)*1.3);padding:12px 16px 13px;border-radius:18px;background:#fff;color:var(--tinta);box-shadow:0 22px 34px -14px rgba(3,26,48,.6),0 2px 6px rgba(3,26,48,.16);transform:rotate(-3deg)}
@@ -1042,7 +1044,7 @@ h1 span{animation-delay:.07s} h1 .vira{animation-delay:.16s} .lide{animation-del
     </div>
 
     <article class="item">
-      <div class="item-v"><div class="fone"><img src="/piscina/img/tela-passos.webp" width="600" height="1298" loading="lazy" alt="Tela do app com o passo a passo da água verde."></div></div>
+      <div class="item-v"><div class="fone" data-video="/piscina/img/app-em-uso.mp4"><img src="/piscina/img/tela-passos.webp" width="600" height="1298" loading="lazy" alt="Tela do app com o passo a passo da água verde."></div></div>
       <div class="item-t">
         <p class="tag">No app</p>
         <h3>13 situações, cada uma com o passo a passo e a dose</h3>
@@ -1421,6 +1423,23 @@ var qs = location.search ? location.search.slice(1) : '';
   a.addEventListener('click', function(){ evento('CliquePlano', {plano:a.dataset.plano}); });
 });
 
+/* ---- gravação do app em uso: carrega só perto da tela, sem som; a foto fica de reserva ---- */
+(function(){
+  var f = document.querySelector('.fone[data-video]'); if (!f || !('IntersectionObserver' in window)) return;
+  var c = navigator.connection || {};
+  if (c.saveData || /(^|-)2g$/.test(c.effectiveType||'') || (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches)) return;
+  var v = null;
+  new IntersectionObserver(function(es){ es.forEach(function(en){
+    if (en.isIntersecting && !v){
+      v = document.createElement('video'); v.muted = true; v.loop = true; v.playsInline = true; v.preload = 'auto'; v.tabIndex = -1;
+      v.setAttribute('muted',''); v.setAttribute('playsinline',''); v.setAttribute('aria-hidden','true');
+      v.addEventListener('playing', function(){ v.classList.add('on'); try{ document.dispatchEvent(new CustomEvent('lt',{detail:'video_app'})); }catch(e){} }, {once:true});
+      v.src = f.getAttribute('data-video'); f.appendChild(v);
+    }
+    if (v){ if (en.isIntersecting){ var p = v.play(); if (p && p.catch) p.catch(function(){}); } else v.pause(); }
+  }); }, {rootMargin:'200px 0px'}).observe(f);
+})();
+
 /* ---- aviso de cookies e barra fixa ---- */
 var fixo = $('fixo'), ck = $('cookies'), visto = false;
 try{ visto = localStorage.getItem('pnp_ck')==='1'; }catch(e){}
@@ -1650,6 +1669,7 @@ else if(a.classList.contains('par-ver'))k='par_ver';
 else if(a.closest('#teste')){k='teste';S.teste=true}
 if(k){S.cl[k]=(S.cl[k]||0)+1;sujo=true;if(S.ck){tick();envia()}}},true);
 var t=document.getElementById('teste');if(t)t.addEventListener('input',function(){if(!S.teste){S.teste=true;sujo=true}});
+document.addEventListener('lt',function(e){var k=e&&e.detail;if(k){S.cl[k]=(S.cl[k]||0)+1;sujo=true}});
 setTimeout(function(){tick();envia()},3000);
 setInterval(function(){if(vis){tick();envia()}},20000);
 }catch(e){}})();
