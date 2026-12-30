@@ -842,10 +842,10 @@ h1 span{animation-delay:.07s} h1 .vira{animation-delay:.16s} .lide{animation-del
 }
 
 /* ---- preço logo depois do topo: o que é, quanto custa, a garantia e o botão ---- */
-.direto{padding:46px 0 54px;background:var(--fundo)}
+.direto{padding:46px 0 54px;background:var(--sol-claro)}
+.direto .plano{box-shadow:0 0 0 1px rgba(120,76,0,.12),0 14px 32px -16px rgba(120,76,0,.3)}
 .direto-g{display:grid;gap:24px}
-.direto .sub{margin-top:10px}
-.direto .plano{box-shadow:0 0 0 1px var(--linha),var(--sombra)}
+.direto .sub{margin-top:10px;color:#5B4A1B}
 .direto .tem{margin:18px 0 20px;padding-top:16px}
 .direto-l{display:block;margin-top:12px;padding:8px 0;text-align:center;font:700 15.5px/1.3 var(--corpo);color:var(--piscina-2);text-decoration:underline;text-underline-offset:3px}
 .direto-p{margin-top:6px;font-size:13.5px;line-height:1.45;color:var(--tinta-2);text-align:center;text-wrap:balance}
@@ -867,8 +867,8 @@ h1 span{animation-delay:.07s} h1 .vira{animation-delay:.16s} .lide{animation-del
         <script>try{var u=new URLSearchParams(location.search).get('utm_content')||'';if(/choveu/i.test(u))document.currentScript.previousElementSibling.textContent='Choveu e a piscina ficou verde?'}catch(e){}</script>
         <h1><span>Pare de jogar mais cloro.</span> <span class="vira">Acerte a ordem.</span></h1>
         <p class="lide"><b>O cloro que você jogou está lá, só não está trabalhando.</b> O app mostra o que colocar, quanto e em que ordem, com a dose calculada para a sua piscina.</p>
-        <a class="cta" id="cta-topo" href="#recebe">Ver o app por dentro</a>
-        <a class="teste-l" href="#teste">ou faça o teste grátis da sua piscina</a>
+        <a class="cta" id="cta-topo" href="#teste">Fazer o teste grátis</a>
+        <a class="teste-l" href="#recebe">ou veja o app por dentro</a>
       </div>
       <div class="palco">
         <div class="fotos">
@@ -901,6 +901,31 @@ h1 span{animation-delay:.07s} h1 .vira{animation-delay:.16s} .lide{animation-del
     <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" stroke-width="2.8"/></svg>7 dias de garantia</li>
   </ul>
 </div>
+
+<section class="secao tom" id="teste">
+  <div class="cont centro">
+    <h2>Faça a conta da sua piscina, de graça</h2>
+    <p class="sub">Escolha o tamanho e a cor da água. É a mesma conta do app.</p>
+    <div class="caixa">
+      <p class="rot" id="r-tam">Tamanho da piscina</p>
+      <div class="tamanhos" id="tamanhos" role="group" aria-labelledby="r-tam">
+        <button type="button" data-v="5000" aria-pressed="false"><b>5.000 L</b><small>plástico</small></button>
+        <button type="button" data-v="15000" aria-pressed="false"><b>15.000 L</b><small>pequena</small></button>
+        <button type="button" data-v="30000" aria-pressed="true"><b>30.000 L</b><small>média</small></button>
+        <button type="button" data-v="60000" aria-pressed="false"><b>60.000 L</b><small>grande</small></button>
+      </div>
+      <label class="campo"><span class="vh">Ou digite o volume em litros</span><input id="vol" inputmode="numeric" autocomplete="off" value="30.000" aria-label="Volume em litros"><span aria-hidden="true">litros</span></label>
+      <p class="rot" id="r-agua">Como está a água?</p>
+      <div class="aguas" id="aguas" role="group" aria-labelledby="r-agua">
+        <button type="button" data-a="verde" aria-pressed="true"><img src="/piscina/img/agua-verde.webp" width="480" height="360" loading="lazy" alt=""><b>Verde</b></button>
+        <button type="button" data-a="turva" aria-pressed="false"><img src="/piscina/img/agua-turva.webp" width="480" height="360" loading="lazy" alt=""><b>Turva</b></button>
+        <button type="button" data-a="amarela" aria-pressed="false"><img src="/piscina/img/agua-amarela.webp" width="480" height="360" loading="lazy" alt=""><b>Amarelada</b></button>
+      </div>
+      <div class="saida" id="saida" aria-live="polite"></div>
+      <a class="cta" data-sem-fixo href="#direto">Quero o passo a passo completo</a>
+    </div>
+  </div>
+</section>
 
 <section class="direto" id="direto" aria-labelledby="direto-t">
   <div class="cont direto-g">
@@ -968,31 +993,6 @@ h1 span{animation-delay:.07s} h1 .vira{animation-delay:.16s} .lide{animation-del
       </li>
     </ul>
     <a class="rel-topo" id="rel-topo" href="#relatos" hidden><span class="rel-pilha" id="rel-pilha" aria-hidden="true"></span><span><b id="rel-topo-t"></b><span>Ver os prints</span></span></a>
-  </div>
-</section>
-
-<section class="secao tom" id="teste">
-  <div class="cont centro">
-    <h2>Faça a conta da sua piscina, de graça</h2>
-    <p class="sub">Escolha o tamanho e a cor da água. É a mesma conta do app.</p>
-    <div class="caixa">
-      <p class="rot" id="r-tam">Tamanho da piscina</p>
-      <div class="tamanhos" id="tamanhos" role="group" aria-labelledby="r-tam">
-        <button type="button" data-v="5000" aria-pressed="false"><b>5.000 L</b><small>plástico</small></button>
-        <button type="button" data-v="15000" aria-pressed="false"><b>15.000 L</b><small>pequena</small></button>
-        <button type="button" data-v="30000" aria-pressed="true"><b>30.000 L</b><small>média</small></button>
-        <button type="button" data-v="60000" aria-pressed="false"><b>60.000 L</b><small>grande</small></button>
-      </div>
-      <label class="campo"><span class="vh">Ou digite o volume em litros</span><input id="vol" inputmode="numeric" autocomplete="off" value="30.000" aria-label="Volume em litros"><span aria-hidden="true">litros</span></label>
-      <p class="rot" id="r-agua">Como está a água?</p>
-      <div class="aguas" id="aguas" role="group" aria-labelledby="r-agua">
-        <button type="button" data-a="verde" aria-pressed="true"><img src="/piscina/img/agua-verde.webp" width="480" height="360" loading="lazy" alt=""><b>Verde</b></button>
-        <button type="button" data-a="turva" aria-pressed="false"><img src="/piscina/img/agua-turva.webp" width="480" height="360" loading="lazy" alt=""><b>Turva</b></button>
-        <button type="button" data-a="amarela" aria-pressed="false"><img src="/piscina/img/agua-amarela.webp" width="480" height="360" loading="lazy" alt=""><b>Amarelada</b></button>
-      </div>
-      <div class="saida" id="saida" aria-live="polite"></div>
-      <a class="cta" data-sem-fixo href="#recebe">Ver o passo a passo no app</a>
-    </div>
   </div>
 </section>
 
