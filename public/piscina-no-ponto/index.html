@@ -840,6 +840,20 @@ h1 span{animation-delay:.07s} h1 .vira{animation-delay:.16s} .lide{animation-del
   .bolhas{display:none}
   .rv{opacity:1;translate:none;transition:none}
 }
+
+/* ---- preço logo depois do topo: o que é, quanto custa, a garantia e o botão ---- */
+.direto{padding:46px 0 54px;background:var(--fundo)}
+.direto-g{display:grid;gap:24px}
+.direto .sub{margin-top:10px}
+.direto .plano{box-shadow:0 0 0 1px var(--linha),var(--sombra)}
+.direto .tem{margin:18px 0 20px;padding-top:16px}
+.direto-l{display:block;margin-top:12px;padding:8px 0;text-align:center;font:700 15.5px/1.3 var(--corpo);color:var(--piscina-2);text-decoration:underline;text-underline-offset:3px}
+.direto-p{margin-top:6px;font-size:13.5px;line-height:1.45;color:var(--tinta-2);text-align:center;text-wrap:balance}
+@media (min-width:760px){
+  .direto{padding:88px 0}
+  .direto-g{grid-template-columns:minmax(0,1fr) minmax(0,430px);gap:64px;align-items:center;max-width:1000px}
+  .direto .plano{padding:34px 32px 28px;display:block}
+}
 </style>
 </head>
 <body>
@@ -887,6 +901,29 @@ h1 span{animation-delay:.07s} h1 .vira{animation-delay:.16s} .lide{animation-del
     <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" stroke-width="2.8"/></svg>7 dias de garantia</li>
   </ul>
 </div>
+
+<section class="direto" id="direto" aria-labelledby="direto-t">
+  <div class="cont direto-g">
+    <div>
+      <h2 id="direto-t">Quanto custa</h2>
+      <p class="sub">Menos que um frasco de algicida. Você paga uma vez e o app fica no seu celular.</p>
+    </div>
+    <article class="plano" data-sem-fixo>
+      <h3>Piscina no Ponto, o app</h3>
+      <p class="preco" aria-label="17 reais e 90 centavos"><span>R$</span>17<sup>,90</sup></p>
+      <p class="uma">pagamento único, sem mensalidade</p>
+      <ul class="tem">
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>As 13 situações da água, cada uma com o passo a passo</li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>A dose calculada para o tamanho da sua piscina</li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Abre no navegador do celular, sem instalar nada</li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Garantia de 7 dias: se a água não mudar, o dinheiro volta</li>
+      </ul>
+      <a class="cta comprar" data-plano="basico" href="https://pay.kiwify.com.br/J1oBQ3g">Quero o app por R$ 17,90</a>
+      <a class="direto-l" href="#escolha">Ver o plano com os 3 guias para imprimir</a>
+      <p class="direto-p">Compra pela Kiwify, com Pix ou cartão. O acesso chega no seu e-mail assim que o pagamento é aprovado.</p>
+    </article>
+  </div>
+</section>
 
 <section class="secao pares-s" id="antes-depois">
   <div class="cont">
@@ -1108,7 +1145,7 @@ h1 span{animation-delay:.07s} h1 .vira{animation-delay:.16s} .lide{animation-del
     </article>
 
     <p class="serve centro"><b>Serve para a sua piscina:</b> alvenaria, vinil, fibra e plástico de armação ou inflável. Com filtro de areia, bombinha de cartucho ou sem filtro.</p>
-    <p class="segue centro" data-sem-fixo><a class="cta" href="#planos">Ver quanto custa</a></p>
+    <p class="segue centro" data-sem-fixo><a class="cta" href="#escolha">Ver quanto custa</a></p>
   </div>
 </section>
 
@@ -1379,7 +1416,7 @@ h1 span{animation-delay:.07s} h1 .vira{animation-delay:.16s} .lide{animation-del
 </footer>
 
 <div class="fixo" id="fixo">
-  <div><b>Piscina no Ponto</b><small>dose certa, na ordem certa</small></div>
+  <div><b>Piscina no Ponto</b><small>R$ 17,90, pagamento único</small></div>
   <a class="cta" href="#recebe">Ver o app</a>
 </div>
 <div class="cookies" id="cookies" role="region" aria-label="Aviso de cookies">
@@ -1543,7 +1580,7 @@ var fx = $('fixo'), rec = $('recebe'), pls = $('planos');
 if (fx && rec && pls && 'IntersectionObserver' in window){
   var fxB = fx.querySelector('b'), fxS = fx.querySelector('small'), fxA = fx.querySelector('a'), tempo = 0;
   var TEMPOS = [null,
-    ['Piscina no Ponto', 'dose certa, na ordem certa', 'Ver planos', '#planos'],
+    ['Piscina no Ponto', 'R$ 17,90, pagamento único', 'Ver planos', '#escolha'],
     ['R$ 17,90', 'pagamento único', 'Quero o app', '#escolha']];
   var poe = function(n){ if (n <= tempo) return; tempo = n; var t = TEMPOS[n]; fxB.textContent = t[0]; fxS.textContent = t[1]; fxA.textContent = t[2]; fxA.setAttribute('href', t[3]); fx.setAttribute('data-tempo', n); };
   new IntersectionObserver(function(es){ var e = es[es.length - 1]; if (e.isIntersecting || e.boundingClientRect.top < 0) poe(1); }, {rootMargin:'0px 0px -45% 0px'}).observe(rec);
@@ -1665,7 +1702,7 @@ function envia(){if(!sujo&&S.t===ult)return;ult=S.t;sujo=false;var b=JSON.string
 document.addEventListener('visibilitychange',function(){tick();vis=!document.hidden;if(!vis)envia()});
 window.addEventListener('pagehide',function(){tick();envia()});
 window.addEventListener('scroll',function(){var d=document.documentElement,p=Math.round((window.scrollY+window.innerHeight)/d.scrollHeight*100);if(p>S.r){S.r=Math.min(100,p);sujo=true}},{passive:true});
-var alvos=[['topo','header.topo'],['antes-depois','#antes-depois'],['teste','#teste'],['carta','section.carta'],['porque','#porque'],['recebe','#recebe'],['conversa','#conversa'],['galeria','#galeria'],['planos','#planos'],['garantia','#garantia'],['planob','#planob'],['resumo','#resumo'],['fim','section.fim']];
+var alvos=[['topo','header.topo'],['direto','#direto'],['antes-depois','#antes-depois'],['teste','#teste'],['carta','section.carta'],['porque','#porque'],['recebe','#recebe'],['conversa','#conversa'],['galeria','#galeria'],['planos','#planos'],['garantia','#garantia'],['planob','#planob'],['resumo','#resumo'],['fim','section.fim']];
 if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){var n=e.target.getAttribute('data-lt');if(e.isIntersecting&&!visto[n]){visto[n]=1;tick();S.sec.push([n,S.t]);sujo=true}})},{rootMargin:'-45% 0px -45% 0px',threshold:0});alvos.forEach(function(a){var el=document.querySelector(a[1]);if(el){el.setAttribute('data-lt',a[0]);io.observe(el)}})}
 document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a,button');if(!a)return;var k=null;
 if(a.classList.contains('comprar')){k='plano_'+(a.getAttribute('data-plano')||'x');S.ck=a.getAttribute('data-plano')||'x'}
