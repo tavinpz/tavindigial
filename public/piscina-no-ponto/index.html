@@ -866,8 +866,8 @@ h1 span{animation-delay:.07s} h1 .vira{animation-delay:.16s} .lide{animation-del
         <script>try{var u=new URLSearchParams(location.search).get('utm_content')||'';if(/choveu/i.test(u))document.currentScript.previousElementSibling.textContent='Choveu e a piscina ficou verde?'}catch(e){}</script>
         <h1><span>Pare de jogar mais cloro.</span> <span class="vira">Acerte a ordem.</span></h1>
         <p class="lide"><b>O cloro que você jogou está lá, só não está trabalhando.</b> O app mostra o que colocar, quanto e em que ordem, com a dose calculada para a sua piscina.</p>
-        <a class="cta" id="cta-topo" href="#teste">Fazer o teste grátis</a>
-        <a class="teste-l" href="#recebe">ou veja o app por dentro</a>
+        <a class="cta" id="cta-topo" href="#teste" data-b="topo-teste">Fazer o teste grátis</a>
+        <a class="teste-l" href="#recebe" data-b="topo-ver-app">ou veja o app por dentro</a>
       </div>
       <div class="palco">
         <div class="fotos">
@@ -908,20 +908,20 @@ h1 span{animation-delay:.07s} h1 .vira{animation-delay:.16s} .lide{animation-del
     <div class="caixa">
       <p class="rot" id="r-tam">Tamanho da piscina</p>
       <div class="tamanhos" id="tamanhos" role="group" aria-labelledby="r-tam">
-        <button type="button" data-v="5000" aria-pressed="false"><b>5.000 L</b><small>plástico</small></button>
-        <button type="button" data-v="15000" aria-pressed="false"><b>15.000 L</b><small>pequena</small></button>
-        <button type="button" data-v="30000" aria-pressed="true"><b>30.000 L</b><small>média</small></button>
-        <button type="button" data-v="60000" aria-pressed="false"><b>60.000 L</b><small>grande</small></button>
+        <button type="button" data-v="5000" aria-pressed="false" data-b="teste-tam-5000"><b>5.000 L</b><small>plástico</small></button>
+        <button type="button" data-v="15000" aria-pressed="false" data-b="teste-tam-15000"><b>15.000 L</b><small>pequena</small></button>
+        <button type="button" data-v="30000" aria-pressed="true" data-b="teste-tam-30000"><b>30.000 L</b><small>média</small></button>
+        <button type="button" data-v="60000" aria-pressed="false" data-b="teste-tam-60000"><b>60.000 L</b><small>grande</small></button>
       </div>
-      <label class="campo"><span class="vh">Ou digite o volume em litros</span><input id="vol" inputmode="numeric" autocomplete="off" value="30.000" aria-label="Volume em litros"><span aria-hidden="true">litros</span></label>
+      <label class="campo"><span class="vh">Ou digite o volume em litros</span><input id="vol" inputmode="numeric" autocomplete="off" value="30.000" aria-label="Volume em litros" data-b="teste-volume"><span aria-hidden="true">litros</span></label>
       <p class="rot" id="r-agua">Como está a água?</p>
       <div class="aguas" id="aguas" role="group" aria-labelledby="r-agua">
-        <button type="button" data-a="verde" aria-pressed="true"><img src="/piscina/img/agua-verde.webp" width="480" height="360" loading="lazy" alt=""><b>Verde</b></button>
-        <button type="button" data-a="turva" aria-pressed="false"><img src="/piscina/img/agua-turva.webp" width="480" height="360" loading="lazy" alt=""><b>Turva</b></button>
-        <button type="button" data-a="amarela" aria-pressed="false"><img src="/piscina/img/agua-amarela.webp" width="480" height="360" loading="lazy" alt=""><b>Amarelada</b></button>
+        <button type="button" data-a="verde" aria-pressed="true" data-b="teste-agua-verde"><img src="/piscina/img/agua-verde.webp" width="480" height="360" loading="lazy" alt=""><b>Verde</b></button>
+        <button type="button" data-a="turva" aria-pressed="false" data-b="teste-agua-turva"><img src="/piscina/img/agua-turva.webp" width="480" height="360" loading="lazy" alt=""><b>Turva</b></button>
+        <button type="button" data-a="amarela" aria-pressed="false" data-b="teste-agua-amarela"><img src="/piscina/img/agua-amarela.webp" width="480" height="360" loading="lazy" alt=""><b>Amarelada</b></button>
       </div>
       <div class="saida" id="saida" aria-live="polite"></div>
-      <a class="cta" data-sem-fixo href="#direto">Quero o passo a passo completo</a>
+      <a class="cta" data-sem-fixo href="#direto" data-b="teste-quero-passo">Quero o passo a passo completo</a>
     </div>
   </div>
 </section>
@@ -941,7 +941,7 @@ h1 span{animation-delay:.07s} h1 .vira{animation-delay:.16s} .lide{animation-del
           <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Abre no navegador do celular, sem instalar nada</li>
           <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Garantia de 7 dias</li>
         </ul>
-        <a class="cta claro comprar" data-plano="basico" href="https://pay.kiwify.com.br/J1oBQ3g">Quero só o app</a>
+        <a class="cta claro comprar" data-plano="basico" href="https://pay.kiwify.com.br/J1oBQ3g" data-b="direto-basico">Quero só o app</a>
       </article>
       <article class="plano destaque" data-sem-fixo>
         <p class="etiqueta">Recomendado</p>
@@ -955,7 +955,7 @@ h1 span{animation-delay:.07s} h1 .vira{animation-delay:.16s} .lide{animation-del
           <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Filtro e bomba sem mistério, posição por posição da válvula</li>
           <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Garantia de 7 dias</li>
         </ul>
-        <a class="cta comprar" data-plano="completo" href="https://pay.kiwify.com.br/K54ljeB">Quero o completo</a>
+        <a class="cta comprar" data-plano="completo" href="https://pay.kiwify.com.br/K54ljeB" data-b="direto-completo">Quero o completo</a>
       </article>
     </div>
     <p class="direto-p">Compra pela Kiwify, com Pix ou cartão. O acesso chega no seu e-mail assim que o pagamento é aprovado.</p>
@@ -974,7 +974,7 @@ h1 span{animation-delay:.07s} h1 .vira{animation-delay:.16s} .lide{animation-del
         </div>
         <b>Água verde</b>
         <p>Primeiro a alcalinidade e o pH, depois o cloro de choque e o algicida. Muito verde pode levar de 2 a 3 dias.</p>
-        <button type="button" class="par-ver" data-agua="verde">Ver a dose para água verde</button>
+        <button type="button" class="par-ver" data-agua="verde" data-b="pares-dose-verde">Ver a dose para água verde</button>
       </li>
       <li>
         <div class="duo">
@@ -983,7 +983,7 @@ h1 span{animation-delay:.07s} h1 .vira{animation-delay:.16s} .lide{animation-del
         </div>
         <b>Turva ou leitosa</b>
         <p>Clarificante ou sulfato de alumínio para decantar. O filtro tem hora certa para ficar desligado.</p>
-        <button type="button" class="par-ver" data-agua="turva">Ver a dose para água turva</button>
+        <button type="button" class="par-ver" data-agua="turva" data-b="pares-dose-turva">Ver a dose para água turva</button>
       </li>
       <li>
         <div class="duo">
@@ -992,7 +992,7 @@ h1 span{animation-delay:.07s} h1 .vira{animation-delay:.16s} .lide{animation-del
         </div>
         <b>Amarelada</b>
         <p>Costuma ser metal. Choque de cloro escurece mais e pode manchar: o caminho é decantar.</p>
-        <button type="button" class="par-ver" data-agua="amarela">Ver a dose para água amarelada</button>
+        <button type="button" class="par-ver" data-agua="amarela" data-b="pares-dose-amarela">Ver a dose para água amarelada</button>
       </li>
       <li>
         <div class="duo">
@@ -1001,10 +1001,10 @@ h1 span{animation-delay:.07s} h1 .vira{animation-delay:.16s} .lide{animation-del
         </div>
         <b>Verde escura, o fundo sumiu</b>
         <p>A ordem é a mesma, a dose é maior. O app calcula pelo tamanho da sua piscina.</p>
-        <button type="button" class="par-ver" data-agua="verde">Fazer a conta da minha</button>
+        <button type="button" class="par-ver" data-agua="verde" data-b="pares-conta-minha">Fazer a conta da minha</button>
       </li>
     </ul>
-    <a class="rel-topo" id="rel-topo" href="#relatos" hidden><span class="rel-pilha" id="rel-pilha" aria-hidden="true"></span><span><b id="rel-topo-t"></b><span>Ver os prints</span></span></a>
+    <a class="rel-topo" id="rel-topo" href="#relatos" hidden data-b="pares-ver-prints"><span class="rel-pilha" id="rel-pilha" aria-hidden="true"></span><span><b id="rel-topo-t"></b><span>Ver os prints</span></span></a>
   </div>
 </section>
 
@@ -1157,7 +1157,7 @@ h1 span{animation-delay:.07s} h1 .vira{animation-delay:.16s} .lide{animation-del
     </article>
 
     <p class="serve centro"><b>Serve para a sua piscina:</b> alvenaria, vinil, fibra e plástico de armação ou inflável. Com filtro de areia, bombinha de cartucho ou sem filtro.</p>
-    <p class="segue centro" data-sem-fixo><a class="cta" href="#escolha">Ver quanto custa</a></p>
+    <p class="segue centro" data-sem-fixo><a class="cta" href="#escolha" data-b="recebe-quanto-custa">Ver quanto custa</a></p>
   </div>
 </section>
 
@@ -1257,7 +1257,7 @@ h1 span{animation-delay:.07s} h1 .vira{animation-delay:.16s} .lide{animation-del
       <li><span class="r-n">Um frasco de algicida de choque</span><span class="r-v">R$ 28 a R$ 48</span><span class="r-b"><i style="--l:8%"></i></span></li>
       <li class="nos"><span class="r-n">Piscina no Ponto</span><span class="r-v">R$ 17,90, uma vez só</span><span class="r-b"><i style="--l:3%"></i></span></li>
     </ul>
-    <p class="regua-f">Piscineiro: valores do verão de 2026 publicados pela <a href="https://revistaoeste.com/oestegeral/?p=50755" target="_blank" rel="noopener">Revista Oeste</a>, para piscinas de até 40 m². Algicida: lojas online, dezembro de 2026. Varia por cidade.</p>
+    <p class="regua-f">Piscineiro: valores do verão de 2026 publicados pela <a href="https://revistaoeste.com/oestegeral/?p=50755" target="_blank" rel="noopener" data-b="planos-fonte">Revista Oeste</a>, para piscinas de até 40 m². Algicida: lojas online, dezembro de 2026. Varia por cidade.</p>
     <p class="paga">Se o app evitar uma única visita de piscineiro, ele já se pagou mais de cinco vezes.</p>
     <h3 class="h3p" id="escolha">Escolha o seu plano</h3>
     <div class="cartoes" style="text-align:left">
@@ -1273,7 +1273,7 @@ h1 span{animation-delay:.07s} h1 .vira{animation-delay:.16s} .lide{animation-del
           <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Teste de 1 minuto e regras de segurança</li>
           <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Garantia de 7 dias</li>
         </ul>
-        <a class="cta claro comprar" data-plano="basico" href="https://pay.kiwify.com.br/J1oBQ3g">Quero só o app</a>
+        <a class="cta claro comprar" data-plano="basico" href="https://pay.kiwify.com.br/J1oBQ3g" data-b="planos-basico">Quero só o app</a>
       </article>
       <article class="plano destaque">
         <p class="etiqueta">Recomendado</p>
@@ -1288,7 +1288,7 @@ h1 span{animation-delay:.07s} h1 .vira{animation-delay:.16s} .lide{animation-del
           <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Filtro e bomba sem mistério, posição por posição da válvula</li>
           <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Garantia de 7 dias</li>
         </ul>
-        <a class="cta comprar" data-plano="completo" href="https://pay.kiwify.com.br/K54ljeB">Quero o completo</a>
+        <a class="cta comprar" data-plano="completo" href="https://pay.kiwify.com.br/K54ljeB" data-b="planos-completo">Quero o completo</a>
       </article>
     </div>
     <p class="pag">Compra pela Kiwify, com Pix ou cartão. O acesso chega no seu e-mail assim que o pagamento é aprovado.</p>
@@ -1304,13 +1304,13 @@ h1 span{animation-delay:.07s} h1 .vira{animation-delay:.16s} .lide{animation-del
         <p>Faça o tratamento e veja a água mudar. Se achar que não valeu, por qualquer motivo, peça o reembolso pela Kiwify em até 7 dias e receba 100% de volta. Sem explicar nada.</p>
         <p class="pior">O pior que pode acontecer é você ter usado o app sem pagar.</p>
         <p class="porque">A gente garante porque a conta é de verdade. Você mesmo testou um pedaço dela lá em cima.</p>
-        <a class="cta" href="#escolha">Quero testar por 7 dias</a>
+        <a class="cta" href="#escolha" data-b="garantia-quero">Quero testar por 7 dias</a>
       </div>
     </div>
   </div>
 </section>
 
-<section class="secao tom">
+<section class="secao tom" id="paraquem">
   <div class="cont estreito">
     <h2>Para quem é. E para quem não é.</h2>
     <div class="pq">
@@ -1343,7 +1343,7 @@ h1 span{animation-delay:.07s} h1 .vira{animation-delay:.16s} .lide{animation-del
       <li><b>Jogar mais cloro e torcer.</b><span>Ou ver mais um vídeo que diz o contrário do anterior.</span></li>
       <li><b>Chamar um piscineiro.</b><span>De R$ 100 a R$ 200 por visita.</span></li>
       <li><b>Esvaziar e encher de novo.</b><span>Milhares de litros na conta, e a água volta a ficar verde.</span></li>
-      <li class="sim" data-sem-fixo><b>Abrir o app agora.</b><span>R$ 17,90, uma vez. Em 1 minuto você sabe o que colocar, quanto e em que ordem.</span><a class="cta" href="#escolha">Quero o app por R$ 17,90</a></li>
+      <li class="sim" data-sem-fixo><b>Abrir o app agora.</b><span>R$ 17,90, uma vez. Em 1 minuto você sabe o que colocar, quanto e em que ordem.</span><a class="cta" href="#escolha" data-b="planob-quero">Quero o app por R$ 17,90</a></li>
     </ul>
     <div class="imagine">
       <h3>Imagine o próximo sábado</h3>
@@ -1372,26 +1372,26 @@ h1 span{animation-delay:.07s} h1 .vira{animation-delay:.16s} .lide{animation-del
           <li class="mais3">No plano completo: mais 3 guias para imprimir</li>
         </ul>
         <p class="recap-p"><b>R$ 17,90</b> uma vez só. Sem mensalidade.</p>
-        <a class="cta" href="#escolha">Quero o app por R$ 17,90</a>
+        <a class="cta" href="#escolha" data-b="resumo-quero">Quero o app por R$ 17,90</a>
       </div>
     </div>
   </div>
 </section>
 
-<section class="secao tom">
+<section class="secao tom" id="duvidas">
   <div class="cont centro">
     <h2>Dúvidas rápidas</h2>
     <div class="faq">
-      <details><summary>Já tem calculadora grátis e vídeo no YouTube. Por que pagar?</summary><p>As calculadoras pedem que você já saiba o que está errado, e cada vídeo dá a dose de uma piscina que não é a sua. Aqui você toca em como a água está e recebe os passos na ordem, com a dose para os seus litros. Faça o teste grátis desta página e compare.</p></details>
-      <details><summary>Já joguei cloro e não adiantou. Por que o app resolveria?</summary><p>Porque quase nunca é falta de cloro. Com o pH alto ele trabalha com uma fração da força. O app começa pelo que tira a força do cloro e só depois manda aplicar.</p></details>
-      <details><summary>De onde vêm as doses? Dá para confiar?</summary><p>Dos rótulos de hth, Genco, Hidroazul, Hidroall e iGUi e das orientações do CDC sobre cloro e pH. O app mostra a faixa de referência em cada dose e manda conferir o rótulo do seu produto.</p></details>
-      <details><summary>Serve para a minha piscina e para o produto que eu já tenho?</summary><p>Serve para alvenaria, vinil, fibra e plástico, com filtro de areia, cartucho ou sem filtro. A concentração muda de uma marca para outra, por isso o app mostra a faixa de cada produto e manda conferir o rótulo do seu.</p></details>
-      <details><summary>Tenho piscineiro. Serve para mim?</summary><p>Serve para os dias em que ele não vem: depois da chuva, da festa ou no feriado. E você passa a entender o que está sendo colocado na sua água.</p></details>
-      <details><summary>Em quanto tempo a água clareia?</summary><p>Depende de como ela está. Água muito verde pode levar dois ou três dias, com mais de um choque. O app mostra o que fazer se ela não responder.</p></details>
-      <details><summary>Por que custa tão pouco?</summary><p>Porque é um app. Não tem frete, estoque nem visita. Você paga uma vez pelo acesso.</p></details>
-      <details><summary>Como eu recebo? Precisa instalar?</summary><p>Assim que o pagamento é aprovado, a Kiwify manda o acesso para o seu e-mail. Abre no navegador do celular, iPhone ou Android, sem instalar nada, e funciona sem internet depois da primeira vez.</p></details>
-      <details><summary>É mensalidade? É seguro pagar?</summary><p>O pagamento é único, por Pix ou cartão, feito na Kiwify. Os dados do cartão ficam com ela, não com a gente.</p></details>
-      <details><summary>E se eu tiver dúvida ou quiser o dinheiro de volta?</summary><p>Escreva para <a href="mailto:tavinhub@gmail.com">tavinhub@gmail.com</a>. Em até 7 dias você recebe 100% do valor de volta, pelo e-mail ou pela própria Kiwify.</p></details>
+      <details><summary data-b="duvida-gratis-youtube">Já tem calculadora grátis e vídeo no YouTube. Por que pagar?</summary><p>As calculadoras pedem que você já saiba o que está errado, e cada vídeo dá a dose de uma piscina que não é a sua. Aqui você toca em como a água está e recebe os passos na ordem, com a dose para os seus litros. Faça o teste grátis desta página e compare.</p></details>
+      <details><summary data-b="duvida-ja-joguei-cloro">Já joguei cloro e não adiantou. Por que o app resolveria?</summary><p>Porque quase nunca é falta de cloro. Com o pH alto ele trabalha com uma fração da força. O app começa pelo que tira a força do cloro e só depois manda aplicar.</p></details>
+      <details><summary data-b="duvida-doses-confiar">De onde vêm as doses? Dá para confiar?</summary><p>Dos rótulos de hth, Genco, Hidroazul, Hidroall e iGUi e das orientações do CDC sobre cloro e pH. O app mostra a faixa de referência em cada dose e manda conferir o rótulo do seu produto.</p></details>
+      <details><summary data-b="duvida-serve-minha">Serve para a minha piscina e para o produto que eu já tenho?</summary><p>Serve para alvenaria, vinil, fibra e plástico, com filtro de areia, cartucho ou sem filtro. A concentração muda de uma marca para outra, por isso o app mostra a faixa de cada produto e manda conferir o rótulo do seu.</p></details>
+      <details><summary data-b="duvida-tenho-piscineiro">Tenho piscineiro. Serve para mim?</summary><p>Serve para os dias em que ele não vem: depois da chuva, da festa ou no feriado. E você passa a entender o que está sendo colocado na sua água.</p></details>
+      <details><summary data-b="duvida-quanto-tempo">Em quanto tempo a água clareia?</summary><p>Depende de como ela está. Água muito verde pode levar dois ou três dias, com mais de um choque. O app mostra o que fazer se ela não responder.</p></details>
+      <details><summary data-b="duvida-custa-pouco">Por que custa tão pouco?</summary><p>Porque é um app. Não tem frete, estoque nem visita. Você paga uma vez pelo acesso.</p></details>
+      <details><summary data-b="duvida-como-recebo">Como eu recebo? Precisa instalar?</summary><p>Assim que o pagamento é aprovado, a Kiwify manda o acesso para o seu e-mail. Abre no navegador do celular, iPhone ou Android, sem instalar nada, e funciona sem internet depois da primeira vez.</p></details>
+      <details><summary data-b="duvida-mensalidade">É mensalidade? É seguro pagar?</summary><p>O pagamento é único, por Pix ou cartão, feito na Kiwify. Os dados do cartão ficam com ela, não com a gente.</p></details>
+      <details><summary data-b="duvida-reembolso">E se eu tiver dúvida ou quiser o dinheiro de volta?</summary><p>Escreva para <a href="mailto:tavinhub@gmail.com" data-b="duvida-email">tavinhub@gmail.com</a>. Em até 7 dias você recebe 100% do valor de volta, pelo e-mail ou pela própria Kiwify.</p></details>
     </div>
   </div>
 </section>
@@ -1406,12 +1406,12 @@ h1 span{animation-delay:.07s} h1 .vira{animation-delay:.16s} .lide{animation-del
       <li class="sim"><b>Seguir a ordem</b><span>Alcalinidade, pH e cloro, com a dose da sua piscina. Sábado que vem, a água pode estar azul.</span></li>
     </ul>
     <p class="decide">A conta está feita. O preço é R$ 17,90. O risco fica com a gente por 7 dias. A decisão é sua.</p>
-    <a class="cta" href="#escolha">Quero o app por R$ 17,90</a>
+    <a class="cta" href="#escolha" data-b="fim-quero">Quero o app por R$ 17,90</a>
     <ul class="selos" style="justify-content:center">
       <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" stroke-width="2.8"/></svg>Pagamento único</li>
       <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" stroke-width="2.8"/></svg>Garantia de 7 dias</li>
     </ul>
-    <p class="ps"><b>P.S.</b> Pulou direto para o fim? R$ 17,90 uma vez, acesso no e-mail assim que o pagamento é aprovado e 7 dias para pedir o dinheiro de volta. E a conta da sua piscina você faz de graça <a href="#teste">no teste desta página</a>.</p>
+    <p class="ps"><b>P.S.</b> Pulou direto para o fim? R$ 17,90 uma vez, acesso no e-mail assim que o pagamento é aprovado e 7 dias para pedir o dinheiro de volta. E a conta da sua piscina você faz de graça <a href="#teste" data-b="fim-teste">no teste desta página</a>.</p>
   </div>
 </section>
 
@@ -1420,8 +1420,8 @@ h1 span{animation-delay:.07s} h1 .vira{animation-delay:.16s} .lide{animation-del
 
 <footer class="rodape">
   <div class="cont">
-    <p>Piscina no Ponto é um produto digital da Tavin Digital, São Paulo, SP. Contato: <a href="mailto:tavinhub@gmail.com">tavinhub@gmail.com</a></p>
-    <p><a href="/piscina/termos.html">Termos de uso e privacidade</a></p>
+    <p>Piscina no Ponto é um produto digital da Tavin Digital, São Paulo, SP. Contato: <a href="mailto:tavinhub@gmail.com" data-b="rodape-email">tavinhub@gmail.com</a></p>
+    <p><a href="/piscina/termos.html" data-b="rodape-termos">Termos de uso e privacidade</a></p>
     <p>As marcas citadas pertencem aos seus donos. O app não tem ligação com elas.</p>
     <p>Este site não faz parte do Facebook nem da Meta e não é endossado por eles.</p>
   </div>
@@ -1429,11 +1429,11 @@ h1 span{animation-delay:.07s} h1 .vira{animation-delay:.16s} .lide{animation-del
 
 <div class="fixo" id="fixo">
   <div><b>Piscina no Ponto</b><small>R$ 17,90, pagamento único</small></div>
-  <a class="cta" href="#recebe">Ver o app</a>
+  <a class="cta" href="#recebe" data-b="fixo">Ver o app</a>
 </div>
 <div class="cookies" id="cookies" role="region" aria-label="Aviso de cookies">
-  <span>Usamos cookies para medir os anúncios. <a href="/piscina/termos.html#cookies">Saiba mais</a></span>
-  <button type="button" id="ok-cookies">Entendi</button>
+  <span>Usamos cookies para medir os anúncios. <a href="/piscina/termos.html#cookies" data-b="cookies-saiba">Saiba mais</a></span>
+  <button type="button" id="ok-cookies" data-b="cookies-ok">Entendi</button>
 </div>
 <script>
 (function(){
@@ -1465,11 +1465,12 @@ elAguas.addEventListener('click', function(e){ var b = e.target.closest('button'
 mostra();
 
 /* ---- compra: leva os parâmetros do anúncio para o checkout ---- */
-var qs = location.search ? location.search.slice(1) : '';
+/* cada botão de compra manda também o próprio nome em src, e a Kiwify guarda isso junto da venda */
+var qs = (location.search ? location.search.slice(1) : '').split('&').filter(function(x){ return x && !/^src=/i.test(x); }).join('&');
 [].forEach.call(document.querySelectorAll('a.comprar'), function(a){
-  var u = CHECKOUT[a.dataset.plano];
-  if (u) a.href = u + (qs ? (u.indexOf('?')>-1 ? '&' : '?') + qs : '');
-  a.addEventListener('click', function(){ evento('CliquePlano', {plano:a.dataset.plano}); });
+  var u = CHECKOUT[a.dataset.plano], b = a.getAttribute('data-b') || a.dataset.plano;
+  if (u) a.href = u + '?' + (qs ? qs + '&' : '') + 'src=' + encodeURIComponent(b);
+  a.addEventListener('click', function(){ evento('CliquePlano', {plano:a.dataset.plano, botao:b}); });
 });
 
 /* ---- gravação do app em uso: carrega só perto da tela, sem som; a foto fica de reserva ----
@@ -1706,7 +1707,7 @@ try{if(q.get('eu')==='1')localStorage.setItem('lt_eu','1');if(q.get('eu')==='0')
 var eu=false;try{eu=localStorage.getItem('lt_eu')==='1'}catch(e){}
 var sid=null;try{sid=sessionStorage.getItem('lt_sid')}catch(e){}
 if(!sid){sid=(window.crypto&&crypto.randomUUID)?crypto.randomUUID():'xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx'.replace(/[xy]/g,function(c){var r=Math.random()*16|0;return(c==='x'?r:(r&3|8)).toString(16)});try{sessionStorage.setItem('lt_sid',sid)}catch(e){}}
-var S={sid:sid,oferta:'piscina-no-ponto',pagina:location.pathname,us:q.get('utm_source'),um:q.get('utm_medium'),uc:q.get('utm_campaign'),ut:q.get('utm_content'),fb:!!q.get('fbclid'),ref:(document.referrer||'').split('/')[2]||'',w:window.innerWidth,h:window.innerHeight,t:0,r:0,sec:[],cl:{},teste:false,ck:null,eu:eu};
+var S={sid:sid,oferta:'piscina-no-ponto',pagina:location.pathname,us:q.get('utm_source'),um:q.get('utm_medium'),uc:q.get('utm_campaign'),ut:q.get('utm_content'),fb:!!q.get('fbclid'),ref:(document.referrer||'').split('/')[2]||'',w:window.innerWidth,h:window.innerHeight,t:0,r:0,sec:[],cl:{},tr:[],teste:false,ck:null,eu:eu};
 var t0=Date.now(),ativo=0,vis=!document.hidden,sujo=true,visto={},ult=-1;
 function tick(){var n=Date.now();if(vis)ativo+=n-t0;t0=n;S.t=Math.round(ativo/1000)}
 var URL_='https://vvlzverpxojrecxysmhm.supabase.co/functions/v1/lt-visita';
@@ -1714,17 +1715,18 @@ function envia(){if(!sujo&&S.t===ult)return;ult=S.t;sujo=false;var b=JSON.string
 document.addEventListener('visibilitychange',function(){tick();vis=!document.hidden;if(!vis)envia()});
 window.addEventListener('pagehide',function(){tick();envia()});
 window.addEventListener('scroll',function(){var d=document.documentElement,p=Math.round((window.scrollY+window.innerHeight)/d.scrollHeight*100);if(p>S.r){S.r=Math.min(100,p);sujo=true}},{passive:true});
-var alvos=[['topo','header.topo'],['direto','#direto'],['antes-depois','#antes-depois'],['teste','#teste'],['carta','section.carta'],['porque','#porque'],['recebe','#recebe'],['conversa','#conversa'],['galeria','#galeria'],['planos','#planos'],['garantia','#garantia'],['planob','#planob'],['resumo','#resumo'],['fim','section.fim']];
+var alvos=[['topo','header.topo'],['direto','#direto'],['antes-depois','#antes-depois'],['teste','#teste'],['carta','section.carta'],['porque','#porque'],['recebe','#recebe'],['conversa','#conversa'],['galeria','#galeria'],['planos','#planos'],['escolha','#escolha'],['garantia','#garantia'],['paraquem','#paraquem'],['planob','#planob'],['resumo','#resumo'],['duvidas','#duvidas'],['fim','section.fim']];
 if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){var n=e.target.getAttribute('data-lt');if(e.isIntersecting&&!visto[n]){visto[n]=1;tick();S.sec.push([n,S.t]);sujo=true}})},{rootMargin:'-45% 0px -45% 0px',threshold:0});alvos.forEach(function(a){var el=document.querySelector(a[1]);if(el){el.setAttribute('data-lt',a[0]);io.observe(el)}})}
-document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a,button');if(!a)return;var k=null;
-if(a.classList.contains('comprar')){k='plano_'+(a.getAttribute('data-plano')||'x');S.ck=a.getAttribute('data-plano')||'x'}
-else if(a.id==='cta-topo')k='cta_topo';
-else if(a.classList.contains('cta'))k='cta_'+((a.getAttribute('href')||'').replace(/[^a-z0-9-]/gi,'').slice(0,20)||'x');
-else if(a.classList.contains('par-ver'))k='par_ver';
-else if(a.closest('#teste')){k='teste';S.teste=true}
-if(k){S.cl[k]=(S.cl[k]||0)+1;sujo=true;if(S.ck){tick();envia()}}},true);
-var t=document.getElementById('teste');if(t)t.addEventListener('input',function(){if(!S.teste){S.teste=true;sujo=true}});
-document.addEventListener('lt',function(e){var k=e&&e.detail;if(k){S.cl[k]=(S.cl[k]||0)+1;sujo=true}});
+function conta(k,agora){S.cl[k]=(S.cl[k]||0)+1;tick();if(S.tr.length<60)S.tr.push([k,S.t]);sujo=true;if(agora)envia()}
+document.addEventListener('click',function(e){if(e.isTrusted===false)return;var a=e.target.closest&&e.target.closest('[data-b]');if(!a)return;
+if(a.tagName==='SUMMARY'&&a.parentNode&&a.parentNode.open)return;
+var k=a.getAttribute('data-b');
+if(k==='fixo'){var f=document.getElementById('fixo');k='fixo-'+(['ver-app','ver-planos','quero-app'][+(f&&f.getAttribute('data-tempo'))||0])}
+if(a.closest('#teste'))S.teste=true;
+var compra=a.classList.contains('comprar');if(compra)S.ck=k;
+conta(k,compra)},true);
+var t=document.getElementById('teste');if(t)t.addEventListener('input',function(){S.teste=true;if(!S.cl['teste-volume'])conta('teste-volume')});
+document.addEventListener('lt',function(e){var k=e&&e.detail;if(k)conta(String(k).replace(/_/g,'-'))});
 setTimeout(function(){tick();envia()},3000);
 setInterval(function(){if(vis){tick();envia()}},20000);
 }catch(e){}})();

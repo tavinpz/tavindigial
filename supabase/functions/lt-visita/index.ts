@@ -1,6 +1,6 @@
 // lt-visita — recebe o resumo de uma visita à página de vendas (low ticket) e grava em lt_visitas.
 // Público (sem JWT): a página manda por sendBeacon. Não recebe dado pessoal: só tempo, rolagem,
-// seções vistas, cliques e de qual anúncio veio (utm). Robôs e pacotes malformados são ignorados.
+// seções vistas, cliques (cada botão com nome próprio, na ordem) e de qual anúncio veio (utm). Robôs e pacotes malformados são ignorados.
 import "jsr:@supabase/functions-js/edge-runtime.d.ts";
 import { createClient } from "jsr:@supabase/supabase-js@2";
 
@@ -22,7 +22,7 @@ Deno.serve(async (req) => {
   let b: Record<string, unknown> = {};
   try {
     const cru = await req.text();
-    if (!cru || cru.length > 6000) return nada();
+    if (!cru || cru.length > 12000) return nada();
     b = JSON.parse(cru);
   } catch { return nada(); }
 
@@ -33,19 +33,25 @@ Deno.serve(async (req) => {
   const db = createClient(Deno.env.get("SUPABASE_URL")!, Deno.env.get("SUPABASE_SERVICE_ROLE_KEY")!);
   const { data: o } = await db.from("lt_ofertas").select("id").eq("id", oferta).maybeSingle();
   if (!o) return nada();
-  const { data: antes } = await db.from("lt_visitas").select("tempo_s,rolagem,usou_teste,foi_checkout,secoes").eq("sid", sid).maybeSingle();
+  const { data: antes } = await db.from("lt_visitas").select("tempo_s,rolagem,usou_teste,foi_checkout,secoes,trilha").eq("sid", sid).maybeSingle();
 
-  const secoes = (Array.isArray(b.sec) ? b.sec : []).slice(0, 20)
+  const secoes = (Array.isArray(b.sec) ? b.sec : []).slice(0, 24)
     .filter((x) => Array.isArray(x) && typeof x[0] === "string" && /^[a-z0-9-]{1,24}$/.test(x[0]))
     .map((x) => [x[0], int(x[1], 86400)]);
   const guardadas = Array.isArray(antes?.secoes) ? antes.secoes : [];
   const secoesFinal = secoes.length >= guardadas.length ? secoes : guardadas;
   const cliques: Record<string, number> = {};
   if (b.cl && typeof b.cl === "object") {
-    for (const [k, v] of Object.entries(b.cl as Record<string, unknown>).slice(0, 20)) {
+    for (const [k, v] of Object.entries(b.cl as Record<string, unknown>).slice(0, 60)) {
       if (/^[a-z0-9_-]{1,32}$/.test(k)) cliques[k] = int(v, 999);
     }
   }
+  // trilha: cada clique na ordem em que aconteceu, [nome do botão, segundo da visita]
+  const trilha = (Array.isArray(b.tr) ? b.tr : []).slice(0, 60)
+    .filter((x) => Array.isArray(x) && typeof x[0] === "string" && /^[a-z0-9_-]{1,32}$/.test(x[0]))
+    .map((x) => [x[0], int(x[1], 86400)]);
+  const trilhaGuardada = Array.isArray(antes?.trilha) ? antes.trilha : [];
+  const trilhaFinal = trilha.length >= trilhaGuardada.length ? trilha : trilhaGuardada;
   const largura = int(b.w, 10000);
 
   await db.from("lt_visitas").upsert({
@@ -66,8 +72,9 @@ Deno.serve(async (req) => {
     secoes: secoesFinal,
     ultima_secao: secoesFinal.length ? secoesFinal[secoesFinal.length - 1][0] : null,
     cliques,
+    trilha: trilhaFinal,
     usou_teste: b.teste === true || antes?.usou_teste === true,
-    foi_checkout: txt(b.ck, 20) ?? antes?.foi_checkout ?? null,
+    foi_checkout: txt(b.ck, 32) ?? antes?.foi_checkout ?? null,
     interno: b.eu === true,
     ua: ua.slice(0, 200),
     atualizado_em: new Date().toISOString(),
