@@ -3,10 +3,10 @@ import { supabase } from '../lib/supabase'
 import { usePainel } from './Painel'
 
 // Low ticket: uma oferta por vez, com tudo dela no mesmo lugar e na largura da tela.
-// Visão (dinheiro, dia a dia, funil, o que falta) · Anúncios e Páginas em galeria com prévia · Entregáveis · Versões · Custos · Meta.
+// Visão (dinheiro, dia a dia, funil, o que falta) · Anúncios e Páginas em galeria com prévia · Visitas (como cada pessoa andou pela página) · Entregáveis · Versões · Custos · Meta.
 // Os números de anúncio vêm do Meta (função meta-ads); as vendas você lança a partir da Kiwify.
 const ST_OFERTA = { ideia: 'Ideia', montando: 'Montando', pronta: 'Pronta para subir', no_ar: 'No ar', pausada: 'Pausada', encerrada: 'Encerrada' }
-const SECOES = [['visao', 'Visão'], ['anuncios', 'Anúncios'], ['paginas', 'Páginas'], ['entregaveis', 'Entregáveis'], ['versoes', 'Versões'], ['custos', 'Custos'], ['meta', 'Meta']]
+const SECOES = [['visao', 'Visão'], ['anuncios', 'Anúncios'], ['paginas', 'Páginas'], ['visitas', 'Visitas'], ['entregaveis', 'Entregáveis'], ['versoes', 'Versões'], ['custos', 'Custos'], ['meta', 'Meta']]
 const TIPO = { anuncios: 'anuncio', paginas: 'pagina', entregaveis: 'entregavel', versoes: 'versao' }
 const ST_ITEM = {
   anuncio: { rascunho: 'Rascunho', producao: 'Em produção', pronto: 'Pronto', no_ar: 'No ar', pausado: 'Pausado', reprovado: 'Reprovado' },
@@ -478,6 +478,146 @@ function Visao({ oferta, itens, custos, vendas, meta, st, dias, recarregar, avis
   )
 }
 
+// ---------- Visitas: como cada pessoa andou pela página de vendas ----------
+// A página manda um resumo por visita (função lt-visita): tempo, rolagem, seções vistas e cada clique com o nome do botão (atributo data-b).
+// Os mesmos nomes vão para a Kiwify no parâmetro src dos botões de compra.
+const PG_SECOES = [['topo', 'Topo'], ['teste', 'Teste grátis'], ['direto', 'Preço, os dois planos'], ['antes-depois', 'Antes e depois'], ['carta', 'Carta'], ['porque', 'Por que o cloro não age'],
+  ['recebe', 'O app por dentro'], ['conversa', 'Perguntas e respostas'], ['galeria', 'Galeria'], ['planos', 'Quanto custa o chute'], ['escolha', 'Cartões de plano'], ['garantia', 'Garantia'],
+  ['paraquem', 'Para quem é'], ['planob', 'Plano B'], ['resumo', 'Resumo da oferta'], ['duvidas', 'Dúvidas'], ['fim', 'Fechamento']]
+const PG_BOTOES = {
+  'topo-teste': 'Topo: Fazer o teste grátis', 'topo-ver-app': 'Topo: ou veja o app por dentro',
+  'teste-tam-5000': 'Teste: 5.000 L', 'teste-tam-15000': 'Teste: 15.000 L', 'teste-tam-30000': 'Teste: 30.000 L', 'teste-tam-60000': 'Teste: 60.000 L', 'teste-volume': 'Teste: digitou o volume',
+  'teste-agua-verde': 'Teste: água verde', 'teste-agua-turva': 'Teste: água turva', 'teste-agua-amarela': 'Teste: água amarelada', 'teste-quero-passo': 'Teste: Quero o passo a passo completo',
+  'direto-basico': 'Comprar só o app, bloco de preço', 'direto-completo': 'Comprar o completo, bloco de preço',
+  'planos-basico': 'Comprar só o app, seção de planos', 'planos-completo': 'Comprar o completo, seção de planos',
+  'pares-dose-verde': 'Antes e depois: ver a dose, verde', 'pares-dose-turva': 'Antes e depois: ver a dose, turva', 'pares-dose-amarela': 'Antes e depois: ver a dose, amarelada', 'pares-conta-minha': 'Antes e depois: Fazer a conta da minha',
+  'pares-ver-prints': 'Antes e depois: ver os prints', 'recebe-quanto-custa': 'App por dentro: Ver quanto custa', 'video-app': 'Vídeo do app tocou', 'planos-fonte': 'Planos: fonte do preço do piscineiro',
+  'garantia-quero': 'Garantia: Quero testar por 7 dias', 'planob-quero': 'Plano B: Quero o app', 'resumo-quero': 'Resumo: Quero o app', 'fim-quero': 'Fechamento: Quero o app', 'fim-teste': 'Fechamento: voltar ao teste',
+  'duvida-gratis-youtube': 'Dúvida: já tem grátis no YouTube', 'duvida-ja-joguei-cloro': 'Dúvida: já joguei cloro', 'duvida-doses-confiar': 'Dúvida: de onde vêm as doses', 'duvida-serve-minha': 'Dúvida: serve para a minha piscina',
+  'duvida-tenho-piscineiro': 'Dúvida: tenho piscineiro', 'duvida-quanto-tempo': 'Dúvida: em quanto tempo clareia', 'duvida-custa-pouco': 'Dúvida: por que custa pouco', 'duvida-como-recebo': 'Dúvida: como recebo',
+  'duvida-mensalidade': 'Dúvida: é mensalidade', 'duvida-reembolso': 'Dúvida: dinheiro de volta', 'duvida-email': 'Dúvida: e-mail de suporte',
+  'fixo-ver-app': 'Barra fixa: Ver o app', 'fixo-ver-planos': 'Barra fixa: Ver planos', 'fixo-quero-app': 'Barra fixa: Quero o app',
+  'rodape-email': 'Rodapé: e-mail', 'rodape-termos': 'Rodapé: termos', 'cookies-saiba': 'Cookies: Saiba mais', 'cookies-ok': 'Cookies: Entendi',
+  // nomes usados até 30/12, antes de cada botão ter o seu
+  cta_topo: 'Topo: botão principal (até 30/12)', cta_planos: 'Botão para os planos (até 30/12)', cta_recebe: 'Botão para o app por dentro (até 30/12)', cta_escolha: 'Botão para os cartões (até 30/12)', cta_direto: 'Botão para o preço (até 30/12)',
+  plano_basico: 'Comprar só o app (até 30/12)', plano_completo: 'Comprar o completo (até 30/12)', teste: 'Mexeu no teste (até 30/12)', par_ver: 'Antes e depois: ver a dose (até 30/12)', video_app: 'Vídeo do app tocou (até 30/12)',
+}
+const ehCompra = (k) => /^(direto|planos)-(basico|completo)$/.test(k) || /^plano_/.test(k)
+const nomeBotao = (k) => PG_BOTOES[k] || k
+const mediana = (xs) => { if (!xs.length) return 0; const o = [...xs].sort((a, b) => a - b); const m = o.length >> 1; return o.length % 2 ? o[m] : (o[m - 1] + o[m]) / 2 }
+const tempo = (s) => (s >= 60 ? `${Math.floor(s / 60)} min ${String(Math.round(s % 60)).padStart(2, '0')} s` : `${Math.round(s)} s`)
+
+function Visitas({ oferta, dias }) {
+  const [linhas, setLinhas] = useState(null)
+  const [origem, setOrigem] = useState('anuncio')
+  const [internas, setInternas] = useState(false)
+  const [anuncio, setAnuncio] = useState('')
+  useEffect(() => {
+    let vivo = true
+    setLinhas(null)
+    const desde = dias ? new Date(Date.now() - dias * 86400000).toISOString() : '2000-01-01T00:00:00Z'
+    supabase.from('lt_visitas')
+      .select('sid,criado_em,utm_source,utm_content,veio_de_anuncio,dispositivo,tempo_s,rolagem,secoes,ultima_secao,cliques,trilha,usou_teste,foi_checkout,interno')
+      .eq('oferta', oferta).gte('criado_em', desde).order('criado_em', { ascending: false }).limit(2000)
+      .then(({ data, error }) => { if (vivo) setLinhas(error ? [] : data || []) })
+    return () => { vivo = false }
+  }, [oferta, dias])
+
+  const anuncios = useMemo(() => [...new Set((linhas || []).map((l) => l.utm_content).filter(Boolean))].sort(), [linhas])
+  const vis = useMemo(() => (linhas || []).filter((l) => (internas || !l.interno) && (origem === 'todas' || l.veio_de_anuncio || l.utm_source) && (!anuncio || l.utm_content === anuncio)), [linhas, internas, origem, anuncio])
+  const r = useMemo(() => {
+    const n = vis.length
+    const viu = (l, s) => (l.secoes || []).some((x) => x[0] === s)
+    const secoes = PG_SECOES.map(([k, nome]) => [k, nome, vis.filter((l) => viu(l, k)).length]).filter((x) => x[2] > 0 || ['topo', 'teste', 'direto', 'escolha'].includes(x[0]))
+    const bot = {}
+    for (const l of vis) for (const [k, q] of Object.entries(l.cliques || {})) { const b = (bot[k] ||= { k, visitas: 0, cliques: 0 }); b.visitas += 1; b.cliques += Number(q) || 0 }
+    const botoes = Object.values(bot).sort((a, b) => b.visitas - a.visitas || b.cliques - a.cliques)
+    return {
+      n, secoes, botoes,
+      tempo: mediana(vis.map((l) => l.tempo_s || 0)), rolagem: mediana(vis.map((l) => l.rolagem || 0)),
+      teste: vis.filter((l) => l.usou_teste).length,
+      preco: vis.filter((l) => viu(l, 'direto') || viu(l, 'escolha') || viu(l, 'planos')).length,
+      compra: vis.filter((l) => l.foi_checkout).length,
+    }
+  }, [vis])
+
+  if (!linhas) return <p className="p-vazio">Carregando…</p>
+  const caminho = (l) => {
+    const t = (l.trilha || []).length ? l.trilha : Object.keys(l.cliques || {}).map((k) => [k, null])
+    return t.map(([k, s], i) => <span key={i} className={`lt-passo ${ehCompra(k) ? 'lt-passo--compra' : ''}`} title={k}>{nomeBotao(k)}{s != null ? <small>{tempo(s)}</small> : null}</span>)
+  }
+  return (
+    <div className="lt-bloco">
+      <div className="lt-bloco-topo">
+        <p className="p-sub">Como cada pessoa andou pela página. Sem dado pessoal: só tempo, rolagem, seções vistas e cliques.</p>
+        <div className="lt-visitas-filtros">
+          <div className="mc-periodo" role="group" aria-label="Origem">
+            <button type="button" className={origem === 'anuncio' ? 'on' : ''} aria-pressed={origem === 'anuncio'} onClick={() => setOrigem('anuncio')}>Só de anúncio</button>
+            <button type="button" className={origem === 'todas' ? 'on' : ''} aria-pressed={origem === 'todas'} onClick={() => setOrigem('todas')}>Todas</button>
+          </div>
+          {anuncios.length > 0 && (
+            <select className="lt-status" value={anuncio} onChange={(e) => setAnuncio(e.target.value)} aria-label="Anúncio">
+              <option value="">Todos os anúncios</option>
+              {anuncios.map((a) => <option key={a} value={a}>{a}</option>)}
+            </select>
+          )}
+          <label className="lt-check"><input type="checkbox" checked={internas} onChange={(e) => setInternas(e.target.checked)} />Contar as minhas visitas</label>
+        </div>
+      </div>
+      {r.n === 0 ? <p className="p-vazio">Nenhuma visita nesse filtro. A medição começou em 30/12 às 02h33 e conta uma linha por visita.</p> : (
+        <>
+          <div className="lt-kpis">
+            <Kpi rotulo="Visitas" valor={num(r.n)} nota={origem === 'anuncio' ? 'vindas de anúncio' : 'de qualquer origem'} />
+            <Kpi rotulo="Tempo na página" valor={tempo(r.tempo)} nota="mediana, com a aba aberta" />
+            <Kpi rotulo="Até onde rolou" valor={`${Math.round(r.rolagem)}%`} nota="mediana da página" />
+            <Kpi rotulo="Mexeu no teste grátis" valor={pct(r.teste, r.n)} nota={`${num(r.teste)} de ${num(r.n)}`} />
+            <Kpi rotulo="Chegou ao preço" valor={pct(r.preco, r.n)} nota={`${num(r.preco)} de ${num(r.n)}`} />
+            <Kpi rotulo="Clicou em comprar" valor={pct(r.compra, r.n)} nota={`${num(r.compra)} de ${num(r.n)}`} tom={r.compra ? 'ok' : null} />
+          </div>
+          <div className="lt-painel lt-painel--meio">
+            <div className="lt-caixa">
+              <h3>Até onde chegaram <small>seções na ordem da página</small></h3>
+              <ul className="lt-funil">
+                {r.secoes.map(([k, nome, q]) => (
+                  <li key={k}><span>{nome}</span><span className="lt-trilho"><i style={{ width: `${(q / r.n) * 100}%` }} /></span><b>{num(q)}</b><small>{pct(q, r.n)}</small></li>
+                ))}
+              </ul>
+              <p className="jg-nota">Conta quando a seção passa pelo meio da tela. A ordem da página mudou em 30/12: o teste e o preço subiram para logo depois do topo.</p>
+            </div>
+            <div className="lt-caixa">
+              <h3>Cliques por botão <small>{num(r.botoes.length)} com clique</small></h3>
+              {r.botoes.length === 0 ? <p className="jg-nota">Ninguém clicou em nada nesse filtro.</p> : (
+                <table className="jg-tabela lt-botoes"><thead><tr><th>Botão</th><th>Visitas</th><th>Do total</th><th>Cliques</th></tr></thead>
+                  <tbody>{r.botoes.map((b) => (
+                    <tr key={b.k} className={ehCompra(b.k) ? 'lt-linha-compra' : ''}><td>{nomeBotao(b.k)}<small>{b.k}</small></td><td>{num(b.visitas)}</td><td>{pct(b.visitas, r.n)}</td><td>{num(b.cliques)}</td></tr>
+                  ))}</tbody></table>
+              )}
+              <p className="jg-nota">O nome em cinza é o que chega na Kiwify no campo src quando a venda sai por aquele botão.</p>
+            </div>
+          </div>
+          <div className="lt-caixa">
+            <h3>Visita por visita <small>as {num(Math.min(40, vis.length))} mais recentes</small></h3>
+            <div className="lt-rolar">
+              <table className="jg-tabela lt-visitas"><thead><tr><th>Quando</th><th>Anúncio</th><th>Aparelho</th><th>Tempo</th><th>Rolou</th><th>Parou em</th><th>Caminho dos cliques</th></tr></thead>
+                <tbody>{vis.slice(0, 40).map((l) => (
+                  <tr key={l.sid}>
+                    <td>{quando(l.criado_em)}{l.interno ? <small>sua</small> : null}</td>
+                    <td>{l.utm_content || (l.veio_de_anuncio ? 'anúncio sem nome' : 'sem anúncio')}</td>
+                    <td>{l.dispositivo || ''}</td>
+                    <td>{tempo(l.tempo_s || 0)}</td>
+                    <td>{l.rolagem || 0}%</td>
+                    <td>{(PG_SECOES.find((x) => x[0] === l.ultima_secao) || [])[1] || l.ultima_secao || ''}</td>
+                    <td><div className="lt-caminho">{caminho(l)}{!(l.trilha || []).length && !Object.keys(l.cliques || {}).length ? <span className="lt-passo lt-passo--nada">não clicou em nada</span> : null}</div></td>
+                  </tr>
+                ))}</tbody></table>
+            </div>
+          </div>
+        </>
+      )}
+    </div>
+  )
+}
+
 export default function LowTicket() {
   const { avisar } = usePainel() || { avisar: () => {} }
   const [ofertas, setOfertas] = useState(null)
@@ -581,6 +721,7 @@ export default function LowTicket() {
           </nav>
           {secao === 'visao' && <Visao key={oferta.id} oferta={oferta} itens={d.itens} custos={d.custos} vendas={d.vendas} meta={d.meta} st={st} dias={dias} recarregar={recarregar} avisar={avisar} irSecao={irSecao} />}
           {TIPO[secao] && <Itens key={`${oferta.id}-${secao}`} tipo={TIPO[secao]} itens={porTipo(TIPO[secao])} oferta={oferta.id} meta={d.meta} recarregar={carregar} avisar={avisar} />}
+          {secao === 'visitas' && <Visitas key={`${oferta.id}-visitas`} oferta={oferta.id} dias={dias} />}
           {secao === 'custos' && <Custos oferta={oferta.id} custos={d.custos} gastoMeta={somar(d.meta, 'gasto')} recarregar={carregar} avisar={avisar} />}
           {secao === 'meta' && <Meta key={oferta.id} oferta={oferta} meta={d.meta} st={st} setSt={setSt} dias={dias} recarregar={recarregar} avisar={avisar} />}
         </article>

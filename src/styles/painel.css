@@ -2150,6 +2150,26 @@ label.lt-caixa textarea { margin-top: 6px; }
 .lt-falta li.ok i { background: #1E7A47; border-color: #1E7A47; color: #fff; }
 .lt-falta button { font: inherit; font-size: 13px; font-weight: 700; color: var(--tinta-escura); background: none; border: 0; padding: 2px 4px; cursor: pointer; text-decoration: underline; text-underline-offset: 3px; }
 
+/* Visitas: como cada pessoa andou pela página */
+.lt-visitas-filtros { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+.lt-check { display: inline-flex; align-items: center; gap: 7px; font-size: 13.5px; color: var(--cinza); cursor: pointer; }
+.lt-check input { width: 16px; height: 16px; accent-color: var(--grafite, #2A2230); }
+.lt-painel--meio { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+.lt-botoes td:first-child { font-weight: 600; }
+.lt-botoes td small, .lt-visitas td small { display: block; font-weight: 400; font-size: 12px; color: var(--cinza); }
+.lt-botoes th:not(:first-child), .lt-botoes td:not(:first-child) { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.lt-linha-compra td { background: #E3F4EA; }
+.lt-linha-compra td:first-child { color: #1E7A47; }
+.lt-rolar { overflow-x: auto; }
+.lt-visitas { min-width: 860px; }
+.lt-visitas td { vertical-align: top; font-variant-numeric: tabular-nums; }
+.lt-caminho { display: flex; flex-wrap: wrap; gap: 5px; min-width: 260px; }
+.lt-passo { display: inline-flex; align-items: baseline; gap: 6px; font-size: 12.5px; font-weight: 600; line-height: 1.3; padding: 3px 9px; border-radius: 999px; background: var(--branco); border: 1px solid var(--linha); color: var(--grafite); }
+.lt-passo small { display: inline; font-weight: 400; font-size: 11.5px; color: var(--cinza); }
+.lt-passo--compra { background: #E3F4EA; border-color: #CBE8D6; color: #1E7A47; }
+.lt-passo--nada { background: none; border-style: dashed; color: var(--cinza); font-weight: 400; }
+@media (max-width: 900px) { .lt-painel--meio { grid-template-columns: minmax(0, 1fr); } }
+
 .lt-galeria { list-style: none; margin: 0; padding: 0; display: grid; gap: 18px; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); }
 .lt-galeria--pagina { grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); }
 .lt-cartao { border: 1px solid var(--linha); border-radius: 16px; overflow: hidden; background: var(--branco); display: flex; flex-direction: column; min-width: 0; }
