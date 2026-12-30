@@ -6,6 +6,7 @@
 // Chamado a cada 5 min pelo pg_cron (x-ingest-token) e pelo painel com o login do dono:
 //   { verificar: true, canal }  testa a conexão
 //   { id }                      publica agora esse vídeo
+// videos.ig_teste = true publica como Reel de teste (trial reel), com promoção automática pelo desempenho.
 // Token da conta: app_config ig_<canal>_token / ig_<canal>_user_id (Tavin Digital: instagram_token), nunca no código.
 import { createClient, type SupabaseClient } from "npm:@supabase/supabase-js@2";
 
@@ -63,7 +64,7 @@ async function graph(c: Conta, caminho: string, params: Record<string, string>, 
 }
 
 type Video = { id: string; canal: string; formato?: string | null; video_url: string | null; capa_url: string | null; ig_legenda: string | null; ig_container_id: string | null;
-  ig_feed?: boolean; ig_story?: boolean; ig_story_status?: string; ig_story_container?: string | null; ig_story_para?: string | null };
+  ig_feed?: boolean; ig_teste?: boolean; ig_story?: boolean; ig_story_status?: string; ig_story_container?: string | null; ig_story_para?: string | null };
 
 async function criarContainer(db: SupabaseClient, c: Conta, v: Video) {
   // Post estático (formato = 'post'): imagem única no feed, a partir de capa_url
@@ -74,10 +75,23 @@ async function criarContainer(db: SupabaseClient, c: Conta, v: Video) {
     return d.id as string;
   }
   if (!v.video_url) throw new Error("vídeo sem arquivo no painel");
-  const d = await graph(c, `${c.userId}/media`, {
+  const base: Record<string, string> = {
     media_type: "REELS", video_url: v.video_url, caption: v.ig_legenda ?? "", share_to_feed: v.ig_feed === false ? "false" : "true", // false = só na aba Reels, fora do feed
     ...(v.capa_url ? { cover_url: v.capa_url } : {}),
-  });
+  };
+  // Reel de teste (videos.ig_teste = true): aparece primeiro para quem não segue a conta e o Instagram promove sozinho se for bem.
+  // Se o Instagram recusar o teste (limite de testes, conta sem direito), sai como Reel normal para não ficar dia sem post.
+  let d: { id: string };
+  if (v.ig_teste) {
+    try {
+      d = await graph(c, `${c.userId}/media`, { ...base, trial_params: JSON.stringify({ graduation_strategy: "SS_PERFORMANCE" }) });
+    } catch (_e) {
+      await db.from("videos").update({ ig_teste: false }).eq("id", v.id);
+      d = await graph(c, `${c.userId}/media`, base);
+    }
+  } else {
+    d = await graph(c, `${c.userId}/media`, base);
+  }
   await db.from("videos").update({ ig_status: "processando", ig_container_id: d.id, ig_erro: null }).eq("id", v.id);
   return d.id as string;
 }
@@ -157,7 +171,7 @@ Deno.serve(async (req) => {
     } catch (e) { return json(200, { ok: false, erro: (e as Error).message }); }
   }
 
-  const campos = "id,canal,formato,video_url,capa_url,ig_legenda,ig_container_id,ig_feed,ig_story,ig_story_status,ig_story_container,ig_story_para";
+  const campos = "id,canal,formato,video_url,capa_url,ig_legenda,ig_container_id,ig_feed,ig_teste,ig_story,ig_story_status,ig_story_container,ig_story_para";
   const resultado: unknown[] = [];
 
   // 1) publicar agora (painel)
