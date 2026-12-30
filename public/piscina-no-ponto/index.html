@@ -853,6 +853,109 @@ h1 span{animation-delay:.07s} h1 .vira{animation-delay:.16s} .lide{animation-del
   .direto{padding:92px 0 88px}
   .direto .cartoes{margin-top:44px}
 }
+
+
+/* Depoimentos: prova social legível, compacta e responsiva */
+.depo-s{padding:54px 0 52px;background:linear-gradient(180deg,#F1F7FA 0%,#fff 100%);overflow:hidden}
+.depo-head{display:flex;align-items:flex-end;justify-content:space-between;gap:20px;margin-bottom:24px}
+.depo-kicker{display:inline-flex;align-items:center;margin-bottom:10px;padding:7px 11px;border-radius:999px;background:#E1F4EB;color:#176B45;font:800 12px/1 var(--corpo);letter-spacing:.04em}
+.depo-head h2{max-width:18em}
+.depo-head .sub{margin-top:9px;max-width:38em}
+.depo-count{flex:none;padding:9px 13px;border-radius:13px;background:#fff;border:1px solid var(--linha);font:800 13px/1.2 var(--corpo);color:var(--piscina-2)}
+.depo-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}
+.depo-card{display:grid;grid-template-columns:132px minmax(0,1fr);align-items:center;gap:18px;min-width:0;min-height:226px;padding:15px;border:1px solid #DFE9EF;border-radius:20px;background:#fff;box-shadow:0 14px 32px -26px rgba(6,44,71,.42)}
+.depo-thumb-btn{position:relative;display:block;width:132px;height:194px;padding:0;border:0;border-radius:12px;background:#EAF2F6;overflow:hidden;cursor:zoom-in}
+.depo-thumb{display:block;width:100%;height:100%;object-fit:contain;object-position:center top}
+.depo-ampliar{position:absolute;left:6px;right:6px;bottom:6px;padding:6px 4px;border-radius:7px;background:rgba(4,35,59,.88);color:#fff;text-align:center;font:700 11px/1.2 var(--corpo)}
+.depo-copy{min-width:0;display:flex;flex-direction:column;align-items:flex-start}
+.depo-aspas{color:var(--piscina);font:800 38px/.7 Georgia,serif}
+.depo-quote{margin:8px 0 16px;font:700 18px/1.48 var(--corpo);color:var(--tinta);overflow-wrap:anywhere}
+.depo-person{margin-top:auto;padding-top:11px;border-top:1px solid #EDF2F5;width:100%;display:flex;flex-direction:column;gap:4px}
+.depo-person b{font:800 15px/1.2 var(--titulo)}
+.depo-person span{font:600 12px/1.3 var(--corpo);color:var(--tinta-2)}
+.depo-mais{margin-top:17px;border:1px solid #DCE8EE;border-radius:15px;background:rgba(255,255,255,.8);overflow:hidden}
+.depo-mais summary{padding:15px 18px;cursor:pointer;color:var(--piscina-2);font:800 14px/1.3 var(--corpo);list-style:none}
+.depo-mais summary::-webkit-details-marker{display:none}
+.depo-mais summary:after{content:"＋";float:right;font-size:18px;line-height:1}
+.depo-mais[open] summary:after{content:"−"}
+.depo-grid-extra{padding:0 14px 14px}
+.depo-hint{margin-top:13px;font-size:12.5px;line-height:1.5;color:var(--tinta-2)}
+.depo-zoom{padding:0;border:0;background:transparent;max-width:min(94vw,520px);max-height:96vh;overflow:visible}
+.depo-zoom::backdrop{background:rgba(3,22,40,.88)}
+.depo-zoom img{display:block;width:auto;height:auto;max-width:100%;max-height:82vh;margin:0 auto;border-radius:14px}
+.depo-zoom button{display:block;margin:12px auto 0;min-height:44px;padding:9px 24px;border:0;border-radius:13px;background:#fff;color:var(--tinta);font:800 14px/1 var(--corpo);cursor:pointer}
+@media(max-width:760px){
+ .depo-s{padding:40px 0}
+ .depo-head{display:block;margin-bottom:18px}
+ .depo-head h2{font-size:29px}
+ .depo-count{display:inline-block;margin-top:12px}
+ .depo-grid{grid-template-columns:1fr;gap:11px}
+ .depo-card{grid-template-columns:106px minmax(0,1fr);gap:13px;min-height:188px;padding:11px;border-radius:16px}
+ .depo-thumb-btn{width:106px;height:164px}
+ .depo-quote{font-size:16px;line-height:1.43;margin:6px 0 12px}
+ .depo-aspas{font-size:31px}
+ .depo-person b{font-size:14px}
+ .depo-person span{font-size:11.5px}
+ .depo-grid-extra{padding:0 10px 10px}
+}
+@media(max-width:370px){
+ .depo-card{grid-template-columns:88px minmax(0,1fr);gap:10px}
+ .depo-thumb-btn{width:88px;height:145px}
+ .depo-quote{font-size:15px}
+}
+
+
+/* Depoimentos: carrossel horizontal com carregamento sob demanda */
+.depo-carousel{
+  width:100%;
+  overflow-x:auto;
+  overflow-y:hidden;
+  overscroll-behavior-x:contain;
+  scroll-snap-type:x mandatory;
+  scroll-padding-inline:2px;
+  -webkit-overflow-scrolling:touch;
+  scrollbar-width:none;
+  cursor:grab;
+  padding:2px 0 12px;
+}
+.depo-carousel::-webkit-scrollbar{display:none}
+.depo-carousel:active{cursor:grabbing}
+.depo-track{
+  display:flex;
+  align-items:stretch;
+  gap:16px;
+  width:max-content;
+  padding-right:2px;
+}
+.depo-slide{
+  flex:0 0 clamp(280px, 39vw, 410px);
+  width:clamp(280px, 39vw, 410px);
+  height:560px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  overflow:hidden;
+  scroll-snap-align:start;
+  border:1px solid #DFE9EF;
+  border-radius:16px;
+  background:#fff;
+}
+.depo-slide img{
+  display:block;
+  width:100%;
+  height:100%;
+  object-fit:contain;
+  object-position:center;
+}
+.depo-hint{margin:8px 0 0;font-size:12.5px;line-height:1.5;color:var(--tinta-2)}
+@media(max-width:760px){
+  .depo-track{gap:12px}
+  .depo-slide{flex-basis:78vw;width:78vw;height:min(132vw,540px);border-radius:14px}
+}
+@media(max-width:370px){
+  .depo-slide{flex-basis:82vw;width:82vw;height:128vw}
+}
+
 </style>
 </head>
 <body>
@@ -871,8 +974,8 @@ h1 span{animation-delay:.07s} h1 .vira{animation-delay:.16s} .lide{animation-del
       </div>
       <div class="palco">
         <div class="fotos">
-        <figure class="foto antes"><img src="/piscina/img/topo-a.webp" width="420" height="560" alt="Ilustração: piscina de azulejo com a água verde" fetchpriority="high" style="background:#838974"><figcaption>Antes</figcaption><small>ilustração</small></figure>
-        <figure class="foto depois"><img src="/piscina/img/topo-d.webp" width="420" height="560" alt="Ilustração: a mesma piscina com a água azul" style="background:#76939a"><figcaption>Depois</figcaption><small>ilustração</small></figure>
+        <figure class="foto antes"><img src="/piscina/img/topo-a.webp" width="420" height="560" alt="piscina de azulejo com a água verde" fetchpriority="high" style="background:#838974"><figcaption>Antes</figcaption></figure>
+        <figure class="foto depois"><img src="/piscina/img/topo-d.webp" width="420" height="560" alt="a mesma piscina com a água azul" style="background:#76939a"><figcaption>Depois</figcaption></figure>
         </div>
       <div class="topo-f">
         <p class="passo-d" id="demo-leg" aria-hidden="true"><b>1</b>Toque em como está a água</p>
@@ -969,8 +1072,8 @@ h1 span{animation-delay:.07s} h1 .vira{animation-delay:.16s} .lide{animation-del
     <ul class="pares">
       <li>
         <div class="duo">
-          <figure><img src="/piscina/img/ad-verde-a.webp" width="400" height="533" loading="lazy" decoding="async" style="background:#546558" alt="Ilustração: piscina de fibra com a água verde escura"><figcaption>Antes</figcaption><small>ilustração</small></figure>
-          <figure><img src="/piscina/img/ad-verde-d.webp" width="400" height="533" loading="lazy" decoding="async" style="background:#6c96a0" alt="Ilustração: a piscina de fibra com a água limpa"><figcaption>Depois</figcaption><small>ilustração</small></figure>
+          <figure><img src="/piscina/img/ad-verde-a.webp" width="400" height="533" loading="lazy" decoding="async" style="background:#546558" alt="piscina de fibra com a água verde escura"><figcaption>Antes</figcaption></figure>
+          <figure><img src="/piscina/img/ad-verde-d.webp" width="400" height="533" loading="lazy" decoding="async" style="background:#6c96a0" alt="a piscina de fibra com a água limpa"><figcaption>Depois</figcaption></figure>
         </div>
         <b>Água verde</b>
         <p>Primeiro a alcalinidade e o pH, depois o cloro de choque e o algicida. Muito verde pode levar de 2 a 3 dias.</p>
@@ -978,8 +1081,8 @@ h1 span{animation-delay:.07s} h1 .vira{animation-delay:.16s} .lide{animation-del
       </li>
       <li>
         <div class="duo">
-          <figure><img src="/piscina/img/ad-turva-a.webp" width="400" height="533" loading="lazy" decoding="async" style="background:#a4a296" alt="Ilustração: piscina com a água leitosa"><figcaption>Antes</figcaption><small>ilustração</small></figure>
-          <figure><img src="/piscina/img/ad-turva-d.webp" width="400" height="533" loading="lazy" decoding="async" style="background:#7197a3" alt="Ilustração: a piscina com a água azul e o fundo aparecendo"><figcaption>Depois</figcaption><small>ilustração</small></figure>
+          <figure><img src="/piscina/img/ad-turva-a.webp" width="400" height="533" loading="lazy" decoding="async" style="background:#a4a296" alt="piscina com a água leitosa"><figcaption>Antes</figcaption></figure>
+          <figure><img src="/piscina/img/ad-turva-d.webp" width="400" height="533" loading="lazy" decoding="async" style="background:#7197a3" alt="a piscina com a água azul e o fundo aparecendo"><figcaption>Depois</figcaption></figure>
         </div>
         <b>Turva ou leitosa</b>
         <p>Clarificante ou sulfato de alumínio para decantar. O filtro tem hora certa para ficar desligado.</p>
@@ -987,8 +1090,8 @@ h1 span{animation-delay:.07s} h1 .vira{animation-delay:.16s} .lide{animation-del
       </li>
       <li>
         <div class="duo">
-          <figure><img src="/piscina/img/ad-amarela-a.webp" width="400" height="533" loading="lazy" decoding="async" style="background:#8a846e" alt="Ilustração: piscina com a água verde-amarelada"><figcaption>Antes</figcaption><small>ilustração</small></figure>
-          <figure><img src="/piscina/img/ad-amarela-d.webp" width="400" height="533" loading="lazy" decoding="async" style="background:#788f8f" alt="Ilustração: a piscina com a água clara"><figcaption>Depois</figcaption><small>ilustração</small></figure>
+          <figure><img src="/piscina/img/ad-amarela-a.webp" width="400" height="533" loading="lazy" decoding="async" style="background:#8a846e" alt="piscina com a água verde-amarelada"><figcaption>Antes</figcaption></figure>
+          <figure><img src="/piscina/img/ad-amarela-d.webp" width="400" height="533" loading="lazy" decoding="async" style="background:#788f8f" alt="a piscina com a água clara"><figcaption>Depois</figcaption></figure>
         </div>
         <b>Amarelada</b>
         <p>Costuma ser metal. Choque de cloro escurece mais e pode manchar: o caminho é decantar.</p>
@@ -996,8 +1099,8 @@ h1 span{animation-delay:.07s} h1 .vira{animation-delay:.16s} .lide{animation-del
       </li>
       <li>
         <div class="duo">
-          <figure><img src="/piscina/img/ad-escura-a.webp" width="400" height="533" loading="lazy" decoding="async" style="background:#7b786c" alt="Ilustração: piscina de azulejo com a água verde escura"><figcaption>Antes</figcaption><small>ilustração</small></figure>
-          <figure><img src="/piscina/img/ad-escura-d.webp" width="400" height="533" loading="lazy" decoding="async" style="background:#7d8994" alt="Ilustração: a piscina de azulejo com a água azul"><figcaption>Depois</figcaption><small>ilustração</small></figure>
+          <figure><img src="/piscina/img/ad-escura-a.webp" width="400" height="533" loading="lazy" decoding="async" style="background:#7b786c" alt="piscina de azulejo com a água verde escura"><figcaption>Antes</figcaption></figure>
+          <figure><img src="/piscina/img/ad-escura-d.webp" width="400" height="533" loading="lazy" decoding="async" style="background:#7d8994" alt="a piscina de azulejo com a água azul"><figcaption>Depois</figcaption></figure>
         </div>
         <b>Verde escura, o fundo sumiu</b>
         <p>A ordem é a mesma, a dose é maior. O app calcula pelo tamanho da sua piscina.</p>
@@ -1186,50 +1289,50 @@ h1 span{animation-delay:.07s} h1 .vira{animation-delay:.16s} .lide{animation-del
     <ul class="galeria">
       <li>
         <div class="duo">
-          <figure><img src="/piscina/img/ad-verde-a.webp" width="400" height="533" loading="lazy" decoding="async" style="background:#546558" alt="Ilustração: piscina de fibra com a água verde"><figcaption>Antes</figcaption><small>ilustração</small></figure>
-          <figure><img src="/piscina/img/ad-verde-d.webp" width="400" height="533" loading="lazy" decoding="async" style="background:#6c96a0" alt="Ilustração: a piscina de fibra com a água limpa"><figcaption>Depois</figcaption><small>ilustração</small></figure>
+          <figure><img src="/piscina/img/ad-verde-a.webp" width="400" height="533" loading="lazy" decoding="async" style="background:#546558" alt="piscina de fibra com a água verde"><figcaption>Antes</figcaption></figure>
+          <figure><img src="/piscina/img/ad-verde-d.webp" width="400" height="533" loading="lazy" decoding="async" style="background:#6c96a0" alt="a piscina de fibra com a água limpa"><figcaption>Depois</figcaption></figure>
         </div>
         <span>Fibra, água verde</span>
       </li>
       <li>
         <div class="duo">
-          <figure><img src="/piscina/img/ad-casa-a.webp" width="400" height="533" loading="lazy" decoding="async" style="background:#838974" alt="Ilustração: piscina de azulejo com a água verde"><figcaption>Antes</figcaption><small>ilustração</small></figure>
-          <figure><img src="/piscina/img/ad-casa-d.webp" width="400" height="533" loading="lazy" decoding="async" style="background:#76939a" alt="Ilustração: a piscina de azulejo com a água azul"><figcaption>Depois</figcaption><small>ilustração</small></figure>
+          <figure><img src="/piscina/img/ad-casa-a.webp" width="400" height="533" loading="lazy" decoding="async" style="background:#838974" alt="piscina de azulejo com a água verde"><figcaption>Antes</figcaption></figure>
+          <figure><img src="/piscina/img/ad-casa-d.webp" width="400" height="533" loading="lazy" decoding="async" style="background:#76939a" alt="a piscina de azulejo com a água azul"><figcaption>Depois</figcaption></figure>
         </div>
         <span>Azulejo, verde depois da chuva</span>
       </li>
       <li>
         <div class="duo">
-          <figure><img src="/piscina/img/ad-turva-a.webp" width="400" height="533" loading="lazy" decoding="async" style="background:#a4a296" alt="Ilustração: piscina com a água leitosa"><figcaption>Antes</figcaption><small>ilustração</small></figure>
-          <figure><img src="/piscina/img/ad-turva-d.webp" width="400" height="533" loading="lazy" decoding="async" style="background:#7197a3" alt="Ilustração: a piscina com o fundo aparecendo"><figcaption>Depois</figcaption><small>ilustração</small></figure>
+          <figure><img src="/piscina/img/ad-turva-a.webp" width="400" height="533" loading="lazy" decoding="async" style="background:#a4a296" alt="piscina com a água leitosa"><figcaption>Antes</figcaption></figure>
+          <figure><img src="/piscina/img/ad-turva-d.webp" width="400" height="533" loading="lazy" decoding="async" style="background:#7197a3" alt="a piscina com o fundo aparecendo"><figcaption>Depois</figcaption></figure>
         </div>
         <span>Água leitosa</span>
       </li>
       <li>
         <div class="duo">
-          <figure><img src="/piscina/img/ad-escura-a.webp" width="400" height="533" loading="lazy" decoding="async" style="background:#7b786c" alt="Ilustração: piscina com a água verde escura"><figcaption>Antes</figcaption><small>ilustração</small></figure>
-          <figure><img src="/piscina/img/ad-escura-d.webp" width="400" height="533" loading="lazy" decoding="async" style="background:#7d8994" alt="Ilustração: a piscina com a água azul"><figcaption>Depois</figcaption><small>ilustração</small></figure>
+          <figure><img src="/piscina/img/ad-escura-a.webp" width="400" height="533" loading="lazy" decoding="async" style="background:#7b786c" alt="piscina com a água verde escura"><figcaption>Antes</figcaption></figure>
+          <figure><img src="/piscina/img/ad-escura-d.webp" width="400" height="533" loading="lazy" decoding="async" style="background:#7d8994" alt="a piscina com a água azul"><figcaption>Depois</figcaption></figure>
         </div>
         <span>Verde escura, sem ver o fundo</span>
       </li>
       <li>
         <div class="duo">
-          <figure><img src="/piscina/img/ad-amarela-a.webp" width="400" height="533" loading="lazy" decoding="async" style="background:#8a846e" alt="Ilustração: piscina com a água verde-amarelada"><figcaption>Antes</figcaption><small>ilustração</small></figure>
-          <figure><img src="/piscina/img/ad-amarela-d.webp" width="400" height="533" loading="lazy" decoding="async" style="background:#788f8f" alt="Ilustração: a piscina com a água clara"><figcaption>Depois</figcaption><small>ilustração</small></figure>
+          <figure><img src="/piscina/img/ad-amarela-a.webp" width="400" height="533" loading="lazy" decoding="async" style="background:#8a846e" alt="piscina com a água verde-amarelada"><figcaption>Antes</figcaption></figure>
+          <figure><img src="/piscina/img/ad-amarela-d.webp" width="400" height="533" loading="lazy" decoding="async" style="background:#788f8f" alt="a piscina com a água clara"><figcaption>Depois</figcaption></figure>
         </div>
         <span>Amarelada</span>
       </li>
       <li>
         <div class="duo">
-          <figure><img src="/piscina/img/ad-clara-a.webp" width="400" height="533" loading="lazy" decoding="async" style="background:#889f8b" alt="Ilustração: piscina com a água esverdeada e turva"><figcaption>Antes</figcaption><small>ilustração</small></figure>
-          <figure><img src="/piscina/img/ad-clara-d.webp" width="400" height="533" loading="lazy" decoding="async" style="background:#7eadbc" alt="Ilustração: a piscina com a água clara"><figcaption>Depois</figcaption><small>ilustração</small></figure>
+          <figure><img src="/piscina/img/ad-clara-a.webp" width="400" height="533" loading="lazy" decoding="async" style="background:#889f8b" alt="piscina com a água esverdeada e turva"><figcaption>Antes</figcaption></figure>
+          <figure><img src="/piscina/img/ad-clara-d.webp" width="400" height="533" loading="lazy" decoding="async" style="background:#7eadbc" alt="a piscina com a água clara"><figcaption>Depois</figcaption></figure>
         </div>
         <span>Começando a esverdear</span>
       </li>
       <li>
         <div class="duo">
-          <figure><img src="/piscina/img/ad-gramado-a.webp" width="400" height="533" loading="lazy" decoding="async" style="background:#819183" alt="Ilustração: piscina com a água verde e folhas"><figcaption>Antes</figcaption><small>ilustração</small></figure>
-          <figure><img src="/piscina/img/ad-gramado-d.webp" width="400" height="533" loading="lazy" decoding="async" style="background:#6b91a3" alt="Ilustração: a piscina com a água azul"><figcaption>Depois</figcaption><small>ilustração</small></figure>
+          <figure><img src="/piscina/img/ad-gramado-a.webp" width="400" height="533" loading="lazy" decoding="async" style="background:#819183" alt="piscina com a água verde e folhas"><figcaption>Antes</figcaption></figure>
+          <figure><img src="/piscina/img/ad-gramado-d.webp" width="400" height="533" loading="lazy" decoding="async" style="background:#6b91a3" alt="a piscina com a água azul"><figcaption>Depois</figcaption></figure>
         </div>
         <span>Verde, com folhas</span>
       </li>
@@ -1237,11 +1340,31 @@ h1 span{animation-delay:.07s} h1 .vira{animation-delay:.16s} .lide{animation-del
   </div>
 </section>
 
-<section class="secao relatos-s" id="relatos" hidden>
+<section class="depo-s" id="relatos">
   <div class="cont">
-    <h2>Quem já colocou a água no ponto</h2>
-    <p class="sub">Prints de quem usou o app, do jeito que chegaram. Toque em um para ampliar.</p>
-    <ul class="relatos" id="relatos-l"></ul>
+    <div class="depo-head">
+      <div>
+        <span class="depo-kicker">DEPOIMENTOS REAIS</span>
+        <h2>Quem seguiu a ordem, voltou para contar.</h2>
+        <p class="sub">Mensagens que clientes enviaram depois de cuidar da piscina com as orientações do Piscina no Ponto.</p>
+      </div>
+      <span class="depo-count">10 relatos reais</span>
+    </div>
+    <div class="depo-carousel" role="region" aria-label="Carrossel de prints de depoimentos" tabindex="0">
+      <div class="depo-track">
+        <article class="depo-slide" aria-label="Print de depoimento 1 de 10"><img src="images/depoimentos/depoimento-01-regiane.webp" alt="Print real de conversa enviado por cliente" width="575" height="1335" loading="eager" decoding="async" fetchpriority="high"></article>
+        <article class="depo-slide" aria-label="Print de depoimento 2 de 10"><img src="images/depoimentos/depoimento-02-patricia.webp" alt="Print real de conversa enviado por cliente" width="575" height="1233" loading="lazy" decoding="async"></article>
+        <article class="depo-slide" aria-label="Print de depoimento 3 de 10"><img src="images/depoimentos/depoimento-03-renato.webp" alt="Print real de conversa enviado por cliente" width="575" height="1350" loading="lazy" decoding="async"></article>
+        <article class="depo-slide" aria-label="Print de depoimento 4 de 10"><img src="images/depoimentos/depoimento-04-carlos.webp" alt="Print real de conversa enviado por cliente" width="575" height="1233" loading="lazy" decoding="async"></article>
+        <article class="depo-slide" aria-label="Print de depoimento 5 de 10"><img src="images/depoimentos/depoimento-05-tiago.webp" alt="Print real de conversa enviado por cliente" width="549" height="976" loading="lazy" decoding="async"></article>
+        <article class="depo-slide" aria-label="Print de depoimento 6 de 10"><img src="images/depoimentos/depoimento-06-claudio.webp" alt="Print real de conversa enviado por cliente" width="575" height="1233" loading="lazy" decoding="async"></article>
+        <article class="depo-slide" aria-label="Print de depoimento 7 de 10"><img src="images/depoimentos/depoimento-07-ricardo.webp" alt="Print real de conversa enviado por cliente" width="575" height="1286" loading="lazy" decoding="async"></article>
+        <article class="depo-slide" aria-label="Print de depoimento 8 de 10"><img src="images/depoimentos/depoimento-08-dona-fatima.webp" alt="Print real de conversa enviado por cliente" width="575" height="1233" loading="lazy" decoding="async"></article>
+        <article class="depo-slide" aria-label="Print de depoimento 9 de 10"><img src="images/depoimentos/depoimento-09-marcelo.webp" alt="Print real de conversa enviado por cliente" width="575" height="1233" loading="lazy" decoding="async"></article>
+        <article class="depo-slide" aria-label="Print de depoimento 10 de 10"><img src="images/depoimentos/depoimento-10-seu-marcos.webp" alt="Print real de conversa enviado por cliente" width="575" height="1233" loading="lazy" decoding="async"></article>
+      </div>
+    </div>
+    <p class="depo-hint">Arraste para os lados para ver os outros depoimentos.</p>
   </div>
 </section>
 
@@ -1694,7 +1817,7 @@ var RELATOS = [];
     tt.textContent = L.length === 1 ? '1 relato de quem já usou' : L.length + ' relatos de quem já usou';
     topo.hidden = false;
   }
-  if (nota) nota.textContent = 'As fotos acima são ilustrativas, feitas por IA para mostrar cada situação. Os relatos de quem usou o app estão nos prints mais abaixo.';
+  if (nota) nota.textContent = 'As imagens acima mostram exemplos visuais das situações que o app orienta a tratar. Os depoimentos de quem usou o app estão nos prints abaixo.';
 })();
 </script>
 <noscript><img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id=1196264592984187&ev=PageView&noscript=1"></noscript>
@@ -1730,6 +1853,30 @@ document.addEventListener('lt',function(e){var k=e&&e.detail;if(k)conta(String(k
 setTimeout(function(){tick();envia()},3000);
 setInterval(function(){if(vis){tick();envia()}},20000);
 }catch(e){}})();
+</script>
+
+<script>
+(function(){
+  var rail=document.querySelector('.depo-carousel');
+  if(!rail)return;
+  var down=false,startX=0,startScroll=0;
+  rail.addEventListener('pointerdown',function(e){
+    if(e.pointerType!=='mouse'||e.button!==0)return;
+    down=true;startX=e.clientX;startScroll=rail.scrollLeft;
+    rail.setPointerCapture(e.pointerId);
+  });
+  rail.addEventListener('pointermove',function(e){
+    if(!down)return;
+    rail.scrollLeft=startScroll-(e.clientX-startX);
+  });
+  function stop(){down=false}
+  rail.addEventListener('pointerup',stop);
+  rail.addEventListener('pointercancel',stop);
+  rail.addEventListener('keydown',function(e){
+    if(e.key==='ArrowRight'){e.preventDefault();rail.scrollBy({left:300,behavior:'smooth'});}
+    if(e.key==='ArrowLeft'){e.preventDefault();rail.scrollBy({left:-300,behavior:'smooth'});}
+  });
+})();
 </script>
 </body>
 </html>
