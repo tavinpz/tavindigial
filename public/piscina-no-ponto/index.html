@@ -1622,5 +1622,36 @@ var RELATOS = [];
 })();
 </script>
 <noscript><img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id=1196264592984187&ev=PageView&noscript=1"></noscript>
+<script>
+/* Medição própria da página: tempo, rolagem, seções vistas e cliques, por visita e por anúncio. Sem dado pessoal. */
+(function(){try{
+var q=new URLSearchParams(location.search);
+if(q.get('conferencia'))return;
+try{if(q.get('eu')==='1')localStorage.setItem('lt_eu','1');if(q.get('eu')==='0')localStorage.removeItem('lt_eu')}catch(e){}
+var eu=false;try{eu=localStorage.getItem('lt_eu')==='1'}catch(e){}
+var sid=null;try{sid=sessionStorage.getItem('lt_sid')}catch(e){}
+if(!sid){sid=(window.crypto&&crypto.randomUUID)?crypto.randomUUID():'xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx'.replace(/[xy]/g,function(c){var r=Math.random()*16|0;return(c==='x'?r:(r&3|8)).toString(16)});try{sessionStorage.setItem('lt_sid',sid)}catch(e){}}
+var S={sid:sid,oferta:'piscina-no-ponto',pagina:location.pathname,us:q.get('utm_source'),um:q.get('utm_medium'),uc:q.get('utm_campaign'),ut:q.get('utm_content'),fb:!!q.get('fbclid'),ref:(document.referrer||'').split('/')[2]||'',w:window.innerWidth,h:window.innerHeight,t:0,r:0,sec:[],cl:{},teste:false,ck:null,eu:eu};
+var t0=Date.now(),ativo=0,vis=!document.hidden,sujo=true,visto={},ult=-1;
+function tick(){var n=Date.now();if(vis)ativo+=n-t0;t0=n;S.t=Math.round(ativo/1000)}
+var URL_='https://vvlzverpxojrecxysmhm.supabase.co/functions/v1/lt-visita';
+function envia(){if(!sujo&&S.t===ult)return;ult=S.t;sujo=false;var b=JSON.stringify(S);try{if(navigator.sendBeacon)navigator.sendBeacon(URL_,b);else fetch(URL_,{method:'POST',body:b,keepalive:true,mode:'no-cors'})}catch(e){}}
+document.addEventListener('visibilitychange',function(){tick();vis=!document.hidden;if(!vis)envia()});
+window.addEventListener('pagehide',function(){tick();envia()});
+window.addEventListener('scroll',function(){var d=document.documentElement,p=Math.round((window.scrollY+window.innerHeight)/d.scrollHeight*100);if(p>S.r){S.r=Math.min(100,p);sujo=true}},{passive:true});
+var alvos=[['topo','header.topo'],['antes-depois','#antes-depois'],['teste','#teste'],['carta','section.carta'],['porque','#porque'],['recebe','#recebe'],['conversa','#conversa'],['galeria','#galeria'],['planos','#planos'],['garantia','#garantia'],['planob','#planob'],['resumo','#resumo'],['fim','section.fim']];
+if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){var n=e.target.getAttribute('data-lt');if(e.isIntersecting&&!visto[n]){visto[n]=1;tick();S.sec.push([n,S.t]);sujo=true}})},{rootMargin:'-45% 0px -45% 0px',threshold:0});alvos.forEach(function(a){var el=document.querySelector(a[1]);if(el){el.setAttribute('data-lt',a[0]);io.observe(el)}})}
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a,button');if(!a)return;var k=null;
+if(a.classList.contains('comprar')){k='plano_'+(a.getAttribute('data-plano')||'x');S.ck=a.getAttribute('data-plano')||'x'}
+else if(a.id==='cta-topo')k='cta_topo';
+else if(a.classList.contains('cta'))k='cta_'+((a.getAttribute('href')||'').replace(/[^a-z0-9-]/gi,'').slice(0,20)||'x');
+else if(a.classList.contains('par-ver'))k='par_ver';
+else if(a.closest('#teste')){k='teste';S.teste=true}
+if(k){S.cl[k]=(S.cl[k]||0)+1;sujo=true;if(S.ck){tick();envia()}}},true);
+var t=document.getElementById('teste');if(t)t.addEventListener('input',function(){if(!S.teste){S.teste=true;sujo=true}});
+setTimeout(function(){tick();envia()},3000);
+setInterval(function(){if(vis){tick();envia()}},20000);
+}catch(e){}})();
+</script>
 </body>
 </html>
