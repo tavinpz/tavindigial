@@ -956,6 +956,23 @@ h1 span{animation-delay:.07s} h1 .vira{animation-delay:.16s} .lide{animation-del
   .depo-slide{flex-basis:82vw;width:82vw;height:128vw}
 }
 
+
+/* Ajustes finos de fluidez mobile para as seções promovidas */
+@media (max-width: 760px) {
+  #antes-depois { padding-top: 38px; padding-bottom: 38px; }
+  #antes-depois .cont, #relatos .cont { width: min(100% - 32px, 1180px); }
+  #antes-depois .pares { gap: 14px; }
+  #antes-depois .pares > li { min-width: 0; }
+  #antes-depois .duo { gap: 2px; }
+  #antes-depois .duo img { display:block; width:100%; height:auto; aspect-ratio:3/4; object-fit:cover; }
+  #relatos .depo-slide { flex-basis: min(82vw, 360px); width: min(82vw, 360px); height: min(128vw, 520px); }
+  #relatos .depo-carousel { scroll-padding-left: 1px; }
+}
+@media (max-width: 390px) {
+  #antes-depois .cont, #relatos .cont { width: calc(100% - 28px); }
+  #relatos .depo-slide { flex-basis: 84vw; width:84vw; height:128vw; }
+}
+
 </style>
 </head>
 <body>
@@ -1003,6 +1020,80 @@ h1 span{animation-delay:.07s} h1 .vira{animation-delay:.16s} .lide{animation-del
     <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" stroke-width="2.8"/></svg>7 dias de garantia</li>
   </ul>
 </div>
+
+<section class="secao pares-s" id="antes-depois">
+  <div class="cont">
+    <h2>Do verde ao azul, na ordem certa</h2>
+    <p class="sub">Cada jeito que a água fica tem uma ficha no app: o que colocar, quanto e em que ordem. Toque na que parece com a sua.</p>
+    <ul class="pares">
+      <li>
+        <div class="duo">
+          <figure><img src="/piscina/img/ad-verde-a.webp" width="400" height="533" loading="lazy" decoding="async" style="background:#546558" alt="piscina de fibra com a água verde escura"><figcaption>Antes</figcaption></figure>
+          <figure><img src="/piscina/img/ad-verde-d.webp" width="400" height="533" loading="lazy" decoding="async" style="background:#6c96a0" alt="a piscina de fibra com a água limpa"><figcaption>Depois</figcaption></figure>
+        </div>
+        <b>Água verde</b>
+        <p>Primeiro a alcalinidade e o pH, depois o cloro de choque e o algicida. Muito verde pode levar de 2 a 3 dias.</p>
+        <button type="button" class="par-ver" data-agua="verde" data-b="pares-dose-verde">Ver a dose para água verde</button>
+      </li>
+      <li>
+        <div class="duo">
+          <figure><img src="/piscina/img/ad-turva-a.webp" width="400" height="533" loading="lazy" decoding="async" style="background:#a4a296" alt="piscina com a água leitosa"><figcaption>Antes</figcaption></figure>
+          <figure><img src="/piscina/img/ad-turva-d.webp" width="400" height="533" loading="lazy" decoding="async" style="background:#7197a3" alt="a piscina com a água azul e o fundo aparecendo"><figcaption>Depois</figcaption></figure>
+        </div>
+        <b>Turva ou leitosa</b>
+        <p>Clarificante ou sulfato de alumínio para decantar. O filtro tem hora certa para ficar desligado.</p>
+        <button type="button" class="par-ver" data-agua="turva" data-b="pares-dose-turva">Ver a dose para água turva</button>
+      </li>
+      <li>
+        <div class="duo">
+          <figure><img src="/piscina/img/ad-amarela-a.webp" width="400" height="533" loading="lazy" decoding="async" style="background:#8a846e" alt="piscina com a água verde-amarelada"><figcaption>Antes</figcaption></figure>
+          <figure><img src="/piscina/img/ad-amarela-d.webp" width="400" height="533" loading="lazy" decoding="async" style="background:#788f8f" alt="a piscina com a água clara"><figcaption>Depois</figcaption></figure>
+        </div>
+        <b>Amarelada</b>
+        <p>Costuma ser metal. Choque de cloro escurece mais e pode manchar: o caminho é decantar.</p>
+        <button type="button" class="par-ver" data-agua="amarela" data-b="pares-dose-amarela">Ver a dose para água amarelada</button>
+      </li>
+      <li>
+        <div class="duo">
+          <figure><img src="/piscina/img/ad-escura-a.webp" width="400" height="533" loading="lazy" decoding="async" style="background:#7b786c" alt="piscina de azulejo com a água verde escura"><figcaption>Antes</figcaption></figure>
+          <figure><img src="/piscina/img/ad-escura-d.webp" width="400" height="533" loading="lazy" decoding="async" style="background:#7d8994" alt="a piscina de azulejo com a água azul"><figcaption>Depois</figcaption></figure>
+        </div>
+        <b>Verde escura, o fundo sumiu</b>
+        <p>A ordem é a mesma, a dose é maior. O app calcula pelo tamanho da sua piscina.</p>
+        <button type="button" class="par-ver" data-agua="verde" data-b="pares-conta-minha">Fazer a conta da minha</button>
+      </li>
+    </ul>
+    <a class="rel-topo" id="rel-topo" href="#relatos" hidden data-b="pares-ver-prints"><span class="rel-pilha" id="rel-pilha" aria-hidden="true"></span><span><b id="rel-topo-t"></b><span>Ver os prints</span></span></a>
+  </div>
+</section>
+
+<section class="depo-s" id="relatos">
+  <div class="cont">
+    <div class="depo-head">
+      <div>
+        <span class="depo-kicker">DEPOIMENTOS REAIS</span>
+        <h2>Quem seguiu a ordem, voltou para contar.</h2>
+        <p class="sub">Mensagens que clientes enviaram depois de cuidar da piscina com as orientações do Piscina no Ponto.</p>
+      </div>
+      <span class="depo-count">10 relatos reais</span>
+    </div>
+    <div class="depo-carousel" role="region" aria-label="Carrossel de prints de depoimentos" tabindex="0">
+      <div class="depo-track">
+        <article class="depo-slide" aria-label="Print de depoimento 1 de 10"><img src="images/depoimentos/depoimento-01-regiane.webp" alt="Print real de conversa enviado por cliente" width="575" height="1335" loading="eager" decoding="async" fetchpriority="high"></article>
+        <article class="depo-slide" aria-label="Print de depoimento 2 de 10"><img src="images/depoimentos/depoimento-02-patricia.webp" alt="Print real de conversa enviado por cliente" width="575" height="1233" loading="lazy" decoding="async"></article>
+        <article class="depo-slide" aria-label="Print de depoimento 3 de 10"><img src="images/depoimentos/depoimento-03-renato.webp" alt="Print real de conversa enviado por cliente" width="575" height="1350" loading="lazy" decoding="async"></article>
+        <article class="depo-slide" aria-label="Print de depoimento 4 de 10"><img src="images/depoimentos/depoimento-04-carlos.webp" alt="Print real de conversa enviado por cliente" width="575" height="1233" loading="lazy" decoding="async"></article>
+        <article class="depo-slide" aria-label="Print de depoimento 5 de 10"><img src="images/depoimentos/depoimento-05-tiago.webp" alt="Print real de conversa enviado por cliente" width="549" height="976" loading="lazy" decoding="async"></article>
+        <article class="depo-slide" aria-label="Print de depoimento 6 de 10"><img src="images/depoimentos/depoimento-06-claudio.webp" alt="Print real de conversa enviado por cliente" width="575" height="1233" loading="lazy" decoding="async"></article>
+        <article class="depo-slide" aria-label="Print de depoimento 7 de 10"><img src="images/depoimentos/depoimento-07-ricardo.webp" alt="Print real de conversa enviado por cliente" width="575" height="1286" loading="lazy" decoding="async"></article>
+        <article class="depo-slide" aria-label="Print de depoimento 8 de 10"><img src="images/depoimentos/depoimento-08-dona-fatima.webp" alt="Print real de conversa enviado por cliente" width="575" height="1233" loading="lazy" decoding="async"></article>
+        <article class="depo-slide" aria-label="Print de depoimento 9 de 10"><img src="images/depoimentos/depoimento-09-marcelo.webp" alt="Print real de conversa enviado por cliente" width="575" height="1233" loading="lazy" decoding="async"></article>
+        <article class="depo-slide" aria-label="Print de depoimento 10 de 10"><img src="images/depoimentos/depoimento-10-seu-marcos.webp" alt="Print real de conversa enviado por cliente" width="575" height="1233" loading="lazy" decoding="async"></article>
+      </div>
+    </div>
+    <p class="depo-hint">Arraste para os lados para ver os outros depoimentos.</p>
+  </div>
+</section>
 
 <section class="secao tom" id="teste">
   <div class="cont centro">
@@ -1065,51 +1156,7 @@ h1 span{animation-delay:.07s} h1 .vira{animation-delay:.16s} .lide{animation-del
   </div>
 </section>
 
-<section class="secao pares-s" id="antes-depois">
-  <div class="cont">
-    <h2>Do verde ao azul, na ordem certa</h2>
-    <p class="sub">Cada jeito que a água fica tem uma ficha no app: o que colocar, quanto e em que ordem. Toque na que parece com a sua.</p>
-    <ul class="pares">
-      <li>
-        <div class="duo">
-          <figure><img src="/piscina/img/ad-verde-a.webp" width="400" height="533" loading="lazy" decoding="async" style="background:#546558" alt="piscina de fibra com a água verde escura"><figcaption>Antes</figcaption></figure>
-          <figure><img src="/piscina/img/ad-verde-d.webp" width="400" height="533" loading="lazy" decoding="async" style="background:#6c96a0" alt="a piscina de fibra com a água limpa"><figcaption>Depois</figcaption></figure>
-        </div>
-        <b>Água verde</b>
-        <p>Primeiro a alcalinidade e o pH, depois o cloro de choque e o algicida. Muito verde pode levar de 2 a 3 dias.</p>
-        <button type="button" class="par-ver" data-agua="verde" data-b="pares-dose-verde">Ver a dose para água verde</button>
-      </li>
-      <li>
-        <div class="duo">
-          <figure><img src="/piscina/img/ad-turva-a.webp" width="400" height="533" loading="lazy" decoding="async" style="background:#a4a296" alt="piscina com a água leitosa"><figcaption>Antes</figcaption></figure>
-          <figure><img src="/piscina/img/ad-turva-d.webp" width="400" height="533" loading="lazy" decoding="async" style="background:#7197a3" alt="a piscina com a água azul e o fundo aparecendo"><figcaption>Depois</figcaption></figure>
-        </div>
-        <b>Turva ou leitosa</b>
-        <p>Clarificante ou sulfato de alumínio para decantar. O filtro tem hora certa para ficar desligado.</p>
-        <button type="button" class="par-ver" data-agua="turva" data-b="pares-dose-turva">Ver a dose para água turva</button>
-      </li>
-      <li>
-        <div class="duo">
-          <figure><img src="/piscina/img/ad-amarela-a.webp" width="400" height="533" loading="lazy" decoding="async" style="background:#8a846e" alt="piscina com a água verde-amarelada"><figcaption>Antes</figcaption></figure>
-          <figure><img src="/piscina/img/ad-amarela-d.webp" width="400" height="533" loading="lazy" decoding="async" style="background:#788f8f" alt="a piscina com a água clara"><figcaption>Depois</figcaption></figure>
-        </div>
-        <b>Amarelada</b>
-        <p>Costuma ser metal. Choque de cloro escurece mais e pode manchar: o caminho é decantar.</p>
-        <button type="button" class="par-ver" data-agua="amarela" data-b="pares-dose-amarela">Ver a dose para água amarelada</button>
-      </li>
-      <li>
-        <div class="duo">
-          <figure><img src="/piscina/img/ad-escura-a.webp" width="400" height="533" loading="lazy" decoding="async" style="background:#7b786c" alt="piscina de azulejo com a água verde escura"><figcaption>Antes</figcaption></figure>
-          <figure><img src="/piscina/img/ad-escura-d.webp" width="400" height="533" loading="lazy" decoding="async" style="background:#7d8994" alt="a piscina de azulejo com a água azul"><figcaption>Depois</figcaption></figure>
-        </div>
-        <b>Verde escura, o fundo sumiu</b>
-        <p>A ordem é a mesma, a dose é maior. O app calcula pelo tamanho da sua piscina.</p>
-        <button type="button" class="par-ver" data-agua="verde" data-b="pares-conta-minha">Fazer a conta da minha</button>
-      </li>
-    </ul>
-    <a class="rel-topo" id="rel-topo" href="#relatos" hidden data-b="pares-ver-prints"><span class="rel-pilha" id="rel-pilha" aria-hidden="true"></span><span><b id="rel-topo-t"></b><span>Ver os prints</span></span></a>
-  </div>
-</section>
+
 
 <section class="secao carta">
   <div class="cont estreito">
@@ -1340,33 +1387,7 @@ h1 span{animation-delay:.07s} h1 .vira{animation-delay:.16s} .lide{animation-del
   </div>
 </section>
 
-<section class="depo-s" id="relatos">
-  <div class="cont">
-    <div class="depo-head">
-      <div>
-        <span class="depo-kicker">DEPOIMENTOS REAIS</span>
-        <h2>Quem seguiu a ordem, voltou para contar.</h2>
-        <p class="sub">Mensagens que clientes enviaram depois de cuidar da piscina com as orientações do Piscina no Ponto.</p>
-      </div>
-      <span class="depo-count">10 relatos reais</span>
-    </div>
-    <div class="depo-carousel" role="region" aria-label="Carrossel de prints de depoimentos" tabindex="0">
-      <div class="depo-track">
-        <article class="depo-slide" aria-label="Print de depoimento 1 de 10"><img src="images/depoimentos/depoimento-01-regiane.webp" alt="Print real de conversa enviado por cliente" width="575" height="1335" loading="eager" decoding="async" fetchpriority="high"></article>
-        <article class="depo-slide" aria-label="Print de depoimento 2 de 10"><img src="images/depoimentos/depoimento-02-patricia.webp" alt="Print real de conversa enviado por cliente" width="575" height="1233" loading="lazy" decoding="async"></article>
-        <article class="depo-slide" aria-label="Print de depoimento 3 de 10"><img src="images/depoimentos/depoimento-03-renato.webp" alt="Print real de conversa enviado por cliente" width="575" height="1350" loading="lazy" decoding="async"></article>
-        <article class="depo-slide" aria-label="Print de depoimento 4 de 10"><img src="images/depoimentos/depoimento-04-carlos.webp" alt="Print real de conversa enviado por cliente" width="575" height="1233" loading="lazy" decoding="async"></article>
-        <article class="depo-slide" aria-label="Print de depoimento 5 de 10"><img src="images/depoimentos/depoimento-05-tiago.webp" alt="Print real de conversa enviado por cliente" width="549" height="976" loading="lazy" decoding="async"></article>
-        <article class="depo-slide" aria-label="Print de depoimento 6 de 10"><img src="images/depoimentos/depoimento-06-claudio.webp" alt="Print real de conversa enviado por cliente" width="575" height="1233" loading="lazy" decoding="async"></article>
-        <article class="depo-slide" aria-label="Print de depoimento 7 de 10"><img src="images/depoimentos/depoimento-07-ricardo.webp" alt="Print real de conversa enviado por cliente" width="575" height="1286" loading="lazy" decoding="async"></article>
-        <article class="depo-slide" aria-label="Print de depoimento 8 de 10"><img src="images/depoimentos/depoimento-08-dona-fatima.webp" alt="Print real de conversa enviado por cliente" width="575" height="1233" loading="lazy" decoding="async"></article>
-        <article class="depo-slide" aria-label="Print de depoimento 9 de 10"><img src="images/depoimentos/depoimento-09-marcelo.webp" alt="Print real de conversa enviado por cliente" width="575" height="1233" loading="lazy" decoding="async"></article>
-        <article class="depo-slide" aria-label="Print de depoimento 10 de 10"><img src="images/depoimentos/depoimento-10-seu-marcos.webp" alt="Print real de conversa enviado por cliente" width="575" height="1233" loading="lazy" decoding="async"></article>
-      </div>
-    </div>
-    <p class="depo-hint">Arraste para os lados para ver os outros depoimentos.</p>
-  </div>
-</section>
+
 
 <section class="planos" id="planos">
   <div class="agua parada funda" aria-hidden="true"><i></i></div>
