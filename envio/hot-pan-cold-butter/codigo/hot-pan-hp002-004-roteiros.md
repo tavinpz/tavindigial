@@ -1,7 +1,5 @@
 # Hot Pan, Cold Butter: roteiros hp002 (batata), hp003 (carne moída), hp004 (repolho)
 
-Formato: `id TIPO|texto {foto ou clipe@segundo}[TEXTO NA TELA]`. Cerca de 3.225 palavras cada, 20 min.
-
 ## potato
 ```
 a1 V|Your hash browns aren't frying. {t01} They're steaming. {p7351464@4}[THEY'RE STEAMING]
@@ -293,7 +291,7 @@ i6 V|Twenty five minutes, low, until the rice is tender. {c17#2}[25 MINUTES, LOW
 j1 V|All right, I promised you a trick. Get a red cabbage. {c21#2} This one's for the grandchildren. {c22}
 j2 V|Cook red cabbage in plain water, and it turns blue. A sad, gray, hospital kind of blue. {c21}[PLAIN WATER: BLUE] Nobody has ever been hungry for that. {c21#3}
 j3 V|Now pour in a spoon of vinegar. {c22} And watch. {c22#2}[VINEGAR: PINK]
-j4 D color|The color in red cabbage changes with acid. Sour turns it pink. Plain water, and it drifts to blue. It isn't spoiled, and it isn't magic. It's the same thing they do with little strips of paper in a science class.
+j4 V|The color in red cabbage changes with acid. {z12} Sour turns it pink. {c22a} Plain water, and it drifts to blue. {c21a} It isn't spoiled, and it isn't magic. {n20} It's the same thing they do with little strips of paper in a science class. {c21#1}
 j5 V|So any time you cook red cabbage, put something sour in the pan first. Vinegar, lemon, or an apple. {c22}[RED CABBAGE? ADD SOMETHING SOUR] It stays the color you paid for. {c21#2}
 j6 V|And while we're choosing, here's who's who. {z12} Green is the workhorse. It does everything on this list. {c03} Red is a little tougher, a little sweeter, and it needs that vinegar. {c21#2} Savoy is the crinkled one, soft enough for rolls. {z12#2} And Napa is the long, pale one. It cooks in about a minute, so don't turn your back on it. {z12#3}[GREEN, RED, SAVOY, NAPA] If the store only has one, it'll be green, and you'll be fine. {c28}
 k1 S 7|Supper seven. Cabbage and potato cakes.
