@@ -1,4 +1,4 @@
-// Contador de visitas do funil da Grandma Clara. Sem cookie e sem guardar IP.
+// Contador de visitas dos funis (Grandma Clara e Skip the Box). Sem cookie e sem guardar IP.
 import { DurableObject } from 'cloudflare:workers'
 
 // SHA-256 da chave que abre os números. A chave nunca entra aqui: o repositório é público.
@@ -69,10 +69,12 @@ export class Contador extends DurableObject {
 export default {
   async fetch(req, env) {
     const url = new URL(req.url)
-    if (!url.pathname.startsWith('/clara/api/')) return env.ASSETS.fetch(req)
-    const c = env.CONTADOR.get(env.CONTADOR.idFromName('clara'))
+    const funil = /^\/(clara|skipbox)\/api\/(.*)$/.exec(url.pathname)
+    if (!funil) return env.ASSETS.fetch(req)
+    // cada funil tem o seu próprio contador, separado
+    const c = env.CONTADOR.get(env.CONTADOR.idFromName(funil[1])), rota = funil[2]
     try {
-      if (url.pathname === '/clara/api/e' && req.method === 'POST') {
+      if (rota === 'e' && req.method === 'POST') {
         const ua = req.headers.get('user-agent') || ''
         const de = req.headers.get('origin')
         if (!ua || ROBO.test(ua) || (de && de !== url.origin)) return new Response(null, { status: 204 })
@@ -87,12 +89,12 @@ export default {
         })
         return new Response(null, { status: 204 })
       }
-      if (url.pathname === '/clara/api/numeros' && req.method === 'GET') {
+      if (rota === 'numeros' && req.method === 'GET') {
         if ((await sha(req.headers.get('x-chave') || '')) !== CHAVE_HASH) return json({ erro: 'chave' }, 401)
         const d = Number(url.searchParams.get('dias'))
         return json(await c.ler([1, 7, 30].includes(d) ? d : 7))
       }
-    } catch (e) { console.error(e); return url.pathname === '/clara/api/e' ? new Response(null, { status: 204 }) : json({ erro: 'falha' }, 500) }
+    } catch (e) { console.error(e); return rota === 'e' ? new Response(null, { status: 204 }) : json({ erro: 'falha' }, 500) }
     return json({ erro: 'nada aqui' }, 404)
   },
 }
